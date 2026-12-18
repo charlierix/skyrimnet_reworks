@@ -4,8 +4,10 @@ okf_version: "0.1"
 
 # OKF Knowledge Bundles
 
-Index of independently built OKF knowledge bundles. Each bundle is self-contained and has its own `index.md`.
+Index of independently built OKF knowledge bundles. Each bundle is self-contained, versioned by its source release, and has its own `index.md`.
 
-- [AgencyEngine](./agencyengine/) — 8 concepts across prompts, references and systems.
-- [SeverActions — SkyrimNet Action Pack](./severactions/) — 80 concepts across actions, assets, docs, integrations, interfaces, patches, prompts, references, scripts and severs-hearth.
-- [SkyrimNet](./skyrimnet/) — 89 concepts across bios-tooling, configuration, content, esp-records, governance, modding, papyrus, prompts, references and runtime, plus a project overview.
+- [AgencyEngine 0.11.1](./agencyengine-0.11.1/) — 8 concepts across prompts, references and systems.
+- [SeverActions 4.9.4 — SkyrimNet Action Pack](./severactions-4.9.4/) — 91 concepts across about, platform, scripts, skyrimnet, ui, animations, textures, hearth and patches.
+- [SkyrimNet 1.4.2-rc1 — Developer Kit](./skyrimnet-1.4.2-rc1/) — 13 concepts across api, workflows and references, plus overview and content tools.
+- [SkyrimNet GamePlugin 1.4.2-rc1](./skyrimnet-gameplugin-1.4.2-rc1/) — 61 concepts across about, characters, content, docs, esp, headers, platform, prompts, runtime and scripts.
+- [OStimNet 2.11.0](./ostimnet-2.11.0/) — 64 concepts across about, docs, papyrus, skse-plugin, skyrimnet-plugin, data, esp, ui and platform.
