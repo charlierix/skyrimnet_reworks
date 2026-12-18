@@ -1,0 +1,7 @@
+name: OpenLock
+description: "Use when the speaker decides or agrees, in this very line, to open a locked door, gate, cell or container nearby (see Nearby Objects) - by key, pick or spell. They walk to it and make one attempt. Without a key, pick or the spell, the lock holds and they say so out loud. Not for doors already open, not for searching or taking what a container holds (SearchContainer, LootContainer), and not for a jailer freeing a prisoner (FreeFromJail)."
+category: PAPYRUS_NESTED_ACTION
+customCategory: ITEMS
+priority: 5
+hasParameters: true
+parameters: [{name: "target", type: "string", required: true, description: "The locked door, gate, cell or container to open, as named under Nearby Objects."}, {name: "method", type: "string", required: false, description: "How they open it - key, pick or spell."}]

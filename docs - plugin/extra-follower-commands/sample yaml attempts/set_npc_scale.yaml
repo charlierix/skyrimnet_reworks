@@ -1,0 +1,15 @@
+name: SetNPCScale
+description: Use when the speaker deliberately changes the size of one actor nearby and it happens now - enlarging a corpse for a ritual, answering player's requests to grow or shrink, matching kin. Give the actor's reference ID (form ID under Nearby Actors) and the new scale. Not for size as a passing joke with no reason to do it now, and not for resizing mid-fight as a combat move.
+category: utility
+steps:
+- type: console_command
+  command: "prid {{target}}"
+- type: console_command
+  command: "setscale {{scale}}"
+parameters:
+- name: target
+  description: The reference (form) ID of the actor to resize, from Nearby Actors.
+  required: true
+- name: scale
+  description: The final scale as a number between 0.3 and 3.0 (1.0 is normal, 2.0 is double).
+  required: true

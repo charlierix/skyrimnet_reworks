@@ -1,0 +1,219 @@
+---
+type: Tooling
+title: "Bio partition tooling"
+description: "partition_bios.py and generate_legacy_fingerprints.py plus overrides/report CSVs allocating the 1509 bio prompts to plugin packs."
+resource: "utilities/bios/README.md"
+tags: [tooling, bios]
+timestamp: 2026-11-24T17:46:12Z
+---
+
+# Overview
+
+partition_bios.py and generate_legacy_fingerprints.py plus overrides/report CSVs allocating the 1509 bio prompts to plugin packs. This concept documents 8 member source file(s): Documents (1); Text Assets (1); Asset Binaries (6).
+
+# Member Files
+
+## Documents
+
+| File | Size | Lines | Top-level sections |
+|---|---|---|---|
+| `utilities/bios/README.md` | 2.3KB | 43 | 2 |
+
+## Text Assets
+
+| File | Size | UI strings |
+|---|---|---|
+| `utilities/bios/report/unattributed.txt` | 1.8KB | 0 |
+
+## Asset Binaries
+
+| File | Size | Type |
+|---|---|---|
+| `utilities/bios/generate_legacy_fingerprints.py` | 2.7KB | binary asset |
+| `utilities/bios/overrides.csv` | 13.8KB | binary asset |
+| `utilities/bios/partition_bios.py` | 12.3KB | binary asset |
+| `utilities/bios/report/assignment.csv` | 92.0KB | binary asset |
+| `utilities/bios/report/multi-claim.csv` | 6.0KB | binary asset |
+| `utilities/bios/report/packs.csv` | 8.0KB | binary asset |
+
+# Document Contents
+
+### `utilities/bios/README.md`
+
+- # Bio partition tool
+- ## Open triage
+
+# Text Assets
+
+### `utilities/bios/report/unattributed.txt`
+
+| Key | Value |
+|---|---|
+
+- adilya_generic
+
+- alana_generic
+
+- aldos_dren_generic
+
+- alessio_moretti_generic
+
+- alexandra_generic
+
+- ariel_generic
+
+- armion_generic
+
+- avaang_ice_tooth_generic
+
+- borik_redbeard_generic
+
+- brilrond_ice-veins_generic
+
+- cassia_generic
+
+- dals_generic
+
+- derthel_generic
+
+- ela_generic
+
+- eridor_generic
+
+- eris_strong-sword_generic
+
+- eryniel_s_niece_ialthel_65A
+
+- eryniel_s_uncle_loborchanar_65A
+
+- evelyna_generic
+
+- female_peddler_generic
+
+- freya_generic
+
+- fulmine_kriegheit_generic
+
+- halion_generic
+
+- heather_generic
+
+- hiko_tanzaki_generic
+
+- imperial_guard_generic
+
+- imperial_soldier_impersonator_-_breton_generic
+
+- imperial_soldier_impersonator_-_dunmer_generic
+
+- imperial_soldier_impersonator_-_orc_generic
+
+- irma_generic
+
+- johanna_generic
+
+- jorgir_steel-shield_generic
+
+- juni_generic
+
+- kael_generic
+
+- katana_requested_removed_by_author_generic
+
+- katherine_goldenheart_generic
+
+- kayla_grunzwald_generic
+
+- kels_generic
+
+- llunela_oren_generic
+
+- louisa_820
+
+- manya_espinoza_generic
+
+- megara_requested_removed_by_author_generic
+
+- melana_the_scarred_B18
+
+- melana_the_war_maiden_B18
+
+- mirai_generic
+
+- nahagliiv_BB0
+
+- nilvas_reinhardt_generic
+
+- nora_generic
+
+- novor_generic
+
+- nymira_saloren_002
+
+- orben_generic
+
+- pelagius_bodyguard_generic
+
+- ranis_oren_generic
+
+- redoran_guard_5BD
+
+- redwater_lookout_generic
+
+- reln-tei_65083
+
+- remiel_-_requested_removed_by_author_generic
+
+- reya_redbeard_generic
+
+- riften_city_guard_generic
+
+- rochelle_the_red_generic
+
+- runa_generic
+
+- sasha_81B
+
+- selena_generic
+
+- selina_kyle_generic
+
+- serulius_the_stagnant_65066
+
+- skarjov_steel-shield_generic
+
+- soiree_velinoir_generic
+
+- solvi_generic
+
+- stormcloak_guard_generic
+
+- taunting_adventurer_generic
+
+- thador_generic
+
+- tonas_oren_generic
+
+- traveling_noblewoman_generic
+
+- vassi_ice_tooth_generic
+
+- vayne_DB0
+
+- velis_generic
+
+- venarus_vulpin_generic
+
+- vryndnir_generic
+
+- xelzaz_requested_removed_by_author_generic
+
+- zharasha_generic
+
+# Related
+
+- [Native runtime data](/platform/runtime-data.md) — generate_legacy_fingerprints.py produces the shipped legacy-fingerprints.json.
+
+# Citations
+
+All 8 member files listed above resolve under the bundle source tree `sources/SkyrimNet-GamePlugin-1.3.1-rc1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file).

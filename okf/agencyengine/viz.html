@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OKF — AgencyEngine</title>
+<meta property="og:title" content="OKF — AgencyEngine">
+<meta property="og:description" content="8 concepts · interactive Open Knowledge Format knowledge graph">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<script src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@14/marked.min.js"></script>
+<style>
+ :root{--bg:#0e0f13;--panel:#16181f;--line:#262a35;--fg:#e6e8ee;--mut:#9aa3b2;--accent:#8ab4ff}
+ *{box-sizing:border-box} html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);
+   font:14px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+ #app{display:grid;grid-template-columns:1fr 400px;height:100vh}
+ #cy{width:100%;height:100%}
+ #side{border-left:1px solid var(--line);background:var(--panel);overflow:auto;padding:18px}
+ header{position:absolute;top:0;left:0;padding:14px 18px;z-index:5;pointer-events:none}
+ h1{font-size:15px;margin:0;font-weight:650} .sub{color:var(--mut);font-size:12px;margin-top:2px}
+ #bar{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:8px}
+ #bar input,#bar select{background:var(--panel);border:1px solid var(--line);color:var(--fg);
+   border-radius:8px;padding:8px 10px;outline:none;font-size:13px}
+ #search{width:min(300px,32vw)}
+ #legend{position:absolute;bottom:14px;left:18px;z-index:5;display:flex;flex-wrap:wrap;gap:6px;max-width:60vw}
+ .chip{display:flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);
+   border-radius:20px;padding:3px 10px;font-size:12px;color:var(--mut);cursor:pointer;user-select:none}
+ .chip.off{opacity:.4} .dot{width:10px;height:10px;border-radius:50%}
+ #side h2{font-size:17px;margin:.2em 0} .type{display:inline-block;border-radius:6px;padding:2px 8px;
+   font-size:11px;font-weight:600;color:#0e0f13} .desc{color:var(--mut);margin:8px 0 12px}
+ .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+ .tag{background:#1d2230;border:1px solid var(--line);border-radius:6px;padding:1px 8px;font-size:11px;color:var(--mut)}
+ .rel{margin:10px 0} .rel h4{margin:0 0 4px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+ .rel a{display:block;color:var(--accent);cursor:pointer;font-size:13px;padding:1px 0;text-decoration:none}
+ .rel a:hover{text-decoration:underline}
+ .body{border-top:1px solid var(--line);padding-top:12px;margin-top:12px} .body table{border-collapse:collapse;display:block;overflow:auto}
+ .body td,.body th{border:1px solid var(--line);padding:4px 8px} .body code{background:#1d2230;padding:1px 5px;border-radius:4px}
+ .body pre{background:#1d2230;padding:10px;border-radius:8px;overflow:auto} .body img{max-width:100%}
+ .empty{color:var(--mut)} a{color:var(--accent)}
+ .src{pointer-events:auto;color:var(--accent);margin-left:10px;text-decoration:none} .src:hover{text-decoration:underline}
+</style></head><body>
+<div id="app"><div id="cy"></div><div id="side"><p class="empty">Click a concept to inspect it.</p></div></div>
+<header><h1>AgencyEngine</h1><div class="sub">8 concepts · 7 links · OKF v0.1</div></header>
+<div id="bar">
+ <input id="search" placeholder="search concepts…">
+ <select id="type"><option value="">all types</option></select>
+ <select id="layout">
+  <option value="cose">force</option><option value="concentric">concentric</option>
+  <option value="breadthfirst">breadth-first</option><option value="circle">circle</option><option value="grid">grid</option>
+ </select>
+</div>
+<div id="legend"></div>
+<script>
+const NODES=[{"id": "prompts/character-bio-hook", "type": "Prompt", "title": "Character Bio Pending-Impulse Hook", "description": "Submodule prompt injecting pending-impulse state into character bio renders.", "tags": ["prompt", "jinja", "submodule", "bio"], "group": "prompts", "sz": 28, "body": "# Overview\n\nSubmodule prompt injecting pending-impulse state into character bio renders. This concept documents 1 member source file(s): Prompt Modules (1).\n\n# Member Files\n\n## Prompt Modules\n\n| File | Render gate | Summary |\n|---|---|---|\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/submodules/character_bio/7200_pending_impulse.prompt` | render_mode == \"full\" or render_mode == \"thoughts\" | ========================================================================== 7200_pending_impulse.prompt \u2014 Ag... |\n\n# Related\n\n- [Impulse Base Prompt Framework](/prompts/impulse-framework.md) \u2014 Bio hook injects the pending-impulse state from the impulse system\n\n# Citations\n\nAll 1 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "prompts/impulse-facets", "type": "Prompt", "title": "Impulse Facet Prompts", "description": "Five derived impulse prompts: activity, aspiration, curiosity, relationship, and resolved.", "tags": ["prompt", "jinja", "impulse", "facets"], "group": "prompts", "sz": 32, "body": "# Overview\n\nFive derived impulse prompts: activity, aspiration, curiosity, relationship, and resolved. This concept documents 5 member source file(s): Prompt Modules (5).\n\n# Member Files\n\n## Prompt Modules\n\n| File | Render gate | Summary |\n|---|---|---|\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/agencyengine_impulse_activity.prompt` | - | ========================================================================== Activity lens \u2014 \"does a companio... |\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/agencyengine_impulse_aspiration.prompt` | - | ========================================================================== Aspiration lens \u2014 \"is anyone's a... |\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/agencyengine_impulse_curiosity.prompt` | - | ========================================================================== Curiosity lens \u2014 \"does a compani... |\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/agencyengine_impulse_relationship.prompt` | - | ========================================================================== Relationship lens \u2014 \"is anything... |\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/agencyengine_impulse_resolved.prompt` | - | - |\n\n# Related\n\n- [Impulse Base Prompt Framework](/prompts/impulse-framework.md) \u2014 All five facet prompts extend the base framework\n\n# Citations\n\nAll 5 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "prompts/impulse-framework", "type": "Prompt", "title": "Impulse Base Prompt Framework", "description": "Base Jinja prompt module that all AgencyEngine impulse facets extend.", "tags": ["prompt", "jinja", "impulse", "framework"], "group": "prompts", "sz": 27, "body": "# Overview\n\nBase Jinja prompt module that all AgencyEngine impulse facets extend. This concept documents 1 member source file(s): Prompt Modules (1).\n\n# Member Files\n\n## Prompt Modules\n\n| File | Render gate | Summary |\n|---|---|---|\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/prompts/agencyengine_impulse_base.prompt` | not exists(\"forced_impulse_chance\") | ========================================================================== agencyengine_impulse_base.prompt... |\n\n# Citations\n\nAll 1 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "references/skse-config", "type": "Config", "title": "SKSE Plugin Configuration", "description": "Example JSON configuration schema for the AgencyEngine native plugin.", "tags": ["skse", "config", "json"], "group": "references", "sz": 27, "body": "# Overview\n\nExample JSON configuration schema for the AgencyEngine native plugin. This concept documents 1 member source file(s): Asset Binaries (1).\n\n# Member Files\n\n## Asset Binaries\n\n| File | Size | Type |\n|---|---|---|\n| `SKSE/Plugins/AgencyEngine.json.example` | 3.6KB | binary asset |\n\n# Related\n\n- [Native SKSE Core Plugin](/systems/native-plugin.md) \u2014 The JSON example documents how to configure the native plugin\n\n# Citations\n\nAll 1 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "references/skyrimnet-registration", "type": "Reference", "title": "SkyrimNet Plugin Registration & Settings", "description": "SkyrimNet external-plugin identity manifest and settings schema.", "tags": ["skyrimnet", "integration", "manifest", "settings"], "group": "references", "sz": 36, "body": "# Overview\n\nSkyrimNet external-plugin identity manifest and settings schema. This concept documents 2 member source file(s): SkyrimNet Action Configs (1); Dataset Files (1).\n\n# Member Files\n\n## SkyrimNet Action Configs\n\n| File | Action name | Category | Notes |\n|---|---|---|---|\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/settings/AgencyEngine.yaml` | - | - | AgencyEngine \u2014 SkyrimNet plugin settings schema.; |\n\n## Dataset Files\n\n| File | Size | Root |\n|---|---|---|\n| `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/manifest.json` | 588B | object (11 keys) |\n\n# Example Action Config\n\nExcerpt from `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/settings/AgencyEngine.yaml`:\n\n```yaml\n# AgencyEngine \u2014 SkyrimNet plugin settings schema.\n#\n# Shipped inside the external plugin as settings/AgencyEngine.yaml.\n# Keep this filename: it preserves Plugin_AgencyEngine and players' values in\n# config/plugins/AgencyEngine/settings.yaml. Two purposes:\n#\n#   1. `variants:` declares named LLM-config profiles. When the plugin calls\n#      SendCustomPromptToLLM(promptName, variant, ctx, cb), SkyrimNet resolves\n#      the LLM config for that variant \u2014 its base config with whatever the user\n#      has overridden for this plugin layered on top. With no variant entry the\n#      call silently falls back to SkyrimNet's default Dialogue LLM.\n#\n#   2. `schema.fields:` declares the settings SkyrimNet shows in its own in-game\n#      UI. Impulse cadence and gating live in the plugin's own SKSE Menu Framework\n#      page instead \u2014 only the LLM plumbing belongs here, because only SkyrimNet\n#      can act on it.\n\nplugin:\n  name: AgencyEngine\n  version: \"0.1.0\"\n  description: \"Companion interiority for SkyrimNet \u2014 periodic impulses of what a follower is noticing, wanting, or deciding, written from what has actually happened to them.\"\n\n```\n\n# Dataset Schemas\n\n### `SKSE/Plugins/SkyrimNet/external/cleanestpoison.agencyengine/manifest.json`\n\n- Root: object (11 keys)\n- `id` -> str\n- `type` -> str\n- `title` -> str\n- `tagline` -> str\n- `description` -> str\n- `author` -> str\n- `tags` -> array (2 entries)\n- `nsfw` -> bool\n\n# Related\n\n- [Impulse Base Prompt Framework](/prompts/impulse-framework.md) \u2014 The registration payload points SkyrimNet at the impulse prompt set\n\n# Citations\n\nAll 2 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "systems/esp-mcm", "type": "System", "title": "ESP Plugin & SkyUI MCM Scripts", "description": "Game-side ESP plugin record hosting the optional SkyUI MCM plus compiled MCM Papyrus scripts.", "tags": ["esp", "mcm", "skyui", "papyrus"], "group": "systems", "sz": 28, "body": "# Overview\n\nGame-side ESP plugin record hosting the optional SkyUI MCM plus compiled MCM Papyrus scripts. This concept documents 3 member source file(s): Compiled Papyrus Scripts (2); Asset Binaries (1).\n\n# Member Files\n\n## Compiled Papyrus Scripts\n\n| File | Size | Note |\n|---|---|---|\n| `Scripts/AgencyEngine_MCM.pex` | 34.1KB | compiled Papyrus counterpart |\n| `Scripts/AgencyEngine_MCMNative.pex` | 3.5KB | compiled Papyrus counterpart |\n\n## Asset Binaries\n\n| File | Size | Type |\n|---|---|---|\n| `AgencyEngine.esp` | 312B | compiled game plugin |\n\n# Related\n\n- [Papyrus Bridge Script](/systems/papyrus-bridge.md) \u2014 ESP/MCM surface is the game-side counterpart of the native core\n\n# Citations\n\nAll 3 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "systems/native-plugin", "type": "System", "title": "Native SKSE Core Plugin", "description": "Native SKSE plugin binary providing AgencyEngine's core runtime engine.", "tags": ["skse", "native", "papyrus"], "group": "systems", "sz": 27, "body": "# Overview\n\nNative SKSE plugin binary providing AgencyEngine's core runtime engine. This concept documents 1 member source file(s): Asset Binaries (1).\n\n# Member Files\n\n## Asset Binaries\n\n| File | Size | Type |\n|---|---|---|\n| `SKSE/Plugins/AgencyEngine.dll` | 1.3MB | native SKSE plugin binary |\n\n# Related\n\n- [Papyrus Bridge Script](/systems/papyrus-bridge.md) \u2014 Compiled bridge script exposes the plugin's Papyrus-facing exports to game scripts\n\n# Citations\n\nAll 1 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}, {"id": "systems/papyrus-bridge", "type": "System", "title": "Papyrus Bridge Script", "description": "Compiled Papyrus bridge script exchanging state with the native plugin.", "tags": ["papyrus", "bridge", "skse"], "group": "systems", "sz": 27, "body": "# Overview\n\nCompiled Papyrus bridge script exchanging state with the native plugin. This concept documents 1 member source file(s): Compiled Papyrus Scripts (1).\n\n# Member Files\n\n## Compiled Papyrus Scripts\n\n| File | Size | Note |\n|---|---|---|\n| `Scripts/AgencyEngine_Bridge.pex` | 2.6KB | compiled Papyrus counterpart |\n\n# Related\n\n- [Native SKSE Core Plugin](/systems/native-plugin.md) \u2014 Bridge script links the game side to the native plugin\n\n# Citations\n\nAll 1 member files listed above resolve under the bundle source tree `sources/AgencyEngine-v0.11.1` (paths shown relative to that root; the `resource` frontmatter points at the primary member file)."}], EDGES=[{"source": "prompts/character-bio-hook", "target": "prompts/impulse-framework"}, {"source": "prompts/impulse-facets", "target": "prompts/impulse-framework"}, {"source": "references/skse-config", "target": "systems/native-plugin"}, {"source": "references/skyrimnet-registration", "target": "prompts/impulse-framework"}, {"source": "systems/esp-mcm", "target": "systems/papyrus-bridge"}, {"source": "systems/native-plugin", "target": "systems/papyrus-bridge"}, {"source": "systems/papyrus-bridge", "target": "systems/native-plugin"}];
+const PALETTE=["#6E56CF","#D97757","#22C55E","#3B82F6","#EAB308","#EC4899","#14B8A6","#F97316","#A855F7","#0EA5E9","#84CC16","#EF4444","#64748B"];
+const byId=Object.fromEntries(NODES.map(n=>[n.id,n]));
+const outL={}, inL={};
+NODES.forEach(n=>{outL[n.id]=[];inL[n.id]=[];});
+EDGES.forEach(e=>{outL[e.source].push(e.target);inL[e.target].push(e.source);});
+const types=[...new Set(NODES.map(n=>n.type))].sort();
+const color=Object.fromEntries(types.map((t,i)=>[t,PALETTE[i%PALETTE.length]]));
+const off=new Set();
+const cy=cytoscape({container:document.getElementById('cy'),minZoom:.2,maxZoom:1.6,wheelSensitivity:.2,
+ elements:[...NODES.map(n=>({data:{...n,c:color[n.type]}})),...EDGES.map(e=>({data:e}))],
+ style:[
+  {selector:'node',style:{'background-color':'data(c)','label':'data(title)','color':'#e6e8ee',
+   'font-size':10,'text-wrap':'wrap','text-max-width':120,'text-valign':'bottom','text-margin-y':4,
+   'text-outline-width':2,'text-outline-color':'#0e0f13','min-zoomed-font-size':6,
+   'width':'data(sz)','height':'data(sz)'}},
+  {selector:'edge',style:{'width':1.2,'line-color':'#3a4150','target-arrow-color':'#3a4150',
+   'target-arrow-shape':'triangle','arrow-scale':.8,'curve-style':'bezier','opacity':.7}},
+  {selector:'.dim',style:{'opacity':.10}},{selector:'.hl',style:{'border-width':3,'border-color':'#fff'}}
+ ],
+ layout:{name:'cose',animate:false,nodeRepulsion:9000,idealEdgeLength:90,padding:40}});
+const side=document.getElementById('side');
+const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function relList(title,arr){if(!arr.length)return'';
+ return `<div class="rel"><h4>${title}</h4>${arr.map(id=>`<a data-go="${esc(id)}">${esc((byId[id]||{}).title||id)}</a>`).join('')}</div>`;}
+function show(id){const n=byId[id];if(!n)return;const c=color[n.type];
+ side.innerHTML=`<span class="type" style="background:${c}">${esc(n.type)}</span>
+ <h2>${esc(n.title)}</h2><div class="desc">${esc(n.description)||'<span class=empty>no description</span>'}</div>
+ <div class="tags">${(n.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+ ${relList('Links to',outL[id])}${relList('Cited by',inL[id])}
+ <div class="body">${n.body?marked.parse(n.body):'<span class=empty>empty body</span>'}</div>`;
+ side.querySelectorAll('[data-go]').forEach(a=>a.onclick=()=>select(a.getAttribute('data-go')));}
+function select(id){const ele=cy.getElementById(id);if(!ele.length)return;show(id);
+ cy.elements().removeClass('hl').addClass('dim');const nb=ele.closedNeighborhood();nb.removeClass('dim');ele.addClass('hl');
+ cy.animate({center:{eles:ele},duration:250});
+ try{if(decodeURIComponent((location.hash||'').slice(1))!==id)location.hash=encodeURIComponent(id);}catch(e){}}
+cy.on('tap','node',e=>select(e.target.id()));
+cy.on('tap',e=>{if(e.target===cy)cy.elements().removeClass('dim hl');});
+function applyFilter(){const q=document.getElementById('search').value.toLowerCase();const ty=document.getElementById('type').value;
+ cy.nodes().forEach(n=>{const d=n.data();
+  const m=(!q||(d.title+' '+d.type+' '+d.description+' '+(d.tags||[]).join(' ')).toLowerCase().includes(q))
+        &&(!ty||d.type===ty)&&!off.has(d.type);
+  n.style('display',m?'element':'none');});}
+document.getElementById('search').oninput=applyFilter;
+document.getElementById('type').oninput=applyFilter;
+const tysel=document.getElementById('type');types.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;tysel.appendChild(o);});
+document.getElementById('layout').onchange=e=>{cy.layout({name:e.target.value,animate:true,padding:40,
+ nodeRepulsion:9000,idealEdgeLength:90}).run();};
+document.getElementById('legend').innerHTML=types.map(t=>`<span class="chip" data-t="${esc(t)}"><span class="dot" style="background:${color[t]}"></span>${esc(t)} (${NODES.filter(n=>n.type===t).length})</span>`).join('');
+document.querySelectorAll('#legend .chip').forEach(ch=>ch.onclick=()=>{const t=ch.getAttribute('data-t');
+ if(off.has(t)){off.delete(t);ch.classList.remove('off');}else{off.add(t);ch.classList.add('off');}applyFilter();});
+document.getElementById('layout').value='cose';
+const Q=new URLSearchParams(location.search),QL=Q.get('layout'),QS=Q.get('select');
+if(QL&&[...document.querySelectorAll('#layout option')].some(o=>o.value===QL)){document.getElementById('layout').value=QL;cy.layout({name:QL,animate:false,padding:40,nodeRepulsion:9000,idealEdgeLength:90}).run();}
+function fromHash(){try{const h=decodeURIComponent((location.hash||'').slice(1));if(h&&byId[h])select(h);}catch(e){}}
+addEventListener('hashchange',fromHash);
+if(QS&&byId[QS])select(QS);else fromHash();
+</script></body></html>

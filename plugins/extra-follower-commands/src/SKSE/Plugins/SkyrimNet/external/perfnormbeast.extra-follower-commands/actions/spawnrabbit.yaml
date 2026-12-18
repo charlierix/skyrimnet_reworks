@@ -1,0 +1,34 @@
+# Extra Follower Commands - action 1: summon a live rabbit beside the follower.
+# Backing function: REWorks_Followers on quest REWorks_QST (see src/Scripts + src/BUILD.md).
+# Form-ID policy: no hardcoded IDs anywhere. The script resolves forms cache-first
+# (per-save StorageUtil cache -> SKSE editor-ID lookup on miss -> store), so the
+# action survives load-order changes in heavily modded installs.
+customCategory: reworks_followers
+name: SpawnRabbit
+description: "Use when the follower decides or agrees, in this very line, to conjure a small live rabbit beside them for {{ player.name }} - a playful impromptu summon. The rabbit appears next to the follower and then simply behaves like a wild critter; it does not follow the party. Not for hunting or killing it, not for food preparation, not for a pet that travels with the party, and not mid-combat."
+questEditorId: REWorks_QST
+scriptName: REWorks_Followers
+executionFunctionName: SpawnRabbit_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the follower summoning the rabbit
+enabled: true
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_follower"
+        arguments: ["currentActor"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+  - conditions:
+      - decoratorName: "is_in_combat"
+        arguments: ["currentActor"]
+        comparisonOperator: "=="
+        expectedValue: false
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} summoned a rabbit"
+isShortLived: true
+defaultPriority: 5

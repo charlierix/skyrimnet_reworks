@@ -1,0 +1,12 @@
+name: UnlockTarget
+description: Use when the speaker decides or agrees, in this very line, to open one specific locked door, gate, cell or container nearby - by key, pick or spell. Give the target's reference ID (the form ID shown under Nearby Objects) and the lock opens. Not for doors already open, not for taking what a container holds (SearchContainer, LootContainer), and not for a jailer legally freeing a prisoner (FreeFromJail).
+category: utility
+steps:
+- type: console_command
+  command: "prid {{target}}"
+- type: console_command
+  command: "unlock"
+parameters:
+- name: target
+  description: The reference (form) ID of the locked door, gate, cell or container, from Nearby Objects.
+  required: true
