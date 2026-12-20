@@ -1,7 +1,7 @@
 Scriptname REWorks_Followers extends Quest
 {Extra Follower Commands (PerfNormBeast) - quest script backing the SkyrimNet YAML actions.
 Route 2, Papyrus only: no DLL of our own, no other-mod coupling.
-Attach to quest REWorks_QST; build steps in src/BUILD.md, compile kit in src/compile/.}
+Attach to quest REWorks_QST; build steps in BUILD3.md, compile kit in compile/.}
 
 ; ---------------------------------------------------------------------------
 ; FORM RESOLUTION - no hardcoded form IDs, cache-first

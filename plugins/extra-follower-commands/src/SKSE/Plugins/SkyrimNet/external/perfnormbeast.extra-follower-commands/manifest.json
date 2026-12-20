@@ -3,7 +3,7 @@
   "type": "bundle",
   "title": "Extra Follower Commands",
   "tagline": "A few more things your follower can actually do.",
-  "description": "Community action pack for followers by PerfNormBeast. Ships its own Papyrus quest script, so it does not depend on any other mod. Actions: SpawnRabbit - the follower conjures a small live rabbit beside them. Requires the REWorks.esp quest + compiled REWorks_Followers.pex built on the game machine (see src/BUILD.md).",
+  "description": "Community action pack for followers by PerfNormBeast. Ships its own Papyrus quest script, so it does not depend on any other mod. Actions: SpawnRabbit - the follower conjures a small live rabbit beside them. Requires the REWorks.esp quest + compiled REWorks_Followers.pex built with the compile kit (see BUILD3.md).",
   "author": "PerfNormBeast",
   "tags": ["followers", "actions"],
   "nsfw": false,

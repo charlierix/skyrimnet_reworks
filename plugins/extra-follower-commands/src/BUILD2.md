@@ -1,4 +1,6 @@
 # BUILD2.md — build guide (extra-follower-commands)
+> **SUPERSEDED 2026-12-17** - the SkyrimVR CK-under-MO2 flow described here is retired; CK work moved to the dedicated Creation Kit machine with Skyrim SE. Current flow: **BUILD3.md**. Kept as history until BUILD3 is proven in game.
+
 
 Builds and installs the PerfNormBeast follower-commands plugin: one compiled Papyrus script, one CK plugin (REWorks.esp with quest REWorks_QST), and two SkyrimNet action files — assembled into a single MO2 mod.
 

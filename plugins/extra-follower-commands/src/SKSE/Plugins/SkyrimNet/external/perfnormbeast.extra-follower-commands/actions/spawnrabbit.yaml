@@ -1,5 +1,5 @@
 # Extra Follower Commands - action 1: summon a live rabbit beside the follower.
-# Backing function: REWorks_Followers on quest REWorks_QST (see src/Scripts + src/BUILD.md).
+# Backing function: REWorks_Followers on quest REWorks_QST (see Scripts/Source + BUILD3.md).
 # Form-ID policy: no hardcoded IDs anywhere. The script resolves forms cache-first
 # (per-save StorageUtil cache -> SKSE editor-ID lookup on miss -> store), so the
 # action survives load-order changes in heavily modded installs.

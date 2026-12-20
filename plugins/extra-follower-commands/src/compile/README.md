@@ -1,82 +1,41 @@
-# Compile kit — why this folder exists
+# Compile kit - what this folder does
 
-## The diagnosis (verified from the game machine's directory dumps, 2026-12-06)
+`0_compile.bat` compiles `..\Scripts\Source\REWorks_Followers.psc` without opening Creation Kit, targeting the Skyrim SE install on the Creation Kit machine:
 
-Your Creation Kit is a **bare internet CK** inside MO2:
+    CKROOT=D:\SteamLibrary\steamapps\common\Skyrim Special Edition   (edit the top of the bat if moved)
 
-```text
-C:\WabJk MGO 4RC4.1\mods\Creation Kit
-    root\                    CreationKit.exe, CreationKit.ini  (CKPE loads this root)
-    root\Papyrus Compiler\   PapyrusCompiler.exe + PCompiler.dll  <- standalone compiler!
-    Source\Scripts\          13,910 vanilla .psc sources (vanilla scripts ONLY)
-    Scripts.zip              vanilla compiled .pex set
-```
+For a Steam SE install the standalone compiler lives in the game root. The vanilla Papyrus sources and the flags file are **auto-located** - typical spots `Data\Scripts\Source` and `Data\Source\Scripts`, otherwise a full `Quest.psc` search under the SE folder - and the bat prints what it picked (`vanilla src : ...`).
 
-What it has **none** of: skse.psc, StorageUtil.psc (PapyrusUtil), PO3_SKSEFunctions.psc
-(po3's Papyrus Extender), and no `TESV_PapyrusFlags.flg` anywhere in the dump.
+## Why stubs/ exists
 
-`REWorks_Followers.psc` compiles against two non-vanilla declaration files, both supplied here.
-
-## What's in stubs/
-
-| Stub | Source of the copy |
+| stub declaration | runtime implementation (VR PC) |
 |---|---|
-| `StorageUtil.psc` | Verbatim copy from the SkyrimNet GamePlugin headers archive (PapyrusUtil declarations) |
-| `PO3_SKSEFunctions.psc` | Verbatim copy from the same archive (po3's Papyrus Extender declarations) |
-| `ColorForm.psc`, `ArmorAddon.psc`, `FootstepSet.psc`, `LightingTemplate.psc`, `MaterialObject.psc`, `SoundDescriptor.psc`, `Art.psc`, `Debris.psc` | Vanilla type declarations from the same archive (added 2026-12-11: the bare CK pack lacks them; PO3 signatures reference them) |
+| `StorageUtil.psc` | PapyrusUtil |
+| `PO3_SKSEFunctions.psc` | powerofthree's Papyrus Extender |
 
-These are **compile-time only** text declarations — the compiler just needs the signatures.
-At runtime the real implementations come from two SKSE plugins, both already required by
-SkyrimNet itself (verified in the SkyrimNet GamePlugin README requirements list), both with
-VR builds on their mod pages. Since SkyrimNet is running in your game, both plugins are
-almost certainly already installed — nothing new to install for this mod:
+Compile-time only: the compiler just needs the signatures. At runtime the real implementations come from the two SKSE plugins on the VR PC, and both are already required by SkyrimNet itself - nothing new to install for this mod.
 
-| Declaration | Runtime implementation |
-|---|---|
-| `StorageUtil.psc` | PapyrusUtil (SE / VR) |
-| `PO3_SKSEFunctions.psc` | powerofthree's Papyrus Extender (SE / VR) |
+The other 8 stubs (ColorForm, ArmorAddon, FootstepSet, LightingTemplate, MaterialObject, SoundDescriptor, Art, Debris) are vanilla type declarations. A full SE install already ships real sources for them; they are kept so the kit also compiles against bare CK installs, and identical signatures shadow nothing.
 
-## Update 2026-12-11 — first live compile run
+## How the bat works
 
-1. Flags file found: the game PC already had `TESV_Papyrus_Flags.flg` (with underscores) in Source\Scripts — the tiered search accepts both spellings.
-2. Compile then failed with `unknown type` errors for 8 vanilla types referenced by the PO3 stub signatures (ColorForm, ArmorAddon, FootstepSet, LightingTemplate, Debris, SoundDescriptor, Art, MaterialObject): the bare CK pack does not declare them. All 8 declarations now ship in stubs/.
-3. The old bat printed [OK] despite "0 succeeded, 1 failed": PapyrusCompiler.exe exits with code 0 even on failure. The bat now deletes any stale .pex first and prints [OK] only when out\REWorks_Followers.pex exists after compiling.
+1. checks `%CKROOT%\Papyrus Compiler\PapyrusCompiler.exe` exists
+2. locates the vanilla Papyrus source folder (known SE CK layouts first, then a full `Quest.psc` search under the SE install)
+3. locates the flags file (beside the sources first, then either `TESV_Papyrus_Flags.flg` or `TESV_PapyrusFlags.flg` anywhere under the SE install)
+4. sanity-checks the 7 vanilla sources in the located folder and the 10 stubs
+5. compiles to `out\REWorks_Followers.pex` and prints `[OK]` only when the .pex really exists - `PapyrusCompiler.exe` exits with code 0 even on failure
+6. any `[FAIL]` names the exact problem - send the full output back unchanged
 
-## Option A (recommended): make the CK UI work too
+## Flags file
 
-Copy all 10 `.psc` files from `stubs/` into your CK's `Source\Scripts\` folder. Then the Papyrus
-Script Manager inside CK can compile `REWorks_Followers.psc` like any vanilla script.
-
-## Option B (no CK open needed): compile.bat
-
-Run `compile.bat` in cmd. It:
-
-1. checks `root\Papyrus Compiler\PapyrusCompiler.exe` exists (paths pre-filled from your dumps — edit `CKMOD` at the top if the folder moved),
-2. **searches the whole CK mod folder for any `*PapyrusFlags*.flg`** — the compiler's required flags file,
-3. sanity-checks the five vanilla sources our script uses (Quest, ObjectReference, Actor, Debug, Form),
-4. compiles `..\Scripts\Source\REWorks_Followers.psc` → `out\REWorks_Followers.pex`, printing every resolved path and stopping with a specific message on any missing piece.
-
-CKPE and the CK UI are not involved in a CLI compile at all.
-
-## The flags file caveat
-
-The Papyrus compiler needs one `.flg` flags file. The official CK package
-ships `TESV_Papyrus_Flags.flg` (with underscores; some installs show
-`TESV_PapyrusFlags.flg` — same file, both spellings accepted).
-
-Update 2026-12-11: the game PC already has it at
-C:\WabJk MGO 4RC4.1\mods\Creation Kit\Source\Scripts\TESV_Papyrus_Flags.flg
-The original directory dumps missed the underscore spelling. The search in
-`compile.bat` now checks known exact paths first (including that one), then
-any `*Papyrus*Flags*.flg`, then any `.flg` at all, so the file is found
-wherever it sits under the CK mod folder. Extract one from the CK package
-only if no `.flg` exists anywhere under CKMOD.
+Steam's Creation Kit package ships `TESV_Papyrus_Flags.flg` (some installs spell it `TESV_PapyrusFlags.flg`; both accepted). If no `.flg` exists anywhere under CKROOT, extract one from the CK package.
 
 ## After a successful compile
 
-```text
-out\REWorks_Followers.pex  ->  Data\Scripts\REWorks_Followers.pex
-   (in the MO2 mod folder that will also hold REWorks.esp)
-```
+1. `1_ck_setup.bat` - deploys the pex, script source, stubs and Starter.esp into the SE install
+2. author `REWorks.esp` in CK - see `..\BUILD3.md` Quick build step 3
+3. `2_build_reworks.bat` - assembles `..\REWorks\` into the complete MO2 mod folder
 
-Then create `REWorks.esp` + quest `REWorks_QST` per `../BUILD.md`.
+## CK's script source
+
+`1_ck_setup.bat` already deploys the script source plus the StorageUtil / PO3 stubs into both candidate source folders - `Data\Scripts\Source` and `Data\Source\Scripts` - so CK's Add dialog can find and compile without manual copying.

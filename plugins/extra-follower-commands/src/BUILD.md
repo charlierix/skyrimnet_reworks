@@ -1,4 +1,6 @@
 # Build & install — extra-follower-commands (PerfNormBeast)
+> **SUPERSEDED 2026-12-17** - this guide covered the retired SkyrimVR Creation-Kit-under-MO2 flow and its diagnosis. The current flow is **BUILD3.md** (dedicated Creation Kit machine with Skyrim SE). Kept for background (form-ID policy, verify steps) until BUILD3 is proven in game.
+
 
 Route-2 plugin: own quest + Papyrus script, no DLL of our own, no other-mod coupling. The `src/` tree mirrors the final install layout; the two Windows-side steps (compile + quest) remain.
 
