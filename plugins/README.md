@@ -8,8 +8,8 @@ to running SkyrimVR content across three machines.
 | machine | role | specifics |
 |---|---|---|
 | Dev machine (this one) | build + knowledge | Agent Zero in a docker container; this repo (`okf/` knowledge bundles, `sources/`, plugin `src/` trees, release zips). Files move in/out through the container's host-mounted folders. |
-| Creation Kit machine (old computer) | Papyrus + CK authoring | Skyrim SE + Creation Kit + CKPE (the only mod there). SE at `D:\SteamLibrary\steamapps\common\Skyrim Special Edition`. Receives kit zips; three bats in `compile\` (0_compile, 1_ck_setup, 2_build_reworks);
-  the REWorks.esp is authored in CK here every build - Starter.esp trick, since
+| Creation Kit machine (old computer) | Papyrus + CK authoring | Skyrim SE + Creation Kit + CKPE (the only mod there). SE at `D:\SteamLibrary\steamapps\common\Skyrim Special Edition`. Receives kit zips; three bats in `compile\` (0_compile, 1_ck_setup, 2_build_partyfavors);
+  the PartyFavors.esp is authored in CK here every build - Starter.esp trick, since
   AE-era CK refuses base-game masters as active. |
 | VR game PC | runtime only | SkyrimVR + SkyrimNet VR under MO2 (profile root `C:\WabJk MGO 4RC4.1\`). Receives finished MO2 mod folders; never runs CK. |
 
@@ -24,10 +24,10 @@ the VR PC only deploys and plays.
 ```
 dev machine                    CK machine                      VR PC
 -----------                    ----------                      -----
-kit zip in                     0_compile.bat -> pex               mods\REWorks\
+kit zip in                     0_compile.bat -> pex               mods\PartyFavors\
 plugins/extra-follower-        1_ck_setup.bat -> SE Data          MO2
 commands/releases/             CK: author on Starter.esp  ->       tick + play
---- copied/unzipped --->       2_build_reworks.bat stages kit\REWorks\
+--- copied/unzipped --->       2_build_partyfavors.bat stages kit\PartyFavors\
                                (build guide inside the zip)
 ```
 
@@ -48,7 +48,7 @@ commands/releases/             CK: author on Starter.esp  ->       tick + play
 |---|---|
 | `extra-follower-commands/src/BUILD.md` | current build guide (CK machine flow) |
 | `extra-follower-commands/src/Scripts/Source/` | Papyrus sources |
-| `extra-follower-commands/src/compile/` | build kit: 0_compile.bat, 1_ck_setup.bat, 2_build_reworks.bat, stubs |
+| `extra-follower-commands/src/compile/` | build kit: 0_compile.bat, 1_ck_setup.bat, 2_build_partyfavors.bat, stubs |
 | `extra-follower-commands/src/SKSE/` | SkyrimNet plugin manifest + action YAMLs + prompts |
 | `extra-follower-commands/tools/` | byte-surgery attach tool - retired 2026-12-19, repo history only |
 | `extra-follower-commands/releases/` | kit zips for the CK machine |

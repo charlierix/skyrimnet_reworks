@@ -10,7 +10,7 @@ Every surface below is reachable from a native SKSE plugin (CppAPI), from Papyru
 |---|---|---|
 | Trigger event types `hit` / `combat` | `hit`: `aggressor`, `target`, `weapon_id`, `flags`; `combat`: `actor`, `target`, `new_state` (Combat/NonCombat) | ✅ `sources/SkyrimNet-1.4.2-rc1-dev-tools/docs/modding/WORKFLOW_TRIGGERS.md` L254-255 |
 | `PublicRegisterEventCallback` (v5) | Native subscription to any event type — combat start/end without polling | ✅ `PublicAPI.h`, `okf/skyrimnet-1.4.2-rc1/api/core-registration.md` |
-| `PublicRegisterEventByUUID` (v17) + v18 event schemas | Emit **our own** events (e.g. `reworks_doctrine_changed`, `reworks_fight_summary`) with flags (ephemeral, short-lived) so other content can react | ✅ core-registration v17/v18 sections |
+| `PublicRegisterEventByUUID` (v17) + v18 event schemas | Emit **our own** events (e.g. `partyfavors_doctrine_changed`, `partyfavors_fight_summary`) with flags (ephemeral, short-lived) so other content can react | ✅ core-registration v17/v18 sections |
 | YAML triggers on `mod_event`/`custom` | Narrate our events: NPC thoughts, diary entries, bio updates | ✅ WORKFLOW_TRIGGERS.md |
 
 Note: `hit` is trigger-visible, but SkyrimNet keeps raw hit spam out of the LLM's dialogue context — the premise Battle Summaries is built on (⚠️ user-report). Our DLL aggregates hits itself (Phase 1) rather than asking the LLM to remember them.

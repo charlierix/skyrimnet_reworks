@@ -2,7 +2,7 @@
 setlocal
 
 rem =============================================================
-rem  0_compile.bat - compile REWorks_Followers.psc without the CK UI
+rem  0_compile.bat - compile PartyFavors_Followers.psc without the CK UI
 rem  BUILD.md flow: targets the Skyrim SE install on the Creation Kit
 rem  machine. Auto-locates the vanilla Papyrus sources and the flags
 rem  file under CKROOT. Edit CKROOT below if the install moved.
@@ -74,7 +74,7 @@ if not defined FLAGS (
 )
 echo flags file  : %FLAGS%
 
-for %%S in (Quest.psc ObjectReference.psc Actor.psc Debug.psc Form.psc TextureSet.psc Race.psc) do (
+for %%S in (Quest.psc Cell.psc ObjectReference.psc Actor.psc Debug.psc Form.psc TextureSet.psc Race.psc Game.psc) do (
     if exist "%VSRC%\%%S" (
         echo vanilla ok  : %%S
     ) else (
@@ -84,7 +84,7 @@ for %%S in (Quest.psc ObjectReference.psc Actor.psc Debug.psc Form.psc TextureSe
     )
 )
 
-for %%S in (StorageUtil.psc PO3_SKSEFunctions.psc ColorForm.psc ArmorAddon.psc FootstepSet.psc LightingTemplate.psc MaterialObject.psc SoundDescriptor.psc Art.psc Debris.psc) do (
+for %%S in (StorageUtil.psc PO3_SKSEFunctions.psc StringUtil.psc ColorForm.psc ArmorAddon.psc FootstepSet.psc LightingTemplate.psc MaterialObject.psc SoundDescriptor.psc Art.psc Debris.psc) do (
     if exist "%STUBS%\%%S" (
         echo stub ok     : %%S
     ) else (
@@ -96,13 +96,13 @@ for %%S in (StorageUtil.psc PO3_SKSEFunctions.psc ColorForm.psc ArmorAddon.psc F
 )
 
 if not exist "%OUTDIR%" mkdir "%OUTDIR%"
-if exist "%OUTDIR%\REWorks_Followers.pex" del "%OUTDIR%\REWorks_Followers.pex"
+if exist "%OUTDIR%\PartyFavors_Followers.pex" del "%OUTDIR%\PartyFavors_Followers.pex"
 echo.
-echo compiling REWorks_Followers.psc ...
-"%PCC%" "%SRC%\REWorks_Followers.psc" -i="%STUBS%;%SRC%;%VSRC%%EXTRA_IMPORTS%" -o="%OUTDIR%" -f="%FLAGS%"
+echo compiling PartyFavors_Followers.psc ...
+"%PCC%" "%SRC%\PartyFavors_Followers.psc" -i="%STUBS%;%SRC%;%VSRC%%EXTRA_IMPORTS%" -o="%OUTDIR%" -f="%FLAGS%"
 rem PapyrusCompiler.exe exits with code 0 even on failure:
 rem success is decided by the produced .pex, not the exit code.
-if not exist "%OUTDIR%\REWorks_Followers.pex" (
+if not exist "%OUTDIR%\PartyFavors_Followers.pex" (
     echo.
     echo [FAIL] compilation produced no .pex - see the errors above.
     echo Send the full output back unchanged.
@@ -110,6 +110,6 @@ if not exist "%OUTDIR%\REWorks_Followers.pex" (
     exit /b 1
 )
 echo.
-echo [OK] wrote %OUTDIR%\REWorks_Followers.pex
-echo Next: run 1_ck_setup.bat, then CK - then 2_build_reworks.bat.
+echo [OK] wrote %OUTDIR%\PartyFavors_Followers.pex
+echo Next: run 1_ck_setup.bat, then CK - then 2_build_partyfavors.bat.
 pause

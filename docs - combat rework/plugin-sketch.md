@@ -1,4 +1,4 @@
-# Plugin sketch — ReworksCombat (MVP)
+# Plugin sketch — PartyFavorsCombat (MVP)
 
 Companion docs: [README.md](./README.md) · [combat-internals.md](./combat-internals.md) · [skyrimnet-combat-surfaces.md](./skyrimnet-combat-surfaces.md) · [combat-doctrine-packs.md](./combat-doctrine-packs.md)
 
@@ -7,14 +7,14 @@ Companion docs: [README.md](./README.md) · [combat-internals.md](./combat-inter
 ```
 Data/
   SKSE/Plugins/
-    ReworksCombat.dll              # native layer
-    ReworksCombat.ini              # interpreter knobs + toggles
-    SkyrimNet/external/{author}.reworks-combat/
+    PartyFavorsCombat.dll              # native layer
+    PartyFavorsCombat.ini              # interpreter knobs + toggles
+    SkyrimNet/external/{author}.partyfavors-combat/
       manifest.json                # content plugin (Hub or external layer) ✅
       doctrine/                    # shipped example packs (runtime-written ones land beside)
       prompts/decisions/*.prompt   # tactical-tier templates
       triggers/*.yaml              # battle summaries + doctrine narration
-      settings/ReworksCombat.yaml  # user-facing knobs + LLM variants
+      settings/PartyFavorsCombat.yaml  # user-facing knobs + LLM variants
 ```
 
 Two loosely coupled halves talking over the SkyrimNet surface ([skyrimnet-combat-surfaces.md](./skyrimnet-combat-surfaces.md)):
@@ -31,7 +31,7 @@ Two loosely coupled halves talking over the SkyrimNet surface ([skyrimnet-combat
 
 ### Phase 1 — DLL observer
 - Hook + features only: combat membership, enemy counts, distances, spells cast, hits dealt/taken. Doctrine reader loads packs but logs what it *would* do (dry-run).
-- Fight-end aggregation → delivered via a registered decorator (v5) ✅ into the next prompt with no extra LLM call (Battle Summaries mechanism, ours ⚠️→✅), plus a `reworks_fight_summary` custom event (v17) for narration triggers.
+- Fight-end aggregation → delivered via a registered decorator (v5) ✅ into the next prompt with no extra LLM call (Battle Summaries mechanism, ours ⚠️→✅), plus a `partyfavors_fight_summary` custom event (v17) for narration triggers.
 
 ### Phase 2 — Doctrine interpreter (fix the two complaints first)
 - Spell gating (deny / cap / prefer + opening-spell equip) and standoff/crowd rules.

@@ -201,7 +201,7 @@ Plugin reads its own settings via `SkyrimNetApi.GetConfigInt("FW", "tick.cadence
 ## File layout
 
 ```text
-SKSE/Plugins/SkyrimNet/external/reworks.followerwatch/
+SKSE/Plugins/SkyrimNet/external/partyfavors.followerwatch/
     manifest.json
     prompts/submodules/character_bio/7300_fw_pending.prompt   (guard on line 1!)
     prompts/fw_intent_check.prompt                            (if LLM capture)

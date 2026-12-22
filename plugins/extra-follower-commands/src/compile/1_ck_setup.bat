@@ -31,10 +31,11 @@ if not errorlevel 1 (
 )
 
 set "MISSING="
-if not exist "%~dp0out\REWorks_Followers.pex" set "MISSING=%MISSING% compile\out\REWorks_Followers.pex"
-if not exist "%KIT%\Scripts\Source\REWorks_Followers.psc" set "MISSING=%MISSING% Scripts\Source\REWorks_Followers.psc"
+if not exist "%~dp0out\PartyFavors_Followers.pex" set "MISSING=%MISSING% compile\out\PartyFavors_Followers.pex"
+if not exist "%KIT%\Scripts\Source\PartyFavors_Followers.psc" set "MISSING=%MISSING% Scripts\Source\PartyFavors_Followers.psc"
 if not exist "%~dp0stubs\StorageUtil.psc" set "MISSING=%MISSING% stubs\StorageUtil.psc"
 if not exist "%~dp0stubs\PO3_SKSEFunctions.psc" set "MISSING=%MISSING% stubs\PO3_SKSEFunctions.psc"
+if not exist "%~dp0stubs\StringUtil.psc" set "MISSING=%MISSING% stubs\StringUtil.psc"
 if not exist "%KIT%\Starter.esp" set "MISSING=%MISSING% Starter.esp"
 if defined MISSING (
     echo [FAIL] missing pieces - run 0_compile.bat first if the .pex is listed:
@@ -55,22 +56,31 @@ if not exist "%CKROOT%\Data\Scripts\Source\Quest.psc" if exist "%CKROOT%\Data\So
     if exist "%CKROOT%\Data\Source\Scripts\*.flg" copy /y "%CKROOT%\Data\Source\Scripts\*.flg" "%CKROOT%\Data\Scripts\Source" >nul
 )
 
-copy /y "%~dp0out\REWorks_Followers.pex" "%CKROOT%\Data\Scripts" >nul
-if not exist "%CKROOT%\Data\Scripts\REWorks_Followers.pex" goto copyfail
+copy /y "%~dp0out\PartyFavors_Followers.pex" "%CKROOT%\Data\Scripts" >nul
+if not exist "%CKROOT%\Data\Scripts\PartyFavors_Followers.pex" goto copyfail
 
-copy /y "%KIT%\Scripts\Source\REWorks_Followers.psc" "%CKROOT%\Data\Scripts\Source" >nul
+copy /y "%KIT%\Scripts\Source\PartyFavors_Followers.psc" "%CKROOT%\Data\Scripts\Source" >nul
 copy /y "%~dp0stubs\StorageUtil.psc" "%CKROOT%\Data\Scripts\Source" >nul
 copy /y "%~dp0stubs\PO3_SKSEFunctions.psc" "%CKROOT%\Data\Scripts\Source" >nul
-copy /y "%KIT%\Scripts\Source\REWorks_Followers.psc" "%CKROOT%\Data\Source\Scripts" >nul
+copy /y "%~dp0stubs\StringUtil.psc" "%CKROOT%\Data\Scripts\Source" >nul
+copy /y "%KIT%\Scripts\Source\PartyFavors_Followers.psc" "%CKROOT%\Data\Source\Scripts" >nul
 copy /y "%~dp0stubs\StorageUtil.psc" "%CKROOT%\Data\Source\Scripts" >nul
 copy /y "%~dp0stubs\PO3_SKSEFunctions.psc" "%CKROOT%\Data\Source\Scripts" >nul
-if not exist "%CKROOT%\Data\Source\Scripts\REWorks_Followers.psc" goto copyfail
+copy /y "%~dp0stubs\StringUtil.psc" "%CKROOT%\Data\Source\Scripts" >nul
+if not exist "%CKROOT%\Data\Source\Scripts\PartyFavors_Followers.psc" goto copyfail
+rem -- retire the pack name used before 2026-12-22 so the CK Add list stays unambiguous --
+if exist "%CKROOT%\Data\Scripts\REWorks_Followers.pex" del "%CKROOT%\Data\Scripts\REWorks_Followers.pex"
+if exist "%CKROOT%\Data\Scripts\Source\REWorks_Followers.psc" del "%CKROOT%\Data\Scripts\Source\REWorks_Followers.psc"
+if exist "%CKROOT%\Data\Source\Scripts\REWorks_Followers.psc" del "%CKROOT%\Data\Source\Scripts\REWorks_Followers.psc"
 
 rem -- Starter.esp: install or refresh the launchpad shell, but never
 rem    touch a copy that already carries the attached script --
 set "STARTER_MSG=Starter.esp installed or refreshed"
+rem -- rename migration: a Data Starter.esp still carrying the previous pack name loses its protection --
+if exist "%CKROOT%\Data\Starter.esp" findstr /m /c:"REWorks" "%CKROOT%\Data\Starter.esp" >nul
+if not errorlevel 1 del "%CKROOT%\Data\Starter.esp"
 if exist "%CKROOT%\Data\Starter.esp" (
-    findstr /m /c:"REWorks_Followers" "%CKROOT%\Data\Starter.esp" >nul
+    findstr /m /c:"PartyFavors_Followers" "%CKROOT%\Data\Starter.esp" >nul
     if not errorlevel 1 set "STARTER_MSG=Starter.esp kept - it already has your CK work"
 )
 if not "%STARTER_MSG%"=="Starter.esp kept - it already has your CK work" copy /y "%KIT%\Starter.esp" "%CKROOT%\Data\Starter.esp" >nul
@@ -81,7 +91,7 @@ echo [OK] deployed into the SE install.
 echo %STARTER_MSG%
 echo Next: close CK if it is open, start it, then Quick build step 3.
 echo After the script Add, File - Save saves your work into
-echo Data\Starter.esp in place - then run 2_build_reworks.bat.
+echo Data\Starter.esp in place - then run 2_build_partyfavors.bat.
 pause
 exit /b 0
 

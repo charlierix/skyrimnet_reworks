@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-# attach_reworks_script.py - insert the quest script REWorks_Followers (zero properties)
-# into quest REWorks_QST of REWorks.esp, byte level, exactly the way CK serializes a
+# attach_partyfavors_script.py - insert the quest script PartyFavors_Followers (zero properties)
+# into quest PartyFavors_QST of PartyFavors.esp, byte level, exactly the way CK serializes a
 # property-less attach in SE: VMAD version 5, objectFormat 2, 1-byte script flags,
 # zero properties, no object section. Template source: AgencyEngine.esp, quest
 # AgencyEngineMCMQuest. Framing: 2-byte subrecord sizes, 24-byte record and group
 # headers, group size includes its own header. Usage:
-#   python attach_reworks_script.py <in.esp> <out.esp>
+#   python attach_partyfavors_script.py <in.esp> <out.esp>
 import struct
 import sys
 
-TARGET = b'REWorks_QST'
-SNAME = b'REWorks_Followers'
+TARGET = b'PartyFavors_QST'
+SNAME = b'PartyFavors_Followers'
 VMAD_VER = 5
 VMAD_FMT = 2
 FLAGS = 0
@@ -54,9 +54,9 @@ def find_quest(d):
     body = read_subs(d, rec + 24, rec + 24 + rsize)
     edids = [s for s in body if s[0] == b'EDID']
     if len(edids) != 1 or edids[0][3] != TARGET + bytes(1):
-        raise SystemExit('ERROR: quest EDID is not REWorks_QST')
+        raise SystemExit('ERROR: quest EDID is not PartyFavors_QST')
     if [s for s in body if s[0] == b'VMAD']:
-        raise SystemExit('ERROR: REWorks_QST already has a script attached')
+        raise SystemExit('ERROR: PartyFavors_QST already has a script attached')
     return edids[0], rec, g0, rsize
 
 
@@ -70,7 +70,7 @@ def build_vmad():
 
 def main(argv):
     if len(argv) != 3:
-        print('usage: attach_reworks_script.py <in.esp> <out.esp>')
+        print('usage: attach_partyfavors_script.py <in.esp> <out.esp>')
         return 2
     d = open(argv[1], 'rb').read()
     edid, rec, g0, rsize = find_quest(d)

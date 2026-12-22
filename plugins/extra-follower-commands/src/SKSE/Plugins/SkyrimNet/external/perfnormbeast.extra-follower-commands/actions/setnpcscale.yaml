@@ -1,0 +1,44 @@
+# Extra Follower Commands - action 2: set one NPC's scale, damage follows.
+# Backing function: PartyFavors_Followers on quest PartyFavors_QST (see Scripts/Source + BUILD.md).
+# Scale policy: the caller names a size, 0 (shin-height bottom) to 4.0 (colossal);
+# the input is pre-clamped to 0..4.0 first, then the band 0..1 shrinks
+# proportionally onto 0.4..1.0 real scale - 0 is shin height, 1.0 normal, no
+# floor clamp - and damage rides the same line, on actor value AttackDamageMult:
+# 0 -> 0.05x, 1 -> 1.0x, above 1 the multiplier equals the size.
+# Target guard (script side, TargetForbiddenReason): never the player, never the
+# caster, never a player teammate. Combat targets are allowed on purpose.
+# Papyrus cannot read SkyrimNet NPC groups, so "never another empowered
+# companion" lives in the text. No caster-side is_in_combat gate either:
+# shrinking the thing you are fighting is half the point (SpawnRabbit keeps
+# its own no-combat gate).
+customCategory: partyfavors_followers
+name: SetNPCScale
+description: "Use when you decide or agree, in this very line, to magically enlarge or shrink one NPC right here - matching a kin, a quiet shoe-height prank, humbling a charging enemy mid-fight, or a size {{ player.name }} asked to see. Name that one exactly as listed and the size, 0 (shin-height bottom, weakest hit) up to 4.0 (colossal); smaller is softer and bigger is harder, in proportion. Never at {{ player.name }}, never at yourself, never at another who shares these powers."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: SetNPCScale_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the empowered NPC doing the resizing
+  - type: dynamic
+    name: targetName
+    description: "exact name of the one being resized, as listed in Nearby Actors; never the speaker, never the player"
+  - type: dynamic
+    name: scale
+    description: "the size as a number from 0 (shin-height bottom, weakest hit) to 4.0 (colossal); 0 to 1 shrinks in proportion, 1.0 is normal size"
+    optional: true
+    default: 1.0
+enabled: true
+# Primary gate: PartyFavorsEmpowered NPC group - the same whitelist as SpawnRabbit.
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} reshaped {{ targetName }} to scale {{ scale }}"
+isShortLived: true
+defaultPriority: 5
