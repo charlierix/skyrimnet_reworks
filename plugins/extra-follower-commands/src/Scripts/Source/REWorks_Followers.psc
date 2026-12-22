@@ -1,7 +1,7 @@
 Scriptname REWorks_Followers extends Quest
 {Extra Follower Commands (PerfNormBeast) - quest script backing the SkyrimNet YAML actions.
 Route 2, Papyrus only: no DLL of our own, no other-mod coupling.
-Attach to quest REWorks_QST; build steps in BUILD3.md, compile kit in compile/.}
+Attach to quest REWorks_QST; build steps in BUILD.md, compile kit in compile/.}
 
 ; ---------------------------------------------------------------------------
 ; FORM RESOLUTION - no hardcoded form IDs, cache-first
@@ -25,32 +25,46 @@ Form Function ResolveForm(string asEditorID)
     string cacheKey = CACHE_PREFIX + asEditorID
     Form cached = StorageUtil.GetFormValue(none, cacheKey, none)
     If cached != None
+        Debug.Trace("REWorks_Followers.ResolveForm: cache hit for " + asEditorID)
         Return cached
     EndIf
+    Debug.Trace("REWorks_Followers.ResolveForm: cache miss, live editor-ID lookup for " + asEditorID)
     Form found = PO3_SKSEFunctions.GetFormFromEditorID(asEditorID)
     If found != None
+        Debug.Trace("REWorks_Followers.ResolveForm: resolved " + asEditorID + " and cached it for this save")
         StorageUtil.SetFormValue(none, cacheKey, found)
+    Else
+        Debug.Trace("REWorks_Followers.ResolveForm: NOTHING in the load order matches editor ID " + asEditorID)
     EndIf
     Return found
 EndFunction
 
 ; Drop one cached form so the next lookup re-resolves. Call after load-order changes.
 ; MCP-callable for maintenance: quest REWorks_QST, script REWorks_Followers,
-; function InvalidateForm, arguments ["Rabbit"].
+; function InvalidateForm, arguments ["EncHare"].
 bool Function InvalidateForm(string asEditorID)
     Return StorageUtil.UnsetFormValue(none, CACHE_PREFIX + asEditorID)
 EndFunction
 
 ; Spawns one live rabbit at the follower's position. Called by action SpawnRabbit (YAML).
 ; akActor = speaker (the follower).
+; Every step traces to papyrus.0.log (Logs\Script, search "REWorks") so a run that did
+; nothing visible can be told apart from one that never ran. Traces use fixed strings only:
+; they compile against the vanilla source + kit stubs without extra headers; the follower's
+; name comes from the action's eventString in dialogue history, not from the script.
 Function SpawnRabbit_Execute(Actor akActor)
     If akActor == None
+        Debug.Trace("REWorks_Followers.SpawnRabbit_Execute: aborted - akActor is None")
         Return
     EndIf
+    Debug.Trace("REWorks_Followers.SpawnRabbit_Execute: called")
 
-    Form rabbitBase = ResolveForm("Rabbit")
+    ; "EncHare" is the vanilla rabbit base editor ID - "Rabbit" is only the
+    ; display name and never matches an editor-ID lookup.
+    Form rabbitBase = ResolveForm("EncHare")
     If rabbitBase == None
-        Debug.Trace("REWorks_Followers.SpawnRabbit_Execute: editor-ID lookup found no 'Rabbit' base in current load order")
+        Debug.Trace("REWorks_Followers.SpawnRabbit_Execute: editor-ID lookup found no 'EncHare' base in current load order")
+        Debug.Notification("REWorks: rabbit base missing - see papyrus log")
         Return
     EndIf
 
@@ -59,9 +73,10 @@ Function SpawnRabbit_Execute(Actor akActor)
     ObjectReference rabbit = akActor.PlaceAtMe(rabbitBase, 1, false, false)
     If rabbit == None
         Debug.Trace("REWorks_Followers.SpawnRabbit_Execute: PlaceAtMe returned None")
+        Debug.Notification("REWorks: PlaceAtMe failed - see papyrus log")
         Return
     EndIf
 
-    ; Optional dev feedback, commented out for release:
-    ; Debug.Notification("REWorks: rabbit spawned")
+    Debug.Trace("REWorks_Followers.SpawnRabbit_Execute: OK - rabbit placed")
+    Debug.Notification("REWorks: rabbit spawned")
 EndFunction

@@ -1,11 +1,11 @@
 # Extra Follower Commands - action 1: summon a live rabbit beside the follower.
-# Backing function: REWorks_Followers on quest REWorks_QST (see Scripts/Source + BUILD3.md).
+# Backing function: REWorks_Followers on quest REWorks_QST (see Scripts/Source + BUILD.md).
 # Form-ID policy: no hardcoded IDs anywhere. The script resolves forms cache-first
 # (per-save StorageUtil cache -> SKSE editor-ID lookup on miss -> store), so the
 # action survives load-order changes in heavily modded installs.
 customCategory: reworks_followers
 name: SpawnRabbit
-description: "Use when the follower decides or agrees, in this very line, to conjure a small live rabbit beside them for {{ player.name }} - a playful impromptu summon. The rabbit appears next to the follower and then simply behaves like a wild critter; it does not follow the party. Not for hunting or killing it, not for food preparation, not for a pet that travels with the party, and not mid-combat."
+description: "Use when you decide or agree, in this very line, to conjure a small live rabbit beside you for {{ player.name }} - a playful impromptu summon, not a spell you were taught. The rabbit behaves like a wild critter, does not follow the party, and is not for hunting, food or keeping."
 questEditorId: REWorks_QST
 scriptName: REWorks_Followers
 executionFunctionName: SpawnRabbit_Execute
@@ -14,10 +14,12 @@ parameterMapping:
     name: akActor
     description: the follower summoning the rabbit
 enabled: true
+# Primary gate: REWorksEmpowered NPC group. Group name is fixed for the mod;
+# membership is opt-in per playthrough, so powers only unlock where you add them.
 eligibilityRules:
   - conditions:
-      - decoratorName: "is_follower"
-        arguments: ["currentActor"]
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "REWorksEmpowered"]
         comparisonOperator: "=="
         expectedValue: true
     logicalOperator: "AND"

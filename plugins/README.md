@@ -28,16 +28,17 @@ kit zip in                     0_compile.bat -> pex               mods\REWorks\
 plugins/extra-follower-        1_ck_setup.bat -> SE Data          MO2
 commands/releases/             CK: author on Starter.esp  ->       tick + play
 --- copied/unzipped --->       2_build_reworks.bat stages kit\REWorks\
-                               (BUILD3.md inside the zip)
+                               (build guide inside the zip)
 ```
 
-- Build guide for the kit: `extra-follower-commands/src/BUILD3.md` (also inside
+- Build guide for the kit: `extra-follower-commands/src/BUILD.md` (also inside
   every release zip, so the CK machine is self-sufficient).
-- Build-guide history: `src/BUILD.md` and `src/BUILD2.md` describe the retired
-  VR-CK-under-MO2 flow (kept until BUILD3 is proven in game, then cleaned up).
+- Build-guide history: the original `BUILD.md` / `BUILD2.md` docs (the retired
+  VR-CK-under-MO2 flow) were deleted 2026-12-20; the current `src/BUILD.md`
+  (renamed from `BUILD3.md`) is the CK-machine flow above.
 - Earlier-flow artifacts under `from game machine/`: the byte-attached
   REWorks.scripted.esp never worked in game (2026-12-19); the esp is
-  CK-authored per BUILD3 now - these files stay as history.
+  CK-authored per BUILD.md now - these files stay as history.
 - Runtime deps the VR PC must keep (SkyrimNet already requires both):
   PapyrusUtil and powerofthree's Papyrus Extender.
 
@@ -45,11 +46,10 @@ commands/releases/             CK: author on Starter.esp  ->       tick + play
 
 | path | what |
 |---|---|
-| `extra-follower-commands/src/BUILD3.md` | current build guide (CK machine flow) |
+| `extra-follower-commands/src/BUILD.md` | current build guide (CK machine flow) |
 | `extra-follower-commands/src/Scripts/Source/` | Papyrus sources |
 | `extra-follower-commands/src/compile/` | build kit: 0_compile.bat, 1_ck_setup.bat, 2_build_reworks.bat, stubs |
-| `extra-follower-commands/src/SKSE/` | SkyrimNet plugin manifest + action YAMLs |
-| `extra-follower-commands/src/BUILD.md`, `src/BUILD2.md` | superseded guides (history) |
+| `extra-follower-commands/src/SKSE/` | SkyrimNet plugin manifest + action YAMLs + prompts |
 | `extra-follower-commands/tools/` | byte-surgery attach tool - retired 2026-12-19, repo history only |
 | `extra-follower-commands/releases/` | kit zips for the CK machine |
 | `from game machine/` | artifacts received from the older flow |

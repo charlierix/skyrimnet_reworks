@@ -3,7 +3,7 @@ setlocal
 
 rem =============================================================
 rem  0_compile.bat - compile REWorks_Followers.psc without the CK UI
-rem  BUILD3 flow: targets the Skyrim SE install on the Creation Kit
+rem  BUILD.md flow: targets the Skyrim SE install on the Creation Kit
 rem  machine. Auto-locates the vanilla Papyrus sources and the flags
 rem  file under CKROOT. Edit CKROOT below if the install moved.
 rem =============================================================
@@ -18,7 +18,7 @@ set "STUBS=%KIT%stubs"
 set "OUTDIR=%KIT%out"
 set "PCC=%CKROOT%\Papyrus Compiler\PapyrusCompiler.exe"
 
-echo === Papyrus compile kit (BUILD3) ===
+echo === Papyrus compile kit (BUILD.md) ===
 echo CK root     : %CKROOT%
 echo compiler    : %PCC%
 echo.

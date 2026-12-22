@@ -33,7 +33,7 @@ Steam's Creation Kit package ships `TESV_Papyrus_Flags.flg` (some installs spell
 ## After a successful compile
 
 1. `1_ck_setup.bat` - deploys the pex, script source, stubs and Starter.esp into the SE install
-2. author `REWorks.esp` in CK - see `..\BUILD3.md` Quick build step 3
+2. author `REWorks.esp` in CK - see `..\BUILD.md` Quick build step 3
 3. `2_build_reworks.bat` - assembles `..\REWorks\` into the complete MO2 mod folder
 
 ## CK's script source

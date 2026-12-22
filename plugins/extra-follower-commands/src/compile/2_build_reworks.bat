@@ -71,6 +71,7 @@ if not exist "%~dp0out\REWorks_Followers.pex" set "MISSING=%MISSING% compile\out
 if not exist "%KIT%\Scripts\Source\REWorks_Followers.psc" set "MISSING=%MISSING% Scripts\Source\REWorks_Followers.psc"
 if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\manifest.json" set "MISSING=%MISSING% SKSE manifest.json"
 if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawnrabbit.yaml" set "MISSING=%MISSING% SKSE actions\spawnrabbit.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\reworks.yaml" set "MISSING=%MISSING% SKSE actions\reworks.yaml"
 if defined MISSING (
     echo [FAIL] missing pieces - nothing deleted, nothing copied:
     echo   %MISSING%
@@ -106,10 +107,11 @@ rem -- the whole SKSE action tree - future YAMLs ride along --
 xcopy /e /i /y /q "%KIT%\SKSE" "%OUT%\SKSE" >nul
 if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\manifest.json" goto copyfail
 if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawnrabbit.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\reworks.yaml" goto copyfail
 
 echo.
 echo [OK] built %OUT%
-echo Next: copy this whole folder to the VR PC - BUILD3.md Quick build step 5.
+echo Next: copy this whole folder to the VR PC - BUILD.md Quick build step 5.
 pause
 exit /b 0
 
