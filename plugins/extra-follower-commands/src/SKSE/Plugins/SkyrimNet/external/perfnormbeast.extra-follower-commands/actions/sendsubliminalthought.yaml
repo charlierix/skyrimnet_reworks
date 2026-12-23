@@ -1,0 +1,45 @@
+# Extra Follower Commands - action 4: silently plant a thought in another NPC.
+# Backing function: PartyFavors_Followers on quest PartyFavors_QST (see Scripts/Source + BUILD.md).
+# Pure SkyrimNet: the script registers SkyrimNet's own internal-thought event
+# (built-in type npc_thoughts, no schema of ours to register) with the TARGET
+# as BOTH originator and receiver, so the target's event history reads the
+# thought as their own silent thinking - the sender never appears in the event.
+# The wire payload is the built-in npc_thoughts schema's data object - its
+# REQUIRED npc_name field (the thinker's name; the engine refuses registration
+# without it - live 2026-12-22 error: "Missing required field 'npc_name'")
+# plus the text in its "thoughts" field,
+# JSON-wrapped in-script (transport only): the caller contract is plain
+# text, no json or anything fancy. Deliberately NO target safeguards in this
+# first version (user directive, test phase): the target may be the player,
+# the caster, a follower, anyone - add a TargetForbiddenReason-style gate at
+# the call site (see PartyFavors_Followers.psc) when testing ends. The action
+# eventString keeps the planting invisible: it never names the target.
+customCategory: partyfavors_followers
+name: SendSubliminalThought
+description: "Use when you decide or agree, in this very line, to silently plant a thought in someone's mind right here - the thought will feel entirely their own, as if it just occurred to them. Name the one whose head you enter, exactly as listed in Nearby Actors - anyone works, a stranger, a follower, even yourself. The thought itself is plain first-person words in their own inner voice, written from their side of it - their I and my carry the stakes, so it reads as their own cognition, never your words about yourself. No quotes, no narration; it never names you, never addresses anyone, never frames itself as a message, whisper or reply, even when the thought is about you - their dread of your left hook is theirs to think, in their words. The only name this action ever mentions is the one whose head you enter: I don't want to fight these people. I'm tired, I really should go to sleep. They will never know it came from you - never announce the planting, never confess it."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: SendSubliminalThought_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the empowered NPC planting the thought
+  - type: dynamic
+    name: targetName
+    description: "exact name of the person whose mind receives the thought, as listed in Nearby Actors; anyone is allowed - a stranger, a follower, the speaker themselves, even the player"
+  - type: dynamic
+    name: thought
+    description: "the thought to plant, plain first-person text in the target's own inner voice about the moment at hand - no quotes, no JSON, no narration markers, written from their side: the thinker is I, and you are never you inside the head (their fear reads 'her left hook is faster than my guard admits' - never 'her left hook is faster than her guard admits', never a second-person or narrator line), no quotes, no JSON, no narration markers, and your (the sender's) name never appears inside it - signed, addressed or boasted, it is always wrong; the only name you contribute to this action is the one whose head you enter, in targetName (e.g. I don't want to fight these people)"
+enabled: true
+# Primary gate: PartyFavorsEmpowered NPC group - the same whitelist as the others.
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} went quiet for a moment, as if listening to something far away"
+isShortLived: true
+defaultPriority: 5

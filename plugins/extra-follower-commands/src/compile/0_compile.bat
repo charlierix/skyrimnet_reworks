@@ -84,7 +84,7 @@ for %%S in (Quest.psc Cell.psc ObjectReference.psc Actor.psc Debug.psc Form.psc 
     )
 )
 
-for %%S in (StorageUtil.psc PO3_SKSEFunctions.psc StringUtil.psc ColorForm.psc ArmorAddon.psc FootstepSet.psc LightingTemplate.psc MaterialObject.psc SoundDescriptor.psc Art.psc Debris.psc) do (
+for %%S in (StorageUtil.psc PO3_SKSEFunctions.psc StringUtil.psc SkyrimNetApi.psc Cell.psc Form.psc ColorForm.psc ArmorAddon.psc FootstepSet.psc LightingTemplate.psc MaterialObject.psc SoundDescriptor.psc Art.psc Debris.psc) do (
     if exist "%STUBS%\%%S" (
         echo stub ok     : %%S
     ) else (

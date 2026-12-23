@@ -15,17 +15,22 @@ Renamed with the pack, 2026-12-22: everything compiles and deploys under the `Pa
 | `StorageUtil.psc` | PapyrusUtil |
 | `PO3_SKSEFunctions.psc` | powerofthree's Papyrus Extender |
 | `StringUtil.psc` | SKSE itself |
+| `SkyrimNetApi.psc` | SkyrimNet (this pack ships as a SkyrimNet content bundle, so the SKSE plugin is already installed) |
+| `Cell.psc` | SKSE itself - full compile shadow: GetNumRefs / GetNthRef on Cell |
+| `Form.psc` | SKSE itself - full compile shadow: GetName on Form (ActorBase inherits it) |
 
 Compile-time only: the compiler just needs the signatures. At runtime the real implementations come from the SKSE plugins on the VR PC (the `StringUtil` natives ship inside SKSE and are proven live in shipped scripts - SeverActions and OStimNet call them in game), and these are requirements SkyrimNet itself already carries - nothing new to install for this mod.
 
 The other 8 stubs (ColorForm, ArmorAddon, FootstepSet, LightingTemplate, MaterialObject, SoundDescriptor, Art, Debris) are vanilla type declarations. A full SE install already ships real sources for them; they are kept so the kit also compiles against bare CK installs, and identical signatures shadow nothing.
+
+Two stubs are FULL compile shadows, not bare declarations: `Cell.psc` and `Form.psc` are verbatim copies of the GamePlugin headers archive (the SKSE-era script set). The vanilla CK sources never declared the SKSE-era natives this pack uses - `Cell.GetNumRefs`, `Cell.GetNthRef`, `Form.GetName` (caught by the first real-machine compile, 2026-12-22) - so `0_compile.bat` imports the stub folder FIRST (shadows beat the machine's vanilla copies) and `1_ck_setup.bat` copies them into the machine's source folders only when the machine copy lacks the function (findstr marker checks for `GetNumRefs` / `GetName`; an already-extended or hand-customized file is never overwritten, a missing file is installed). At runtime the natives come from SKSE itself - the same provenance as StringUtil - proven live in shipped scripts (SeverActions' cell scans, SkyrimNet's own RealNamesChange.psc).
 
 ## How the bat works
 
 1. checks `%CKROOT%\Papyrus Compiler\PapyrusCompiler.exe` exists
 2. locates the vanilla Papyrus source folder (known SE CK layouts first, then a full `Quest.psc` search under the SE install)
 3. locates the flags file (beside the sources first, then either `TESV_Papyrus_Flags.flg` or `TESV_PapyrusFlags.flg` anywhere under the SE install)
-4. sanity-checks the 9 vanilla sources in the located folder (incl. `Cell.psc` - the group sweep scans the caster's cell) and the 11 stubs
+4. sanity-checks the 9 vanilla sources in the located folder (incl. `Cell.psc` - the group sweep scans the caster's cell, also shipped as a compile shadow below) and the 14 stubs
 5. compiles to `out\PartyFavors_Followers.pex` and prints `[OK]` only when the .pex really exists - `PapyrusCompiler.exe` exits with code 0 even on failure
 6. any `[FAIL]` names the exact problem - send the full output back unchanged
 
@@ -43,4 +48,4 @@ Steam's Creation Kit package ships `TESV_Papyrus_Flags.flg` (some installs spell
 
 ## CK's script source
 
-`1_ck_setup.bat` already deploys the script source plus the StorageUtil / StringUtil / PO3 stubs into both candidate source folders - `Data\Scripts\Source` and `Data\Source\Scripts` - so CK's Add dialog can find and compile without manual copying.
+`1_ck_setup.bat` already deploys the script source plus the StorageUtil / StringUtil / PO3 / SkyrimNetApi stubs plus the Cell / Form compile shadows (marker-guarded) into both candidate source folders - `Data\Scripts\Source` and `Data\Source\Scripts` - so CK's Add dialog can find and compile without manual copying.

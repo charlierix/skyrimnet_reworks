@@ -7,13 +7,20 @@ Actions shipped:
   SpawnRabbit_Execute(Actor akActor)               - action SpawnRabbit
   SetNPCScale_Execute(Actor, Actor, float)         - action SetNPCScale
   SetNearbyNPCScale_Execute(Actor, float, string)  - action SetNearbyNPCScale (group sweep, optional name filter)
+  SendSubliminalThought_Execute(Actor, Actor, string) - action SendSubliminalThought
 SetNPCScale's target guard (TargetForbiddenReason) hard-refuses the player,
-the caster and player teammates. Combat targets are allowed on purpose -
-shrinking what you fight is a desired use. The sweep runs the same guard per
-actor and additionally skips dead, disabled, out-of-range and (when a filter
-is given) name-mismatched actors. "Never another empowered companion" is
+player teammates, and the caster - with one exception: SetNPCScale passes
+abAllowCasterSelf=true so the caster may reshape their own body; the sweep
+keeps the default and skips the caster as before. Combat targets are allowed
+on purpose - shrinking what you fight is a desired use. The sweep runs the
+same guard per actor and additionally skips dead, disabled, out-of-range and
+(when a filter is given) name-mismatched actors. SendSubliminalThought ships
+WITHOUT target safeguards by user directive (v0.5.0 test phase): anyone may
+receive a planted thought - add a TargetForbiddenReason-style gate at the
+call site once testing ends. "Never another empowered companion" is
 enforced by the action text - Papyrus cannot read SkyrimNet NPC groups (no
-group query exists on the SkyrimNetApi Papyrus bridge).}
+group query exists on the SkyrimNetApi Papyrus bridge; the bridge itself is
+linked for SendSubliminalThought's RegisterEvent call).}
 
 ; ---------------------------------------------------------------------------
 ; FORM RESOLUTION - no hardcoded form IDs, cache-first
@@ -63,12 +70,17 @@ EndFunction
 ; TARGET GUARD - the powers never touch the player or the player's crew
 ; ---------------------------------------------------------------------------
 ; Returns "" = allowed, otherwise a fixed reason string (papyrus-log friendly,
-; no actor names). Hard script-side refusals: the player, the caster, and player
-; teammates. Enemies and combat targets are allowed on purpose. The sweep uses
-; this per candidate and skips instead of refusing. The whitelist rule "never
-; another empowered companion" stays with the action text - SkyrimNet NPC
-; groups are not readable from Papyrus.
-string Function TargetForbiddenReason(Actor akCaster, Actor akTarget)
+; no actor names). Hard script-side refusals: the player, and player teammates.
+; The caster refuses too UNLESS abAllowCasterSelf is set - SetNPCScale passes
+; true so the caster may reshape their own body (the self case returns allowed
+; BEFORE the teammate check: the caster is normally a teammate, and without the
+; early return the teammate refusal would eat every self-scale). The sweep
+; keeps the default (false) and skips the caster as before. Enemies and combat
+; targets are allowed on purpose. The sweep uses this per candidate and skips
+; instead of refusing. The whitelist rule "never another empowered companion"
+; stays with the action text - SkyrimNet NPC groups are not readable from
+; Papyrus.
+string Function TargetForbiddenReason(Actor akCaster, Actor akTarget, bool abAllowCasterSelf = false)
     If akCaster == None || akTarget == None
         Return "actor missing"
     EndIf
@@ -76,6 +88,9 @@ string Function TargetForbiddenReason(Actor akCaster, Actor akTarget)
         Return "target is the player"
     EndIf
     If akTarget == akCaster
+        If abAllowCasterSelf
+            Return ""
+        EndIf
         Return "target is the caster"
     EndIf
     If akTarget.IsPlayerTeammate()
@@ -125,8 +140,11 @@ EndFunction
 ; The sweep's nameFilter is literal text: a dynamic param whose Papyrus type is
 ; a string is passed through word-for-word by the engine (the GiveItem 'item'
 ; precedent) and is never resolved into a person. Matching is a contains check
-; on the actor's BASE name via GetLeveledActorBase().GetName() - the vanilla
-; surface; display-name getters outside this kit stay banned by the kit rule. Case
+; on the actor's BASE name via GetLeveledActorBase().GetName() - an SKSE-era
+; native declared by the kit's Form.psc shadow (ActorBase extends Form, so the
+; call resolves on Form - the headers archive itself models it that way, and
+; SKSE ships the native at runtime); display-name getters outside this kit stay
+; banned by the kit rule. Case
 ; insensitivity is done here, ASCII-folded through StringUtil, so the behavior
 ; does not depend on how the runtime StringUtil.Find treats letter case
 ; (non-ASCII letters pass through unchanged - rare in Skyrim names, harmless).
@@ -215,7 +233,7 @@ Function SetNPCScale_Execute(Actor akActor, Actor akTarget, float afScale)
         Debug.Notification("PartyFavors: no target - see papyrus log")
         Return
     EndIf
-    string forbidden = TargetForbiddenReason(akActor, akTarget)
+    string forbidden = TargetForbiddenReason(akActor, akTarget, true)
     If forbidden != ""
         Debug.Trace("PartyFavors_Followers.SetNPCScale_Execute: refused - " + forbidden)
         Debug.Notification("PartyFavors: target not allowed - see papyrus log")
@@ -235,8 +253,12 @@ EndFunction
 ; Resizes living NPCs around the caster in one call. Called by action
 ; SetNearbyNPCScale (YAML). The engine binds announced names to ONE actor, so a
 ; group can never be a parameter - the sweep is script-side:
-; Cell.GetNumRefs(43) / GetNthRef(i, 43) as Actor (43 = NPC base form type, the
-; scan pattern shipped Papyrus already proves), within SWEEP_RADIUS of the
+; Cell.GetNumRefs(43) / GetNthRef(i, 43) as Actor (43 = NPC base form type).
+; SKSE-era natives the vanilla CK sources do not declare, so the kit ships
+; compile shadows for them (Compile\Stubs\Cell.psc and Compile\Stubs\Form.psc);
+; SeverActions calls the same functions live in shipped scripts - runtime proof,
+; though its own compiles ride its extended headers, not this kit's import set.
+; Within SWEEP_RADIUS of the
 ; caster, through the shared ApplyScaleToActor. The optional name filter is
 ; literal text passed through by the engine (dynamic param -> string type, the
 ; GiveItem 'item' precedent) - never entity-bound to a person. Matching is a
@@ -293,4 +315,107 @@ Function SetNearbyNPCScale_Execute(Actor akActor, float afScale, string asNameFi
 
     Debug.Trace("PartyFavors_Followers.SetNearbyNPCScale_Execute: sweep done - counted " + (sweepCount as string) + ", scaled " + (scaledCount as string))
     Debug.Notification("PartyFavors: sweep resized " + (scaledCount as string))
+EndFunction
+
+; ---------------------------------------------------------------------------
+; JSON HELP - the subliminal thought rides SkyrimNet's npc_thoughts payload
+; ---------------------------------------------------------------------------
+; Build the JSON string value safely with the same StringUtil surface FoldAscii
+; already proves (GetLength / GetNthChar / AsOrd / AsChar). No Papyrus escape
+; literals anywhere, so this compiles on the same vanilla-source + stub surface
+; as the rest of the kit. Only " (34) and backslash (92) change; every other
+; character passes through byte for byte - the thought text is the caller's
+; plain words, not data of ours.
+string Function JsonEscape(string asText)
+    string out = ""
+    int n = StringUtil.GetLength(asText)
+    int i = 0
+    While i < n
+        string c = StringUtil.GetNthChar(asText, i)
+        int o = StringUtil.AsOrd(c)
+        If o == 92
+            out += StringUtil.AsChar(92) + StringUtil.AsChar(92)
+        ElseIf o == 34
+            out += StringUtil.AsChar(92) + StringUtil.AsChar(34)
+        Else
+            out += c
+        EndIf
+        i += 1
+    EndWhile
+    Return out
+EndFunction
+
+; ---------------------------------------------------------------------------
+; ACTION 4 - SendSubliminalThought
+; ---------------------------------------------------------------------------
+; Plants a thought in another mind through SkyrimNet's own internal-thought
+; event so the target will believe the thought is theirs. Called by action
+; SendSubliminalThought (YAML).
+; akActor   = speaker (the empowered NPC planting it). Deliberately absent
+;             from the event below: originator AND target are both akTarget,
+;             so the sender's name never enters the event - the target reads
+;             it as their own silent thinking (SkyrimNet renders npc_thoughts
+;             from the thinker as their private thought in their own prompts).
+; akTarget  = whose mind receives it. NO target safeguards in this first
+;             version, on purpose (user directive, test phase): the player,
+;             the caster, followers, anyone. Add a TargetForbiddenReason-style
+;             gate here when testing ends.
+; asThought = the plain text to plant. The contract from the action text is
+;             plain first-person words - no json, nothing fancy; the JSON
+;             wrapping below is transport only. The payload is the built-in
+;             npc_thoughts schema's data object: its REQUIRED npc_name field
+;             (the thinker's name - the engine refuses registration without
+;             it, logged live 2026-12-22 as "Missing required field
+;             'npc_name'", EventSchemaRegistry::ValidateEventData) plus the
+;             text in its "thoughts" field (the shipped event_history.prompt
+;             renders npc_thoughts through {{ thoughts }}). GenerateNPCThought
+;             was rejected: it sends the text to the LLM as a promptHint and
+;             stores a rewritten thought, not our exact words.
+Function SendSubliminalThought_Execute(Actor akActor, Actor akTarget, string asThought)
+    If akActor == None
+        Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: aborted - akActor is None")
+        Return
+    EndIf
+    Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: called")
+
+    If akTarget == None
+        Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: aborted - akTarget is None")
+        Debug.Notification("PartyFavors: no target - see papyrus log")
+        Return
+    EndIf
+    If asThought == ""
+        Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: aborted - empty thought")
+        Debug.Notification("PartyFavors: empty thought - see papyrus log")
+        Return
+    EndIf
+
+    ; npc_name is a REQUIRED field of the built-in npc_thoughts schema - the
+    ; engine refuses registration without it (caught live 2026-12-22:
+    ; "Missing required field 'npc_name'", EventSchemaRegistry::ValidateEventData).
+    ; The name rides the same proven surface as the sweep's name filter:
+    ; GetLeveledActorBase().GetName(). An empty base name aborts - a blank
+    ; npc_name would only trade validation errors for corrupt history.
+    ActorBase targetBase = akTarget.GetLeveledActorBase()
+    string thinkerName = ""
+    If targetBase != None
+        thinkerName = targetBase.GetName()
+    EndIf
+    If thinkerName == ""
+        Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: aborted - target has no base name to fill the required npc_name field")
+        Debug.Notification("PartyFavors: target name missing - see papyrus log")
+        Return
+    EndIf
+
+    ; {"npc_name": "<name>", "thoughts": "<escaped thought>"} - quotes built
+    ; with AsChar(34) so no escape literals are needed in Papyrus source.
+    string q = StringUtil.AsChar(34)
+    string payload = "{" + q + "npc_name" + q + ": " + q + JsonEscape(thinkerName) + q + ", " + q + "thoughts" + q + ": " + q + JsonEscape(asThought) + q + "}"
+    int result = SkyrimNetApi.RegisterEvent("npc_thoughts", payload, akTarget, akTarget)
+    If result == 0
+        Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: OK - npc_thoughts registered, target is originator and receiver, planted thought: " + asThought)
+        Debug.Notification("PartyFavors: thought planted")
+    Else
+        Debug.Trace("PartyFavors_Followers.SendSubliminalThought_Execute: RegisterEvent failed with code " + (result as string) + " - see SkyrimNet.log")
+        Debug.Notification("PartyFavors: planting failed - see papyrus log")
+    EndIf
 EndFunction

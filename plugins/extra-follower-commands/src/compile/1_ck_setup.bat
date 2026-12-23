@@ -36,6 +36,9 @@ if not exist "%KIT%\Scripts\Source\PartyFavors_Followers.psc" set "MISSING=%MISS
 if not exist "%~dp0stubs\StorageUtil.psc" set "MISSING=%MISSING% stubs\StorageUtil.psc"
 if not exist "%~dp0stubs\PO3_SKSEFunctions.psc" set "MISSING=%MISSING% stubs\PO3_SKSEFunctions.psc"
 if not exist "%~dp0stubs\StringUtil.psc" set "MISSING=%MISSING% stubs\StringUtil.psc"
+if not exist "%~dp0stubs\SkyrimNetApi.psc" set "MISSING=%MISSING% stubs\SkyrimNetApi.psc"
+if not exist "%~dp0stubs\Cell.psc" set "MISSING=%MISSING% stubs\Cell.psc"
+if not exist "%~dp0stubs\Form.psc" set "MISSING=%MISSING% stubs\Form.psc"
 if not exist "%KIT%\Starter.esp" set "MISSING=%MISSING% Starter.esp"
 if defined MISSING (
     echo [FAIL] missing pieces - run 0_compile.bat first if the .pex is listed:
@@ -63,10 +66,29 @@ copy /y "%KIT%\Scripts\Source\PartyFavors_Followers.psc" "%CKROOT%\Data\Scripts\
 copy /y "%~dp0stubs\StorageUtil.psc" "%CKROOT%\Data\Scripts\Source" >nul
 copy /y "%~dp0stubs\PO3_SKSEFunctions.psc" "%CKROOT%\Data\Scripts\Source" >nul
 copy /y "%~dp0stubs\StringUtil.psc" "%CKROOT%\Data\Scripts\Source" >nul
+copy /y "%~dp0stubs\SkyrimNetApi.psc" "%CKROOT%\Data\Scripts\Source" >nul
 copy /y "%KIT%\Scripts\Source\PartyFavors_Followers.psc" "%CKROOT%\Data\Source\Scripts" >nul
 copy /y "%~dp0stubs\StorageUtil.psc" "%CKROOT%\Data\Source\Scripts" >nul
 copy /y "%~dp0stubs\PO3_SKSEFunctions.psc" "%CKROOT%\Data\Source\Scripts" >nul
 copy /y "%~dp0stubs\StringUtil.psc" "%CKROOT%\Data\Source\Scripts" >nul
+copy /y "%~dp0stubs\SkyrimNetApi.psc" "%CKROOT%\Data\Source\Scripts" >nul
+rem -- compile shadows for SKSE-era Papyrus natives: Cell GetNumRefs / GetNthRef
+rem    and Form GetName. The vanilla CK sources never declared these functions.
+rem    Copy the kit shadow ONLY when the machine copy lacks the marker function,
+rem    so an already-extended or hand-customized source file is never overwritten;
+rem    a missing file also installs - findstr just fails and the copy lands fresh.
+findstr /m /c:"GetNumRefs" "%CKROOT%\Data\Scripts\Source\Cell.psc" >nul 2>nul
+if errorlevel 1 copy /y "%~dp0stubs\Cell.psc" "%CKROOT%\Data\Scripts\Source\Cell.psc" >nul
+findstr /m /c:"GetNumRefs" "%CKROOT%\Data\Source\Scripts\Cell.psc" >nul 2>nul
+if errorlevel 1 copy /y "%~dp0stubs\Cell.psc" "%CKROOT%\Data\Source\Scripts\Cell.psc" >nul
+findstr /m /c:"GetName" "%CKROOT%\Data\Scripts\Source\Form.psc" >nul 2>nul
+if errorlevel 1 copy /y "%~dp0stubs\Form.psc" "%CKROOT%\Data\Scripts\Source\Form.psc" >nul
+findstr /m /c:"GetName" "%CKROOT%\Data\Source\Scripts\Form.psc" >nul 2>nul
+if errorlevel 1 copy /y "%~dp0stubs\Form.psc" "%CKROOT%\Data\Source\Scripts\Form.psc" >nul
+if not exist "%CKROOT%\Data\Scripts\Source\Cell.psc" goto copyfail
+if not exist "%CKROOT%\Data\Source\Scripts\Cell.psc" goto copyfail
+if not exist "%CKROOT%\Data\Scripts\Source\Form.psc" goto copyfail
+if not exist "%CKROOT%\Data\Source\Scripts\Form.psc" goto copyfail
 if not exist "%CKROOT%\Data\Source\Scripts\PartyFavors_Followers.psc" goto copyfail
 rem -- retire the pack name used before 2026-12-22 so the CK Add list stays unambiguous --
 if exist "%CKROOT%\Data\Scripts\REWorks_Followers.pex" del "%CKROOT%\Data\Scripts\REWorks_Followers.pex"

@@ -3,7 +3,7 @@
   "type": "bundle",
   "title": "Extra Follower Commands",
   "tagline": "A few more things your follower can actually do.",
-  "description": "Community action pack for followers by PerfNormBeast. Ships its own Papyrus quest script, so it does not depend on any other mod. Actions: SpawnRabbit - the follower conjures a small live rabbit beside them; SetNPCScale - the follower resizes an NPC (0 = shin-height bottom, proportional shrink up to 1.0, above 1 literal up to 4.0, combat targets fine), whose damage output leans with the new size; SetNearbyNPCScale - one sweep resizes nearby living NPCs with the same size curve, optionally filtered by a case-insensitive name fragment (e.g. bandit, caught by name). Requires the PartyFavors.esp quest + compiled PartyFavors_Followers.pex built with the compile kit (see BUILD.md). Whitelist: SkyrimNet NPC group PartyFavorsEmpowered.",
+  "description": "Community action pack for followers by PerfNormBeast. Ships its own Papyrus quest script, so it does not depend on any other mod. Actions: SpawnRabbit - the follower conjures a small live rabbit beside them; SetNPCScale - the follower resizes an NPC (0 = shin-height bottom, proportional shrink up to 1.0, above 1 literal up to 4.0, combat targets fine), whose damage output leans with the new size; SetNearbyNPCScale - one sweep resizes nearby living NPCs with the same size curve, optionally filtered by a case-insensitive name fragment (e.g. bandit, caught by name) - and the caster may name themselves to reshape their own body. SendSubliminalThought - the follower silently plants a plain-text thought in another mind through the built-in internal-thought event (npc_thoughts, target as both sender and receiver so it reads as their own, payload npc_name + thoughts; no target safeguards in this test version). Requires the PartyFavors.esp quest + compiled PartyFavors_Followers.pex built with the compile kit (see BUILD.md). Whitelist: SkyrimNet NPC group PartyFavorsEmpowered.",
   "author": "PerfNormBeast",
   "tags": [
     "followers",
@@ -11,6 +11,6 @@
   ],
   "nsfw": false,
   "icon": "sparkles",
-  "version": "0.4.0",
+  "version": "0.5.2",
   "min_skyrimnet_version": "0.25.0"
 }
