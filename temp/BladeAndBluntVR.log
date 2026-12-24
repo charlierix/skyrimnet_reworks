@@ -1,0 +1,169 @@
+[20:06:12.192 UTC-06:00] [I] [27864] BladeAndBluntVR 3.5.0.0 loading...
+[20:06:12.197 UTC-06:00] [I] [27864] Installed hook for frame update
+[20:06:12.197 UTC-06:00] [I] [27864] Installed hook for scale patch
+[20:06:12.197 UTC-06:00] [I] [27864] Block max hook installed
+[20:06:12.197 UTC-06:00] [I] [27864] Absorb cap hook installed.
+[20:06:12.197 UTC-06:00] [I] [27864] Installing AnimEventHook hook
+[20:06:12.197 UTC-06:00] [I] [27864] Writing arrow release handler hook
+[20:06:12.197 UTC-06:00] [I] [27864] Release arrow hooked
+[20:06:12.197 UTC-06:00] [I] [27864] Installing ar hook VR
+[20:06:12.197 UTC-06:00] [I] [27864] armor rating SE hook installed
+[20:06:12.197 UTC-06:00] [I] [27864] Installed ar hook
+[20:06:12.197 UTC-06:00] [I] [27864] Blade and Blunt loaded.
+[20:06:16.643 UTC-06:00] [I] [27864] Bash hook installed
+[20:08:48.328 UTC-06:00] [I] [19628] Loading forms
+[20:08:48.329 UTC-06:00] [I] [19628] Setting max armor rating to 90
+[20:08:48.329 UTC-06:00] [I] [19628] Forms loaded
+[20:08:48.329 UTC-06:00] [I] [19628] Adjusting weapon stagger values
+[20:08:48.329 UTC-06:00] [I] [19628] Stagger values adjusted: 6918 weapons
+[20:08:48.329 UTC-06:00] [I] [19628] Swapping power attack types
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race:  - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Argonian - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Argonian - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Argonian - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Argonian - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Argonian - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Argonian - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton Child - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton Child - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton Child Vampire - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Breton Child Vampire - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Dark Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Dark Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Dark Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Dark Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Dark Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Dark Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: High Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial Child - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial Child - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial Child Vampire - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Imperial Child Vampire - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Invisible Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Invisible Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Invisible Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Invisible Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Cat - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Cat - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Cathay-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Cathay-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Cathay-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Cathay-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Dagi-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Dagi-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Ohmes - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Ohmes - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Ohmes-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Ohmes-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Pahmar-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Pahmar-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Suthay-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Suthay-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Suthay-Raht - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Suthay-Raht - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Tojay - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Khajiit, Tojay - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Killable Child Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Killable Child Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Malaburo Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Malaburo Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Markerman Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Markerman Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Naked Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Naked Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.329 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Nord - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Nord Child - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Nord Child - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Nord Child Vampire - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Nord Child Vampire - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Old People Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Old People Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Old People Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Old People Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Old People Race - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Old People Race - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Orc - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Orc - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Orc - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Orc - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Orc - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Orc - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard Child - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard Child - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard Child Vampire - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Redguard Child Vampire - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Serana - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Serana - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wood Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wood Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wood Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wood Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wood Elf - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wood Elf - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wraith Knight - event: attackPowerStartH2HCombo - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Updated race: Wraith Knight - event: attackPowerStartDualWield - PowerAttackTypeStanding -> MAG_PowerAttackTypeDual
+[20:08:48.330 UTC-06:00] [I] [19628] Power attack types swapped
+[20:09:44.769 UTC-06:00] [I] [27864] Setting max armor rating to 90
+[20:09:55.715 UTC-06:00] [I] [27864] Deserialized: 0.000000
+[20:09:56.000 UTC-06:00] [I] [27864] Setting max armor rating to 90

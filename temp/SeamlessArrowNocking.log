@@ -1,0 +1,14 @@
+[2026-12-23 20:06:19.458] [log] [info] [main.cpp:42] Registering for SkyrimVRTools messages
+[2026-12-23 20:06:20.501] [log] [info] [main.cpp:59] SkyrimVRTools message received
+[2026-12-23 20:09:18.907] [log] [info] [main_plugin.cpp:67] VRIK DLL found
+[2026-12-23 20:09:18.907] [log] [info] [main_plugin.cpp:550] bLeftHandedMode: false
+ fArrowDistanceToNock: 18
+[2026-12-23 20:09:18.912] [log] [trace] [helper_game.cpp:256] iEnableAutonocking : 1
+[2026-12-23 20:09:18.912] [log] [trace] [helper_game.cpp:256] FireButtonID : 33
+[2026-12-23 20:09:18.912] [log] [trace] [helper_game.cpp:256] Debug : 1
+[2026-12-23 20:09:18.912] [log] [trace] [helper_game.cpp:256] iGracePeriod : 500
+[2026-12-23 20:09:18.912] [log] [trace] [helper_game.cpp:231] fStaminaThreshold : 0
+[2026-12-23 20:09:18.912] [log] [info] [main_plugin.cpp:511] Successfully requested OpenVRHookManagerAPI.
+[2026-12-23 20:09:18.912] [log] [trace] [main_plugin.cpp:85] Load Game: reset state
+[2026-12-23 20:09:44.818] [log] [trace] [main_plugin.cpp:85] Load Game: reset state
+[2026-12-23 20:09:56.082] [log] [trace] [main_plugin.cpp:85] Load Game: reset state

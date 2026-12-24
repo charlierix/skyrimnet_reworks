@@ -1,0 +1,13 @@
+[2026-12-23 20:06:15] [info] Smart Talk v1.0.5.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:15] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:06:15] [info] Successfully registered Papyrus functions.
+[2026-12-23 20:09:25] [info] Applying Game Settings...
+[2026-12-23 20:09:25] [info] Applying Game Settings: DONE
+[2026-12-23 20:09:25] [info] Loading Plugins Forms Data...
+[2026-12-23 20:09:25] [info] Loading Plugins Forms Data: DONE
+[2026-12-23 20:09:25] [info] ProcessInputHook hooked at address: 0x7FF75ABA0CF0
+[2026-12-23 20:09:25] [info] DialogueMenu hooked at virtual table index 0x4. Address: 0x7FFAAF3D1750
+[2026-12-23 20:09:25] [info] Initializing quest topic cache (asynchronous)...
+[2026-12-23 20:09:25] [info] Parsing cached JSON Data In "Data/SKSE/Plugins/SmartTalk_QuestCache.json"
+[2026-12-23 20:09:25] [info] Global hash matches. Loading quest topics from cache.
+[2026-12-23 20:09:25] [info] Quest topic cache initialization DONE after 0.0144536 seconds

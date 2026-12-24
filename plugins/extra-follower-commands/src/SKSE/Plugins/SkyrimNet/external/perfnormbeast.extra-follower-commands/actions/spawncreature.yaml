@@ -1,0 +1,48 @@
+# Extra Follower Commands - action 5: conjure one ordinary living thing by name.
+# Backing function: PartyFavors_Followers on quest PartyFavors_QST (see Scripts/Source + BUILD.md).
+# The generic sibling of SpawnRabbit (that one stays as-is). The plain word is
+# resolved in-script, never hardcoded, through a per-save cached ladder: word
+# cache -> the exact editor ID sent verbatim (explicit requests win immediately,
+# honored as-is, above the safeguard) -> the Enc + Capitalized guess (the
+# vanilla creature naming pattern, e.g. horker -> EncHorker) returned ONLY when
+# its origin plugin is vanilla Skyrim.esm -> a one-time load-order scan (PO3
+# GetAllForms over NPC_/CREA, case-folded tiered match on each editor ID; ties
+# within one tier prefer Skyrim.esm-origin records) -> the loaded cell by base
+# name. Unknown words remember their
+# miss per save, so repeated summons never rescan the load order. Full ladder:
+# BUILD.md and the ACTION 5 header in the script. Cache maintenance after
+# load-order changes: MCP InvalidateSpawnWord [horker] (also clears the miss).
+customCategory: pf_spawn
+name: SpawnCreature
+description: "Use when you decide or agree, in this very line, to conjure any ordinary living thing beside you by naming it - a playful impromptu summon, exactly like the rabbit power but for whatever the moment calls for: a horker, a deer, a goat, a wolf, a bear, a mammoth, a chicken, a cow, a mudcrab. One plain word for the everyday kind of a beast or critter, never a person and never a unique, named, boss or champion version. If the plain word finds nothing, send the exact editor ID you know instead. It behaves like a wild critter, does not follow the party, and is not for hunting, food or keeping."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: SpawnCreature_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the follower conjuring the creature beside them
+  - type: dynamic
+    name: creatureName
+    description: "one plain word naming the ordinary creature to conjure, e.g. horker, rabbit, deer, goat, wolf, bear, mammoth, chicken, cow; a beast or critter, not a person, not a unique or boss version; an exact editor ID like EncHorker is accepted when the plain word failed"
+enabled: true
+# Primary gate + no-combat, both exactly like SpawnRabbit: the PartyFavorsEmpowered
+# whitelist decides who ever sees this power, and the summon stays playful.
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+  - conditions:
+      - decoratorName: "is_in_combat"
+        arguments: ["currentActor"]
+        comparisonOperator: "=="
+        expectedValue: false
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} summoned a {{ creatureName }}"
+isShortLived: true
+defaultPriority: 5

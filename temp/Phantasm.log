@@ -1,0 +1,10 @@
+[2026-12-23 20:06:14.076] [I] [27864] Phantasm 1.3.4 loaded (built Dec 15 2026 22:27:46), VR
+[2026-12-23 20:09:16.808] [I] [19628] Phantasm: live views take the smooth budget: 4.0 ms a frame, a view waits at most 2 frame(s)
+[2026-12-23 20:09:16.808] [I] [19628] Phantasm NR: off ([NeuralRendering] Enabled = 0)
+[2026-12-23 20:09:16.808] [I] [19628] Phantasm: carrier menus 'PhantasmActorCarrier', 'PhantasmActorCarrierUI' and 'PhantasmItemCarrier' registered
+[2026-12-23 20:09:16.808] [I] [19628] settings panel: SKSE Menu Framework is not installed - no settings panel
+[2026-12-23 20:09:16.808] [I] [19628] settings page: ready on Magelight UI 1.12.5, opened by Scroll Lock
+[2026-12-23 20:09:19.552] [I] [19628] Phantasm: client 'sa' registered as 1
+[2026-12-23 20:09:25.262] [I] [19628] Phantasm: client 'skyrimnet_minigame' registered as 2
+[2026-12-23 20:09:28.033] [I] [27864] Phantasm: prewarming live shaders
+[2026-12-23 20:09:28.570] [I] [27464] MannequinRenderer: live shaders compiled in 535 ms

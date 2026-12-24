@@ -1,0 +1,47 @@
+# Extra Follower Commands - action 6: freeze one NPC - a near-stop crawl and
+# that body out of every fight. Backing function: PartyFavors_Followers on
+# quest PartyFavors_QST (see Scripts/Source + BUILD.md).
+# Pace policy (script side, ApplySpeedToActor): the engine's SpeedMult actor
+# value is stored as percent of the actor's own pace (100 = normal), so the
+# user-approved 0.05 freeze lands as base x 0.05 - 5 on a typical actor,
+# never a literal 0 (no animation wedge). Plus StopCombat + StopCombatAlarm
+# on that one body: combat no longer holds it as a hostile, so the LLM crew
+# stops swinging at what their mind no longer wants to fight. Mid-fight is
+# allowed on purpose (SpawnRabbit keeps its no-combat gate; the freeze and
+# resume powers do not).
+# No restrained flag, no headtracking change, no state kept: re-freezing is
+# harmless, ResumeNPC needs no bookkeeping - and by user decision resume
+# never touches hostility: the target's temper is their own afterwards.
+# Target guard (script side, TargetForbiddenReason): never the player, never
+# a player teammate, never the caster - NO self exception here (the
+# abAllowCasterSelf flag stays SetNPCScale-only; a self-frozen caster could
+# never be freed, since resume refuses the caster too). A corpse accepts the
+# write harmlessly; the sweeps skip the dead.
+# Papyrus cannot read SkyrimNet NPC groups, so "never another empowered
+# companion" lives in the text.
+customCategory: pf_modify
+name: FreezeNPC
+description: "Use when you decide or agree, in this very line, to magically slow one named person or creature right here to a near-stop crawl - stopping a charging enemy mid-swing, pausing a brawl gone too far, holding a moment {{ player.name }} asked to see. Name that one exactly as listed and their body sinks to a twentieth of its own normal pace AND drops out of every fight it was in - the fight lets go of that body until your resume, or the world, picks it back up. Never at {{ player.name }}, never at another who shares these powers, never at yourself."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: FreezeNPC_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the empowered NPC doing the freezing
+  - type: dynamic
+    name: targetName
+    description: "exact name of the one being frozen, as listed in Nearby Actors; a friend, an enemy even mid-fight, or any named creature; never the player, never yourself"
+enabled: true
+# Primary gate: PartyFavorsEmpowered NPC group - the same whitelist as the others.
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} froze {{ targetName }} to a crawl"
+isShortLived: true
+defaultPriority: 5

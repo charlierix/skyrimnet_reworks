@@ -1,0 +1,91 @@
+[2026-12-23 20:06:13] [INFO] Interactive_Water_VR: trampoline created
+[2026-12-23 20:06:13] [INFO] Interactive_Water_VR: registered SKSE messaging listener
+[2026-12-23 20:06:13] [INFO] Interactive_Water_VR: registered menu open/close event sink for INI hotload
+[2026-12-23 20:06:13] [INFO] Interactive_Water_VR: plugin loaded, waiting for game events
+[2026-12-23 20:06:20] [INFO] Interactive_Water_VR: mod-support API registered (revision 1, build 1, recipient "{}")
+[2026-12-23 20:06:20] [INFO] GetHiggsInterface001: Dispatch returned 1
+[2026-12-23 20:06:20] [INFO] GetHiggsInterface001: obtained Higgs interface: 00007FFAC13EE080
+[2026-12-23 20:06:20] [INFO] Interactive_Water_VR: obtained HIGGS interface, build 1101000
+[2026-12-23 20:08:54] [INFO] Interactive_Water_VR: received kDataLoaded message
+[2026-12-23 20:08:54] [INFO] Interactive_Water_VR: kDataLoaded complete, scheduling initialization
+[2026-12-23 20:08:54] [INFO] ScheduleStartMod: starting initialization polling (delay=2 seconds)
+[2026-12-23 20:08:56] [INFO] ScheduleStartMod: attempt 1 of 60
+[2026-12-23 20:09:02] [INFO] ScheduleStartMod: attempt 2 of 60
+[2026-12-23 20:09:08] [INFO] ScheduleStartMod: attempt 3 of 60
+[2026-12-23 20:09:14] [INFO] ScheduleStartMod: attempt 4 of 60
+[2026-12-23 20:09:20] [INFO] ScheduleStartMod: attempt 5 of 60
+[2026-12-23 20:09:26] [INFO] ScheduleStartMod: attempt 6 of 60
+[2026-12-23 20:09:27] [INFO] SpellInteractionsVR.esp is loaded. Mod index:0x2D
+[2026-12-23 20:09:29] [INFO] ScheduleStartMod: attempt 7 of 60
+[2026-12-23 20:09:30] [INFO] ScheduleStartMod: attempt 8 of 60
+[2026-12-23 20:09:31] [INFO] ScheduleStartMod: attempt 9 of 60
+[2026-12-23 20:09:32] [INFO] ScheduleStartMod: attempt 10 of 60
+[2026-12-23 20:09:33] [INFO] ScheduleStartMod: attempt 11 of 60
+[2026-12-23 20:09:34] [INFO] ScheduleStartMod: attempt 12 of 60
+[2026-12-23 20:09:35] [INFO] ScheduleStartMod: attempt 13 of 60
+[2026-12-23 20:09:36] [INFO] ScheduleStartMod: attempt 14 of 60
+[2026-12-23 20:09:37] [INFO] ScheduleStartMod: attempt 15 of 60
+[2026-12-23 20:09:38] [INFO] ScheduleStartMod: attempt 16 of 60
+[2026-12-23 20:09:39] [INFO] ScheduleStartMod: attempt 17 of 60
+[2026-12-23 20:09:40] [INFO] ScheduleStartMod: attempt 18 of 60
+[2026-12-23 20:09:41] [INFO] ScheduleStartMod: attempt 19 of 60
+[2026-12-23 20:09:42] [INFO] ScheduleStartMod: attempt 20 of 60
+[2026-12-23 20:09:43] [INFO] ScheduleStartMod: attempt 21 of 60
+[2026-12-23 20:09:44] [INFO] Interactive_Water_VR: received kPreLoadGame - resetting all state
+[2026-12-23 20:09:44] [INFO] ResetAllRuntimeState: clearing all session state for new game/load
+[2026-12-23 20:09:44] [INFO] ResetAllWaterState: clearing all water state for new session
+[2026-12-23 20:09:44] [INFO] ClearSpellInteractionCachedForms: clearing all cached spell interaction forms
+[2026-12-23 20:09:44] [INFO] ClearSpellInteractionCachedForms: all spell interaction forms cleared
+[2026-12-23 20:09:44] [INFO] ClearItemInteractionCachedForms: clearing all cached item interaction forms
+[2026-12-23 20:09:44] [INFO] ClearItemInteractionCachedForms: all item interaction forms cleared
+[2026-12-23 20:09:44] [INFO] ResetAllWaterState: all state cleared (detection enabled, gameLoadInProgress unchanged)
+[2026-12-23 20:09:44] [INFO] ResetAllRuntimeState: state cleared, waiting for initialization
+[2026-12-23 20:09:44] [INFO] Interactive_Water_VR: received kPostLoadGame - initializing for loaded game
+[2026-12-23 20:09:44] [INFO] PostLoadGame: initializing module
+[2026-12-23 20:09:44] [INFO] ResetAllRuntimeState: clearing all session state for new game/load
+[2026-12-23 20:09:44] [INFO] ResetAllWaterState: clearing all water state for new session
+[2026-12-23 20:09:44] [INFO] ClearSpellInteractionCachedForms: clearing all cached spell interaction forms
+[2026-12-23 20:09:44] [INFO] ClearSpellInteractionCachedForms: all spell interaction forms cleared
+[2026-12-23 20:09:44] [INFO] ClearItemInteractionCachedForms: clearing all cached item interaction forms
+[2026-12-23 20:09:44] [INFO] ClearItemInteractionCachedForms: all item interaction forms cleared
+[2026-12-23 20:09:44] [INFO] ResetAllWaterState: all state cleared (detection enabled, gameLoadInProgress unchanged)
+[2026-12-23 20:09:44] [INFO] ResetAllRuntimeState: state cleared, waiting for initialization
+[2026-12-23 20:09:44] [INFO] ScheduleStartMod: starting initialization polling (delay=1 seconds)
+[2026-12-23 20:09:45] [INFO] ScheduleStartMod: cancelled (generation mismatch)
+[2026-12-23 20:09:45] [INFO] ScheduleStartMod: attempt 1 of 60
+[2026-12-23 20:09:46] [INFO] Interactive_Water_VR: received kPreLoadGame - resetting all state
+[2026-12-23 20:09:46] [INFO] ResetAllRuntimeState: clearing all session state for new game/load
+[2026-12-23 20:09:46] [INFO] ResetAllWaterState: clearing all water state for new session
+[2026-12-23 20:09:46] [INFO] ClearSpellInteractionCachedForms: clearing all cached spell interaction forms
+[2026-12-23 20:09:46] [INFO] ClearSpellInteractionCachedForms: all spell interaction forms cleared
+[2026-12-23 20:09:46] [INFO] ClearItemInteractionCachedForms: clearing all cached item interaction forms
+[2026-12-23 20:09:46] [INFO] ClearItemInteractionCachedForms: all item interaction forms cleared
+[2026-12-23 20:09:46] [INFO] ResetAllWaterState: all state cleared (detection enabled, gameLoadInProgress unchanged)
+[2026-12-23 20:09:46] [INFO] ResetAllRuntimeState: state cleared, waiting for initialization
+[2026-12-23 20:09:46] [INFO] ScheduleStartMod: cancelled (generation mismatch)
+[2026-12-23 20:09:56] [INFO] Interactive_Water_VR: received kPostLoadGame - initializing for loaded game
+[2026-12-23 20:09:56] [INFO] PostLoadGame: initializing module
+[2026-12-23 20:09:56] [INFO] ResetAllRuntimeState: clearing all session state for new game/load
+[2026-12-23 20:09:56] [INFO] ResetAllWaterState: clearing all water state for new session
+[2026-12-23 20:09:56] [INFO] ClearSpellInteractionCachedForms: clearing all cached spell interaction forms
+[2026-12-23 20:09:56] [INFO] ClearSpellInteractionCachedForms: all spell interaction forms cleared
+[2026-12-23 20:09:56] [INFO] ClearItemInteractionCachedForms: clearing all cached item interaction forms
+[2026-12-23 20:09:56] [INFO] ClearItemInteractionCachedForms: all item interaction forms cleared
+[2026-12-23 20:09:56] [INFO] ResetAllWaterState: all state cleared (detection enabled, gameLoadInProgress unchanged)
+[2026-12-23 20:09:56] [INFO] ResetAllRuntimeState: state cleared, waiting for initialization
+[2026-12-23 20:09:56] [INFO] ScheduleStartMod: starting initialization polling (delay=1 seconds)
+[2026-12-23 20:09:57] [INFO] ScheduleStartMod: attempt 1 of 60
+[2026-12-23 20:09:59] [INFO] TryInitialize: player and 3D root available, proceeding with initialization
+[2026-12-23 20:09:59] [INFO] SetAngle relocation initialized
+[2026-12-23 20:09:59] [INFO] MoveTo relocation initialized
+[2026-12-23 20:09:59] [INFO] Delete relocation initialized
+[2026-12-23 20:09:59] [INFO] RemoveItem relocation initialized
+[2026-12-23 20:09:59] [INFO] Left-handed mode: disabled
+[2026-12-23 20:09:59] [INFO] StartWaterMonitoring: starting monitoring thread with detection enabled
+[2026-12-23 20:09:59] [INFO] TryInitialize: water monitoring started successfully
+[2026-12-23 20:09:59] [INFO] StartItemInteractionMonitor: monitor thread started
+[2026-12-23 20:09:59] [INFO] TryInitialize: item interaction monitor started successfully
+[2026-12-23 20:09:59] [INFO] ScheduleStartMod: initialization successful on main thread
+[2026-12-23 20:09:59] [INFO] MonitoringThread: started, detection enabled for both hands
+[2026-12-23 20:09:59] [INFO] ItemInteractionMonitor: started
+[2026-12-23 20:09:59] [INFO] SpellInteractionsVR.esp is loaded. Mod index:0x2D

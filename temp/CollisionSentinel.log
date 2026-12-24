@@ -1,0 +1,21 @@
+[20:06:12.212] [27864] [I] CollisionSentinel v2-1-0-0
+[20:06:12.212] [27864] [I] build Jul 10 2026 18:06:30 [2.1.0]
+[20:06:12.212] [27864] [I] runtime=VR
+[20:06:12.212] [27864] [I] F1 OK
+[20:06:12.212] [27864] [I] P0 OK
+[20:06:12.212] [27864] [I] P1 OK
+[20:06:12.212] [27864] [I] P2 OK
+[20:06:12.212] [27864] [I] CollisionSentinel active [P0 P1 P2]
+[20:06:12.212] [27864] [I] DIAG OK (culprit NIF/FormID logging, 2 wrapper(s))
+[20:06:12.217] [27864] [I] CompressedMeshGuard master = ON  DecodeGuard = ON  MoppVmGuard = ON  MoppRayGuard = ON  MoppIngress = ON  MoppHkxIngress = REPAIR  MoppLifetimeGuard = ON  (ini: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CollisionSentinel.ini)
+[20:06:12.217] [27864] [I] CompressedMeshGuard: G OK [decode-entry guard]
+[20:06:12.217] [27864] [I] MoppVmGuard: G OK [vm-setup invalid-opcode guard]
+[20:06:12.217] [27864] [I] MoppRayGuard: G OK [raycast VM-setup backup, 2 sites]
+[20:06:12.217] [27864] [I] IngressGuard: G OK [load-time MOPP sanitiser]
+[20:06:12.217] [27864] [I] HkxIngress: G OK [.hkx-borne MOPP REPAIR | vtable cross-check passed]
+[20:06:12.217] [27864] [I] MoppLifetime: G OK [registry eviction on hkpMoppCode free]
+[20:09:47.369] [20268] [I] IngressGuard: G live
+[20:09:54.707] [27864] [I] CompressedMeshGuard: G live
+[20:09:56.330] [28980] [I] MoppRayGuard: G live
+[20:09:56.330] [28984] [I] MoppVmGuard: verdict registry live - this buffer was already validated (at load, or by an earlier cast); no walk on the physics path
+[20:09:56.330] [28980] [I] MoppVmGuard: G live

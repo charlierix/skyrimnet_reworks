@@ -1,0 +1,15 @@
+[2026-12-23 20:06:16.321] [info] Logging initialized at 'C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\SKSE\ThrowingStuffVR.log'
+[2026-12-23 20:06:16.321] [info] ThrowingStuffVR 2.0.4.0 loading
+[2026-12-23 20:06:16.321] [info] Registered hit and destruction event sinks
+[2026-12-23 20:06:16.321] [info] Papyrus registration requested; accepted=true
+[2026-12-23 20:06:16.321] [info] ThrowingStuffVR load complete
+[2026-12-23 20:09:26.620] [info] Resolving required gameplay forms
+[2026-12-23 20:09:26.621] [info] Loading MCM values from TESGlobal records
+[2026-12-23 20:09:26.621] [info] MCM values: preventHits=false, onlyPlayerHits=true, chainExplosions=true, potionChains=false, followersReact=false, breakingIsCrime=true, dispelInvisibility=true
+[2026-12-23 20:09:26.621] [info] Data-loaded initialization complete; ready=true
+[2026-12-23 20:09:44.842] [info] Loading MCM values from TESGlobal records
+[2026-12-23 20:09:44.842] [info] MCM values: preventHits=false, onlyPlayerHits=true, chainExplosions=true, potionChains=false, followersReact=false, breakingIsCrime=true, dispelInvisibility=true
+[2026-12-23 20:09:44.842] [info] Post-load-game initialization complete; ready=true
+[2026-12-23 20:09:56.110] [info] Loading MCM values from TESGlobal records
+[2026-12-23 20:09:56.110] [info] MCM values: preventHits=false, onlyPlayerHits=true, chainExplosions=true, potionChains=false, followersReact=false, breakingIsCrime=true, dispelInvisibility=true
+[2026-12-23 20:09:56.110] [info] Post-load-game initialization complete; ready=true

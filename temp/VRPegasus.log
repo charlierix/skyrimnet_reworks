@@ -1,0 +1,6 @@
+[20:06:16.503] [info] VR Pegasus 1.2.1 loaded
+[20:09:26.635] [info] Config loaded
+[20:09:26.635] [info] HIGGS (build 1101000) and VR Reins (build 10100) found
+[20:09:26.636] [info] Hooked PlayerCharacter::Update
+[20:09:56.318] [info] First frame - VR Pegasus is running (wings on: the Whiterun stables horse)
+[20:09:56.318] [info] OpenVR: reading the thumbstick for jump

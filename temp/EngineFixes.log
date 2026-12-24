@@ -1,0 +1,107 @@
+[2026-12-23 20:06:12.005][main.cpp        :99  ][I]: EngineFixes v7.7.1 PreLoad
+[2026-12-23 20:06:12.013][memory.cpp      :18  ][I]: set allocator to TBB
+[2026-12-23 20:06:12.013][memory_manager.h:135 ][I]: installed global memory manager patch
+[2026-12-23 20:06:12.013][scrapheap.h     :81  ][I]: installed scrapheap patch
+[2026-12-23 20:06:12.013][scaleform_allocator.h:97  ][I]: installed scaleform allocator patch
+[2026-12-23 20:06:12.013][renderpass_cache.h:193 ][I]: installed render pass cache patch
+[2026-12-23 20:06:12.013][havok_memory_system.h:154 ][I]: installed havok memory system patch
+[2026-12-23 20:06:12.013][allocator.cpp   :91  ][I]: imports replaced with tbb allocator functions
+[2026-12-23 20:06:12.014][enable_achievements.h:27  ][I]: installed enable achievements with mods patch
+[2026-12-23 20:06:12.014][form_caching.h  :215 ][I]: installed form caching patch
+[2026-12-23 20:06:12.014][ini_setting_collection.h:28  ][I]: installed INISettingCollection patch
+[2026-12-23 20:06:12.014][max_stdio.h     :18  ][I]: set max stdio to 8192 from 512
+[2026-12-23 20:06:12.014][safe_exit.h     :35  ][I]: installed safe exit patch
+[2026-12-23 20:06:12.014][save_added_sound_categories.h:20  ][I]: installed save added sound category volumes patch
+[2026-12-23 20:06:12.014][save_game_max_size.h:32  ][I]: installed save game max size patch
+[2026-12-23 20:06:12.014][sleep_wait_time.h:42  ][I]: installed sleep wait timer patch
+[2026-12-23 20:06:12.014][waterflow_animation.h:25  ][I]: installed waterflow animation patch
+[2026-12-23 20:06:12.014][acoustic_space_listener_null_rigidbody_crash.h:104 ][I]: installed acoustic space listener null rigidbody crash fix
+[2026-12-23 20:06:12.014][actorvaluestorage_clear_race_crash.h:157 ][I]: installed actor value storage clear race crash fix
+[2026-12-23 20:06:12.014][archery_downward_aiming.h:32  ][I]: installed archery downward aiming fix
+[2026-12-23 20:06:12.014][animation_load_signed_crash.h:11  ][I]: installed animation load signed crash fix
+[2026-12-23 20:06:12.014][bethesda_net_crash.h:48  ][I]: installed bethesda net crash fix
+[2026-12-23 20:06:12.014][bgskeywordform_load_crash.h:57  ][I]: installed bgskeywordform load crash fix
+[2026-12-23 20:06:12.014][bslightingambientspecular.h:77  ][I]: installed BSLightingAmbientSpecular fix
+[2026-12-23 20:06:12.014][bslightingshader_force_alpha_test.h:35  ][I]: installed bslightingshader force alpha test fix
+[2026-12-23 20:06:12.014][bslightingshaderproperty_shadowmap.h:182 ][I]: installed bslightingshaderproperty shadowmap fix
+[2026-12-23 20:06:12.014][bstaskpool_null_vtable.h:84  ][I]: installed BSTaskPool null vtable crash fix
+[2026-12-23 20:06:12.014][bstempeffect_nirtti.h:11  ][I]: installed bstempeffect nirtti fix
+[2026-12-23 20:06:12.015][calendar_skipping.h:47  ][I]: installed calendar skipping fix
+[2026-12-23 20:06:12.015][cell_init.h     :31  ][I]: installed cell init fix
+[2026-12-23 20:06:12.015][climate_load.h  :34  ][I]: installed climate load fix
+[2026-12-23 20:06:12.015][console_save_deadlock.h:52  ][I]: installed console save deadlock fix
+[2026-12-23 20:06:12.015][create_armor_node_nullptr_crash.h:42  ][I]: installed create armor node nullptr crash fix
+[2026-12-23 20:06:12.015][double_perk_apply.h:114 ][I]: installed double perk apply fix
+[2026-12-23 20:06:12.015][effectshaderdata_null_texture_crash.h:93  ][I]: installed effect shader data null texture crash fix
+[2026-12-23 20:06:12.015][equip_shout_event_spam.h:54  ][I]: installed equip shout event spam fix
+[2026-12-23 20:06:12.015][esl_cell_loading_bug.h:54  ][I]: installed ESL CELL load bug fix
+[2026-12-23 20:06:12.015][facegen_morphdatahead_nullptr_crash.h:65  ][I]: installed facegen morphdatahead nullptr crash fix
+[2026-12-23 20:06:12.015][gc_array_cleanup_bug.h:73  ][I]: installed GC array/object cleanup bug fix
+[2026-12-23 20:06:12.015][getgamesetting_not_found_crash.h:30  ][I]: installed getgamesetting not found crash fix
+[2026-12-23 20:06:12.015][gheap_leak_detection_crash.h:10  ][I]: installed gheap leak detection crash fix
+[2026-12-23 20:06:12.015][global_time.h   :31  ][I]: installed global time fix
+[2026-12-23 20:06:12.015][initialize_hit_data_nullptr_crash.h:45  ][I]: installed initialize hit data nullptr crash
+[2026-12-23 20:06:12.015][is_player_in_region_parent_cell_check.h:63  ][I]: installed is player in region parent cell check fix
+[2026-12-23 20:06:12.015][keyboard_poll_scancode_oob_crash.h:62  ][I]: installed keyboard poll scancode out-of-bounds crash fix
+[2026-12-23 20:06:12.015][lighting_shader_landscape_texture_crash.h:103 ][I]: installed lighting shader landscape texture crash fix (se/vr)
+[2026-12-23 20:06:12.015][lighting_shader_null_texture_crash.h:46  ][I]: installed lighting shader null texture crash fix
+[2026-12-23 20:06:12.015][lip_sync.h      :22  ][I]: installed lip sync fix
+[2026-12-23 20:06:12.015][memory_access_errors.h:116 ][I]: installed misc memory access error fixes
+[2026-12-23 20:06:12.015][mo5s_typo.h     :11  ][I]: installed MO5S typo fix
+[2026-12-23 20:06:12.015][music_overlap.h :20  ][I]: installed music overlap fix
+[2026-12-23 20:06:12.015][nitimecontroller_no_target.h:92  ][I]: Installed NiTimeController with no target crash fix
+[2026-12-23 20:06:12.015][null_process_crash.h:34  ][I]: installed null process crash fix
+[2026-12-23 20:06:12.015][precomputed_paths.h:110 ][I]: installed precomputed paths crash fix
+[2026-12-23 20:06:12.015][perk_fragment_is_running.h:18  ][I]: installed perk fragment is running fix
+[2026-12-23 20:06:12.015][removed_spellbook.h:34  ][I]: installed removed spell book fix
+[2026-12-23 20:06:12.015][saved_havok_data_load_init.h:39  ][I]: installed saved havok data load init fix
+[2026-12-23 20:06:12.015][shadowscenenode_nullptr_crash.h:44  ][I]: installed shadow scene node nullptr crash fix
+[2026-12-23 20:06:12.015][sky_update_clouds_nullptr_crash.h:52  ][I]: installed Sky::UpdateClouds null cloud crash fix
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:81  ][I]: installed SubIndexTriShapeCreateNullCrash guard
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:146 ][I]: installed SubIndexTriShapeCreateNullCrash FinalizeSegments guard
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:146 ][I]: installed SubIndexTriShapeCreateNullCrash RefreshSegmentActiveFlag guard
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:146 ][I]: installed SubIndexTriShapeCreateNullCrash ClearSegmentActiveFlag guard
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:228 ][I]: installed SubIndexTriShapeCreateNullCrash GetNumSegments guard
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:365 ][I]: installed SubIndexTriShapeCreateNullCrash caller guard
+[2026-12-23 20:06:12.015][subindextrishape_create_null_crash.h:295 ][I]: installed SubIndexTriShapeCreateNullCrash RecomputeSegmentData guard
+[2026-12-23 20:06:12.015][texture_load_crash.h:63  ][I]: installed texture load crash fix
+[2026-12-23 20:06:12.015][trishape_release_buffer_guard.h:135 ][I]: installed trishape release buffer guard
+[2026-12-23 20:06:12.015][torch_landscape.h:52  ][I]: installed torch landscape fix
+[2026-12-23 20:06:12.016][vertical_look_sensitivity.h:79  ][I]: installed vertical look sensitivity fix
+[2026-12-23 20:06:12.016][weapon_block_scaling.h:93  ][I]: installed weapon block scaling fix
+[2026-12-23 20:06:12.016][culling_freed_object_crash.h:250 ][I]: installed ObjectLOD property freed-object crash fix
+[2026-12-23 20:06:12.016][culling_freed_object_crash.h:186 ][I]: installed ObjectLOD render freed-object crash fix
+[2026-12-23 20:06:12.016][culling_freed_object_crash.h:318 ][I]: installed culling freed-object crash fix (8 site(s))
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:914 ][I]: installed BSLight::AttachSubtree AsNode guard
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:927 ][I]: installed BSLight::AttachSubtree fallback guard
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:185 ][I]: installed scene-graph child freed-object crash fix (6 site(s))
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:293 ][I]: installed recursive scene-node freed-object crash fix (2 sites)
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:355 ][I]: installed multibound scene helper freed-object crash fix
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:441 ][I]: installed multibound caller freed-object crash fix (3 site(s))
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:509 ][I]: installed ObjectLOD recursive visitor freed-object crash fix
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:641 ][I]: installed ObjectLOD linked-reader freed-object crash fix (2 site(s))
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:654 ][I]: installed ObjectLOD child-reader freed-object crash fix (4 site(s))
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:724 ][I]: installed NiNode clone child freed-object crash fix
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:778 ][I]: installed NiNode ProcessClone child freed-object crash fix
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:985 ][I]: installed VisitCollisionObjectTree array guard
+[2026-12-23 20:06:12.016][scene_graph_detach_freed_crash.h:1049][I]: installed scene-graph detach freed-object crash fix
+[2026-12-23 20:06:12.016][batchrenderer_renderpass_array_uaf.h:226 ][I]: installed batchrenderer renderpass array UAF fix (2 site(s))
+[2026-12-23 20:06:12.016][batchrenderer_shader_technique_uaf.h:282 ][I]: installed batchrenderer shader technique UAF fix (se/vr)
+[2026-12-23 20:06:12.016][batchrenderer_shader_technique_uaf.h:293 ][I]: installed batchrenderer shader technique UAF fix (se/vr, material)
+[2026-12-23 20:06:12.016][batchrenderer_shader_technique_uaf.h:306 ][I]: installed batchrenderer shader technique UAF fix (se/vr, restore)
+[2026-12-23 20:06:12.016][ability_condition_bug.h:151 ][I]: installed ability condition bug fix (VR)
+[2026-12-23 20:06:12.016][buy_sell_stack_speech_gain.h:77  ][I]: installed buy/sell stack speech gain fix (VR)
+[2026-12-23 20:06:12.016][copybonetransform_null_crash.h:58  ][I]: installed copybonetransform null bone crash fix (VR)
+[2026-12-23 20:06:12.016][havok_material_lookup_guard.h:159 ][I]: installed Havok compressed-mesh material lookup guard (VR)
+[2026-12-23 20:06:12.016][bsopenvr_hand_index_null_crash.h:57  ][I]: installed BSOpenVR hand-index null crash fix (VR)
+[2026-12-23 20:06:12.016][mistmenu_vr_avatar_node_null_crash.h:43  ][I]: installed MistMenu VR avatar node null crash fix (VR)
+[2026-12-23 20:06:12.016][shadow_scene_crash.h:84  ][I]: installed shadow scene crash fix (VR)
+[2026-12-23 20:06:12.016][lockpicking_menu_init_crash.h:107 ][I]: installed lockpicking menu init crash fix (VR)
+[2026-12-23 20:06:12.016][warnings.cpp    :86  ][I]: installed duplicate addon node warning
+[2026-12-23 20:06:12.772][main.cpp        :205 ][I]: EngineFixes v7.7.1 SKSE Load
+[2026-12-23 20:08:52.889][save_screenshots.h:285 ][I]: installed save screenshots fix
+[2026-12-23 20:08:52.889][stuck_mouse_buttons.h:80  ][I]: installed stuck mouse buttons fix
+[2026-12-23 20:08:52.889][tree_reflections.h:59  ][I]: installed tree lod reflection fix
+[2026-12-23 20:08:52.889][bslightingshader_parallax_bug.h:48  ][I]: community shaders detected - disabling bslightingshader parallax fix as it conflicts and is unecessary
+[2026-12-23 20:08:52.891][tree_lod_reference_caching.h:43  ][I]: installed tree lod reference caching patch
+[2026-12-23 20:08:52.891][main.cpp        :50  ][I]: time to main menu 160886

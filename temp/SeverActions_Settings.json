@@ -1,0 +1,122 @@
+{
+  "ColdEnabled": {
+    "page": "Settings",
+    "value": "False"
+  },
+  "DebuffSeverity": {
+    "page": "Settings",
+    "value": "0.000000"
+  },
+  "FatigueEnabled": {
+    "page": "Settings",
+    "value": "False"
+  },
+  "HungerEnabled": {
+    "page": "Settings",
+    "value": "False"
+  },
+  "allowAutonomousLeaving": {
+    "page": "settings",
+    "value": "false"
+  },
+  "ambientActionsEnabled": {
+    "page": "settings",
+    "value": "false"
+  },
+  "ambientBanterCooldownMin": {
+    "page": "settings",
+    "value": "1"
+  },
+  "assessmentCooldownMin": {
+    "page": "settings",
+    "value": "3.000000"
+  },
+  "autoOffScreenLife": {
+    "page": "offscreen",
+    "value": "false"
+  },
+  "banterCooldownMin": {
+    "page": "settings",
+    "value": "1"
+  },
+  "catchupIncludeCasual": {
+    "page": "settings",
+    "value": "true"
+  },
+  "followerBanterEnabled": {
+    "page": "settings",
+    "value": "false"
+  },
+  "frameworkMode": {
+    "page": "settings",
+    "value": "1"
+  },
+  "interFollowerCooldownMin": {
+    "page": "settings",
+    "value": "4.000000"
+  },
+  "itemViewerEnabled": {
+    "page": "settings",
+    "value": "true"
+  },
+  "mannequinLighting": {
+    "page": "outfits",
+    "value": "studio"
+  },
+  "mannequinMotion": {
+    "page": "outfits",
+    "value": "true"
+  },
+  "mannequinRenderDisabled": {
+    "page": "settings",
+    "value": "false"
+  },
+  "prismaMenuKey": {
+    "page": "hotkeys",
+    "value": "-1"
+  },
+  "prismaMenuShift": {
+    "page": "hotkeys",
+    "value": "true"
+  },
+  "spellFailEnabled": {
+    "page": "Settings",
+    "value": "False"
+  },
+  "survivalEnabled": {
+    "page": "Settings",
+    "value": "False"
+  },
+  "trackDismissedSurvival": {
+    "page": "settings",
+    "value": "false"
+  },
+  "trackRelationships": {
+    "page": "settings",
+    "value": "true"
+  },
+  "travelMapMarkersEnabled": {
+    "page": "settings",
+    "value": "false"
+  },
+  "truceDungeons": {
+    "page": "settings",
+    "value": "true"
+  },
+  "truceEnabled": {
+    "page": "settings",
+    "value": "true"
+  },
+  "uiScale": {
+    "page": "settings",
+    "value": "0.85"
+  },
+  "viewportResetGen": {
+    "page": "settings",
+    "value": "1"
+  },
+  "wheelMenuKey": {
+    "page": "hotkeys",
+    "value": "-1"
+  }
+}

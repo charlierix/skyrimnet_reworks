@@ -1,0 +1,49 @@
+[19:50:03.544] [info] [t32604] === AgencyEngine 0-11-1-0 ===
+[19:50:03.544] [info] [t32604] SKSE runtime version 1-4-15-1, plugin handle 4
+[19:50:03.544] [info] [t32604] Log level is trace; per-pass verbose lines are gated on the 'Verbose pass logging' setting
+[19:50:04.769] [info] [t32604] SKSE: kPostLoad
+[19:50:06.442] [info] [t32604] SKSE: kPostPostLoad
+[19:51:09.432] [info] [t32604] SKSE: kInputLoaded
+[19:51:13.283] [info] [t27852] MCM: Papyrus settings functions registered
+[19:52:03.512] [info] [t26900] SKSE: kDataLoaded — initialising
+[19:52:03.512] [info] [t26900] SkyrimNet: connected (API version 19)
+[19:52:03.512] [info] [t26900] SkyrimNet:   PublicGetRecentEvents resolved
+[19:52:03.512] [info] [t26900] SkyrimNet:   PublicFormIDToUUID resolved
+[19:52:03.512] [info] [t26900] SkyrimNet:   PublicIsMemorySystemReady resolved
+[19:52:03.512] [info] [t26900] SkyrimNet:   PublicSendCustomPromptToLLM resolved
+[19:52:03.512] [info] [t26900] SkyrimNet:   PublicRegisterDecorator resolved
+[19:52:03.512] [info] [t26900] Settings: no Data/SKSE/Plugins/AgencyEngine.json yet, using defaults
+[19:52:03.513] [info] [t26900] PapyrusBridge: listening for AgencyEngine_ContinuousMode
+[19:52:03.513] [info] [t26900] PapyrusBridge: listening for AgencyEngine_Quiet
+[19:52:03.513] [info] [t26900] SkyrimNet: watching 10 dialogue event type(s) to tell a conversation from a lull
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'agencyengine_pending_impulse'
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'agencyengine_pending_background'
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'agencyengine_pending_spoken'
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'agencyengine_has_the_floor'
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'agencyengine_pending_state'
+[19:52:03.513] [info] [t26900] SeverActions is in the load order; leaving its relationship decorators to it
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'get_romance'
+[19:52:03.513] [info] [t26900] SkyrimNet: registered decorator 'romance_physical_ok'
+[19:52:03.513] [info] [t26900] SkyrimNet Relationships is not installed; registered inert stand-ins for get_romance and romance_physical_ok. The lenses will use SeverActions standing.
+[19:52:03.513] [warning] [t26900] SKSEMenuFramework not installed — no in-game UI. Everything else still runs.
+[19:52:03.513] [info] [t7860] Director: loop started (pass every 1000 ms, snapshot staleness limit 5000 ms)
+[19:52:04.514] [info] [t7860] Holding: no save loaded yet
+[19:52:25.519] [info] [t7860] Timescale is 20.0 — one real minute is 20.0 in-game minutes, so every in-game interval below is 1/20.0 of itself in real time
+[19:52:25.520] [info] [t7860] First world snapshot: game time day 1, 08:00, location 'unknown', 0 follower(s)
+[19:52:25.520] [info] [t7860] Holding: no followers are present ('Only when a follower is present' is on)
+[19:52:38.293] [info] [t32604] SKSE: kPostLoadGame — restarting the impulse timer
+[19:52:38.295] [info] [t32604] PapyrusBridge: registered the 'agencyengine_event' event schema with scene-context copies disabled
+[19:52:38.295] [info] [t32604] PapyrusBridge: registered the 'agencyengine_combat' trigger schema (ephemeral, no scene-context copy, cannot interrupt)
+[19:52:38.524] [info] [t7860] Holding: no save loaded yet
+[19:52:39.524] [info] [t7860] Holding: no followers are present ('Only when a follower is present' is on)
+[19:52:46.529] [info] [t7860] Holding: world snapshot is stale — the main thread is not running tasks (loading screen, main menu, or a hard stall)
+[19:52:50.162] [info] [t32604] SKSE: kPostLoadGame — restarting the impulse timer
+[19:52:50.162] [info] [t32604] PapyrusBridge: registered the 'agencyengine_event' event schema with scene-context copies disabled
+[19:52:50.162] [info] [t32604] PapyrusBridge: registered the 'agencyengine_combat' trigger schema (ephemeral, no scene-context copy, cannot interrupt)
+[19:52:50.531] [info] [t7860] Holding: no save loaded yet
+[19:52:51.532] [info] [t7860] Location changed: 'unknown' -> 'The Resting Pilgrim'
+[19:52:51.532] [debug] [t7860] Game resumed — nothing dispatches or is delivered for 10000 ms
+[19:52:51.533] [debug] [t7860] SkyrimNet: GetRecentEvents(formID=00000014, max=100, filter='') -> 11648 bytes
+[19:52:51.533] [info] [t7860] SkyrimNet recent-event recovery baseline: 13 event(s), 0 ms, cadence 15 s
+[19:52:51.533] [info] [t7860] Holding: no followers are present ('Only when a follower is present' is on)
+[19:52:51.878] [info] [t27888] Pending impulses: stopped carrying 2 entr(ies) for DE003117 (stale (no actor with that FormID — load order changed))

@@ -1,0 +1,7 @@
+[20:06:12] [info] HandPositionalSound loading...
+[20:08:54] [info] HandPositionalSound: hook installed on ActorMagicCaster::PrepareSound (vfunc 0x1B)
+[20:09:54] [debug] HandPositionalSound: repositioned 5 sound handle(s), castingSource=3, pos=(1799.0,-453.2,246.2)
+[20:09:54] [debug] HandPositionalSound: repositioned 5 sound handle(s), castingSource=3, pos=(1799.0,-453.2,246.2)
+[20:09:54] [debug] HandPositionalSound: repositioned 5 sound handle(s), castingSource=3, pos=(1799.0,-453.2,246.2)
+[20:09:54] [debug] HandPositionalSound: repositioned 5 sound handle(s), castingSource=3, pos=(1799.0,-453.2,246.2)
+[20:09:54] [debug] HandPositionalSound: repositioned 5 sound handle(s), castingSource=3, pos=(1799.0,-453.2,246.2)

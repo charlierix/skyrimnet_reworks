@@ -1,0 +1,6 @@
+STUF VR v1.0.0.0
+STUF VR loaded
+nop'd out first weapon draw for either hand
+ret'd right hand weapon draw
+ret'd left hand weapon draw
+ret'd both hand dual-cast weapon draw

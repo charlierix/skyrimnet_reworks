@@ -1,0 +1,36 @@
+[2026-12-23 20:06:12] [info] DismemberingFramework v1.2.2.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:12] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:06:12] [info] Successfully registered Papyrus functions.
+[2026-12-23 20:06:16] [info] Successfully registered API message listener.
+[2026-12-23 20:08:50] [info] Loading data...
+[2026-12-23 20:08:50] [info] Loading data: DONE
+[2026-12-23 20:08:50] [info] ProcessHit hooked at address: 0x7FF75ABA483F
+[2026-12-23 20:08:50] [info] ResurrectHandler hooked at address: 0x7FFAC2BD6230
+[2026-12-23 20:08:50] [info] ReanimateHandler hooked at address: 0x7FFAC2BD479B
+[2026-12-23 20:08:50] [info] Loading JSON files (asynchronous)...
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\DismemberingFramework_BaseData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Draugr_ActorAddonsData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Draugr_BaseData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Falmer_ActorAddonsData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Falmer_BaseData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Troll_ActorAddonsData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Troll_BaseData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Wolf_ActorAddonsData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Wolf_BaseData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialHumanoidPack_ActorAddonsData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Templates In "Data\SKSE\DismemberingFramework\OfficialHumanoidPack_BaseData_TEMPLATES.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Limbs In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Draugr_LIMBS.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Limbs In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Falmer_LIMBS.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Limbs In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Troll_LIMBS.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Limbs In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Wolf_LIMBS.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Limbs In "Data\SKSE\DismemberingFramework\OfficialHumanoidPack_DEFAULT_LIMBS.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Limbs In "Data\SKSE\DismemberingFramework\OfficialHumanoidPack_Skyrim_LIMBS.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Data In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Draugr_DATA.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Data In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Falmer_DATA.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Data In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Troll_DATA.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Data In "Data\SKSE\DismemberingFramework\OfficialCreaturePack_Wolf_DATA.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Data In "Data\SKSE\DismemberingFramework\OfficialHumanoidPack_DEFAULT_DATA.json"
+[2026-12-23 20:08:50] [info] Parsing JSON Data In "Data\SKSE\DismemberingFramework\OfficialHumanoidPack_Skyrim_DATA.json"
+[2026-12-23 20:08:50] [info] Loading JSON files (asynchronous): DONE after 0.173168 seconds
+[2026-12-23 20:09:44] [info] Successfully registered Next-Gen Decapitations API.
+[2026-12-23 20:09:44] [info] Successfully registered Core Impact Framework API.

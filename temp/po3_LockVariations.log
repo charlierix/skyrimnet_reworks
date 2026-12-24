@@ -1,0 +1,13 @@
+[20:06:14:360] po3_LockVariations v4.0.0.1
+[20:06:14:360] Game version : 1-4-15-1
+[20:06:18:420] *************INI**************
+[20:06:18:584] 3 matching inis found
+[20:06:18:584] INI : Data\Addons_LID.ini
+[20:06:18:638] INI : Data\LockVariations_LID.ini
+[20:06:18:698] INI : Data\RegionalLocks_LID.ini
+[20:06:20:499] ************MERGES************
+[20:06:20:499] Failed to dispatch message to MergeMapper
+[20:06:20:499] INFO - MergeMapper not detected
+[20:09:18:008] **********DATA LOAD***********
+[20:09:18:011] Loaded 26 lock entries
+[20:09:18:011] *************INFO*************

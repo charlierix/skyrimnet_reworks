@@ -1,0 +1,8 @@
+[20:06:12.184] [27864] [I] BGSWaterCollisionCrashFix v1-0-0-0
+[20:06:12.184] [27864] [I] build Jun  3 2026 18:26:00
+[20:06:12.184] [27864] [I] runtime=VR
+[20:06:12.184] [27864] [I] WATER bhkRigidBody vtable @ 0x7FF75C1A21D8
+[20:06:12.184] [27864] [I] WATER bhkWaterfall hooked (vtable @ 0x7FF75C1A17A0, +0x10)
+[20:06:12.184] [27864] [I] WATER bhkPlaceableWater hooked (vtable @ 0x7FF75C1A16F0, +0x10)
+[20:06:12.184] [27864] [I] WATER probes OK (2 vtable(s) hooked, guard=true)
+[20:06:12.184] [27864] [I] BGSWaterCollisionCrashFix active [diagnostic + guard]

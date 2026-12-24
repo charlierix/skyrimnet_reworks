@@ -1,0 +1,185 @@
+12/23/26 - 20:06:13.112325 [info] Loading InfinityUI 2.0.3.0...
+12/23/26 - 20:06:13.120928 [debug] Default Trampoline => 0B / 84B (00.00%)
+12/23/26 - 20:06:13.120954 [debug] Default Trampoline => 31B / 84B (36.90%)
+12/23/26 - 20:06:13.120959 [debug] Default Trampoline => 39B / 84B (46.43%)
+12/23/26 - 20:06:13.120977 [debug] Default Trampoline => 70B / 84B (83.33%)
+12/23/26 - 20:06:13.120981 [debug] Default Trampoline => 84B / 84B (100.00%)
+12/23/26 - 20:06:13.120993 [info] Succesfully loaded!
+12/23/26 - 20:07:49.598131 [trace] Detected LoadingMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:07:49.598267 [debug] Patches loaded for Interface/LoadingMenu.swf: 0
+12/23/26 - 20:07:49.598274 [debug] 
+12/23/26 - 20:07:49.607335 [trace] Detected CursorMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:07:49.607439 [debug] Patches loaded for Interface/CursorMenu.swf: 0
+12/23/26 - 20:07:49.607446 [debug] 
+12/23/26 - 20:07:49.631641 [trace] Detected FaderMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:07:49.631809 [debug] Patches loaded for Interface/FaderMenu.swf: 0
+12/23/26 - 20:07:49.631815 [debug] 
+12/23/26 - 20:07:49.659927 [trace] Detected LoadWaitSpinner movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:07:49.660077 [debug] Patches loaded for Interface/LoadWaitSpinner.swf: 0
+12/23/26 - 20:07:49.660084 [debug] 
+12/23/26 - 20:08:03.595716 [trace] Detected KinectMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:08:03.595846 [debug] Patches loaded for Interface/KinectMenu.swf: 0
+12/23/26 - 20:08:03.595854 [debug] 
+12/23/26 - 20:09:26.844390 [trace] Detected VR_HMD_info movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:26.844495 [debug] The path "C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface\InfinityUI\VR_HMD_info" exists, loading instance patches...
+12/23/26 - 20:09:26.846031 [debug] Relative path is "InfinityUI\VR_HMD_info\HUDMovieBaseInstance\CompassShoutMeterHolder\Compass.swf"
+12/23/26 - 20:09:26.846047 [trace] Relative path to SWF: HUDMovieBaseInstance\CompassShoutMeterHolder\Compass.swf
+12/23/26 - 20:09:26.846067 [debug] Patch found at "C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface\InfinityUI\VR_HMD_info\HUDMovieBaseInstance\CompassShoutMeterHolder\Compass.swf"
+12/23/26 - 20:09:26.846379 [trace] 
+12/23/26 - 20:09:26.846390 [trace] _level0.HUDMovieBaseInstance.CompassShoutMeterHolder: DisplayObject
+12/23/26 - 20:09:26.846394 [trace] {
+12/23/26 - 20:09:26.846399 [trace] 	var Compass: DisplayObject
+12/23/26 - 20:09:26.846403 [trace] 	var ShoutMeterInstance: DisplayObject
+12/23/26 - 20:09:26.846407 [trace] 	var ShoutWarningInstance: DisplayObject
+12/23/26 - 20:09:26.846412 [trace] 	var WarHorseMode: Boolean
+12/23/26 - 20:09:26.846416 [trace] 	var All: Boolean
+12/23/26 - 20:09:26.846420 [trace] 	var StealthMode: Boolean
+12/23/26 - 20:09:26.846424 [trace] 	var HorseMode: Boolean
+12/23/26 - 20:09:26.846427 [trace] 	var Swimming: Boolean
+12/23/26 - 20:09:26.846431 [trace] 	var Favor: Boolean
+12/23/26 - 20:09:26.846435 [trace] 	var DialogueMode: Boolean
+12/23/26 - 20:09:26.846440 [trace] }
+12/23/26 - 20:09:26.846445 [trace] _level0.HUDMovieBaseInstance.CompassShoutMeterHolder.Compass: DisplayObject
+12/23/26 - 20:09:26.846449 [trace] {
+12/23/26 - 20:09:26.846453 [trace] 	var CompassFrame: DisplayObject
+12/23/26 - 20:09:26.846457 [trace] 	var CompassMask_mc: DisplayObject
+12/23/26 - 20:09:26.846461 [trace] 	var DirectionRect: DisplayObject
+12/23/26 - 20:09:26.846465 [trace] 	var instance58: DisplayObject
+12/23/26 - 20:09:26.846469 [trace] }
+12/23/26 - 20:09:26.846473 [trace] 
+12/23/26 - 20:09:26.846497 [trace] Original instance removed!
+12/23/26 - 20:09:26.846501 [trace] 
+12/23/26 - 20:09:26.846505 [trace] _level0.HUDMovieBaseInstance.CompassShoutMeterHolder: DisplayObject
+12/23/26 - 20:09:26.846509 [trace] {
+12/23/26 - 20:09:26.846513 [trace] 	var ShoutMeterInstance: DisplayObject
+12/23/26 - 20:09:26.846554 [trace] 	var ShoutWarningInstance: DisplayObject
+12/23/26 - 20:09:26.846558 [trace] 	var WarHorseMode: Boolean
+12/23/26 - 20:09:26.846562 [trace] 	var All: Boolean
+12/23/26 - 20:09:26.846566 [trace] 	var StealthMode: Boolean
+12/23/26 - 20:09:26.846570 [trace] 	var HorseMode: Boolean
+12/23/26 - 20:09:26.846574 [trace] 	var Swimming: Boolean
+12/23/26 - 20:09:26.846578 [trace] 	var Favor: Boolean
+12/23/26 - 20:09:26.846582 [trace] 	var DialogueMode: Boolean
+12/23/26 - 20:09:26.846586 [trace] }
+12/23/26 - 20:09:26.846590 [trace] 
+12/23/26 - 20:09:26.846602 [trace] Relative path to patch is: InfinityUI\VR_HMD_info\HUDMovieBaseInstance\CompassShoutMeterHolder\Compass.swf
+12/23/26 - 20:09:26.865253 [trace] New instance loaded!
+12/23/26 - 20:09:26.865274 [trace] 
+12/23/26 - 20:09:26.865284 [trace] _level0.HUDMovieBaseInstance.CompassShoutMeterHolder: DisplayObject
+12/23/26 - 20:09:26.865288 [trace] {
+12/23/26 - 20:09:26.865295 [trace] 	var ShoutMeterInstance: DisplayObject
+12/23/26 - 20:09:26.865299 [trace] 	var ShoutWarningInstance: DisplayObject
+12/23/26 - 20:09:26.865303 [trace] 	var Compass: DisplayObject
+12/23/26 - 20:09:26.865307 [trace] 	var WarHorseMode: Boolean
+12/23/26 - 20:09:26.865311 [trace] 	var All: Boolean
+12/23/26 - 20:09:26.865316 [trace] 	var StealthMode: Boolean
+12/23/26 - 20:09:26.865320 [trace] 	var HorseMode: Boolean
+12/23/26 - 20:09:26.865324 [trace] 	var Swimming: Boolean
+12/23/26 - 20:09:26.865327 [trace] 	var Favor: Boolean
+12/23/26 - 20:09:26.865331 [trace] 	var DialogueMode: Boolean
+12/23/26 - 20:09:26.865336 [trace] }
+12/23/26 - 20:09:26.865341 [trace] _level0.HUDMovieBaseInstance.CompassShoutMeterHolder.Compass: DisplayObject
+12/23/26 - 20:09:26.865345 [trace] {
+12/23/26 - 20:09:26.865349 [trace] 	var CompassFrameAlt: DisplayObject
+12/23/26 - 20:09:26.865353 [trace] 	var CompassFrame: DisplayObject
+12/23/26 - 20:09:26.865357 [trace] 	var CompassTemperatureHolderInstance: DisplayObject
+12/23/26 - 20:09:26.865361 [trace] 	var CompassMask_mc: DisplayObject
+12/23/26 - 20:09:26.865365 [trace] 	var DirectionRect: DisplayObject
+12/23/26 - 20:09:26.865390 [trace] 	var FocusedMarkerInfo: DisplayObject
+12/23/26 - 20:09:26.865396 [trace] 	var MarkerQuest: Number
+12/23/26 - 20:09:26.865400 [trace] 	var COMPASS_HEADING: Number
+12/23/26 - 20:09:26.865404 [trace] 	var MarkersData: Array
+12/23/26 - 20:09:26.865408 [trace] 	var MarkerList: Array
+12/23/26 - 20:09:26.865412 [trace] 	var SetFocusedMarkerInfo: Object
+12/23/26 - 20:09:26.865416 [trace] 	var COMPASS_GOTOANDSTOP: Number
+12/23/26 - 20:09:26.865420 [trace] 	var FocusMarker: Object
+12/23/26 - 20:09:26.865424 [trace] 	var HUDMenu: DisplayObject
+12/23/26 - 20:09:26.865428 [trace] 	var UnfocusMarker: Object
+12/23/26 - 20:09:26.865432 [trace] 	var COMPASS_SCALE: Number
+12/23/26 - 20:09:26.865436 [trace] 	var SetUnits: Object
+12/23/26 - 20:09:26.865440 [trace] 	var Compass: Object
+12/23/26 - 20:09:26.865444 [trace] 	var SetMarkers: Object
+12/23/26 - 20:09:26.865448 [trace] 	var COMPASS_STRIDE: Number
+12/23/26 - 20:09:26.865452 [trace] 	var MarkerUnknownLocation: Number
+12/23/26 - 20:09:26.865456 [trace] 	var MarkerQuestDoor: Number
+12/23/26 - 20:09:26.865460 [trace] 	var UpdateFocusedMarker: Object
+12/23/26 - 20:09:26.865464 [trace] 	var COMPASS_ALPHA: Number
+12/23/26 - 20:09:26.865467 [trace] 	var localToLocal: Object
+12/23/26 - 20:09:26.865472 [trace] }
+12/23/26 - 20:09:26.865476 [trace] 
+12/23/26 - 20:09:26.866418 [debug] Relative path is "InfinityUI\VR_HMD_info\HUDMovieBaseInstance\CompassShoutMeterHolder\!assets\CompassArt.swf"
+12/23/26 - 20:09:26.866430 [trace] Relative path to SWF: HUDMovieBaseInstance\CompassShoutMeterHolder\!assets\CompassArt.swf
+12/23/26 - 20:09:26.866865 [info] Patches loaded for Interface/VR/VR_HMD_info.swf: 1
+12/23/26 - 20:09:26.866870 [debug] 
+12/23/26 - 20:09:26.984973 [trace] Detected Quest_Journal movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:26.985109 [debug] Patches loaded for Interface/Quest_Journal.swf: 0
+12/23/26 - 20:09:26.985119 [debug] 
+12/23/26 - 20:09:27.118169 [trace] Detected MagicMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.118314 [debug] Patches loaded for Interface/MagicMenu.swf: 0
+12/23/26 - 20:09:27.118322 [debug] 
+12/23/26 - 20:09:27.196618 [trace] Detected InventoryMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.197050 [debug] Patches loaded for Interface/InventoryMenu.swf: 0
+12/23/26 - 20:09:27.197059 [debug] 
+12/23/26 - 20:09:27.214449 [trace] Detected MessageBox movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.214611 [debug] Patches loaded for Interface/MessageBox.swf: 0
+12/23/26 - 20:09:27.214619 [debug] 
+12/23/26 - 20:09:27.225491 [trace] Detected EnemyMeters movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.225613 [debug] Patches loaded for Interface/VR/EnemyMeters.swf: 0
+12/23/26 - 20:09:27.225621 [debug] 
+12/23/26 - 20:09:27.267358 [trace] Detected TutorialMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.267466 [debug] Patches loaded for Interface/TutorialMenu.swf: 0
+12/23/26 - 20:09:27.267472 [debug] 
+12/23/26 - 20:09:27.298677 [trace] Detected ActivateRollover movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.298793 [debug] Patches loaded for Interface/VR/ActivateRollover.swf: 0
+12/23/26 - 20:09:27.298800 [debug] 
+12/23/26 - 20:09:27.346852 [trace] Detected Map movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.346963 [debug] The path "C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface\InfinityUI\Map" exists, loading instance patches...
+12/23/26 - 20:09:27.348009 [debug] Relative path is "InfinityUI\Map\WorldMap\LocalMapMenu\IconDisplayExtension.swf"
+12/23/26 - 20:09:27.348020 [trace] Relative path to SWF: WorldMap\LocalMapMenu\IconDisplayExtension.swf
+12/23/26 - 20:09:27.348032 [debug] Patch found at "C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface\InfinityUI\Map\WorldMap\LocalMapMenu\IconDisplayExtension.swf"
+12/23/26 - 20:09:27.348046 [trace] Relative path to patch is: InfinityUI\Map\WorldMap\LocalMapMenu\IconDisplayExtension.swf
+12/23/26 - 20:09:27.355073 [trace] New instance loaded!
+12/23/26 - 20:09:27.355089 [trace] 
+12/23/26 - 20:09:27.355099 [trace] _level0.LocalMapFader.MapClip: DisplayObject
+12/23/26 - 20:09:27.355103 [trace] {
+12/23/26 - 20:09:27.355109 [trace] 	var LocalMapRect: DisplayObject
+12/23/26 - 20:09:27.355114 [trace] 	var instance11: DisplayObject
+12/23/26 - 20:09:27.355118 [trace] 	var LocalMapHolder_mc: DisplayObject
+12/23/26 - 20:09:27.355122 [trace] 	var ClearedText: DisplayObject
+12/23/26 - 20:09:27.355126 [trace] 	var MarkerClips: DisplayObject
+12/23/26 - 20:09:27.355130 [trace] 	var MarkerDescriptionHolder: DisplayObject
+12/23/26 - 20:09:27.355135 [trace] 	var LocationTextClip: DisplayObject
+12/23/26 - 20:09:27.355139 [trace] 	var IconDisplayExtension: DisplayObject
+12/23/26 - 20:09:27.355143 [trace] 	var TextureHolder: DisplayObject
+12/23/26 - 20:09:27.355147 [trace] 	var IconDisplay: Object
+12/23/26 - 20:09:27.355151 [trace] 	var _TextureWidth: Number
+12/23/26 - 20:09:27.355155 [trace] 	var _TextureHeight: Number
+12/23/26 - 20:09:27.355159 [trace] 	var BottomBar: DisplayObject
+12/23/26 - 20:09:27.355163 [trace] 	var ClearedDescription: DisplayObject
+12/23/26 - 20:09:27.355167 [trace] 	var LocationDescription: DisplayObject
+12/23/26 - 20:09:27.355171 [trace] 	var MapImageLoader: Object
+12/23/26 - 20:09:27.355176 [trace] 	var Lock: Object
+12/23/26 - 20:09:27.355180 [trace] }
+12/23/26 - 20:09:27.355185 [trace] _level0.LocalMapFader.MapClip.IconDisplayExtension: DisplayObject
+12/23/26 - 20:09:27.355189 [trace] {
+12/23/26 - 20:09:27.355193 [trace] 	var extraMarkerContainer: DisplayObject
+12/23/26 - 20:09:27.355197 [trace] 	var CREATE_STRIDE: Number
+12/23/26 - 20:09:27.355204 [trace] 	var CREATE_ICONTYPE: Number
+12/23/26 - 20:09:27.355209 [trace] 	var extraMarkers: Array
+12/23/26 - 20:09:27.355213 [trace] 	var Lock: Object
+12/23/26 - 20:09:27.355217 [trace] }
+12/23/26 - 20:09:27.355221 [trace] 
+12/23/26 - 20:09:27.355874 [info] Patches loaded for Interface/Map.swf: 1
+12/23/26 - 20:09:27.355880 [debug] 
+12/23/26 - 20:09:27.369431 [trace] Detected DialogueMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.369538 [debug] Patches loaded for Interface/DialogueMenu.swf: 0
+12/23/26 - 20:09:27.369545 [debug] 
+12/23/26 - 20:09:27.385123 [trace] Detected StartMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.385244 [debug] Patches loaded for Interface/StartMenu.swf: 0
+12/23/26 - 20:09:27.385252 [debug] 
+12/23/26 - 20:09:27.460986 [trace] Detected Console movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.461108 [debug] Patches loaded for Interface/Console.swf: 0
+12/23/26 - 20:09:27.461117 [debug] 
+12/23/26 - 20:09:27.462643 [trace] Detected CursorMenu movie load from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface
+12/23/26 - 20:09:27.462726 [debug] Patches loaded for Interface/CursorMenu.swf: 0
+12/23/26 - 20:09:27.462732 [debug] 

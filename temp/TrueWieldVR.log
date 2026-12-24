@@ -1,0 +1,543 @@
+[21:06:45.204] [info] =====================================================
+[21:06:45.204] [info] TrueWieldVR v1.0.0
+[21:06:45.204] [info] Skyrim runtime 1.4.15
+[21:06:45.204] [info] =====================================================
+[21:06:45.233] [info] Physical Collision VR interface received (build 5000000), weight support: true
+[21:06:45.233] [info] [bind] Interface revision 6 bound -- true-pose weight mode, the grip pin, the pendulum schedule, and the True-Grip slide are all available.
+[21:06:47.119] [info] HIGGS interface acquired (build 1101000)
+[21:06:47.121] [info] Physical Collision VR interface received (build 5000000), weight support: true
+[21:06:50.626] [info] [truegrip] trigger read by OpenVR polling (event sink retired)
+[21:06:59.067] [info] [ini] read 2 file(s) -- the menu's settings file is present and overrides the ini
+[21:06:59.067] [info] [mcm] TrueWieldVR.esp loaded; quest record resolved; SEQ file present
+[21:06:59.067] [info] [ini] enabled=true hands=RL shields=true baseTorque=20.0Nm strength=1.15 compensation=0.25 maxLag=14cm/25deg
+[21:06:59.067] [info] [ini] mode: bTruePose=true (true-pose) | grip: fGripForce=700N fGripTorque=42.0Nm pin=35rad/s@1.00 2h-tight=2.0 | spring (rad/s): dagger=14.0 sword=12.0 axe/mace=10.0 greatsword=8.5 2h-heavy=7.5
+[21:06:59.067] [info] [ini] damping (return@settle): sword=0.65@0.40 axe/mace=0.65@0.40 greatsword=0.55@0.30 2h-heavy=0.55@0.30 | legacy flat fDamping=0.65
+[21:06:59.067] [info] [ini] arm: iHandFollowMode=2 (hand glued to the grip) | legacy: handFollow=0.90 maxHandLag=6.0cm rotation=false
+[21:06:59.067] [info] [ini] momentum: fMomentumWeight=0.00 (OFF -- damage is exactly vanilla) ref=350u/s curve=1.20 range=0.35-2.50x
+[21:06:59.068] [info] [truegrip] enabled=true button=trigger taps=2 persistence=until sheathed engageDelay=0.20s tapWindow=0.35s
+[21:08:30.418] [info] [mcm] menu quest, after the game loaded: running (the healthy state)
+[21:44:18.574] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[21:44:19.073] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[21:44:20.910] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[21:44:21.512] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[21:44:21.513] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:11:16.009] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:11:16.009] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:11:26.928] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 0.5deg
+[22:11:26.928] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 0.2deg
+[22:20:52.167] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:20:52.167] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:20:59.733] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.4cm / 1.2deg
+[22:20:59.733] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 3.0deg
+[22:21:09.741] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 7.1cm / 46.6deg
+[22:21:09.741] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.0cm / 5.5deg
+[22:21:19.741] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 7.0deg
+[22:21:19.741] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 3.0deg
+[22:21:38.931] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.5deg
+[22:21:38.931] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 0.6deg
+[22:21:48.935] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[22:21:48.935] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[22:22:06.513] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.4deg
+[22:22:06.513] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 1.3deg
+[22:24:27.449] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:24:27.449] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:25:37.587] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:25:37.617] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:25:39.196] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:25:39.793] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:25:39.793] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:25:40.716] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 3.9deg
+[22:25:40.716] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.8cm / 0.7deg
+[22:25:59.635] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.8cm / 1.6deg
+[22:25:59.635] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 1.1deg
+[22:26:17.188] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 0.6deg
+[22:26:17.188] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 0.3deg
+[22:26:33.018] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.8deg
+[22:26:33.018] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 2.6deg
+[22:26:35.184] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[22:26:36.852] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:26:41.547] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:26:41.736] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:26:41.736] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:26:43.018] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.5deg
+[22:26:43.018] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.4deg
+[22:28:19.305] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:28:19.305] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:28:25.735] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 1.5deg
+[22:28:25.735] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.8deg
+[22:28:41.836] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.8cm / 0.2deg
+[22:28:41.836] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.8cm / 0.3deg
+[22:28:51.836] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.2deg
+[22:28:51.836] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.3deg
+[22:29:03.956] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 1.7deg
+[22:29:03.956] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.6cm / 2.2deg
+[22:29:15.707] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[22:29:15.708] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[22:29:26.109] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.8cm / 0.2deg
+[22:29:26.109] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.7cm / 0.2deg
+[22:29:36.120] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.7deg
+[22:29:36.120] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.6deg
+[22:29:38.037] [info] [truegrip] R tap 1/2 (on the weapon this hand holds)
+[22:29:39.211] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:29:39.245] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:29:40.314] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[22:35:29.476] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:35:29.499] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:35:30.161] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:35:30.750] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:35:30.750] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:35:33.684] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.7cm / 9.3deg
+[22:35:33.684] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.6cm / 3.0deg
+[22:36:00.200] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:36:00.200] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:36:10.065] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.6cm / 0.6deg
+[22:36:10.065] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.6cm / 0.6deg
+[22:36:20.072] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 0.2deg
+[22:36:20.072] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 0.1deg
+[22:36:30.077] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[22:36:30.077] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[22:36:40.084] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[22:36:40.084] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.4deg
+[22:36:50.158] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[22:36:50.158] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:37:00.161] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.6deg
+[22:37:00.161] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.5deg
+[22:39:47.092] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:39:47.092] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:39:54.018] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.8cm / 2.8deg
+[22:39:54.018] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.9cm / 5.9deg
+[22:40:08.143] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.5cm / 1.2deg
+[22:40:08.143] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.2cm / 2.1deg
+[22:40:39.195] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 1.1deg
+[22:40:39.195] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.8cm / 0.1deg
+[22:40:52.085] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 11.2cm / 52.6deg
+[22:40:52.085] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.2cm / 7.7deg
+[22:42:30.957] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:42:35.162] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[22:42:40.719] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:42:40.719] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:44:11.278] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:44:11.278] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:44:19.311] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:44:19.311] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.2cm / 1.5deg
+[22:44:29.329] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[22:44:29.329] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 12.4cm / 13.5deg
+[22:44:42.334] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.6deg
+[22:44:42.334] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.5deg
+[22:44:55.312] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.6cm / 5.5deg
+[22:44:55.312] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.5cm / 3.2deg
+[22:45:02.230] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[22:45:31.063] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:45:32.328] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:45:33.055] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:45:33.229] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:45:33.229] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:45:42.329] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.1cm / 0.6deg
+[22:45:42.329] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.0cm / 0.5deg
+[22:45:58.216] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.4cm / 1.5deg
+[22:45:58.216] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 1.2deg
+[22:46:12.814] [info] [weight] right hand: torque 41.5Nm force 692N stamina 0.73 | trailing 1.0cm / 6.3deg
+[22:46:12.814] [info] [weight] left hand: torque 41.5Nm force 692N stamina 0.73 | trailing 1.1cm / 0.6deg
+[22:46:29.797] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.1cm / 0.5deg
+[22:46:29.797] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 11.9cm / 0.2deg
+[22:46:39.802] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[22:46:39.802] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 1.8deg
+[22:47:12.231] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:47:12.231] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:47:20.352] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.9cm / 1.5deg
+[22:47:20.352] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.9cm / 1.2deg
+[22:47:32.926] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 2.0deg
+[22:47:32.926] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.7deg
+[22:49:17.281] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:49:17.281] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:49:19.215] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:49:19.215] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:49:29.216] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.2cm / 0.4deg
+[22:49:29.216] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.2cm / 0.2deg
+[22:49:39.216] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.8deg
+[22:49:39.216] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[22:49:55.034] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 3.7deg
+[22:49:55.034] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.6deg
+[22:50:26.750] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.1deg
+[22:50:26.750] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:50:36.750] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 1.6deg
+[22:50:36.750] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 2.3deg
+[22:50:54.149] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.3cm / 0.5deg
+[22:50:54.149] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.3cm / 0.6deg
+[22:51:06.751] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.8cm / 0.5deg
+[22:51:06.751] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.9cm / 0.2deg
+[22:51:16.760] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 0.8deg
+[22:51:16.760] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 0.9deg
+[22:51:37.268] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:51:37.268] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:51:39.800] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.3cm / 0.3deg
+[22:51:39.800] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.3cm / 0.2deg
+[22:51:49.800] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.5deg
+[22:51:49.800] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.6deg
+[22:52:01.767] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[22:52:01.767] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.1deg
+[22:52:11.769] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 0.5deg
+[22:52:11.769] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[22:52:21.783] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[22:52:21.783] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[22:52:31.783] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[22:52:31.783] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.0deg
+[22:52:41.918] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[22:52:41.918] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.1cm / 0.7deg
+[22:52:51.925] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 5.3cm / 18.9deg
+[22:52:51.925] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.1cm / 3.3deg
+[22:53:01.927] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[22:53:01.927] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[22:53:14.718] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 2.0deg
+[22:53:14.718] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 2.7deg
+[22:53:24.874] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 3.2deg
+[22:53:24.874] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 8.2deg
+[22:53:34.887] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.7deg
+[22:53:34.887] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.5deg
+[22:53:44.901] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 1.1deg
+[22:53:44.901] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.5deg
+[22:54:10.485] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.7deg
+[22:54:10.485] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.5deg
+[22:54:20.500] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 0.8deg
+[22:54:20.500] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 0.3deg
+[22:54:43.567] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:54:43.567] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:54:55.513] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 2.2deg
+[22:54:55.513] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 2.5deg
+[22:55:05.513] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 1.9deg
+[22:55:05.513] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 29.0deg
+[22:55:15.854] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:55:15.854] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[22:55:25.521] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.5cm / 4.8deg
+[22:55:25.521] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.0cm / 12.0deg
+[23:03:07.240] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:03:07.240] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:03:15.247] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 21.4cm / 0.1deg
+[23:03:15.247] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 21.3cm / 0.1deg
+[23:03:25.391] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.7deg
+[23:03:25.391] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[23:03:35.399] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.3cm / 0.1deg
+[23:03:35.399] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.3cm / 0.5deg
+[23:03:45.410] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 42.1deg
+[23:03:45.410] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.6cm / 11.6deg
+[23:04:02.363] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.0deg
+[23:04:02.363] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.7deg
+[23:27:44.782] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:27:44.988] [info] [truegrip] R tap 1/2 (on the weapon this hand holds)
+[23:27:45.659] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:06.625] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:07.222] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:10.877] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:11.050] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:11.050] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:12.650] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.6cm / 0.0deg
+[23:29:12.650] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.5cm / 0.6deg
+[23:29:22.658] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.5deg
+[23:29:22.658] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 0.3deg
+[23:29:32.666] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[23:29:32.666] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[23:29:42.666] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.1cm / 0.9deg
+[23:29:42.666] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.0cm / 0.6deg
+[23:29:47.387] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[23:29:48.806] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:29:52.666] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 41.6cm / 1.9deg
+[23:30:02.682] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 13.0deg
+[23:30:12.691] [info] [weight] right hand: torque 43.1Nm force 719N stamina 0.80 | trailing 0.9cm / 0.5deg
+[23:30:22.708] [info] [weight] right hand: torque 47.5Nm force 792N stamina 0.97 | trailing 2.4cm / 8.5deg
+[23:30:32.812] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.3deg
+[23:30:37.212] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:30:37.389] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:30:37.390] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:33:07.217] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:33:07.217] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:33:13.182] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:33:13.182] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:33:14.287] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[23:33:14.287] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[23:33:25.554] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[23:33:25.554] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:03:33.913] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:03:33.913] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:08:38.916] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:08:38.916] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:08:40.523] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 0.8deg
+[00:08:40.523] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.9deg
+[00:08:50.531] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 8.2deg
+[00:08:50.531] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 6.4deg
+[00:09:00.666] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.2cm / 1.4deg
+[00:09:00.666] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.8cm / 3.7deg
+[00:09:10.674] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 7.2cm / 1.1deg
+[00:09:10.674] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.8cm / 1.3deg
+[00:09:20.688] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.1cm / 5.3deg
+[00:09:20.688] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.6cm / 5.1deg
+[00:09:30.696] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.5cm / 26.4deg
+[00:09:30.696] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.4cm / 10.2deg
+[00:09:40.701] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.1cm / 34.2deg
+[00:09:40.701] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.4cm / 8.4deg
+[00:09:50.718] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.7cm / 28.6deg
+[00:09:50.718] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 3.2deg
+[00:10:00.730] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.5cm / 5.6deg
+[00:10:00.730] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.6cm / 1.2deg
+[00:10:10.737] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.2cm / 12.6deg
+[00:10:10.737] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 6.2deg
+[00:10:20.741] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.1cm / 2.5deg
+[00:10:20.741] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.3cm / 1.9deg
+[00:10:30.748] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 11.8cm / 83.6deg
+[00:10:30.748] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.2cm / 4.8deg
+[00:10:40.758] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 19.4deg
+[00:10:40.758] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.0cm / 14.1deg
+[00:17:08.633] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:17:08.633] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:17:20.451] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.1cm / 2.9deg
+[00:17:20.451] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.8cm / 0.3deg
+[00:17:30.454] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.0cm / 41.6deg
+[00:17:30.454] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.5cm / 33.7deg
+[00:17:42.580] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.4cm / 0.3deg
+[00:17:42.580] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.4cm / 0.1deg
+[00:19:30.724] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:19:30.724] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:19:35.797] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 5.2deg
+[00:19:35.797] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 0.3deg
+[00:19:45.806] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.3cm / 1.7deg
+[00:19:45.806] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.3cm / 1.4deg
+[00:19:59.240] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:19:59.240] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:20:07.842] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 1.4deg
+[00:20:07.842] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 1.1deg
+[00:23:14.720] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:23:14.720] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:23:22.841] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 9.9cm / 0.2deg
+[00:23:22.841] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 9.8cm / 0.3deg
+[00:23:32.847] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 12.0deg
+[00:23:32.847] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 15.8deg
+[00:23:46.507] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.8deg
+[00:23:46.507] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.2deg
+[00:24:20.301] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:24:20.301] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:24:26.544] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[00:24:26.544] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 0.4deg
+[00:24:36.545] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 15.2cm / 4.8deg
+[00:24:36.545] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 14.5cm / 3.7deg
+[00:24:46.552] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 1.3deg
+[00:24:46.553] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 1.0deg
+[00:25:02.565] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 2.1deg
+[00:25:02.565] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 2.2deg
+[00:26:38.081] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:26:38.081] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:26:46.583] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.7cm / 15.5deg
+[00:26:46.583] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 6.4deg
+[00:26:56.597] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 5.1cm / 0.7deg
+[00:26:56.597] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.4cm / 0.9deg
+[00:33:09.393] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:33:09.393] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:33:14.984] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 0.8deg
+[00:33:14.984] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[00:33:24.999] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[00:33:24.999] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[00:33:36.797] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 2.1deg
+[00:33:36.797] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 1.0deg
+[00:36:16.060] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:36:16.060] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:36:25.643] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 0.8deg
+[00:36:25.643] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 0.5deg
+[00:36:42.061] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 9.2deg
+[00:36:42.061] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[00:36:43.742] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[00:36:47.242] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:36:52.068] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[00:39:30.178] [info] [mcm] menu quest, after the game loaded: running (the healthy state)
+[00:39:49.899] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:39:49.899] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:39:55.341] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.6cm / 20.3deg
+[00:39:55.341] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 17.0deg
+[00:40:09.228] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 2.0deg
+[00:40:09.228] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 1.1deg
+[00:42:30.308] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:42:30.308] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:42:34.826] [info] [weight] right hand: torque 42.8Nm force 714N stamina 0.79 | trailing 2.9cm / 22.3deg
+[00:42:34.826] [info] [weight] left hand: torque 42.8Nm force 714N stamina 0.79 | trailing 1.1cm / 3.4deg
+[00:42:38.292] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[00:42:40.058] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 43.4Nm force 723N spring 12.0rad/s
+[00:42:44.826] [info] [weight] right hand: torque 48.2Nm force 803N stamina 1.00 | trailing 1.0cm / 0.0deg
+[00:42:50.678] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:42:50.879] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:42:50.879] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:44:52.501] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:44:52.501] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:44:55.381] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.8cm / 0.9deg
+[00:44:55.382] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 1.0deg
+[00:45:05.396] [info] [weight] right hand: torque 40.8Nm force 681N stamina 0.70 | trailing 7.3cm / 46.7deg
+[00:45:05.396] [info] [weight] left hand: torque 40.8Nm force 681N stamina 0.70 | trailing 2.7cm / 8.2deg
+[00:45:15.514] [info] [weight] right hand: torque 45.7Nm force 762N stamina 0.91 | trailing 1.2cm / 0.8deg
+[00:45:15.515] [info] [weight] left hand: torque 45.7Nm force 762N stamina 0.91 | trailing 1.2cm / 0.9deg
+[00:49:37.658] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:49:37.658] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:49:44.747] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 8.0deg
+[00:49:44.747] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 6.6deg
+[00:49:57.485] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.3deg
+[00:49:57.485] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.7deg
+[00:50:07.491] [info] [weight] right hand: torque 45.0Nm force 750N stamina 0.88 | trailing 0.6cm / 5.3deg
+[00:50:07.491] [info] [weight] left hand: torque 45.0Nm force 750N stamina 0.88 | trailing 1.0cm / 2.5deg
+[00:50:19.583] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 5.0deg
+[00:50:19.583] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.2cm / 1.0deg
+[00:50:33.492] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 3.0deg
+[00:50:33.492] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.0deg
+[00:50:43.500] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.7cm / 0.3deg
+[00:50:43.500] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.7cm / 0.4deg
+[00:50:56.959] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.4deg
+[00:50:56.959] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[00:51:03.828] [info] [truegrip] R tap 1/2 (on the weapon this hand holds)
+[00:51:04.679] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:51:09.743] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[00:51:19.747] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 1.2deg
+[00:51:29.841] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[00:51:31.077] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:51:31.680] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:51:31.680] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:51:44.673] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.5deg
+[00:51:44.673] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.5deg
+[00:52:00.909] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[00:52:00.909] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[00:53:42.476] [info] [mcm] menu quest, after the game loaded: running (the healthy state)
+[00:54:37.441] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:54:37.441] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[00:54:38.283] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[00:54:38.283] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.6deg
+[00:54:48.286] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.0cm / 3.3deg
+[00:54:48.286] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.0cm / 2.5deg
+[00:54:58.292] [info] [weight] right hand: torque 45.9Nm force 765N stamina 0.91 | trailing 1.1cm / 0.5deg
+[00:54:58.292] [info] [weight] left hand: torque 45.9Nm force 765N stamina 0.91 | trailing 1.0cm / 0.7deg
+[00:55:09.291] [info] [weight] right hand: torque 33.4Nm force 556N stamina 0.26 | trailing 8.6cm / 29.9deg
+[00:55:09.291] [info] [weight] left hand: torque 33.4Nm force 556N stamina 0.26 | trailing 7.3cm / 50.8deg
+[00:55:23.192] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 36.4Nm force 607N spring 12.0rad/s
+[00:55:23.225] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 36.4Nm force 607N spring 12.0rad/s
+[00:55:29.309] [info] [weight] left hand: torque 38.2Nm force 637N stamina 0.56 | trailing 1.0cm / 0.6deg
+[00:55:39.323] [info] [weight] left hand: torque 38.1Nm force 634N stamina 0.55 | trailing 0.0cm / 0.0deg
+[00:55:43.558] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:02:11.765] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:02:11.788] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:02:13.425] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:02:14.016] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:02:14.016] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:02:19.072] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.4deg
+[01:02:19.072] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[01:02:29.073] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.4cm / 12.9deg
+[01:02:29.073] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.7cm / 8.0deg
+[01:02:39.089] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[01:02:39.089] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[01:03:05.039] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:03:10.416] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:03:10.607] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:03:10.607] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:03:45.941] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:03:45.941] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:03:51.721] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.6cm / 0.9deg
+[01:03:51.721] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.7cm / 0.9deg
+[01:03:57.067] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:03:58.440] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:04:01.729] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.3deg
+[01:04:08.642] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:04:08.819] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:04:08.819] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:04:11.740] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 14.4cm / 13.8deg
+[01:04:11.740] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 9.6cm / 0.9deg
+[01:04:21.757] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:04:21.757] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:04:24.361] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:05:13.274] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:13.274] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:14.510] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[01:05:14.510] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.8cm / 0.1deg
+[01:05:17.850] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:05:19.291] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:24.513] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:05:30.768] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:30.957] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:30.957] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:45.209] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:45.210] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:05:46.866] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:06:05.423] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:06:05.451] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:06:07.207] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:06:07.809] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:06:07.809] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:06:49.006] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.9deg
+[01:06:49.006] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.1deg
+[01:06:59.007] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 1.4deg
+[01:06:59.007] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.3deg
+[01:07:09.009] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[01:07:09.009] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:07:19.024] [info] [weight] right hand: torque 47.1Nm force 785N stamina 0.96 | trailing 19.9cm / 40.5deg
+[01:07:19.024] [info] [weight] left hand: torque 47.1Nm force 785N stamina 0.96 | trailing 16.9cm / 28.1deg
+[01:07:33.439] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[01:07:33.439] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:07:43.440] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.8cm / 0.3deg
+[01:07:43.440] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.8cm / 0.5deg
+[01:07:53.448] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.5cm / 0.6deg
+[01:07:53.448] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.5cm / 0.7deg
+[01:08:03.451] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.7cm / 1.4deg
+[01:08:03.451] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 3.2cm / 2.2deg
+[01:08:13.453] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 5.0cm / 0.7deg
+[01:08:13.453] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 5.0cm / 0.1deg
+[01:08:23.457] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.5deg
+[01:08:23.457] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.5deg
+[01:08:33.466] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.1cm / 2.6deg
+[01:08:33.466] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 2.7cm / 7.5deg
+[01:08:36.509] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:08:37.776] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:08:43.476] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.9cm / 30.5deg
+[01:08:52.887] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:08:53.059] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:08:53.059] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:08:53.575] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 24.6cm / 2.3deg
+[01:08:53.575] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 22.4cm / 2.8deg
+[01:09:03.583] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.2cm / 0.9deg
+[01:09:03.583] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.4cm / 1.8deg
+[01:09:13.591] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.7cm / 37.5deg
+[01:09:13.591] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.5cm / 42.7deg
+[01:09:23.600] [info] [weight] right hand: torque 41.6Nm force 693N stamina 0.73 | trailing 4.3cm / 31.4deg
+[01:09:23.600] [info] [weight] left hand: torque 41.6Nm force 693N stamina 0.73 | trailing 0.8cm / 15.9deg
+[01:09:33.601] [info] [weight] right hand: torque 47.9Nm force 798N stamina 0.99 | trailing 1.7cm / 1.4deg
+[01:09:33.601] [info] [weight] left hand: torque 47.9Nm force 798N stamina 0.99 | trailing 2.7cm / 1.5deg
+[01:09:34.852] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:09:36.099] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:09:43.612] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.6cm / 0.5deg
+[01:09:48.503] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:09:48.688] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:09:48.688] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:09:53.624] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.2cm / 0.7deg
+[01:09:53.624] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 4.3cm / 0.9deg
+[01:14:03.641] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:14:03.641] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:14:11.900] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.6deg
+[01:14:11.900] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.4deg
+[01:14:33.374] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 2.4deg
+[01:14:33.374] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:15:29.824] [info] [truegrip] L tap 1/2 (on the weapon this hand holds)
+[01:15:31.481] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.1deg
+[01:15:31.482] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.0deg
+[01:15:48.443] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:15:50.959] [info] [weight] right hand: Bound War Axe -- mode=true-pose mass 0.12x lever 0.75x inertia 0.25x measured 0.78m -> torque 48.3Nm force 805N spring 10.0rad/s  (WEIGHTLESS: inertia below fWeightlessBelow)
+[01:15:57.293] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[01:16:52.642] [info] [weight] right hand: Bound War Axe -- mode=true-pose mass 0.12x lever 0.75x inertia 0.25x measured 0.00m -> torque 48.3Nm force 805N spring 10.0rad/s  (WEIGHTLESS: inertia below fWeightlessBelow)
+[01:16:52.692] [info] [weight] right hand: Bound War Axe -- mode=true-pose mass 0.12x lever 0.75x inertia 0.25x measured 0.78m -> torque 48.3Nm force 805N spring 10.0rad/s  (WEIGHTLESS: inertia below fWeightlessBelow)
+[01:16:52.943] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[01:17:02.958] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.0cm / 0.0deg
+[01:17:15.976] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:17:16.009] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:17:17.648] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.00m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:17:18.250] [info] [weight] right hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:17:18.250] [info] [weight] left hand: Imperial Sword -- mode=true-pose mass 1.00x lever 0.55x inertia 1.11x measured 0.81m -> torque 48.3Nm force 805N spring 12.0rad/s
+[01:17:47.477] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 1.5deg
+[01:17:47.477] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 3.2deg
+[01:17:57.483] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 1.0deg
+[01:17:57.483] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.2cm / 1.1deg
+[01:18:15.764] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.9cm / 1.2deg
+[01:18:15.764] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.2deg
+[01:18:25.775] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.9cm / 1.3deg
+[01:18:25.775] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.0cm / 0.8deg
+[01:18:35.783] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.1cm / 0.8deg
+[01:18:35.783] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 0.5cm / 1.4deg
+[01:20:35.946] [info] [weight] right hand: torque 48.3Nm force 805N stamina 1.00 | trailing 1.3cm / 4.3deg
+[01:20:35.946] [info] [weight] left hand: torque 48.3Nm force 805N stamina 1.00 | trailing 6.5cm / 1.6deg

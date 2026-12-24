@@ -1,0 +1,87 @@
+InteractiveTorchesVR: 1.0.0
+SKSE Version: 17039601
+Higgs dispatch message returned true...
+Got HIGGS interface. Buildnumber: 1101000
+Got VRIK interface. Buildnumber: 80400
+Got SkyrimVRESL interface
+Swap Drop & Hold Redux API not available yet (recipient "SwapDropAndHoldRedux").
+Got Interactive Water VR interface. Buildnumber: 1
+Building Event Sinks...
+Config file is loaded successfully.
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+Using legacy SKSE trampoline creation.
+Got Swap Drop & Hold Redux interface. Buildnumber: 2
+Registered HIGGS dropped-callback for lit torch water extinguish.
+Registered SDHR trigger-hold-dropped callback for lit torch water extinguish.
+Modinfo fe - 4a - Interactive Torches VR.esp
+Unlit torch resolved: <unnamed> (formid: FE04A800)
+Lit torch resolved: <unnamed> (formid: 0001D4EC)
+Modinfo fe - 4a - Interactive Torches VR.esp
+Extinguish SNDR resolved (formid: FE04A802).
+Resolved MagicDamageFire keyword (0001CEAD).
+Resolved MagicDamageFrost keyword (0001CEAE).
+Modinfo fe - 4a - Interactive Torches VR.esp
+Fire source formlist resolved (FE04A801) — 138 entries.
+Hazard ignite spell resolved (00012FCD).
+TrapGasOnEnter overlay: added Torch01 at index 17 (runtime-only); dropped torches ignite oil/gas/traps.
+Registered torch equip event sink.
+Torch/fire contact poller started.

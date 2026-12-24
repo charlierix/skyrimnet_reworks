@@ -1,0 +1,242 @@
+[2026-12-23 20:06:13.883] [OpenCompositeInput] [info] [Main.cpp:8444] OpenCompositeInput v3.2.0 loaded
+[2026-12-23 20:06:13.883] [OpenCompositeInput] [info] [Main.cpp:8445]   VR keyboard bridge + Scaleform char injection + menu state tracking
+[2026-12-23 20:06:13.883] [OpenCompositeInput] [info] [Main.cpp:8446]   + Render target bridge (MV + depth) for FSR 2/3 integration
+[2026-12-23 20:06:13.883] [OpenCompositeInput] [info] [Main.cpp:8447]   + Laser cursor pump v2 (Scaleform-free: uiNode plane + BSInputEventQueue)
+[2026-12-23 20:06:13.883] [OpenCompositeInput] [info] [Main.cpp:8448]   + Event-driven Scaleform laser input (30 Hz moving, zero idle probes)
+[2026-12-23 20:06:13.883] [OpenCompositeInput] [info] [Main.cpp:8456] Messaging listener registered, waiting for game data load
+[2026-12-23 20:07:44.643] [OpenCompositeInput] [info] [Main.cpp:8405] Input loaded
+[2026-12-23 20:07:44.643] [OpenCompositeInput] [info] [Main.cpp:8408] Menu input-intent watcher registered
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:8360] Game data loaded, installing hooks
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:6414] WndProc hooked successfully (original: 0xffff07f9)
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:6435] Virtual keyboard device found at 0x20a5bd7ba80
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:6439] VTable at 0x7ff75c3a8328
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:6446] Original Start() at 0x7ff75b81eee0
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:6453] BSVirtualKeyboardDevice::Start() hooked successfully
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:605] Shared memory created: Local\OpenCompositeMenuTransform (270 bytes)
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:633] Console laser bridge created: Local\OpenCompositeConsoleLaser (120 bytes)
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:696] RT Bridge v2: generation 1 ready — MV=0x20a0b0488a0 11944x5896, depth=0x213a4ecc420 11944x5896
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:666] RT Bridge v2: shared memory Local\OpenCompositeRenderTargets (704 bytes)
+[2026-12-23 20:08:58.709] [OpenCompositeInput] [info] [Main.cpp:8374] DAPA disabled: first-person depth/stencil render hooks were not installed
+[2026-12-23 20:08:58.710] [OpenCompositeInput] [info] [Main.cpp:795] RT Bridge: PlayerCamera pos=0x7ff75dbc0acc yaw=0x7ff75dbc0adc
+[2026-12-23 20:08:58.710] [OpenCompositeInput] [info] [Main.cpp:806] RT Bridge: PlayerCharacter actorPos=0x20f698aab54 actorYaw=0x20f698aab50 (2048.0, 2048.0, 0.0) yaw=0.0000
+[2026-12-23 20:08:58.710] [OpenCompositeInput] [warning] [Main.cpp:855] RT Bridge: Get3D(true) returned null — 1st person node not loaded yet
+[2026-12-23 20:08:58.710] [OpenCompositeInput] [warning] [Main.cpp:864] RT Bridge: cameraRoot is null (scene not loaded yet, will retry)
+[2026-12-23 20:08:58.710] [OpenCompositeInput] [info] [Main.cpp:8382] MenuOpenCloseEvent sink registered
+[2026-12-23 20:08:58.710] [OpenCompositeInput] [info] [Main.cpp:5963] Laser cursor pump scheduler started (Scaleform-free path + RT refresh)
+[2026-12-23 20:08:58.713] [OpenCompositeInput] [info] [Main.cpp:8086] Gesture spell list: dumped 2798 spells/powers to C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\SKSE\OCUGestureSpellList.json
+[2026-12-23 20:08:58.713] [OpenCompositeInput] [info] [Main.cpp:8111] Combat haptics: OCU_CombatHaptic resolved
+[2026-12-23 20:08:58.713] [OpenCompositeInput] [info] [Main.cpp:8306] Combat haptics: TESHitEvent + TESSpellCastEvent sinks registered
+[2026-12-23 20:09:27.433] [OpenCompositeInput] [info] [Main.cpp:1200] RT Bridge: isMainMenu = 1
+[2026-12-23 20:09:27.433] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Main Menu opened - active:false gamePaused:true
+[2026-12-23 20:09:27.461] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Console opened - active:false gamePaused:true
+[2026-12-23 20:09:27.462] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Cursor Menu opened - active:false gamePaused:true
+[2026-12-23 20:09:27.463] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Console closed - active:false gamePaused:true
+[2026-12-23 20:09:27.464] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Cursor Menu closed - active:false gamePaused:true
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner closed - active:false gamePaused:true
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:1206] RT Bridge: isLoadingScreen = 0
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:795] RT Bridge: PlayerCamera pos=0x7ff75dbc0acc yaw=0x7ff75dbc0adc
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:806] RT Bridge: PlayerCharacter actorPos=0x20f698aab54 actorYaw=0x20f698aab50 (2048.0, 2048.0, 0.0) yaw=0.0000
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [warning] [Main.cpp:855] RT Bridge: Get3D(true) returned null — 1st person node not loaded yet
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:880] RT Bridge: NiCamera found at 0x20a40db3880, worldToCam at 0x20a40db3880, cameraPos at 0x20a40db3920, viewFrustum at 0x20a40db3a4c
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:888] RT Bridge: NiCamera world.translate=(0.00, 0.00, 128.00) scale=1.0000
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:890] RT Bridge: NiCamera world.rotate row0=(0.000000, 0.000000, 1.000000)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:892] RT Bridge: NiCamera world.rotate row1=(1.000000, 0.000000, 0.000000)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:894] RT Bridge: NiCamera world.rotate row2=(0.000000, 1.000000, 0.000000)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:898] RT Bridge: NiCamera previousWorld.translate=(0.00, 0.00, 128.00)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:908] RT Bridge: RSS base at 0x7ff75dd40db0
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:729] RSS Test: Singleton at 0x7ff75dd40db0
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:735] RSS Test: posAdjust L=(18.1, 48.8, 341.0) R=(14.6, 45.9, 340.9)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:740] RSS Test: prevPosAdjust L=(18.1, 48.8, 341.0) R=(14.6, 45.9, 340.9)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:746] RSS Test: Left viewMat (pure view, 4x4):
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:747]   [-0.765906 0.036093 0.641939 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:748]   [-0.642331 -0.086854 -0.761491 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:749]   [-0.028271 0.995567 -0.089706 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:750]   [0.000000 0.000000 0.000000 1.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:754] RSS Test: Left projMatrixUnjittered:
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:755]   [0.780744 0.000000 0.000000 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:756]   [0.000000 0.790642 0.000000 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:757]   [0.193966 -0.000000 1.000098 1.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:758]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:762] RSS Test: Left viewProjMatrixUnjittered:
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:763]   [-0.473463 0.028536 0.642001 0.641939]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:764]   [-0.649199 -0.068671 -0.761565 -0.761491]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:765]   [-0.039472 0.787138 -0.089715 -0.089706]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:766]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:770] RSS Test: Left previousViewProjMatrixUnjittered:
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:771]   [-0.473463 0.028536 0.642001 0.641939]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:772]   [-0.649199 -0.068671 -0.761565 -0.761491]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:773]   [-0.039472 0.787138 -0.089715 -0.089706]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:774]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:795] RT Bridge: PlayerCamera pos=0x7ff75dbc0acc yaw=0x7ff75dbc0adc
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:806] RT Bridge: PlayerCharacter actorPos=0x20f698aab54 actorYaw=0x20f698aab50 (2048.0, 2048.0, 0.0) yaw=0.0000
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [warning] [Main.cpp:855] RT Bridge: Get3D(true) returned null — 1st person node not loaded yet
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:880] RT Bridge: NiCamera found at 0x20a40db3880, worldToCam at 0x20a40db3880, cameraPos at 0x20a40db3920, viewFrustum at 0x20a40db3a4c
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:888] RT Bridge: NiCamera world.translate=(0.00, 0.00, 128.00) scale=1.0000
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:890] RT Bridge: NiCamera world.rotate row0=(0.000000, 0.000000, 1.000000)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:892] RT Bridge: NiCamera world.rotate row1=(1.000000, 0.000000, 0.000000)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:894] RT Bridge: NiCamera world.rotate row2=(0.000000, 1.000000, 0.000000)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:898] RT Bridge: NiCamera previousWorld.translate=(0.00, 0.00, 128.00)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:908] RT Bridge: RSS base at 0x7ff75dd40db0
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:729] RSS Test: Singleton at 0x7ff75dd40db0
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:735] RSS Test: posAdjust L=(18.1, 48.8, 341.0) R=(14.6, 45.9, 340.9)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:740] RSS Test: prevPosAdjust L=(18.1, 48.8, 341.0) R=(14.6, 45.9, 340.9)
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:746] RSS Test: Left viewMat (pure view, 4x4):
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:747]   [-0.765906 0.036093 0.641939 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:748]   [-0.642331 -0.086854 -0.761491 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:749]   [-0.028271 0.995567 -0.089706 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:750]   [0.000000 0.000000 0.000000 1.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:754] RSS Test: Left projMatrixUnjittered:
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:755]   [0.780744 0.000000 0.000000 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:756]   [0.000000 0.790642 0.000000 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:757]   [0.193966 -0.000000 1.000098 1.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:758]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:762] RSS Test: Left viewProjMatrixUnjittered:
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:763]   [-0.473463 0.028536 0.642001 0.641939]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:764]   [-0.649199 -0.068671 -0.761565 -0.761491]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:765]   [-0.039472 0.787138 -0.089715 -0.089706]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:766]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:770] RSS Test: Left previousViewProjMatrixUnjittered:
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:771]   [-0.473463 0.028536 0.642001 0.641939]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:772]   [-0.649199 -0.068671 -0.761565 -0.761491]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:773]   [-0.039472 0.787138 -0.089715 -0.089706]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:774]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:27.465] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Loading Menu closed - active:false gamePaused:true
+[2026-12-23 20:09:30.283] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner opened - active:false gamePaused:true
+[2026-12-23 20:09:31.524] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner closed - active:false gamePaused:true
+[2026-12-23 20:09:36.289] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner opened - active:false gamePaused:true
+[2026-12-23 20:09:37.671] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner closed - active:false gamePaused:true
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:729] RSS Test: Singleton at 0x7ff75dd40db0
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:735] RSS Test: posAdjust L=(2.2, 75.7, 4.7) R=(-2.4, 75.9, 4.5)
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:740] RSS Test: prevPosAdjust L=(2.2, 75.7, 4.7) R=(-2.4, 75.9, 4.5)
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:746] RSS Test: Left viewMat (pure view, 4x4):
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:747]   [-0.997465 -0.038607 -0.059772 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:748]   [0.063589 -0.106684 -0.992258 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:749]   [-0.031932 0.993543 -0.108869 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:750]   [0.000000 0.000000 0.000000 1.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:754] RSS Test: Left projMatrixUnjittered:
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:755]   [0.780744 0.000000 0.000000 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:756]   [0.000000 0.790642 0.000000 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:757]   [0.193966 -0.000000 1.000098 1.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:758]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:762] RSS Test: Left viewProjMatrixUnjittered:
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:763]   [-0.790359 -0.030524 -0.059778 -0.059772]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:764]   [-0.142817 -0.084349 -0.992355 -0.992258]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:765]   [-0.046047 0.785537 -0.108879 -0.108869]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:766]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:770] RSS Test: Left previousViewProjMatrixUnjittered:
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:771]   [-0.790359 -0.030524 -0.059778 -0.059772]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:772]   [-0.142817 -0.084349 -0.992355 -0.992258]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:773]   [-0.046047 0.785537 -0.108879 -0.108869]
+[2026-12-23 20:09:44.804] [OpenCompositeInput] [info] [Main.cpp:774]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:44.807] [OpenCompositeInput] [info] [Main.cpp:8086] Gesture spell list: dumped 2798 spells/powers to C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\SKSE\OCUGestureSpellList.json
+[2026-12-23 20:09:44.844] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner opened - active:false gamePaused:true
+[2026-12-23 20:09:44.845] [OpenCompositeInput] [info] [Main.cpp:1226] Menu LoadWaitSpinner closed - active:false gamePaused:true
+[2026-12-23 20:09:44.846] [OpenCompositeInput] [info] [Main.cpp:1111]   SharedMem write: anyActive=true, gamePaused=true, active=true
+[2026-12-23 20:09:44.846] [OpenCompositeInput] [info] [Main.cpp:1226] Menu MessageBoxMenu opened - active:true gamePaused:true
+[2026-12-23 20:09:44.846] [OpenCompositeInput] [info] [Main.cpp:1226] Menu WSActivateRollover closed - active:true gamePaused:true
+[2026-12-23 20:09:45.155] [OpenCompositeInput] [info] [Main.cpp:1659] LASER live-plane source=world-fallback world center(-38.36,46.13,225.93) r=63.10 uiFrame=0 roomFrame=1136468595
+[2026-12-23 20:09:45.155] [OpenCompositeInput] [info] [Main.cpp:1664] LASER live plane app-space pos(-0.781,4.657,-1.051) quat(0.000,0.940,-0.000,-0.340) size 1.572x0.884m
+[2026-12-23 20:09:45.155] [OpenCompositeInput] [info] [Main.cpp:1667] LASER RoomNode HMD pos(-0.225,4.795,-0.388) quat(0.000,0.319,-0.000,0.948)
+[2026-12-23 20:09:45.155] [OpenCompositeInput] [info] [Main.cpp:1686] LASER uiNode child 'In World UI Quad Geometry' bound r=63.10 culled=false
+[2026-12-23 20:09:45.155] [OpenCompositeInput] [info] [Main.cpp:4662] LASER cursor pos(1005.9,2048.0) range(2048.0,2048.0) sens=1.000 showCount=0
+[2026-12-23 20:09:45.198] [OpenCompositeInput] [info] [Main.cpp:1659] LASER live-plane source=world-fallback world center(-38.36,46.13,225.93) r=63.10 uiFrame=0 roomFrame=1136468595
+[2026-12-23 20:09:45.198] [OpenCompositeInput] [info] [Main.cpp:1664] LASER live plane app-space pos(-0.781,4.657,-1.051) quat(0.000,0.940,-0.000,-0.340) size 1.572x0.884m
+[2026-12-23 20:09:45.198] [OpenCompositeInput] [info] [Main.cpp:1667] LASER RoomNode HMD pos(-0.234,4.802,-0.387) quat(0.000,0.319,-0.000,0.948)
+[2026-12-23 20:09:45.198] [OpenCompositeInput] [info] [Main.cpp:1686] LASER uiNode child 'In World UI Quad Geometry' bound r=63.10 culled=false
+[2026-12-23 20:09:45.198] [OpenCompositeInput] [info] [Main.cpp:4662] LASER cursor pos(1008.2,2048.0) range(2048.0,2048.0) sens=1.000 showCount=0
+[2026-12-23 20:09:45.211] [OpenCompositeInput] [info] [Main.cpp:1659] LASER live-plane source=world-fallback world center(-38.36,46.13,225.93) r=63.10 uiFrame=0 roomFrame=1136468595
+[2026-12-23 20:09:45.211] [OpenCompositeInput] [info] [Main.cpp:1664] LASER live plane app-space pos(-0.781,4.657,-1.051) quat(0.000,0.940,-0.000,-0.340) size 1.572x0.884m
+[2026-12-23 20:09:45.211] [OpenCompositeInput] [info] [Main.cpp:1667] LASER RoomNode HMD pos(-0.235,4.801,-0.389) quat(0.000,0.319,-0.000,0.948)
+[2026-12-23 20:09:45.211] [OpenCompositeInput] [info] [Main.cpp:1686] LASER uiNode child 'In World UI Quad Geometry' bound r=63.10 culled=false
+[2026-12-23 20:09:45.211] [OpenCompositeInput] [info] [Main.cpp:4662] LASER cursor pos(1009.9,2048.0) range(2048.0,2048.0) sens=1.000 showCount=0
+[2026-12-23 20:09:45.231] [OpenCompositeInput] [info] [Main.cpp:4644] LASER live tracking ARMED menu='MessageBoxMenu' generation=1 stableFrames=4 pos(-0.781,4.657,-1.051)
+[2026-12-23 20:09:46.128] [OpenCompositeInput] [info] [Main.cpp:1111]   SharedMem write: anyActive=false, gamePaused=true, active=true
+[2026-12-23 20:09:46.128] [OpenCompositeInput] [info] [Main.cpp:1226] Menu MessageBoxMenu closed - active:false gamePaused:true
+[2026-12-23 20:09:46.130] [OpenCompositeInput] [info] [Main.cpp:1200] RT Bridge: isMainMenu = 0
+[2026-12-23 20:09:46.130] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Main Menu closed - active:false gamePaused:false
+[2026-12-23 20:09:46.130] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Fader Menu closed - active:false gamePaused:false
+[2026-12-23 20:09:46.131] [OpenCompositeInput] [info] [Main.cpp:1206] RT Bridge: isLoadingScreen = 1
+[2026-12-23 20:09:46.131] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Loading Menu opened - active:false gamePaused:true
+[2026-12-23 20:09:46.131] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Fader Menu opened - active:false gamePaused:true
+[2026-12-23 20:09:46.534] [OpenCompositeInput] [info] [Main.cpp:1226] Menu HUD Menu closed - active:false gamePaused:true
+[2026-12-23 20:09:46.534] [OpenCompositeInput] [info] [Main.cpp:1226] Menu WSEnemyMeters closed - active:false gamePaused:true
+[2026-12-23 20:09:46.535] [OpenCompositeInput] [info] [Main.cpp:1226] Menu WSActivateRollover closed - active:false gamePaused:true
+[2026-12-23 20:09:46.535] [OpenCompositeInput] [info] [Main.cpp:1226] Menu HUD Menu opened - active:false gamePaused:true
+[2026-12-23 20:09:56.075] [OpenCompositeInput] [info] [Main.cpp:729] RSS Test: Singleton at 0x7ff75dd40db0
+[2026-12-23 20:09:56.075] [OpenCompositeInput] [info] [Main.cpp:735] RSS Test: posAdjust L=(2.7, 75.3, 3.7) R=(-1.9, 75.4, 3.5)
+[2026-12-23 20:09:56.075] [OpenCompositeInput] [info] [Main.cpp:740] RSS Test: prevPosAdjust L=(2.7, 75.3, 3.7) R=(-1.9, 75.4, 3.5)
+[2026-12-23 20:09:56.075] [OpenCompositeInput] [info] [Main.cpp:746] RSS Test: Left viewMat (pure view, 4x4):
+[2026-12-23 20:09:56.075] [OpenCompositeInput] [info] [Main.cpp:747]   [-0.998840 -0.047641 -0.007041 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:748]   [0.016667 -0.204801 -0.978662 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:749]   [-0.045182 0.977644 -0.205357 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:750]   [0.000000 0.000000 0.000000 1.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:754] RSS Test: Left projMatrixUnjittered:
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:755]   [0.780744 0.000000 0.000000 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:756]   [0.000000 0.790642 0.000000 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:757]   [0.193966 -0.000000 1.000098 1.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:758]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:762] RSS Test: Left viewProjMatrixUnjittered:
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:763]   [-0.781204 -0.037667 -0.007042 -0.007041]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:764]   [-0.176814 -0.161924 -0.978758 -0.978662]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:765]   [-0.075108 0.772967 -0.205377 -0.205357]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:766]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:770] RSS Test: Left previousViewProjMatrixUnjittered:
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:771]   [-0.781204 -0.037667 -0.007042 -0.007041]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:772]   [-0.176814 -0.161924 -0.978758 -0.978662]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:773]   [-0.075108 0.772967 -0.205377 -0.205357]
+[2026-12-23 20:09:56.076] [OpenCompositeInput] [info] [Main.cpp:774]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:56.079] [OpenCompositeInput] [info] [Main.cpp:8086] Gesture spell list: dumped 2798 spells/powers to C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\SKSE\OCUGestureSpellList.json
+[2026-12-23 20:09:56.079] [OpenCompositeInput] [info] [Main.cpp:8263] Combat haptics: arrowRelease anim sink registered
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:1206] RT Bridge: isLoadingScreen = 0
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:795] RT Bridge: PlayerCamera pos=0x7ff75dbc0acc yaw=0x7ff75dbc0adc
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:806] RT Bridge: PlayerCharacter actorPos=0x20f698aab54 actorYaw=0x20f698aab50 (1799.4, -453.8, 0.3) yaw=4.2742
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:816] RT Bridge: 1st-person root=0x256c9bd3880 worldBound=(1801.2,-455.4,128.5) r=118.5
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node: skeleton.nif bound=(1801.2,-455.4,128.5) r=118.5
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:   NPC bound=(1801.2,-455.4,128.4) r=118.4
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:     NPC Root [Root] bound=(1801.2,-455.4,128.4) r=118.4
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:       Hands [Ovl0] bound=(1804.8,-453.3,229.1) r=17.6
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:       Hands [Ovl1] bound=(1804.8,-453.3,229.1) r=17.6
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:       Hands [Ovl2] bound=(1804.8,-453.3,229.1) r=17.6
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:       Hands [SOvl0] bound=(1804.8,-453.3,229.1) r=17.6
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:    (00000D6C)[1]/ (FE021B01) [ 0%] bound=(1803.7,-452.6,226.2) r=20.8
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:     HandFemale1stPerson bound=(1804.8,-453.3,229.1) r=17.6
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:830] FP Node:     leatherCuffs_fem bound=(1803.1,-452.3,224.6) r=19.0
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:850] RT Bridge: FP nodes — LHand=0x258e01b7c80 RHand=0x0 Weapon=0x0
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:880] RT Bridge: NiCamera found at 0x20a40db3880, worldToCam at 0x20a40db3880, cameraPos at 0x20a40db3920, viewFrustum at 0x20a40db3a4c
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:888] RT Bridge: NiCamera world.translate=(1799.31, -454.12, 245.39) scale=1.0000
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:890] RT Bridge: NiCamera world.rotate row0=(-0.651882, -0.086581, 0.753361)
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:892] RT Bridge: NiCamera world.rotate row1=(0.741183, 0.137264, 0.657120)
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:894] RT Bridge: NiCamera world.rotate row2=(-0.160304, 0.986743, -0.025307)
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:898] RT Bridge: NiCamera previousWorld.translate=(1799.31, -454.12, 245.39)
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:908] RT Bridge: RSS base at 0x7ff75dd40db0
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:729] RSS Test: Singleton at 0x7ff75dd40db0
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:735] RSS Test: posAdjust L=(2.7, 75.3, 3.7) R=(-1.9, 75.4, 3.5)
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:740] RSS Test: prevPosAdjust L=(2.7, 75.3, 3.7) R=(-1.9, 75.4, 3.5)
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:746] RSS Test: Left viewMat (pure view, 4x4):
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:747]   [-0.998882 -0.046263 -0.009701 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:748]   [0.019016 -0.205385 -0.978497 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:749]   [-0.043276 0.977587 -0.206035 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:750]   [0.000000 0.000000 0.000000 1.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:754] RSS Test: Left projMatrixUnjittered:
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:755]   [0.780744 0.000000 0.000000 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:756]   [0.000000 0.790642 0.000000 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:757]   [0.193966 -0.000000 1.000098 1.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:758]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:762] RSS Test: Left viewProjMatrixUnjittered:
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:763]   [-0.781753 -0.036577 -0.009702 -0.009701]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:764]   [-0.174948 -0.162386 -0.978592 -0.978497]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:765]   [-0.073751 0.772922 -0.206055 -0.206035]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:766]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:770] RSS Test: Left previousViewProjMatrixUnjittered:
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:771]   [-0.781753 -0.036577 -0.009702 -0.009701]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:772]   [-0.174948 -0.162386 -0.978592 -0.978497]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:773]   [-0.073751 0.772922 -0.206055 -0.206035]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:774]   [0.000000 0.000000 -1.000098 0.000000]
+[2026-12-23 20:09:56.113] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Loading Menu closed - active:false gamePaused:false
+[2026-12-23 20:09:56.353] [OpenCompositeInput] [info] [Main.cpp:1226] Menu Mist Menu closed - active:false gamePaused:false
+[2026-12-23 20:09:56.354] [OpenCompositeInput] [info] [Main.cpp:1226] Menu WSActivateRollover closed - active:false gamePaused:false
+[2026-12-23 20:10:02.934] [OpenCompositeInput] [info] [Main.cpp:1111]   SharedMem write: anyActive=true, gamePaused=true, active=true
+[2026-12-23 20:10:02.934] [OpenCompositeInput] [info] [Main.cpp:1226] Menu MessageBoxMenu opened - active:true gamePaused:true
+[2026-12-23 20:10:02.935] [OpenCompositeInput] [info] [Main.cpp:1226] Menu WSActivateRollover closed - active:true gamePaused:true
+[2026-12-23 20:10:05.904] [OpenCompositeInput] [info] [Main.cpp:1388] LASER plane pending: uiNode transform is stale or outside the playspace
+[2026-12-23 20:10:05.904] [OpenCompositeInput] [info] [Main.cpp:4662] LASER cursor pos(1012.4,2048.0) range(2048.0,2048.0) sens=1.000 showCount=0

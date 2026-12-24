@@ -1,0 +1,9 @@
+[21:06:45.177] [31648] [I] SKSEMenuFramework v3-14-0-0
+[21:06:47.121] [31648] [I] ImGuiVRHelper: connected as VR overlay client
+[21:06:50.366] [31648] [I] Initializing ImGui...
+[21:06:50.368] [31648] [I] ImGui initialized.
+[21:06:50.368] [31648] [I] FontLoader: Begin loading process for font size 32.
+[21:06:50.368] [31648] [I] FontLoader: No cached glyph ranges for size 32. Building new ones...
+[21:06:50.368] [31648] [I] FontLoader: Glyph ranges for size 32 successfully built and cached.
+[21:06:50.369] [31648] [W] Primary font 'MainFont.ttf' failed to load. Falling back to SkyrimMenuFont.ttf.
+[21:06:50.374] [31648] [I] Font loading process for size 32 completed.

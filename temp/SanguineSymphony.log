@@ -1,0 +1,11 @@
+[2026-12-23 20:06:14] [info] Sanguine Symphony v1.3.3.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:14] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:06:14] [info] Successfully registered Papyrus functions.
+[2026-12-23 20:09:18] [info] Loading Plugins Froms Data...
+[2026-12-23 20:09:18] [info] Loading Plugins Froms Data: DONE
+[2026-12-23 20:09:18] [info] Applying Runtime Settings...
+[2026-12-23 20:09:18] [info] Applying Runtime Settings: DONE
+[2026-12-23 20:09:18] [info] ResurrectHandler hooked at address: 0x7FFAB98F7A20
+[2026-12-23 20:09:44] [info] Core Impact Framework API v2.1.1.0 registered successfully.
+[2026-12-23 20:09:44] [warning] Dynamic Bloodpool Framework API not found.
+[2026-12-23 20:09:44] [info] Next-Gen Decapitations API v1.0.1.0 registered successfully.

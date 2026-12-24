@@ -1,0 +1,27 @@
+# pf_spawn sub-category - one of three (pf_spawn / pf_modify / pf_send),
+# reshape of 2026-12-23: the single all-purpose umbrella PartyFavors
+# (actions/partyfavors.yaml, kept copy temp/partyfavors-umbrella-yaml-retired.yaml)
+# was retired in their favor.
+# Pattern (SeverActions Furniture/Items): a yaml with name + customCategory and NO
+# execution function is read as a SUB_CATEGORY; selecting it drills into the
+# actions carrying the same customCategory, and the engine asks for real params
+# there. Fired as ACTION: pf_spawn PARAMS: {"intent": "..."} - the name is the
+# word the model fires; pf_ keeps the three entries short, verb-distinct and
+# namespaced against other plugins.
+# The description below is the ONLY text of the pack the dialogue offer footer
+# (0750_embedded_actions) carries before the drill-down, so it enumerates the
+# concrete verbs (the SeverActions Camping/Arousal pattern) - a lore-only
+# description was the missed-offer failure mode the old umbrella showed in play.
+# The group gate lives here AND in every leaf.
+customCategory: pf_spawn
+name: pf_spawn
+description: "Category: conjure a living critter beside you right here, committed in this very line - summon a small live rabbit, or name any ordinary creature with one plain word (horker, deer, goat, wolf, mammoth, chicken, mudcrab) and it appears then and there; what appears is a wild critter: it does not follow the party and is not for hunting, food or keeping - never a person, never a unique, boss or named version. Or call people: SpawnPerson conjures a second copy of an ordinary person - a bandit, a guard, a villager - and the copy walks in as an ordinary stranger, never the player himself."
+enabled: true
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true

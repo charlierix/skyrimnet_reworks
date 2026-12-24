@@ -73,10 +73,18 @@ if not exist "%~dp0out\PartyFavors_Followers.pex" set "MISSING=%MISSING% compile
 if not exist "%KIT%\Scripts\Source\PartyFavors_Followers.psc" set "MISSING=%MISSING% Scripts\Source\PartyFavors_Followers.psc"
 if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\manifest.json" set "MISSING=%MISSING% SKSE manifest.json"
 if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawnrabbit.yaml" set "MISSING=%MISSING% SKSE actions\spawnrabbit.yaml"
-if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\partyfavors.yaml" set "MISSING=%MISSING% SKSE actions\partyfavors.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\pf_spawn.yaml" set "MISSING=%MISSING% SKSE actions\pf_spawn.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\pf_modify.yaml" set "MISSING=%MISSING% SKSE actions\pf_modify.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\pf_send.yaml" set "MISSING=%MISSING% SKSE actions\pf_send.yaml"
 if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\setnpcscale.yaml" set "MISSING=%MISSING% SKSE actions\setnpcscale.yaml"
-if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\setnearbynpcscale.yaml" set "MISSING=%MISSING% SKSE actions\setnearbynpcscale.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\setnearbynpcscales.yaml" set "MISSING=%MISSING% SKSE actions\setnearbynpcscales.yaml"
 if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\sendsubliminalthought.yaml" set "MISSING=%MISSING% SKSE actions\sendsubliminalthought.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawncreature.yaml" set "MISSING=%MISSING% SKSE actions\spawncreature.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawnperson.yaml" set "MISSING=%MISSING% SKSE actions\spawnperson.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\freezenpc.yaml" set "MISSING=%MISSING% SKSE actions\freezenpc.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\resumenpc.yaml" set "MISSING=%MISSING% SKSE actions\resumenpc.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\freezenearbynpcs.yaml" set "MISSING=%MISSING% SKSE actions\freezenearbynpcs.yaml"
+if not exist "%KIT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\resumenearbynpcs.yaml" set "MISSING=%MISSING% SKSE actions\resumenearbynpcs.yaml"
 if defined MISSING (
     echo [FAIL] missing pieces - nothing deleted, nothing copied:
     echo   %MISSING%
@@ -112,10 +120,18 @@ rem -- the whole SKSE action tree - future YAMLs ride along --
 xcopy /e /i /y /q "%KIT%\SKSE" "%OUT%\SKSE" >nul
 if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\manifest.json" goto copyfail
 if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawnrabbit.yaml" goto copyfail
-if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\partyfavors.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\pf_spawn.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\pf_modify.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\pf_send.yaml" goto copyfail
 if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\setnpcscale.yaml" goto copyfail
-if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\setnearbynpcscale.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\setnearbynpcscales.yaml" goto copyfail
 if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\sendsubliminalthought.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawncreature.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\spawnperson.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\freezenpc.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\resumenpc.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\freezenearbynpcs.yaml" goto copyfail
+if not exist "%OUT%\SKSE\Plugins\SkyrimNet\external\perfnormbeast.extra-follower-commands\actions\resumenearbynpcs.yaml" goto copyfail
 
 echo.
 echo [OK] built %OUT%

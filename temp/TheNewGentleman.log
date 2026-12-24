@@ -1,0 +1,298 @@
+[20:06:16.261] [info] Initializing TheNewGentleman 4.2.4!
+[20:06:16.261] [info] Game version : 1-4-15-1
+[20:09:26.603] [info] Loading ini files...
+[20:09:26.607] [info] 	- Found [1] [ExcludeRacesInMod] entries in [Vigilant_TNG.ini].
+[20:09:26.607] [info] Loading TNG settings...
+[20:09:26.608] [info] TNG settings loaded.
+[20:09:26.608] [info] Loading the addons...
+[20:09:26.609] [info] Processing races...
+[20:09:26.610] [warning] 	The race [0xca277bb9: JRmihailimpracebossfire] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [warning] 	The race [0xca277bb7: JRmihailimpracechargedfire] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [warning] 	The race [0xca277bb6: JRmihailimprace] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [warning] 	The race [0xca277bba: JRmihailimpracebossshock] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [warning] 	The race [0xca277bb8: JRmihailimpracechargedshock] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [info] 	The race [0x13740: ArgonianRace] was recognized as a new primary group [ArgonianRace].
+[20:09:26.610] [info] 	The race [0x8883a: ArgonianRaceVampire] was recognized as a new primary group [ArgonianRaceVampire].
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx1e5405: zzzCHBlackHandRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx4fe93f: zzzCHBoneHumanBossRacex015] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx4fe93e: zzzCHBoneHumanBossRacex020] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xxb07e1: zzzCHBoneHumanRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx2b8859: zzzCHBoneHumanBossRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [0x8883c: BretonRaceVampire] was recognized as a new primary group [BretonRaceVampire].
+[20:09:26.610] [info] 	The race [0x97a3d: DA13AfflictedRace] was recognized as a new secondary group [DA13AfflictedRace].
+[20:09:26.610] [info] 	The race [0x13741: BretonRace] was recognized as a new primary group [BretonRace].
+[20:09:26.610] [info] 	The race [0xfe6f8d62: BretonRaceAethernaf] was recognized as a new secondary group [BretonRaceAethernaf].
+[20:09:26.610] [info] 	The race [0x13742: DarkElfRace] was recognized as a new primary group [DarkElfRace].
+[20:09:26.610] [info] 	The race [0x8883d: DarkElfRaceVampire] was recognized as a new primary group [DarkElfRaceVampire].
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx2de6eb: zzzCHDraugrHumanBossRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [0x131f0: DremoraRace] was recognized as a member of existing group DarkElfRace.
+[20:09:26.610] [info] 	The race [0x2035538: DLC2DremoraRace] was recognized as a member of existing group DarkElfRace.
+[20:09:26.610] [warning] 	The race [0xa7427952: MAG_DremoraRaceShield] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [warning] 	The race [0xc80ff210: IniGiantRace] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.610] [info] 	The race [0x88840: HighElfRaceVampire] was recognized as a new primary group [HighElfRaceVampire].
+[20:09:26.610] [info] 	The race [0x400377d: SnowElfRace] was recognized as a new primary group [SnowElfRace].
+[20:09:26.610] [info] 	The race [0x13743: HighElfRace] was recognized as a new primary group [HighElfRace].
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx500dba: zzzCHImgaHumanRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [0x88844: ImperialRaceVampire] was recognized as a new primary group [ImperialRaceVampire].
+[20:09:26.610] [info] 	The race [0x13744: ImperialRace] was recognized as a new primary group [ImperialRace].
+[20:09:26.610] [warning] 	The race [0x71e6a: InvisibleRace] cannot have any genitals since they do not have a skin! It was last modified by [Synthesis.esp].
+[20:09:26.610] [info] 	The race [0x13745: KhajiitRace] was recognized as a new primary group [KhajiitRace].
+[20:09:26.610] [info] 	The race [0x88845: KhajiitRaceVampire] was recognized as a new primary group [KhajiitRaceVampire].
+[20:09:26.610] [info] 	The race [JKJKhajiitAltCathayCatRace] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitCathayRahtAltLioness] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitCathayRaht] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitDagiRaht] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitOhmes] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitOhmesRahtRace] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitPahmarRaht] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitSuthayRaht] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitSuthayRahtAltTiger] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [JKJKhajiitTojay] is designed to be ignored by TNG. It was not modified.
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx53e71: zzzCOBuroRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx510ae2: zzzCHMntrRaceElder] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx50f8b8: zzzCHMntrRace] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx54400f: zzzCHMntrRaceSoulless] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [Vigilant.esm: xx510ae1: zzzCHMntrRaceVampire] was ignored because an ini excludes it!
+[20:09:26.610] [info] 	The race [0xfe01edcd: zxACBonemanRace] was recognized as a new secondary group [zxACBonemanRace].
+[20:09:26.610] [info] 	The race [0xcc000d66: AHKFollowersNordRace] was recognized as a new secondary group [AHKFollowersNordRace].
+[20:09:26.610] [info] 	The race [0x13746: NordRace] was recognized as a new primary group [NordRace].
+[20:09:26.610] [info] 	The race [0x400e88a: DLC1NordRace] was recognized as a member of existing group NordRace.
+[20:09:26.610] [info] 	The race [0x203ca97: DLC2MiraakRace] was recognized as a member of existing group NordRace.
+[20:09:26.610] [info] 	The race [0xfe05fd29: SOS_FemaleMannequinRace] was recognized as a new secondary group [SOS_FemaleMannequinRace].
+[20:09:26.610] [info] 	The race [0x10760a: ManakinRace] was recognized as a new primary group [ManakinRace].
+[20:09:26.610] [info] 	The race [0x88794: NordRaceVampire] was recognized as a new primary group [NordRaceVampire].
+[20:09:26.610] [info] 	The race [0xfe6f9d62: NordRaceWintef] was recognized as a new secondary group [NordRaceWintef].
+[20:09:26.610] [info] 	The race [0xca1f33df: aaaLucDweWarriorRace] was recognized as a new primary group [aaaLucDweWarriorRace].
+[20:09:26.611] [info] 	The race [0x7eaf3: NordRaceAstrid] was recognized as a new primary group [NordRaceAstrid].
+[20:09:26.611] [warning] 	The race [0x4004d31: TestRace] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.611] [info] 	The race [0xa82ba: ElderRaceVampire] was recognized as a new primary group [ElderRaceVampire].
+[20:09:26.611] [info] 	The race [0xfe05f941: SOS_NanaRace] was recognized as a member of existing group ElderRaceVampire.
+[20:09:26.611] [info] 	The race [0x67cd8: ElderRace] was recognized as a new primary group [ElderRace].
+[20:09:26.611] [info] 	The race [0x13747: OrcRace] was recognized as a new primary group [OrcRace].
+[20:09:26.611] [info] 	The race [0xa82b9: OrcRaceVampire] was recognized as a new primary group [OrcRaceVampire].
+[20:09:26.611] [warning] 	The race [0x800e5aa: Sabretiger_race] cannot have any genitals since their skin cannot be recognized!  It was last modified by [Synthesis.esp].
+[20:09:26.611] [info] 	The race [0x13748: RedguardRace] was recognized as a new primary group [RedguardRace].
+[20:09:26.611] [info] 	The race [0x88846: RedguardRaceVampire] was recognized as a new primary group [RedguardRaceVampire].
+[20:09:26.611] [info] 	The race [0xfe27c811: 0SeranaRace] was recognized as a new secondary group [0SeranaRace].
+[20:09:26.611] [info] 	The race [0x13749: WoodElfRace] was recognized as a new primary group [WoodElfRace].
+[20:09:26.611] [info] 	The race [0x88884: WoodElfRaceVampire] was recognized as a new primary group [WoodElfRaceVampire].
+[20:09:26.611] [info] 	The race [Vigilant.esm: xx546451: zzzCHXivkynRace] was ignored because an ini excludes it!
+[20:09:26.611] [info] Processed [387] races: assigned genitalia to [38] races, preprocessed [0] races, found [0] races to be ready and ignored [349] races.
+[20:09:26.611] [info] Checking NPCs for custom skins...
+[20:09:26.612] [warning] 		The skin [0x9400080c] does not have a race! TNG ignores it.
+[20:09:26.612] [info] 		The skin [0xfe332940] used does not have a body part. TNG ignores it.
+[20:09:26.612] [info] Finished checking NPCs for custom skins.
+[20:09:26.612] [info] 
+TNG would not show the following race groups in the MCM since there are either no genital available to them or there are very few NPCs which use them:
+[20:09:26.612] [info] 	Race group [BretonRaceAethernaf] with the following information: Main race: [Aethernaf.esp : BretonRaceAethernaf]; Armor race: [BretonRace]; Additional races: [].
+[20:09:26.612] [info] 	Race group [AHKFollowersNordRace] with the following information: Main race: [[ZckeZckT] FollowerPack02.esp : AHKFollowersNordRace]; Armor race: [NordRace]; Additional races: [].
+[20:09:26.612] [info] 	Race group [ManakinRace] with the following information: Main race: [Skyrim.esm : ManakinRace]; Armor race: [ManakinRace]; Additional races: [].
+[20:09:26.612] [info] 	Race group [NordRaceWintef] with the following information: Main race: [Wintef.esp : NordRaceWintef]; Armor race: [NordRace]; Additional races: [].
+[20:09:26.612] [info] 	Race group [NordRaceAstrid] with the following information: Main race: [Skyrim.esm : NordRaceAstrid]; Armor race: [NordRaceAstrid]; Additional races: [].
+[20:09:26.612] [info] 	Race group [0SeranaRace] with the following information: Main race: [RevampedSeranaReplacer.esp : 0SeranaRace]; Armor race: [DefaultRace]; Additional races: [].
+[20:09:26.612] [info] Checking ARMO records...
+[20:09:26.615] [info] 		The armor [0xfe2ae86f] would cover genitals!
+[20:09:26.615] [info] 		The armor [0xfe2ae870] would cover genitals!
+[20:09:26.615] [info] 		The armor [0xfe2aedf5] would cover genitals!
+[20:09:26.615] [info] 		The armor [0xfe2aedf6] would cover genitals!
+[20:09:26.615] [info] 		The armor [0xfe2d4dd8] would cover genitals!
+[20:09:26.615] [info] 		The armor [0xfe2d4dda] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xfe706844] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xfe706845] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xfe708801] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xfe708825] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3003420] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300341d] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300341c] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300341a] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3003418] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e3b] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e3a] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e39] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e38] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e37] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e36] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004484] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004483] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004482] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004481] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004480] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300447f] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300447e] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300447d] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300447c] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300447b] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd300447a] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e35] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e34] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e33] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e32] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e31] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e30] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e2e] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e2d] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e2c] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e2b] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e2a] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e29] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30049f6] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e28] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e27] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004fef] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004fee] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3004fed] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e26] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e25] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e24] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e23] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e22] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e21] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e20] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e1f] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005aeb] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e1e] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005ae0] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005adf] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e1d] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e1c] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005acf] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e1b] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005acb] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005aca] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3005ac9] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e1a] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3006057] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3006056] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e19] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e18] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e17] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e16] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e15] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e14] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e13] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3001e12] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd3000d65] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070fa] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f9] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f5] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f4] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f3] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f2] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f1] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070f0] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070ef] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070ee] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070ed] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070ec] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070eb] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070ea] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070e9] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070e8] would cover genitals!
+[20:09:26.617] [info] 		The armor [0xd30070e7] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e6] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e5] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e4] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e3] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e2] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e1] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070e0] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070df] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070de] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070dd] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070dc] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30070db] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30081c7] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30081c6] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd30081ab] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300185b] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3001859] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300342e] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300342d] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300342c] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300342a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3003424] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3003423] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008740] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300873f] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300873e] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300873d] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300873c] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300873b] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300873a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008739] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008738] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008737] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008736] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008735] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008734] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008733] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008732] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008731] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3008730] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300872f] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300872e] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300872d] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300872c] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300872b] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd300872a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3003422] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd3003421] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000809] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500080a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000911] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000912] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000913] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000914] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000915] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000916] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000917] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000918] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000919] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500091a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500091b] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500091c] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000939] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500093a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500093b] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000955] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000956] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000957] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000958] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000959] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500095a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500095b] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500095c] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500095d] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500095e] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd500095f] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd5000960] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009c4] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009c5] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009c6] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009c7] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009c8] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009c9] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xd50009ca] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726817] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726818] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726819] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726821] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726829] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe72682a] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726814] would cover genitals!
+[20:09:26.618] [info] 		The armor [0xfe726816] would cover genitals!
+[20:09:26.619] [info] 		The armor [0xfe72a808] would cover genitals!
+[20:09:26.619] [info] 		The armor [0xfe73d815] would cover genitals!
+[20:09:26.619] [info] 		The armor [0xfe73ed76] would cover genitals!
+[20:09:26.619] [info] 		The armor [0xdb000d76] would cover genitals!
+[20:09:26.619] [info] 		The armor [0xfe73fd81] would cover genitals!
+[20:09:26.619] [info] 		The armor [0xfe743800] would cover genitals!
+[20:09:26.620] [info] 	Processed [12771] armor pieces:
+[20:09:26.620] [info] 		[68]: were already marked with TNG keywords.
+[20:09:26.620] [info] 		[197]: are covering due to ini-files, having slot 52, or previous user input.
+[20:09:26.620] [info] 		[3091]: were recognized to be covering.
+[20:09:26.620] [info] 		The rest [9415] are not relevant and are ignored!
+[20:09:26.620] [info] Finished checking ARMO records.
+[20:09:26.620] [info] Registered for necessary events.
+[20:09:26.620] [info] Installed Load3D hook.
+[20:09:26.620] [info] TheNewGentleman finished initialization.

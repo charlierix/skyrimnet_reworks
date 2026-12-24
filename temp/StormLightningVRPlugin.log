@@ -1,0 +1,41 @@
+StormLightningVR: 1.4.22
+SKSE Version: 17039601
+StormLightningVRPluginScript loaded
+Got SkyrimVRESL interface
+Building Event Sinks...
+Min Lightning Frequency is 200
+enableSheet is 1
+enableFork is 1
+sheetHostile is 0
+forkHostile is 0
+sheetDistanceMin is 2
+sheetDistanceMax is 31
+forkDistanceMin is 0
+forkDistanceMax is 31
+minFlashAmount is 5
+sheetFlashAmount is 30
+forkFlashAmount is 50
+enableSheetFlash is 1
+enableForkFlash is 1
+enableLog is 0
+sheetFrequency is 0.2
+forkFrequency is 0.3
+strikeDistance is 200
+sheetHeightMin is 75000
+sheetHeightMax is 95000
+flashDropDistanceMin is 2048
+skyCurve is 1.04
+enableSnowySheet is 0
+enableSnowyFork is 0
+enableCloudySheet is 0
+enableCloudyFork is 0
+Compatibility Mode is 0
+minChainChildCount is 2
+maxChainChildCount is 5
+chainPercentage is 5
+sheetFadeDuration is 1.5
+forkFadeDuration is 1.5
+sheetVolume is 1
+forkVolume is 1
+sheetVolumeCurve is 0.04
+forkVolumeCurve is 0.02

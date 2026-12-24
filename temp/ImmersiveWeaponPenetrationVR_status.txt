@@ -1,0 +1,8 @@
+Immersive Weapon Penetration VR  v1.6.0
+=======================================
+
+HIGGS :  OK (build 1101000)
+PLANCK:  OK (build 80100)
+ADDRLIB: OK (VR Address Library database 0.259.0)
+
+STATUS:  ACTIVE - the mod is working.

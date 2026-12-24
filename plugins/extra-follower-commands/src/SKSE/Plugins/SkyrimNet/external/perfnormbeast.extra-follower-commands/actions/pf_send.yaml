@@ -1,0 +1,27 @@
+# pf_send sub-category - one of three (pf_spawn / pf_modify / pf_send),
+# reshape of 2026-12-23: the single all-purpose umbrella PartyFavors
+# (actions/partyfavors.yaml, kept copy temp/partyfavors-umbrella-yaml-retired.yaml)
+# was retired in their favor.
+# Pattern (SeverActions Furniture/Items): a yaml with name + customCategory and NO
+# execution function is read as a SUB_CATEGORY; selecting it drills into the
+# actions carrying the same customCategory, and the engine asks for real params
+# there. Fired as ACTION: pf_send PARAMS: {"intent": "..."} - the name is the
+# word the model fires; pf_ keeps the three entries short, verb-distinct and
+# namespaced against other plugins.
+# The description below is the ONLY text of the pack the dialogue offer footer
+# (0750_embedded_actions) carries before the drill-down, so it enumerates the
+# concrete verbs (the SeverActions Camping/Arousal pattern) - a lore-only
+# description was the missed-offer failure mode the old umbrella showed in play.
+# The group gate lives here AND in every leaf.
+customCategory: pf_send
+name: pf_send
+description: "Category: silently plant a thought in another nearby mind, committed in this very line - plain first-person words that the one whose head you enter believes are their own thinking, nothing visible happens, and nothing ever reveals where it came from. The target is always outside your own side: never the player, never a follower, never yourself."
+enabled: true
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true

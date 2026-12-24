@@ -1,0 +1,41 @@
+[2026-12-23 20:06:12.930] [info] FasterCellLookup v1-7-0-0 loading
+[2026-12-23 20:06:12.930] [info] Detected Skyrim VR v1-4-15-0
+[2026-12-23 20:06:12.934] [info] Settings: enable-patches=true, find-cell-logging=false, progress-window=true
+[2026-12-23 20:06:12.934] [info] Patches: load-gates=on, lookup-gates=on, runtime=1-4-15-0
+[2026-12-23 20:06:12.934] [info] SafeLookupPatch: patched editor-ID lookup call at +2C3C90
+[2026-12-23 20:06:12.934] [info] [Load.fileOffset] NOPed 2 byte(s) at +2C22D3
+[2026-12-23 20:06:12.934] [info] [Load.offsetMinCoords] NOPed 6 byte(s) at +2C244F
+[2026-12-23 20:06:12.934] [info] [Load.offsetMaxCoords] NOPed 6 byte(s) at +2C25CD
+[2026-12-23 20:06:12.934] [info] [LoadPartial.gate1] NOPed 6 byte(s) at +2C2DCE
+[2026-12-23 20:06:12.934] [info] [LoadPartial.gate2] NOPed 2 byte(s) at +2C2E65
+[2026-12-23 20:06:12.934] [info] [FindInFileFast] NOPed 2 byte(s) at +2C37EC
+[2026-12-23 20:06:12.934] [info] [FindCellInFile] NOPed 2 byte(s) at +2C32F6
+[2026-12-23 20:06:12.934] [info] Patches: 7/7 site(s) applied
+[2026-12-23 20:06:12.934] [info] FasterCellLookup loaded
+[2026-12-23 20:06:16.650] [info] Phase: kPostLoad        @ +3727 ms
+[2026-12-23 20:06:20.486] [info] Phase: kPostPostLoad    @ +7562 ms
+[2026-12-23 20:07:44.642] [info] Phase: kInputLoaded     @ +91719 ms
+[2026-12-23 20:07:44.642] [info] LoadingMenu: timer registered
+[2026-12-23 20:08:52.906] [info] Phase: kDataLoaded      @ +159983 ms
+[2026-12-23 20:08:52.907] [info] Generator: 865 plugin(s) needing work across 82 worldspace(s), 38 already OFST-intact, 23 thread(s)
+[2026-12-23 20:08:52.984] [warning] [DynDOLOD.esm/RiftenWorld] verification mismatch: probes found 64 cells, file contains 81 (+0 uncertain, +0 slack) — table not published or cached (engine slow path preserved)
+[2026-12-23 20:08:52.993] [warning] [Occlusion.esp/RiftenWorld] verification mismatch: probes found 66 cells, file contains 83 (+0 uncertain, +0 slack) — table not published or cached (engine slow path preserved)
+[2026-12-23 20:08:52.994] [warning] [DynDOLOD.esm/MarkarthWorld] verification mismatch: probes found 64 cells, file contains 72 (+0 uncertain, +0 slack) — table not published or cached (engine slow path preserved)
+[2026-12-23 20:08:53.053] [warning] [DynDOLOD.esm/SolitudeWorld] verification mismatch: probes found 97 cells, file contains 107 (+0 uncertain, +0 slack) — table not published or cached (engine slow path preserved)
+[2026-12-23 20:08:53.057] [warning] [Occlusion.esp/SolitudeWorld] verification mismatch: probes found 124 cells, file contains 134 (+0 uncertain, +0 slack) — table not published or cached (engine slow path preserved)
+[2026-12-23 20:08:53.112] [warning] [SpellWheelVR.esp/SpellThrowVRWorld] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:53.161] [warning] [StormLightning.esp/StormLightningHoldingWorld] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:53.199] [warning] [WeaponThrowVR.esp/WeaponThrowVRWorld] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:53.383] [warning] [KSA_vdk.esp/ksa_vdk_holding_world] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:53.387] [warning] [vrik.esp/VRIKWorld] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:53.411] [warning] [OStimNPCs.esp/] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:53.435] [warning] [CrossbowReloadVR.esp/ImmersiveCrossbowReloadWorld] invalid or unusable cell bounds — skipping (vanilla slow path keeps working)
+[2026-12-23 20:08:54.094] [info] Generator: done in 1187 ms — files=865/865, generated=0, cache-hits=1308, OFST-intact=38, empty-worlds=127 (sentinels=0), verify-mismatch=5, scan-failed=0
+[2026-12-23 20:08:54.094] [warning] Generator: 5 worldspace table(s) were NOT accelerated because the plugin's actual cell records did not match the probe results (or the plugin could not be parsed). Those plugins keep the vanilla slow path — content is safe, just not sped up. See warnings above for the specific plugins.
+[2026-12-23 20:08:54.094] [info] Phase: post-kDataLoaded work took 1187 ms
+[2026-12-23 20:09:27.465] [info] LoadingMenu: closed after 97866 ms (fast travel / coc / door)
+[2026-12-23 20:09:44.725] [info] Phase: kPreLoadGame     — save load starting
+[2026-12-23 20:09:44.771] [info] Phase: kPostLoadGame    — save load took 45 ms
+[2026-12-23 20:09:46.094] [info] Phase: kPreLoadGame     — save load starting
+[2026-12-23 20:09:56.002] [info] Phase: kPostLoadGame    — save load took 9908 ms
+[2026-12-23 20:09:56.112] [info] LoadingMenu: closed after 9981 ms (fast travel / coc / door)

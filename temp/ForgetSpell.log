@@ -1,0 +1,6 @@
+main.cpp(75): [info] ForgetSpell v1-2-6-0
+main.cpp(81): [info] Settings loaded
+Patches.cpp(82): [info] Installed hook for forget spell button
+Hooks.cpp(7): [info] Installed all hooks
+main.cpp(84): [info] Hooks installed
+Translation.cpp(51): [warning] Failed to import translation for ForgetSpell

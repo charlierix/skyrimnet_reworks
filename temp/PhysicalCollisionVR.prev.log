@@ -1,0 +1,127 @@
+[20:35:43.548] [info] =====================================================
+[20:35:43.548] [info] Physical Collision VR v5.0.0
+[20:35:43.548] [info] Skyrim runtime 1.4.15
+[20:35:43.548] [info] =====================================================
+[20:35:43.551] [info] address library: version 0.264.0 (14278 ids)
+[20:35:43.637] [info] HIGGS interface acquired (build 1101000)
+[20:35:43.637] [info] [higgs] private state is reachable on build 1101000 -- the layout trap decides whether it is used
+[20:35:43.637] [info] [api] interface broadcast (post-load)
+[20:35:45.571] [info] PLANCK interface acquired (build 80100)
+[20:35:45.571] [info] [api] interface broadcast (post-post-load)
+[20:35:54.100] [info] =============== installation check ===============
+[20:35:54.101] [info]   build            : v5.0.0
+[20:35:54.101] [info]   Skyrim VR        : 1.4.15 (supported)
+[20:35:54.101] [info]   VR address lib   : version 0.264.0 (14278 entries)
+[20:35:54.101] [info]   HIGGS (required) : build 1101000, callbacks registered
+[20:35:54.101] [info]   VRIK (required)  : vrik.dll present
+[20:35:54.101] [info]   PLANCK (optional): build 80100
+[20:35:54.101] [info]   options          : bEnabled=true bHandCollision=true bWeaponCollision=true bOpponentCollision=true bParryGameplay=true
+[20:35:54.101] [info]   parry            : delay 6 frames, contact gap 15cm, stop/stagger 40/130 u/s, hit-frame-only 0
+[20:35:54.105] [info]   other plugins    : 32 SKSE plugins installed; related: higgs_vr.dll, ImmersiveWeaponPenetrationVR.dll, PhysicalCollisionVR.dll, VariadicCollisionDynamics.dll, VRIK.dll
+[20:35:54.105] [info]   mcm              : plugin loaded, quest RUNNING (this is the healthy state) -- if the menu still does not appear, MCM Helper is the next place to look (its own log lists every mod config it registered; we should be one of them)
+[20:35:54.105] [info]   mcm settings     : 226 values written by the menu. Anything above ~0 means the pages rendered with controls on them and their values are overriding the ini -- so a setting that will not stick is a value in THAT file, not this one.
+[20:35:54.105] [info]   verdict          : nothing blocking found -- the mod should be running. If hands and weapons still pass through, look for the [status] line below after a save or a load: it says whether we are being called at all.
+[20:35:54.105] [info] ==================================================
+[20:35:54.105] [info] settings: enabled=true handCollision=true weaponCollision=true radius=4.0cm skin=1.0cm slide=true maxSep=35cm sepMode=0 follow=0.40 lost=50cm proxyMass=3.0 proxyMaxV=80.0 proxyMaxW=200.0 debug=true
+[20:35:54.105] [info] layers: static=true animStatic=true terrain=true trees=true props=true transparent=true invisWall=false clutter=false doors=true
+[20:35:54.105] [info] opponents: collision=true blocksHands=true parry=true max=4 range=600cm window=12
+[20:35:54.105] [info] parry damage hook installed
+[20:35:54.105] [info] momentum damage hook installed (dormant until a weight driver asks for momentum; until then it forwards every blow untouched)
+[20:35:54.105] [info] [hit] hooked where a blow is processed, so a refused one is stopped before anything is played from it, and a blow on the player can be held for iParryHitDelayFrames and dropped by a parry that lands in between
+[20:35:54.105] [info] actor watchers registered
+[20:35:54.105] [info] [diag] HIGGS layer-56 bitfield: 01053343161B7FFF
+[20:36:08.974] [info] [dt] stepDt=0.01667 solverDt=0.00000 numSteps=3 frameDt=0.16667 -> nominal=0.00050 gain=1.00 driveDt=0.00050 invDt=2000.0 TIME-STOPPED
+[20:36:09.090] [info] [mcm] menu buttons: listening for PCVR_MenuAction; console fallback armed (set PCVR_Action to 1-4)
+[20:36:09.090] [info] [diag] bhkWorld cell 0x187bdb5c100 == prePhysicsStep 0x187bdb5c100 : true
+[20:36:09.090] [info] [opp] scan: 0 actors resolved, none within 840u (inCombat=0 loaded=0 interiorCell=false gridLen=5)
+[20:36:09.090] [info] [hand] R using our own 4.5cm capsule instead of the borrowed hand shape (set fHandBodyRadiusCm = 0 to go back to borrowing)
+[20:36:09.090] [info] [hand] R body created (group 578, shape type 5, 2.5kg)
+[20:36:09.090] [info] [diag2] R haveCtrl=true skip=none fpFound=true fpDist=6.5cm state=0 sweep70=n/a proxy=none
+[20:36:09.090] [info] [hand] L using our own 4.5cm capsule instead of the borrowed hand shape (set fHandBodyRadiusCm = 0 to go back to borrowing)
+[20:36:09.090] [info] [hand] L body created (group 579, shape type 5, 2.5kg)
+[20:36:09.090] [info] [diag2] L haveCtrl=true skip=none fpFound=true fpDist=6.5cm state=0 sweep70=n/a proxy=none
+[20:36:09.091] [info] [body] measured 17 of 19 parts from the capsules on your own skeleton's bones (2 bones carry no collision at all, 0 carry a shape whose bounds could not be read)
+[20:36:09.091] [info] [body] no ragdoll index to read (the ragdoll driver has no hkaRagdollInstance), which is normal while you are alive -- 17 parts were measured off your skeleton's own bones instead, so the sizes are still real.
+[20:36:09.091] [info] [body] chest axes: local 2 runs up the chest, 0 across the shoulders, 1 front-to-back
+[20:36:09.091] [warning] [body] left hand measured 5.3cm against a table value of 3.4cm -- that is 56% over and is very likely a bad read (a compound shape, or collision added by a body-physics mod), not a big character. It has been capped back to the table; fBodyMeasureMaxOver (1.40) is the limit. Do NOT set iBodySizeSource = 0 for this -- that halves your torso as well.
+[20:36:09.091] [warning] [body] right hand measured 5.3cm against a table value of 3.4cm -- that is 56% over and is very likely a bad read (a compound shape, or collision added by a body-physics mod), not a big character. It has been capped back to the table; fBodyMeasureMaxOver (1.40) is the limit. Do NOT set iBodySizeSource = 0 for this -- that halves your torso as well.
+[20:36:09.091] [warning] [body] left thigh measured 10.1cm against a table value of 7.1cm -- that is 43% over and is very likely a bad read (a compound shape, or collision added by a body-physics mod), not a big character. It has been capped back to the table; fBodyMeasureMaxOver (1.40) is the limit. Do NOT set iBodySizeSource = 0 for this -- that halves your torso as well.
+[20:36:09.091] [warning] [body] right thigh measured 10.1cm against a table value of 7.1cm -- that is 43% over and is very likely a bad read (a compound shape, or collision added by a body-physics mod), not a big character. It has been capped back to the table; fBodyMeasureMaxOver (1.40) is the limit. Do NOT set iBodySizeSource = 0 for this -- that halves your torso as well.
+[20:36:09.091] [info] [body] 17 of 19 parts built from your skeleton: chest, upper abdomen, lower abdomen, left shoulder, right shoulder, left upper arm, right upper arm, left forearm, right forearm, left hand, right hand, left thigh, right thigh, left calf, right calf, left foot, right foot
+[20:36:09.091] [info] [body]   chest: 14.1 x 45.1 x 28.7cm box  src=skeleton scale=1.00
+[20:36:09.091] [info] [body]   upper abdomen: r=14.2cm len=12.5cm  src=skeleton scale=1.00
+[20:36:09.091] [info] [body]   lower abdomen: r=12.8cm len=9.2cm  src=skeleton scale=1.00
+[20:36:09.091] [info] [body]   left shoulder: r=5.0cm len=18.1cm  src=fallback table scale=0.90
+[20:36:09.091] [info] [body]   right shoulder: r=5.0cm len=18.1cm  src=fallback table scale=0.90
+[20:36:09.091] [info] [body]   left upper arm: r=8.3cm len=29.4cm  src=fallback table (thicker than the measured proxy) scale=0.90
+[20:36:09.091] [info] [body]   right upper arm: r=8.3cm len=29.4cm  src=fallback table (thicker than the measured proxy) scale=0.90
+[20:36:09.091] [info] [body]   left forearm: r=5.3cm len=20.6cm  src=fallback table (thicker than the measured proxy) scale=0.90
+[20:36:09.091] [info] [body]   right forearm: r=5.3cm len=20.6cm  src=fallback table (thicker than the measured proxy) scale=0.90
+[20:36:09.091] [info] [body]   left hand: r=3.4cm len=9.4cm  src=fallback table (the measured proxy was implausibly fat) scale=0.75
+[20:36:09.091] [info] [body]   right hand: r=3.4cm len=9.4cm  src=fallback table (the measured proxy was implausibly fat) scale=0.75
+[20:36:09.091] [info] [body]   left thigh: r=7.1cm len=50.9cm  src=fallback table (the measured proxy was implausibly fat) scale=1.00
+[20:36:09.091] [info] [body]   right thigh: r=7.1cm len=50.9cm  src=fallback table (the measured proxy was implausibly fat) scale=1.00
+[20:36:09.091] [info] [body]   left calf: r=7.9cm len=39.9cm  src=skeleton scale=1.00
+[20:36:09.091] [info] [body]   right calf: r=7.9cm len=39.9cm  src=skeleton scale=1.00
+[20:36:09.091] [info] [body]   left foot: r=6.5cm len=15.2cm  src=skeleton scale=1.00
+[20:36:09.091] [info] [body]   right foot: r=6.5cm len=15.2cm  src=skeleton scale=1.00
+[20:36:09.091] [info] [body] rig live 0.0s after the first post-VRIK frame
+[20:36:09.091] [info] [body] 17 of 17 collision bodies live in the physics world
+[20:36:09.091] [info] [body] pose check: real R hand vs skeleton R hand = 177139.5cm
+[20:36:12.708] [info] [thread] the physics step runs on the frame thread: NO
+[20:36:12.709] [info] [dt] stepDt=0.01667 solverDt=0.00417 numSteps=4 frameDt=0.03544 -> nominal=0.01667 gain=1.00 driveDt=0.01667 invDt=60.0
+[20:36:14.251] [info] [body] pose check: real R hand vs skeleton R hand = 3.3cm
+[20:36:14.259] [info] [hand] R empty hand fell 1.3cm short -- by: NOTHING (drive lag); suppressed, hand left on the controller (first partner layer 0 L_UNIDENTIFIED)
+[20:36:14.259] [info] [hand] L empty hand fell 1.3cm short -- by: NOTHING (drive lag); suppressed, hand left on the controller (first partner layer 0 L_UNIDENTIFIED)
+[20:36:14.525] [info] [hand] R body destroyed (no hand shape)
+[20:36:14.525] [info] [hand] L body destroyed (no hand shape)
+[20:36:14.529] [info] [hand] R body created (group 604, shape type 5, 2.5kg)
+[20:36:14.529] [info] [hand] L body created (group 605, shape type 5, 2.5kg)
+[20:36:14.540] [info] [yield] R standing down for another mod: hand node 160.6cm from the controller (160.6cm with our own 0.0cm offset taken out) for 3 frames running -- hand and weapon collision are off for the next 60
+[20:36:14.540] [info] [hand] R body destroyed (no hand shape)
+[20:36:14.540] [info] [yield] L standing down for another mod: hand node 160.8cm from the controller (160.8cm with our own 0.0cm offset taken out) for 3 frames running -- hand and weapon collision are off for the next 60
+[20:36:14.540] [info] [hand] L body destroyed (no hand shape)
+[20:36:14.540] [info] [parry] R stood down: another mod is holding this hand (a lodged blade, most likely) -- no parry, block or sparks from it
+[20:36:14.540] [info] [parry] L stood down: another mod is holding this hand (a lodged blade, most likely) -- no parry, block or sparks from it
+[20:36:15.438] [info] [hand] R body created (group 611, shape type 5, 2.5kg)
+[20:36:15.438] [info] [hand] L body created (group 612, shape type 5, 2.5kg)
+[20:36:19.253] [info] [body] pose check: real R hand vs skeleton R hand = 6.5cm
+[20:36:24.263] [info] [body] pose check: real R hand vs skeleton R hand = 6.5cm
+[20:36:24.276] [info] [hand] L empty hand fell 0.3cm short -- by: your OTHER HAND; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)
+[20:36:24.292] [info] [hand] R empty hand fell 0.3cm short -- by: your OTHER HAND; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)
+[20:36:29.272] [info] [body] pose check: real R hand vs skeleton R hand = 6.3cm
+[20:36:29.516] [info] [hand] R body destroyed (load/new game)
+[20:36:29.516] [info] [hand] L body destroyed (load/new game)
+[20:36:29.516] [info] [status] loading: running normally (1202 frames, 1487 physics steps)
+[20:36:29.892] [info] [dt] stepDt=0.01667 solverDt=0.00000 numSteps=4 frameDt=0.01217 -> nominal=0.00050 gain=1.00 driveDt=0.00050 invDt=2000.0 TIME-STOPPED
+[20:36:38.956] [info] [dt] stepDt=0.01217 solverDt=0.00304 numSteps=4 frameDt=0.01217 -> nominal=0.01217 gain=1.00 driveDt=0.01217 invDt=82.2
+[20:36:53.931] [info] [status] in game: running normally (1202 frames, 1818 physics steps)
+[20:36:54.207] [info] [opp] near: Miya dist=219u drawn=false weapon=false(type -1) shield=true(type 4)
+[20:36:54.207] [info] [opp] cannot build for Miya: no collision shape, and its bounds are empty (radius 0.0u) -- almost certainly sheathed or not rendered, so there is nothing to build from
+[20:36:54.207] [info] [opp] created (Miya left, shape type 4, 6.0kg, offset true) theirBodyInWorld=true theirLayer=33 limb=NPC L Hand [LHnd] limbMass=0.0
+[20:36:54.207] [info] [hand] R body created (group 2026, shape type 5, 2.5kg)
+[20:36:54.207] [info] [diag2] R haveCtrl=true skip=none fpFound=true fpDist=6.5cm state=0 sweep70=n/a proxy=none
+[20:36:54.207] [info] [hand] L body created (group 2027, shape type 5, 2.5kg)
+[20:36:54.207] [info] [diag2] L haveCtrl=true skip=none fpFound=true fpDist=6.5cm state=0 sweep70=n/a proxy=none
+[20:36:54.208] [info] [body] collision bodies removed (world changed)
+[20:36:54.208] [info] [body] rig live 0.0s after the first post-VRIK frame
+[20:36:54.208] [info] [body] pose check: real R hand vs skeleton R hand = 176394.2cm
+[20:36:54.422] [info] [hand] R empty hand fell 0.4cm short -- by: NOTHING (drive lag); suppressed, hand left on the controller (first partner layer 0 L_UNIDENTIFIED)
+[20:36:54.422] [info] [hand] L empty hand fell 0.4cm short -- by: NOTHING (drive lag); suppressed, hand left on the controller (first partner layer 0 L_UNIDENTIFIED)
+[20:36:58.341] [info] [opp] near: Miya dist=192u drawn=false weapon=false(type -1) shield=true(type 4)
+[20:36:58.341] [info] [opp] cannot build for Miya: no collision shape, and its bounds are empty (radius 0.0u) -- almost certainly sheathed or not rendered, so there is nothing to build from
+[20:36:59.210] [info] [body] pose check: real R hand vs skeleton R hand = 6.5cm
+[20:36:59.426] [info] [hand] L empty hand fell 9.2cm short -- by: YOUR OWN BODY; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)
+[20:37:01.829] [info] [hand] R empty hand fell 0.7cm short -- by: YOUR OWN BODY; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)
+[20:37:02.343] [info] [opp] near: Miya dist=142u drawn=false weapon=false(type -1) shield=true(type 4)
+[20:37:02.343] [info] [opp] cannot build for Miya: no collision shape, and its bounds are empty (radius 0.0u) -- almost certainly sheathed or not rendered, so there is nothing to build from
+[20:37:04.210] [info] [body] pose check: real R hand vs skeleton R hand = 6.5cm
+[20:37:06.500] [info] [opp] near: Miya dist=186u drawn=false weapon=false(type -1) shield=true(type 4)
+[20:37:06.500] [info] [opp] cannot build for Miya: no collision shape, and its bounds are empty (radius 0.0u) -- almost certainly sheathed or not rendered, so there is nothing to build from
+[20:37:08.151] [info] [hand] L empty hand fell 5.4cm short -- by: YOUR OWN BODY; your OTHER HAND; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)
+[20:37:08.961] [info] [dt] stepDt=0.01317 solverDt=0.00329 numSteps=4 frameDt=0.01233 -> nominal=0.01317 gain=1.00 driveDt=0.01317 invDt=75.9
+[20:37:09.219] [info] [body] pose check: real R hand vs skeleton R hand = 6.5cm
+[20:37:09.378] [info] [hand] R empty hand fell 0.4cm short -- by: YOUR OWN BODY; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)
+[20:37:10.510] [info] [opp] near: Miya dist=284u drawn=false weapon=false(type -1) shield=true(type 4)
+[20:37:10.510] [info] [opp] cannot build for Miya: no collision shape, and its bounds are empty (radius 0.0u) -- almost certainly sheathed or not rendered, so there is nothing to build from
+[20:37:13.168] [info] [hand] L empty hand fell 0.3cm short -- by: YOUR OWN BODY; suppressed, hand left on the controller (first partner layer 56 L_HIGGSCOLLISION)

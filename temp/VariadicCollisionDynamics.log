@@ -1,0 +1,3098 @@
+[2026-09-20 21:06:45.208] [log] [info] [plugin.cpp:52] Variadic Collision Dynamics plugin is loaded
+[2026-09-20 21:06:45.209] [log] [debug] [Trampoline.cpp:284] Default Trampoline => 0B / 256B (00.00%)
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:39] Character step compatibility hook installed.
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:397] CameraLinearCastHook target: 7FF6CF2472F0
+[2026-09-20 21:06:45.209] [log] [debug] [Trampoline.cpp:284] Default Trampoline => 14B / 256B (05.47%)
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:401] CameraLinearCastHook installed
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:100] Player update hook installed.
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:166] Process sneak button hook installed
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:213] Installed MenuTopicManager MenuOpenCloseEvent hook
+[2026-09-20 21:06:45.209] [log] [debug] [Trampoline.cpp:284] Default Trampoline => 28B / 256B (10.94%)
+[2026-09-20 21:06:45.209] [log] [info] [hooks.cpp:289] ThirdPersonState_SetRotation hook installed
+[2026-09-20 21:06:59.068] [log] [info] [manager.cpp:26] Loading collision presets from JSON..
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:87] Parsing collision presets..
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Bulky.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraDialogue.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraIndoor.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraOutdoor.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraVanilla.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Compact.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Draugr.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Giant.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\GuardCombat.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\GuardNeutral.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\NPCCombat.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\NPCNeutral.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\PersonalSpace.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Swimming.json
+[2026-09-20 21:06:59.068] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Troll.json
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\VampireLord.json
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:33] Found preset file: Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Werewolf.json
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Bulky.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=21, Z=0
+  Radius: 0.36
+  Height: 0.87
+  First Point:  X=0, Y=0, Z=1.22
+  Second Point: X=0, Y=0, Z=0.35
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraDialogue.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=-5, Y=30, Z=0
+  Radius: 6
+  Height: 0
+  First Point:  X=0, Y=0, Z=0
+  Second Point: X=0, Y=0, Z=0
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraIndoor.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=5, Z=0
+  Radius: 10
+  Height: 0
+  First Point:  X=0, Y=0, Z=0
+  Second Point: X=0, Y=0, Z=0
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraOutdoor.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=0, Z=0
+  Radius: 12
+  Height: 0
+  First Point:  X=0, Y=0, Z=0
+  Second Point: X=0, Y=0, Z=0
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\CameraVanilla.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=0, Z=0
+  Radius: 15
+  Height: 0
+  First Point:  X=0, Y=0, Z=0
+  Second Point: X=0, Y=0, Z=0
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Compact.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=17, Z=0
+  Radius: 0.25
+  Height: 1.01
+  First Point:  X=0, Y=0, Z=1.41
+  Second Point: X=0, Y=0, Z=0.4
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Draugr.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=12, Z=0
+  Radius: 0.32
+  Height: 0.8399999
+  First Point:  X=0, Y=0, Z=-0.72
+  Second Point: X=0, Y=0, Z=-1.56
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Giant.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=30, Z=0
+  Radius: 0.65
+  Height: 1.8
+  First Point:  X=0, Y=0, Z=2.35
+  Second Point: X=0, Y=0, Z=0.55
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\GuardCombat.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=16, Z=0
+  Radius: 0.35
+  Height: 0.87
+  First Point:  X=0, Y=0, Z=1.22
+  Second Point: X=0, Y=0, Z=0.35
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\GuardNeutral.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=13, Z=0
+  Radius: 0.31
+  Height: 1.07
+  First Point:  X=0, Y=0, Z=1.36
+  Second Point: X=0, Y=0, Z=0.29
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\NPCCombat.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=15, Z=0
+  Radius: 0.31
+  Height: 1.06
+  First Point:  X=0, Y=0, Z=1.36
+  Second Point: X=0, Y=0, Z=0.3
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\NPCNeutral.json
+[2026-09-20 21:06:59.069] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=17, Z=0
+  Radius: 0.286
+  Height: 1.05
+  First Point:  X=0, Y=0, Z=1.4
+  Second Point: X=0, Y=0, Z=0.35
+
+[2026-09-20 21:06:59.069] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\PersonalSpace.json
+[2026-09-20 21:06:59.070] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=25, Z=0
+  Radius: 0.31
+  Height: 1.06
+  First Point:  X=0, Y=0, Z=1.36
+  Second Point: X=0, Y=0, Z=0.3
+
+[2026-09-20 21:06:59.070] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Swimming.json
+[2026-09-20 21:06:59.070] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=25, Z=0
+  Radius: 0.4
+  Height: 0.6825
+  First Point:  X=0, Y=0, Z=0.9925
+  Second Point: X=0, Y=0, Z=0.31
+
+[2026-09-20 21:06:59.070] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Troll.json
+[2026-09-20 21:06:59.070] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=30, Z=0
+  Radius: 0.54
+  Height: 0.91999996
+  First Point:  X=0, Y=0, Z=1.3
+  Second Point: X=0, Y=0, Z=0.38
+
+[2026-09-20 21:06:59.070] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\VampireLord.json
+[2026-09-20 21:06:59.070] [log] [info] [preset.hpp:108] 
+  Translation: X=0, Y=15, Z=0
+  Radius: 0.38
+  Height: 1.1
+  First Point:  X=0, Y=0, Z=0.9
+  Second Point: X=0, Y=0, Z=-0.2
+
+[2026-09-20 21:06:59.070] [log] [info] [config.cpp:97] Reading Data\SKSE\Plugins\VariadicCollisionDynamics\Presets\Werewolf.json
+[2026-09-20 21:06:59.070] [log] [info] [preset.hpp:108] 
+  Translation: X=10.8, Y=4.9, Z=0
+  Radius: 0.575
+  Height: 0.84999996
+  First Point:  X=0, Y=0, Z=1.3
+  Second Point: X=0, Y=0, Z=0.45
+
+[2026-09-20 21:06:59.070] [log] [info] [config.cpp:204] Preset parsing finished: 17/18 loaded successfully
+[2026-09-20 21:06:59.070] [log] [info] [transformations.cpp:63] Loaded Transformations.ini: VampireLord races=1, actorKeywords=0, effectKeywords=0; Werewolf races=1, actorKeywords=0, effectKeywords=0
+[2026-09-20 21:06:59.070] [log] [info] [settings.cpp:526] Settings files do not exist, using defaults: Data\SKSE\Plugins\VariadicCollisionDynamics\Settings
+[2026-09-20 21:07:08.538] [log] [info] [hooks.cpp:58] player is sneaking on startup = false
+[2026-09-20 21:07:12.344] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 0, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.15 -> 0.31, 
+  Height         : 1.6573498845100403 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 21:07:12.344] [log] [info] [dynamics.cpp:402] Player: unknown -> outdoor, applied preset [Personal Space]
+[2026-09-20 21:07:20.563] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 0, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.15 -> 0.31, 
+  Height         : 1.6573498845100403 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 21:07:20.563] [log] [info] [dynamics.cpp:402] Player: unknown -> outdoor, applied preset [Personal Space]
+[2026-09-20 21:08:28.948] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.28574997 -> 0.25, 
+  Height         : 1.6573498249053955 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 21:08:28.948] [log] [info] [dynamics.cpp:402] Player: unknown -> indoor, applied preset [Compact]
+[2026-09-20 21:50:52.400] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 21:50:52.400] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 21:53:09.851] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 21:53:09.851] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 21:55:40.769] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 21:55:40.769] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 21:57:36.954] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 21:57:36.954] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 21:58:28.738] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 21:58:28.738] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 21:59:13.755] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 21:59:13.755] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 21:59:31.022] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 21:59:31.022] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 21:59:44.338] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 21:59:44.338] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 22:00:35.923] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:00:35.923] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:00:58.557] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:00:58.557] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 22:01:19.089] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:01:19.089] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.418] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.418] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.448] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.448] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.470] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.470] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.502] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.502] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.530] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.530] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.553] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.553] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.585] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.585] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.608] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.608] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.619] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.619] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.651] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.651] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.674] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.674] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.702] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.702] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.718] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.718] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.758] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.758] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.802] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.802] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:47.841] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.841] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:04:47.852] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-20 22:04:47.852] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-20 22:04:48.435] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:04:48.435] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:08:08.644] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:08:08.644] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 22:11:23.014] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:11:23.014] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:11:26.021] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:11:26.021] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-20 22:11:34.058] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:11:34.058] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:16:12.569] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -20.636923), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top -0.016850054, bottom -0.57285005, center -0.29485005, 
+  Radius         : 0.31 -> 0.31, 
+  Height         : 1.6799999475479126 -> 1.176, 
+  Convex Rebuild : true
+[2026-09-20 22:16:12.569] [log] [info] [dynamics.cpp:402] Player: outdoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:16:14.559] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -20.636923) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.31 -> 0.31, 
+  Height         : 1.1759999990463257 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:16:14.559] [log] [info] [dynamics.cpp:402] Player: outdoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:16:26.459] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -20.636923), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top -0.016850054, bottom -0.57285005, center -0.29485005, 
+  Radius         : 0.31 -> 0.31, 
+  Height         : 1.6799999475479126 -> 1.176, 
+  Convex Rebuild : true
+[2026-09-20 22:16:26.459] [log] [info] [dynamics.cpp:402] Player: outdoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:16:28.175] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -20.636923) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.31 -> 0.31, 
+  Height         : 1.1759999990463257 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:16:28.175] [log] [info] [dynamics.cpp:402] Player: outdoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:16:30.087] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:16:30.087] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 22:19:12.319] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:19:12.319] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:20:46.776] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:20:46.776] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-20 22:21:24.199] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 22:21:24.199] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-20 22:23:53.205] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:23:53.205] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 22:25:52.379] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:25:52.379] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:26:19.823] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:26:19.823] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:29:29.282] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:29:29.282] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:29:40.833] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:29:40.833] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:32:29.268] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:32:29.268] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:32:59.251] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:32:59.251] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:35:22.679] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:35:22.679] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:35:36.098] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:35:36.098] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:36:26.047] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:36:26.047] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:36:46.287] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:36:46.287] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:36:50.887] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:36:50.887] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:36:55.639] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:36:55.639] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:39:53.125] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:39:53.125] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:39:59.952] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:39:59.952] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:40:00.291] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:40:00.291] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:40:52.081] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:40:52.081] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:44:23.792] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:44:23.792] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:44:29.446] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:44:29.446] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:44:39.765] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:44:39.765] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:44:59.325] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:44:59.325] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:45:57.443] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:45:57.443] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:46:11.054] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:46:11.054] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:49:29.268] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:49:29.268] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:49:37.547] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:49:37.547] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:52:37.397] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:52:37.397] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:52:56.915] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:52:56.915] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 22:54:36.026] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 22:54:36.027] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 22:55:26.799] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 22:55:26.799] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 23:03:37.607] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 23:03:37.607] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-20 23:03:50.105] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:03:50.105] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-20 23:06:42.750] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:06:42.750] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:11:43.769] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:11:43.769] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 23:12:25.887] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:12:25.887] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:12:30.870] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:12:30.870] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 23:13:14.687] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:13:14.687] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:14:09.921] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:14:09.921] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 23:18:50.792] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 17, -18.852146), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.009149909, bottom -0.54785, center -0.26935005, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 1.5099999904632568 -> 1.0569999, 
+  Convex Rebuild : true
+[2026-09-20 23:18:50.792] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:18:55.331] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -18.852146) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 1.056999921798706 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:18:55.331] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:22:41.338] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:22:41.339] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:24:29.190] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -20.636923), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top -0.016850054, bottom -0.57285005, center -0.29485005, 
+  Radius         : 0.31 -> 0.31, 
+  Height         : 1.6799999475479126 -> 1.176, 
+  Convex Rebuild : true
+[2026-09-20 23:24:29.190] [log] [info] [dynamics.cpp:402] Player: outdoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:24:34.633] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -20.636923) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.31 -> 0.31, 
+  Height         : 1.1759999990463257 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:24:34.633] [log] [info] [dynamics.cpp:402] Player: outdoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:28:24.832] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-20 23:28:24.832] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-20 23:30:25.711] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:30:25.711] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:36:49.032] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:36:49.032] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 23:37:49.429] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:37:49.429] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:38:59.759] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:38:59.759] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 23:44:11.228] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-20 23:44:11.228] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-20 23:46:32.188] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:46:32.188] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-20 23:49:27.237] [log] [info] [core.cpp:128] 
+  Actor State    : Sitting, 
+  Center         : (0, 17, -2.9991262) -> (0, 17, 16.850391), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48149997, bottom 0, center 0.24074998, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 1.5099999904632568 -> 0.98149997, 
+  Convex Rebuild : true
+[2026-09-20 23:49:27.237] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:50:13.072] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, 16.850391) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 0.981499969959259 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:50:13.072] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:50:51.799] [log] [info] [core.cpp:128] 
+  Actor State    : Sitting, 
+  Center         : (0, 17, -2.9991262) -> (0, 17, 16.850391), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48149997, bottom 0, center 0.24074998, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 1.5099999904632568 -> 0.98149997, 
+  Convex Rebuild : true
+[2026-09-20 23:50:51.799] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:51:59.563] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, 16.850391) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 0.981499969959259 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:51:59.563] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:57:58.568] [log] [info] [core.cpp:128] 
+  Actor State    : Sitting, 
+  Center         : (0, 17, -2.9991262) -> (0, 17, 16.850391), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48149997, bottom 0, center 0.24074998, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 1.5099999904632568 -> 0.98149997, 
+  Convex Rebuild : true
+[2026-09-20 23:57:58.568] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-20 23:58:29.620] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, 16.850391) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.25 -> 0.25, 
+  Height         : 0.981499969959259 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-20 23:58:29.620] [log] [info] [dynamics.cpp:402] Player: indoor -> indoor, applied preset [Compact]
+[2026-09-21 00:02:21.425] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.25 -> 0.31, 
+  Height         : 1.5099999904632568 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:02:21.425] [log] [info] [dynamics.cpp:402] Player: indoor -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:08:28.623] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:08:28.624] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-21 00:10:41.975] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:10:41.975] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:17:01.750] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:17:01.750] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-21 00:17:04.189] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:04.685] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:05.187] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:05.695] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:06.207] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:07.222] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:07.724] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:08.236] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:08.739] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:09.241] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:09.744] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:10.257] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:10.771] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:12.285] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:12.797] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:15.287] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:15.795] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:16.304] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:16.816] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:17.322] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:17.836] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:18.338] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:18.851] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:19.360] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:19.871] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:20.372] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:20.882] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:21.387] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:21.892] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:22.393] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:22.903] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:23.410] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:23.920] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:24.433] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:24.937] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:25.437] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:25.938] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:26.440] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:26.949] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:27.457] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:27.968] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:28.476] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:28.987] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:29.498] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:30.004] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:30.504] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:31.020] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:17:31.524] [log] [warning] [manager.cpp:669] Bumper lookup failed: Bumper capsule not found. rootShapeType=6
+[2026-09-21 00:18:02.321] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:18:02.321] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:19:28.790] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:19:28.790] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-21 00:19:31.527] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:19:31.527] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:23:28.634] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:23:28.634] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-21 00:23:35.686] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:23:35.686] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:24:27.390] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:24:27.390] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-21 00:24:49.563] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:24:49.563] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:26:36.826] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.31 -> 0.36, 
+  Height         : 1.6799999475479126 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:26:36.826] [log] [info] [dynamics.cpp:402] Player: outdoor -> combat, applied preset [Bulky]
+[2026-09-21 00:26:53.471] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.36 -> 0.31, 
+  Height         : 1.590000033378601 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:26:53.471] [log] [info] [dynamics.cpp:402] Player: combat -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:27:03.946] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:27:03.946] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:27:03.991] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:27:03.991] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:27:04.004] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:27:04.004] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:27:10.966] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:27:10.966] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:28:05.320] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:28:05.320] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:28:05.376] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:28:05.376] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:28:05.387] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:28:05.387] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:28:09.576] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:28:09.576] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:28:26.409] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:28:26.409] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:28:41.645] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:28:41.645] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:28:41.682] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.31 -> 0.4, 
+  Height         : 1.6799999475479126 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:28:41.682] [log] [info] [dynamics.cpp:402] Player: outdoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:28:41.695] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 24.999998, -2.9991283), 
+  Default Z      : top 1.36, bottom 0.3, center 0.83000004, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.48714995, bottom -0.57285005, center -0.042850047, 
+  Radius         : 0.4 -> 0.31, 
+  Height         : 1.4825000166893005 -> 1.68, 
+  Convex Rebuild : true
+[2026-09-21 00:28:41.695] [log] [info] [dynamics.cpp:402] Player: swimming -> outdoor, applied preset [Personal Space]
+[2026-09-21 00:33:05.782] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991283) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.31 -> 0.25, 
+  Height         : 1.6799999475479126 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:33:05.782] [log] [info] [dynamics.cpp:402] Player: outdoor -> indoor, applied preset [Compact]
+[2026-09-21 00:33:13.226] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:33:13.226] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:33:28.450] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:33:28.450] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 00:34:59.436] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:34:59.436] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:02.872] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:02.872] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:13.664] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:13.664] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:27.890] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:27.890] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:28.240] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:28.240] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:48.373] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:48.373] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:48.599] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:48.599] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:52.287] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:52.287] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:54.974] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:54.974] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.016] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.016] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.025] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.025] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.056] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.056] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.115] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.115] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.139] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.139] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.206] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.206] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.224] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.224] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.289] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.289] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.315] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.315] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.380] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.380] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.389] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.389] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.423] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.423] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.433] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.433] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:55.590] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.590] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:55.606] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:55.606] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.223] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.223] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.274] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.274] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.285] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.285] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.324] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.324] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.335] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.335] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.374] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.374] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.390] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.390] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.424] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.424] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.440] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.441] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.477] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.477] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.489] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.489] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.517] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.518] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.527] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.527] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.568] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.568] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.579] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.579] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.607] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.607] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.623] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.623] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.656] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.656] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.673] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.673] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.707] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.707] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.723] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.723] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.750] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.750] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.790] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.790] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.811] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.811] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.823] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.823] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.850] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.850] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:56.860] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.860] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:56.890] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:56.890] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.112] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.112] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.141] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.141] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.151] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.151] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.173] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.173] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.190] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.190] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.223] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.223] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.240] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.240] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.259] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.259] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.273] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.273] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.299] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.299] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.339] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.340] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.348] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.348] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:57.656] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.656] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:57.666] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:57.666] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.082] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.082] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.090] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.090] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.123] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.123] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.146] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.146] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.156] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.156] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.192] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.192] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.246] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.247] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.308] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.308] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.322] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.322] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.347] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.347] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.357] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.357] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.390] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.390] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.399] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.399] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.422] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.422] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.439] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.439] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.457] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.457] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.472] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.472] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.498] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.498] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.513] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.513] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.539] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.539] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.606] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.606] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.615] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.615] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.624] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.624] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.656] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.656] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.789] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.789] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.817] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.817] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.830] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.831] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.856] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.856] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.891] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.891] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:58.973] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.973] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:58.982] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:58.982] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.006] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.006] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.022] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.022] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.056] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.056] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.073] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.073] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.090] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.090] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.106] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.106] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.133] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.133] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.142] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.142] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.172] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.172] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.181] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.181] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.222] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.222] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.232] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.232] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.256] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.256] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.272] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.272] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.306] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.306] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.322] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.322] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.356] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.356] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.372] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.372] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.406] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.406] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.422] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.422] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:35:59.455] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.455] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:35:59.472] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:35:59.472] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:36:00.326] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:36:00.326] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:36:00.627] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:36:00.627] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:36:00.711] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:36:00.711] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:36:00.876] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:36:00.876] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:36:10.916] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:36:10.916] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:36:18.772] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:36:18.772] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:36:22.456] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:36:22.456] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 00:37:01.249] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:37:01.249] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:39:29.015] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 0, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.15 -> 0.25, 
+  Height         : 1.6573498845100403 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:39:29.015] [log] [info] [dynamics.cpp:402] Player: unknown -> indoor, applied preset [Compact]
+[2026-09-21 00:39:31.005] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 0, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.15 -> 0.25, 
+  Height         : 1.6573498845100403 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:39:31.005] [log] [info] [dynamics.cpp:402] Player: unknown -> indoor, applied preset [Compact]
+[2026-09-21 00:39:43.889] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:39:43.889] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:39:54.855] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:39:54.855] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 00:41:45.322] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:41:45.322] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:41:54.071] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:41:54.071] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:42:18.314] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 24.999998, -2.9991262), 
+  Default Z      : top 0.9925, bottom 0.31, center 0.65125, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.29839998, bottom -0.38410002, center -0.042850018, 
+  Radius         : 0.25 -> 0.4, 
+  Height         : 1.5099999904632568 -> 1.4825001, 
+  Convex Rebuild : true
+[2026-09-21 00:42:18.314] [log] [info] [dynamics.cpp:402] Player: indoor -> swimming, applied preset [Swimming]
+[2026-09-21 00:42:19.108] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 24.999998, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.4 -> 0.25, 
+  Height         : 1.4825000166893005 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:42:19.108] [log] [info] [dynamics.cpp:402] Player: swimming -> indoor, applied preset [Compact]
+[2026-09-21 00:42:21.606] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:42:21.606] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:42:34.492] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:42:34.492] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 00:44:50.154] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:44:50.154] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:45:13.470] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:45:13.470] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 00:49:36.369] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:49:36.369] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:51:24.466] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:51:24.466] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 00:53:40.753] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 0, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.15 -> 0.25, 
+  Height         : 1.6573498845100403 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:53:40.753] [log] [info] [dynamics.cpp:402] Player: unknown -> indoor, applied preset [Compact]
+[2026-09-21 00:53:42.154] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 0, -2.9991262) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.15 -> 0.25, 
+  Height         : 1.6573498845100403 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:53:42.154] [log] [info] [dynamics.cpp:402] Player: unknown -> indoor, applied preset [Compact]
+[2026-09-21 00:54:38.189] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 00:54:38.189] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 00:55:59.402] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 00:55:59.402] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:02:26.603] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:02:26.603] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:02:41.204] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:02:41.204] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:03:43.780] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:03:43.780] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:04:15.769] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:04:15.769] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:07:05.072] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:07:05.072] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:07:19.981] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:07:19.981] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:08:09.619] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:08:09.619] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:08:16.662] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:08:16.662] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:08:19.774] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:08:19.774] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:08:38.287] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:08:38.287] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:08:41.438] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:08:41.438] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:09:06.621] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:09:06.621] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:09:09.771] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:09:09.771] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:09:29.708] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:09:29.708] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]
+[2026-09-21 01:09:32.837] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 17, -2.9991262) -> (0, 21, -2.9991274), 
+  Default Z      : top 1.22, bottom 0.35, center 0.785, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.39214998, bottom -0.47785005, center -0.042850032, 
+  Radius         : 0.25 -> 0.36, 
+  Height         : 1.5099999904632568 -> 1.59, 
+  Convex Rebuild : true
+[2026-09-21 01:09:32.837] [log] [info] [dynamics.cpp:402] Player: indoor -> combat, applied preset [Bulky]
+[2026-09-21 01:09:58.036] [log] [info] [core.cpp:128] 
+  Actor State    : Standing, 
+  Center         : (0, 21, -2.9991274) -> (0, 17, -2.9991262), 
+  Default Z      : top 1.41, bottom 0.4, center 0.905, 
+  Anchor  Z      : -0.042850014, 
+  Mapped  Z      : top 0.46214998, bottom -0.54785, center -0.042850018, 
+  Radius         : 0.36 -> 0.25, 
+  Height         : 1.590000033378601 -> 1.51, 
+  Convex Rebuild : true
+[2026-09-21 01:09:58.036] [log] [info] [dynamics.cpp:402] Player: combat -> indoor, applied preset [Compact]

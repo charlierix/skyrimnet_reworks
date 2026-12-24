@@ -1,0 +1,149 @@
+[20:06:14.511] [info] ==================================================
+[20:06:14.512] [info] PPB v2.1.1 (Precision Physic Bodies) loaded.
+[20:06:14.512] [info] Log file: C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\SKSE\PPB.log
+[20:06:14.512] [info] ==================================================
+[20:06:14.512] [info] FSMPLINK: sender resolution — 'hdtsmp64'=RESOLVED (listening)
+[20:06:14.512] [info] FSMPLINK: listener registered — 'hdtsmp64'=OK 'hdtSMP64'=no such plugin (awaiting MSG_STARTUP at the engine's PostPostLoad).
+[20:06:18.023] [info] FSMPLINK census: message from 'PhysicalCollisionVR' type=1346590210 data=present (MSG_STARTUP is type 0)
+[20:06:19.458] [info] SKSEMSG census: sender='SKSE' type=0 data=null
+[20:06:19.458] [info] PostLoad.
+[20:06:20.486] [info] FSMPLINK census: message from 'hdtsmp64' type=0 data=present (MSG_STARTUP is type 0)
+[20:06:20.486] [info] FSMPLINK: MSG_STARTUP from 'hdtsmp64' — interface 2.0.0, bullet 3.24.0 (compiled against interface 2.0.0, bullet 3.24.0)
+[20:06:20.486] [info] FSMPLINK: ACCEPTED (interface 2 — Faster HDT-SMP) — PostStep census + PreStep force listeners attached (stage 2; forces gated on fsmpPush).
+[20:06:20.496] [info] FSMPLINK census: message from 'JContainersVR' type=1 data=present (MSG_STARTUP is type 0)
+[20:06:20.498] [info] FSMPLINK census: message from 'PhysicalCollisionVR' type=1346590210 data=present (MSG_STARTUP is type 0)
+[20:06:20.499] [info] SKSEMSG census: sender='SKSE' type=1 data=null
+[20:06:20.499] [info] PostPostLoad.
+[20:06:20.499] [info] Environment: PLANCK(activeragdoll.dll)=loaded  HIGGS(higgs_vr.dll)=loaded  CBPC(cbp.dll)=loaded  AIHands(AIHands.dll)=ABSENT
+[20:06:20.499] [info] Environment (Body-Scale): SKEE(skeevr.dll)=loaded SKEE(skee64.dll)=ABSENT
+[20:06:20.499] [info] Environment fingerprints: PLANCK=740864 bytes, linkstamp 0x6A7D52FF  HIGGS=877568 bytes, linkstamp 0x69658DB7  CBPC=1171456 bytes, linkstamp 0x6A94C00D  FSMP(hdtSMP64.dll)=4231168 bytes, linkstamp 0x6A4A9FD9
+[20:06:20.500] [info] PPB HIGGS interface=OK build=1101000 - grab gate live
+[20:06:20.500] [info] PPB SKEE interface=OK version=4 - Body-Scale morph reads live
+[20:06:20.500] [info] PPB VRIK interface=OK build=80400 - finger-pose classification live (getFingerPos: 0=closed 1=open)
+[20:06:20.500] [info] HBOX: HIGGS PrePhysicsStep callback registered (build 1101000) — inert until handBoxEnable+handBoxArm or a higgsSlab* dial.
+[20:06:20.500] [info] PERF: HIGGS comparison callback + frame callback registered (preset resolves per-frame from PPB_tuning.txt).
+[20:06:20.500] [info] DG: PLANCK build 80100 -> 0.8.x vtable layout (settings@13/14, ignores@3/4)
+[20:06:20.500] [info] DG: PLANCK interface=OK build=80100 — dismember guard live (dgEnable=1, grace=15s).
+[20:06:20.501] [info] FSMPLINK census: message from 'SkyrimVRTools' type=40008 data=present (MSG_STARTUP is type 0)
+[20:07:44.644] [info] SKSEMSG census: sender='SKSE' type=6 data=null
+[20:07:49.598] [info] FSMPLINK census: message from 'InfinityUI' type=5 data=present (MSG_STARTUP is type 0)
+[20:07:49.631] [info] FSMPLINK census: message from 'InfinityUI' type=5 data=present (MSG_STARTUP is type 0)
+[20:07:49.660] [info] FSMPLINK census: message from 'InfinityUI' type=5 data=present (MSG_STARTUP is type 0)
+[20:07:49.823] [info] Papyrus natives registered: PPB_Native.SetStatuePose / ToggleHeelFix / SetHeelFix.
+[20:07:49.823] [info] Papyrus natives registered: PPB_Touch (16 functions).
+[20:09:18.741] [info] SKSEMSG census: sender='SKSE' type=8 data=null
+[20:09:18.741] [info] DataLoaded - installing PPB chain hooks.
+[20:09:18.742] [info] Installed pre-drive CHAIN hook at VR 0x7FF75B6E66AB (module+0xB266AB). Chained downstream target = 0x7FF75ABA002A -> [<unknown-module>]. activeragdoll.dll IS loaded; chained target is its trampoline/thunk (not in the DLL image) — PLANCK CONFIRMED downstream (possibly via another chainer, e.g. AIHands), chain intact.
+[20:09:18.742] [info] ADDR-CHECK 0xB268DC [hkbRagdollDriver::postPhysics?]: CALL rel32 -> 0x7FF75ABA0038 [<unknown-module>] (bytes E8 57 97 4B FF)
+[20:09:18.742] [info] Installed INNER-DRIVE chain hook at VR 0x7FF75B5E6C05 (module+0xA26C05) — the heel-fix bias point. Chained -> 0x7FF75ABA00F6 [<unknown-module>]. activeragdoll.dll IS loaded; chained target is its trampoline/thunk (not in the DLL image) — PLANCK CONFIRMED downstream (possibly via another chainer, e.g. AIHands), chain intact.
+[20:09:18.742] [info] Installed POST-PHYSICS DRIVER chain hook at VR 0x7FF75B6E68DC (module+0xB268DC) — heel-fix visual compensation. Chained -> 0x7FF75ABA0038 [<unknown-module>]. activeragdoll.dll IS loaded; chained target is its trampoline/thunk (not in the DLL image) — PLANCK CONFIRMED downstream (possibly via another chainer, e.g. AIHands), chain intact.
+[20:09:18.742] [info] Installed PHYSICS-STEP chain hook at VR 0x7FF75B9BB722 (module+0xDFB722) — hkpWorld::stepDeltaTime. Chained -> 0x7FF75ABA24E1 [<unknown-module>]. NOTE: HIGGS's hook lives in a VirtualAlloc'd trampoline page, so an unnamed/odd module here is EXPECTED and is NOT a failure.
+[20:09:18.742] [info] HIGGS poke fix (kDataLoaded): SelectedCloseFingerAnimMaxHandSpeed 0.900000 -> -1.0 via HIGGS's own settings API. HIGGS closes the fingers near a grabbable, which defeats PPB's finger colliders; -1 keeps the hand open so poking works. Your higgs_vr.ini is NOT modified. Set higgsPokeFix 0 in PPB_tuning.txt to leave it alone.
+[20:09:18.742] [info] Console command registered: 'statue' (on donor 'ShowScenegraph') — select an NPC, type 'statue' to toggle.
+[20:09:18.742] [info] Console command registered: 'probe' (on donor 'TestAllCells') — select an NPC, type 'probe' to dump her state.
+[20:09:18.742] [info] Console command registered: 'HeelFix' (alias 'hf') — type it in the console to toggle.
+[20:09:18.742] [info] Console command registered: 'CapFix' — select an NPC, 'capfix' shows, 'capfix ax ay az bx by bz r' edits.
+[20:09:18.742] [info] Console command registered: 'perf' (on donor 'ToggleWaterSystem') — select an NPC, 'perf' to arm, 'perf' again to dump.
+[20:09:18.742] [info] Console-command donors for 'capdis' all missing — capdis command unavailable.
+[20:09:18.742] [info] Console command registered: 'nfing' (on donor 'ShowFullQuestLog') — select an NPC, type 'nfing' to toggle.
+[20:09:18.742] [info] Console-command donors for 'jtrack' all missing — joint-track command unavailable.
+[20:09:18.747] [info] SKELINI: contactLog = OFF — every touch contact will NOT be written to PPB.log (debug aid; turn it off for normal play).
+[20:09:18.747] [info] SKELINI: section -> 'Actors\Character\Character Assets Female\PPB\skeleton_female.nif'
+[20:09:18.748] [info] SKELINI:   femaleModelContains 'character assets female\skeleton_female.nif' -> 69 race(s) repointed
+[20:09:18.748] [info] SKELINI:   race 'MRTMrissiRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'zzzCrbHalfDragonRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'NordRaceJordyn' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'DarkElfRaceValestrar' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'ImperialRaceVyxf' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'zzzLrhLalanoahAdultRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'NocturnalRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race SOS_NanaRace : 'actors\character\NanaSkeleton\skeleton_female.nif' -> section
+[20:09:18.748] [info] SKELINI: section -> 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif'
+[20:09:18.748] [info] SKELINI:   femaleModelContains 'skeletonbeast_female.nif' -> 11 race(s) repointed
+[20:09:18.748] [info] SKELINI: section -> 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female_khajiit.nif'
+[20:09:18.748] [info] SKELINI:   race KhajiitRace : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI:   race KhajiitRaceVampire : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI:   race 'DD_MMNQ03KhajiitRaceNoKnockdowns' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race JKJKhajiitAltCathayCatRace : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI:   race JKJKhajiitDagiRaht : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI:   race 'TeenKhajiitRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'TeeenKhajiitRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race 'TeenKhajiitRaceVampire' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   race JKJKhajiitCathayRaht : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI:   race JKJKhajiitCathayRahtAltLioness : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI:   race JKJKhajiitPahmarRaht : 'Actors\Character\Character Assets Female\PPB\skeletonbeast_female.nif' -> section
+[20:09:18.748] [info] SKELINI: section -> 'Actors\Character\Character Assets Female\PPB\skeleton_female_draenei.nif'
+[20:09:18.748] [info] SKELINI:   race 'DraeneiRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI: section -> 'Actors\Character\Character Assets\PPB\skeletonbeast.nif'
+[20:09:18.748] [info] SKELINI:   maleModelContains 'character assets\skeletonbeast.nif' -> 6 race(s) repointed (MALE slot)
+[20:09:18.748] [info] SKELINI: section -> 'Actors\Character\Character Assets\PPB\skeletonbeast_khajiit.nif'
+[20:09:18.748] [info] SKELINI:   maleRace KhajiitRace : 'Actors\Character\Character Assets\PPB\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI:   maleRace KhajiitRaceVampire : 'Actors\Character\Character Assets\PPB\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI:   maleRace 'DD_MMNQ03KhajiitRaceNoKnockdowns' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   maleRace JKJKhajiitAltCathayCatRace : 'Actors\Character\Character Assets\PPB\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI:   maleRace JKJKhajiitDagiRaht : 'Actors\Character\Character Assets\PPB\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI:   maleRace 'TeenKhajiitRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   maleRace 'TeeenKhajiitRace' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   maleRace 'TeenKhajiitRaceVampire' NOT FOUND — skipped
+[20:09:18.748] [info] SKELINI:   maleRace JKJKhajiitCathayRaht : 'KhajiitDiversity\Furstocks\cathay-raht\skeleton\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI:   maleRace JKJKhajiitCathayRahtAltLioness : 'KhajiitDiversity\Furstocks\cathay-raht\skeleton\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI:   maleRace JKJKhajiitPahmarRaht : 'KhajiitDiversity\Furstocks\pahmar-raht\skeleton\skeletonbeast.nif' -> section (MALE slot)
+[20:09:18.748] [info] SKELINI: section -> 'Actors\Character\Character Assets\PPB\skeleton.nif'
+[20:09:18.748] [info] SKELINI:   maleModelContains 'character\character assets\skeleton.nif' -> 67 race(s) repointed (MALE slot)
+[20:09:18.748] [info] SKELINI: 'Data/SKSE/Plugins/PPB_Skeletons_Added_Race.ini' — 7 section(s), 168 race assignment(s), 16 bad line(s).
+[20:09:18.753] [info] SKELMAP: 'Data/SKSE/Plugins/PPB_skeletons.txt' applied — 0 race repoint(s), 0 npcCap override(s), 0 bad line(s).
+[20:09:18.754] [info] Diag: frame boundary wired to HIGGS AddPostVrikPostHiggsCallback (steps/frame live).
+[20:09:18.759] [info] GrabTune parser: table-driven, 1815 keys indexed, 1458 snapshot fields (heelFix + fingerCap* excluded from the generation watch)
+[20:09:18.759] [info] GrabTune FILE LOADED from 'Data/SKSE/Plugins/PPB_tuning.txt': heelFix=1 pivAutoSeat=0 pivClavFollow=1 capAutoFit=0 capEnables=[hand0 fore1 upper1 head1 c11 c21 c31 s01 s11 s21 neck1 thigh1 calf1 foot1 com1] pivEnables=[W0 E0 S0 s00 s10 s20 N0 H0 hip0 knee0 ankle0] upU=[W0.0 E0.0 S0.0 s00.0 s10.0 s20.0 N0.0 H0.0 hip0.0 knee0.0 ankle0.0]
+[20:09:18.759] [info] HeelFix startup default: ON (tuning file heelFix=1; toggle live with 'hf')
+[20:09:18.759] [warning] Heels Fix (HeelsFix.esp) NOT installed — PPB heel offset DISABLED (no-op); heeled NPCs keep barefoot-height Havok bodies. Heels Fix is a required dependency of PPB.
+[20:09:18.759] [info] DG: NGD API acquired (build 65537) — IsHead() detection live.
+[20:09:18.759] [info] DG: DF API acquired (build 65538).
+[20:09:18.759] [info] DG: TESDeathEvent + TESHitEvent sinks registered (death-confirmed dismemberment ON).
+[20:09:18.759] [info] DG: DecapitateHandler chained (downstream=7FFABB3566D6 — expect NGD's hook).
+[20:09:18.759] [info] PPB init complete. Watching for first driveToPose fire (expect FIRST-FIRE, then HEELFIX/CapFix/PivFix lines near any humanoid NPC).
+[20:09:26.655] [info] API: touch interface handed to 'VRTouchEvents' (revision query pattern).
+[20:09:44.730] [info] SKSEMSG census: sender='SKSE' type=2 data=present
+[20:09:44.816] [info] SKSEMSG census: sender='SKSE' type=3 data=null
+[20:09:46.098] [info] SKSEMSG census: sender='SKSE' type=2 data=present
+[20:09:56.082] [info] SKSEMSG census: sender='SKSE' type=3 data=present
+[20:09:56.802] [info] PLANCKLOOSEN: releasing global override — PLANCK keeps whatever it holds.
+[20:09:56.802] [info] PERF: preset 50 live (selfThigh=true crossPelvis=false lod=false)
+[20:09:56.802] [info] PERF decimation: OFF (preset 50 / perfContactKeep knob)
+[20:09:56.803] [info] WPNSTATE R weapon collision OFF (sheathed) via HIGGS API
+[20:09:56.803] [info] WPNSTATE L weapon collision OFF (sheathed) via HIGGS API
+[20:09:57.374] [info] WAND: chain resolved base='NPC GenitalsBase [GenBase]' mid='NPC Genitals03 [Gen03]' tip='NPC Genitals06 [Gen06]'
+[20:09:57.374] [info] HBOX leash: R HIGGS hand anchor is 1874.4u from the hand node (> 30u) — falling back to the skeleton node this frame
+[20:09:57.374] [info] HBOX leash: L HIGGS hand anchor is 1857.5u from the hand node (> 30u) — falling back to the skeleton node this frame
+[20:09:57.374] [info] HBOX slab baseline R: half=[0.0500 0.0150 0.0900]m r=0.0000 body=0x258ec12fa00
+[20:09:57.374] [info] HBOX slab R extents -> [0.0450 0.0150 0.0405]m (was [0.0500 0.0150 0.0900]) — one write per body, not per frame
+[20:09:57.374] [info] HBOX slab baseline L: half=[0.0500 0.0150 0.0900]m r=0.0000 body=0x258ec12f700
+[20:09:57.374] [info] HBOX slab L extents -> [0.0450 0.0150 0.0405]m (was [0.0500 0.0150 0.0900]) — one write per body, not per frame
+[20:09:57.375] [info] HBOX privGroup mode=2 id=0xFFF0 playerGrp=0x0009 -> ourGrp=0x0009
+[20:09:57.375] [info] HBOX CREATE hand=R mode=2 word=0x0009C438 (bit14 ON, 100 ms enable delay) half=[idxP 0.0095/0.0100/0.0191 idxD 0.0085/0.0090/0.0247 slab 0.0234/0.0100/0.0180 tip 0.0204/0.0100/0.0073]m scale=0.8500
+[20:09:57.375] [info] HBOX privGroup mode=2 id=0xFFF0 playerGrp=0x0009 -> ourGrp=0x0009
+[20:09:57.375] [info] HBOX CREATE hand=L mode=2 word=0x0009C438 (bit14 ON, 100 ms enable delay) half=[idxP 0.0095/0.0100/0.0191 idxD 0.0085/0.0090/0.0247 slab 0.0234/0.0100/0.0180 tip 0.0204/0.0100/0.0073]m scale=0.8500
+[20:09:57.375] [info] WAND CREATE segs=2 word=0x0009C938 part=9 r=0.90u (bit14 ON, 100 ms delay)
+[20:09:57.375] [info] NULLUD R-box[0]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD R-box[1]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD R-box[2]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD R-box[3]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD L-box[0]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD L-box[1]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD L-box[2]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD L-box[3]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD wand[0]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:57.375] [info] NULLUD wand[1]: userData verified (== our wrapper) and nulled — PLANCK will no longer read this box as a weapon hit.
+[20:09:59.042] [info] FSMPLINK LIVE: first PostStep observed from 'hdtsmp64' (interface 2) — 209 collision objects, dt=0.0667s. Handshake + event flow + threading PROVEN on this engine.
+[20:09:59.153] [info] HBOX leash: R HIGGS hand anchor is 69.7u from the hand node (> 30u) — falling back to the skeleton node this frame
+[20:09:59.153] [info] HBOX leash: L HIGGS hand anchor is 71.7u from the hand node (> 30u) — falling back to the skeleton node this frame
+[20:09:59.153] [info] HBOX filter hand=R: 0x0009C438 -> 0x00098438 (bit14=false) | base=0x00098338 why[inherited=0 createDelay=0 hold=0 higgsDisabled=0]
+[20:09:59.153] [info] HBOX filter hand=L: 0x0009C438 -> 0x00098438 (bit14=false) | base=0x00098538 why[inherited=0 createDelay=0 hold=0 higgsDisabled=0]
+[20:09:59.153] [info] WAND filter: 0x0009C938 -> 0x00098938 (bit14=false)
+[20:09:59.153] [info] HBOX leash: R box 0 was 1870.4u from the hand node (> 30u) — snapped home
+[20:09:59.153] [info] HBOX leash: R box 1 was 1869.1u from the hand node (> 30u) — snapped home
+[20:09:59.153] [info] HBOX leash: R box 2 was 1871.5u from the hand node (> 30u) — snapped home
+[20:09:59.153] [info] HBOX leash: L box 0 was 1850.5u from the hand node (> 30u) — snapped home
+[20:09:59.153] [info] HBOX leash: L box 1 was 1849.0u from the hand node (> 30u) — snapped home
+[20:09:59.153] [info] HBOX leash: L box 2 was 1851.1u from the hand node (> 30u) — snapped home
+[20:10:02.852] [info] HBOX filter: box x HIGGS-own-body IGNORE pair seen (deferred report)

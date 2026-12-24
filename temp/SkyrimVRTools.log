@@ -1,0 +1,31 @@
+SkyrimVRTools v23 query passed
+Registering for plugin loaded message!
+SkyrimVRTools loaded
+Current register plugin function at memory address: 00007FFAAE2572D0
+Registering Papyrus native functions...
+Papyrus Functions Register Succeeded
+Scaleform Functions Register Succeeded
+Hooking into OpenVR calls
+Hooked VR_GetGenericInterface!
+Game Loaded, Dispatching Init messages to all listeners
+Intercepted call to VR_GetGenericInterface - interface version=IVRSystem_019
+[OpenVR_Hook] Custom interface IVRSystem_019 defined for original interface IVRSystem_019
+[OpenVR_Hook] Hooked IVRSystem
+[VRManager] Setting VRManager system to address 00007FFB81784C08
+Intercepted call to VR_GetGenericInterface - interface version=IVROverlay_018
+[OpenVR_Hook] No custom interface defined for version: IVROverlay_018
+Intercepted call to VR_GetGenericInterface - interface version=IVRCompositor_022
+[OpenVR_Hook] Custom interface IVRCompositor_022 defined for original interface IVRCompositor_022
+[OpenVR_Hook] Hooked IVRCompositor
+[VRManager] Setting VRManager compositor to address 00007FFB81784BE8
+Registering native functions...
+Registering for VR Button Events
+Registering for VR Overlap Events
+Registering for VR Haptic Events
+Intercepted call to VR_GetGenericInterface - interface version=IVRRenderModels_005
+[OpenVR_Hook] No custom interface defined for version: IVRRenderModels_005
+[VRManager] Registering custom input actions to SteamVR Input
+[OpenVRUtils] Game Loaded, getting VR Scale
+[OpenVRUtils] Loaded vrScale with value 88.170250
+[OpenVRUtils] Game Loaded, getting VR Scale
+[OpenVRUtils] Loaded vrScale with value 88.170250

@@ -1,0 +1,13 @@
+[2026-12-23 20:06:12] [info] Death Drop Overhaul v1.3.4.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:12] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:08:50] [info] Loading Plugins Froms Data...
+[2026-12-23 20:08:50] [info] Loading Plugins Froms Data: DONE
+[2026-12-23 20:08:50] [info] Applying Game Settings...
+[2026-12-23 20:08:50] [info] Applying Game Settings: DONE
+[2026-12-23 20:08:50] [info] ResurrectHandler hooked at address: 0x7FFAB959B180
+[2026-12-23 20:08:50] [info] ReanimateHandler hooked at address: 0x7FF75B121990
+[2026-12-23 20:08:50] [info] UpdatePlayer hooked at address: 0x7FF75B283140
+[2026-12-23 20:08:50] [info] PickUpObject hooked at address: 0x7FF75B286E00
+[2026-12-23 20:08:50] [info] Successfully registered API message listener.
+[2026-12-23 20:09:44] [info] RequestPluginAPI called: [InterfaceVersion:1], [PluginName:CoreImpactFramework], [PluginVersion:2.1.1.0]
+[2026-12-23 20:09:44] [info] Inertia API registered successfully.

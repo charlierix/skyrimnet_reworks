@@ -1,0 +1,26 @@
+C:\dev\PoachedBugsVR\src\main.cpp(41): [info] PoachedBugsVR v0.6.0 Commit Hash: 98bdc0030800138470e4a9b36d52f5f0cf07abfd
+C:\dev\PoachedBugsVR\src\main.cpp(70): [info] loaded
+C:\dev\PoachedBugsVR\src\dataHandler.cpp(6): [info] reading settings
+C:\dev\PoachedBugsVR\src\Patches\DrawnBowDetection.cpp(15): [info] "Fix drawn bow detection" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\ReflectDamage.cpp(16): [info] "Reflect damage limit removal" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\ScrollExp.cpp(16): [info] "Scrolls grant experience" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\PoisonResistance.cpp(22): [info] "Poisons use other resistances" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\StaffExp.cpp(17): [info] "Staves grant experience" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\StaffExp.cpp(20): [info] "Staff experience ignores enchantment cost" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\ImproveAllEnchantmentEffects.cpp(16): [info] "ImproveAllEnchantmentEffects" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\PerkEntryMultipleSpellsApplication.cpp(39): [info] "PerkEntryMultipleSpellsApplication" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\PerkEntrySpellCasterCorrection.cpp(38): [info] "PerkEntrySpellCasterCorrection" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\PowerAttackStaminaRequirement.cpp(23): [info] "PowerAttackStaminaRequirementNPC" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\PowerAttackStaminaRequirement.cpp(41): [info] "PowerAttackStaminaRequirementPlayer" patch is NOT enabled... skipping.
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\AccumulateMagnitudeScaling.cpp(29): [info] "accumulateMagnitudeScaling" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\ResetHarvestFlags.cpp(21): [info] "Reset harvest flags" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\LevelledCharacter.cpp(25): [info] "Levelled Character" patch is NOT enabled... skipping.
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\WeaponCharge.cpp(21): [info] "weaponCharge" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\DifficultyMultipliers.cpp(22): [info] "DifficultyMultipliers.commandedActors" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\DifficultyMultipliers.cpp(25): [info] "DifficultyMultipliers.teammates" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\EnchantmentCost.cpp(21): [info] "EnchantmentCost" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\ActorValuePercentage.cpp(27): [info] "ActorValuePercentage" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\ArmorWeightModPerkEntry.cpp(25): [info] "ArmorWeightModPerkEntry" patch installed!
+C:\dev\PoachedBugsVR\src\Patches\Scrambled\TrainingMenu.cpp(20): [info] "TrainingMenu" patch installed!
+C:\dev\PoachedBugsVR\src\Serialization.cpp(11): [info] Serialization::Load starting...
+C:\dev\PoachedBugsVR\src\Serialization.cpp(46): [info] Serialization::Load completed.

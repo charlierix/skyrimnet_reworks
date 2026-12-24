@@ -1,0 +1,6 @@
+[2026-12-23 20:06:16.190] [info] [27864] [XSEPlugin.cpp:50] Loaded plugin Subtitles 0-6-2-0
+[2026-12-23 20:06:16.194] [info] [27864] [XSEPlugin.cpp:55] Trampoline initialized
+[2026-12-23 20:09:26.592] [info] [19628] [NPCNameProvider.cpp:32] Failed to obtain NND API
+[2026-12-23 20:09:26.592] [info] [19628] [Hooks.h:12] PlayerCharacter::Update hooked
+[2026-12-23 20:09:26.592] [info] [19628] [Hooks.h:45] Invoke calls in HUDMenu::ProcessMessage hooked
+[2026-12-23 20:09:26.596] [info] [19628] [Configuration.cpp:21] Configuration initialized

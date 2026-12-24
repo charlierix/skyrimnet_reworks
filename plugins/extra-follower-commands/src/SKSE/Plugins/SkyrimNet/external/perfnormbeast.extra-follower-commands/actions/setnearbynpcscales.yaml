@@ -14,12 +14,12 @@
 # failing the filter. Papyrus cannot read SkyrimNet NPC groups, so empowered
 # companions in range are swept too - the text keeps the caster careful. No
 # caster-side is_in_combat gate: a sweep mid-fight is the point.
-customCategory: partyfavors_followers
-name: SetNearbyNPCScale
+customCategory: pf_modify
+name: SetNearbyNPCScales
 description: "Use when you decide or agree, in this very line, to magically resize a whole group right here with one sweep - every bandit in the ambush, the whole tavern's crowd, the entire pack circling you. Everyone living around you in range takes the same size: give the size, 0 (shin-height bottom, weakest hit) up to 4.0 (colossal); 0 to 1 shrinks in proportion, 1.0 is normal. Name one word to hit only those whose name contains it - 'bandit' catches 'Bandit Outlaw' and 'Bandit Chief' - or leave it out to sweep everyone. Careful where you stand - those who share these powers in range are swept too."
 questEditorId: PartyFavors_QST
 scriptName: PartyFavors_Followers
-executionFunctionName: SetNearbyNPCScale_Execute
+executionFunctionName: SetNearbyNPCScales_Execute
 parameterMapping:
   - type: speaker
     name: akActor

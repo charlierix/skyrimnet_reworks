@@ -1,0 +1,6 @@
+main.cpp(48): [info] ScaleformTranslationPP v1.4.1.1
+main.cpp(76): [info] loaded
+Trampoline.cpp(114): [info] Default Trampoline => 0B / 16B (00.00%)
+Trampoline.cpp(114): [info] Default Trampoline => 14B / 16B (87.50%)
+Hooks.cpp(48): [info] Installed hooks for (class Hooks::`anonymous namespace'::BSScaleformMovieLoaderEx)
+Hooks.cpp(61): [info] Installed all hooks

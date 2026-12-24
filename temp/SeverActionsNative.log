@@ -1,0 +1,853 @@
+[2026-12-23 20:06:14.979] [I] [27864] Log initialized in the SKSE log folder
+[2026-12-23 20:06:14.980] [I] [27864] SeverActionsNative v4.9.4 loading...
+[2026-12-23 20:06:14.985] [I] [27864] SeverActionsNative v4.9.4 loaded (built Dec 16 2026 06:39:30)
+[2026-12-23 20:06:14.985] [I] [27864] Papyrus functions registered
+[2026-12-23 20:06:14.985] [I] [27864] SKSE serialization registered (cosave ID: 'SVAN')
+[2026-12-23 20:06:14.986] [I] [27864] Initializing SeverActionsNative...
+[2026-12-23 20:06:14.986] [I] [27864] SeverActionsNative initialization complete
+[2026-12-23 20:06:19.530] [I] [27864] ModuleRegistry: mode Legacy - 22 of 22 modules installed
+[2026-12-23 20:06:19.814] [I] [27864] ScriptStamps: 69 script(s) checked - 69 current, 0 newer, 0 older, 0 missing, 0 unreadable
+[2026-12-23 20:06:19.814] [I] [27864] PapyrusUtilCheck: PapyrusUtil.dll is loaded
+[2026-12-23 20:06:19.814] [I] [27864] Post load — checking for NPC Names Distributor...
+[2026-12-23 20:06:19.815] [I] [27864] NPC Names Distributor not detected — using base game names only
+[2026-12-23 20:06:19.815] [I] [27864] Post load — checking for SkyrimNet plugin config API...
+[2026-12-23 20:06:19.815] [I] [27864] SkyrimNetBridge: SkyrimNet PublicAPI version 19
+[2026-12-23 20:06:19.815] [I] [27864] SkyrimNetBridge: SkyrimNet package API version 1
+[2026-12-23 20:06:19.815] [I] [27864] SkyrimNetBridge: SkyrimNet named places available
+[2026-12-23 20:06:19.815] [I] [27864] SkyrimNetBridge: v3 data query functions resolved (engagement=true, relatedActors=true, memories=true, dialogue=true, events=true, uuid=true, latestDialogue=true)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: v4 diary query functions resolved (diary=true)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: v5 memory creation resolved (addMemory=true)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: v6 actor-busy API resolved (set=true, clear=true, is=true)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: v7 scoped memory API resolved (add=false, remove=false, get=false)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: v7 world knowledge API resolved (add=true, remove=true, get=true)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: v8 custom-prompt API resolved (sendPrompt=true)
+[2026-12-23 20:06:19.816] [I] [27864] SkyrimNetBridge: Plugin config API acquired successfully
+[2026-12-23 20:06:19.816] [I] [27864] Post load — acquiring the UI host (Magelight)...
+[2026-12-23 20:06:19.820] [I] [27864] UiHost: Magelight 1.12.5 (API v4, host 11205), mod id 1
+[2026-12-23 20:06:19.821] [I] [27864] UiHost: Magelight selected (PrismaUI present for the focus mutex: true)
+[2026-12-23 20:06:19.821] [I] [27864] MagelightBridge: UI host API acquired successfully
+[2026-12-23 20:06:19.821] [I] [27864] MagelightDiaryBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightLetterBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightBrawlPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightCollectPaymentBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightArrestPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightCommissionPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightTradePromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightBountyPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightDebtPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightTagAlongPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightChallengePromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightRetainerAssignBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] MagelightTravelPromptBridge: API acquired
+[2026-12-23 20:06:19.821] [I] [27864] QuickWheelBridge: API acquired
+[2026-12-23 20:06:19.822] [I] [27864] MagelightBridge: input sink deferred - BSInputDeviceManager does not exist at this stage yet
+[2026-12-23 20:06:19.822] [I] [27864] HotkeySink: installed - 17 hotkey rows (12 papyrus, 3 native); input sink deferred to a later stage (BSInputDeviceManager not up yet)
+[2026-12-23 20:06:20.501] [I] [27864] TailorBridge: Tailor not installed
+[2026-12-23 20:07:49.825] [I] [18060] Registered string utility functions
+[2026-12-23 20:07:49.825] [I] [18060] Registered location resolver functions
+[2026-12-23 20:07:49.826] [I] [18060] Registered actor finder functions (including position snapshots)
+[2026-12-23 20:07:49.826] [I] [18060] Registered stuck detector functions
+[2026-12-23 20:07:49.826] [I] [18060] SceneBoundStore: Registered Papyrus functions
+[2026-12-23 20:07:49.828] [I] [18060] BrawlManager: Registered 5 Ext2 Papyrus functions (the teammate strip)
+[2026-12-23 20:07:49.828] [I] [18060] MagelightBountyPromptBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.828] [I] [18060] MagelightChallengePromptBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.828] [I] [18060] MagelightDebtPromptBridge: Registered 5 Papyrus functions
+[2026-12-23 20:07:49.830] [I] [18060] QuickWheelBridge: Registered 4 Papyrus functions on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.830] [I] [18060] DialoguePartnerTracker: Registered 1 Papyrus function on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.831] [I] [18060] Registered WalkWithMe functions (1 function)
+[2026-12-23 20:07:49.831] [I] [18060] CustomAIList: Registered Papyrus functions
+[2026-12-23 20:07:49.832] [I] [18060] TrespassMonitor: Registered Papyrus functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered inventory utility functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered nearby search functions (including evidence collection)
+[2026-12-23 20:07:49.832] [I] [18060] Registered FurnitureManager Papyrus functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered SandboxManager Papyrus functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered DialogueAnimManager Papyrus functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered Fertility Mode native functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered recipe database functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered alchemy database functions
+[2026-12-23 20:07:49.832] [I] [18060] Registered crime utility functions
+[2026-12-23 20:07:49.833] [I] [18060] Registered SurvivalUtils Papyrus functions
+[2026-12-23 20:07:49.833] [I] [18060] Registered collision utility functions
+[2026-12-23 20:07:49.833] [I] [18060] Registered book utility functions
+[2026-12-23 20:07:49.833] [I] [18060] Registered Dynamic Book Framework bridge functions
+[2026-12-23 20:07:49.833] [I] [18060] YieldMonitor: Registered Papyrus functions
+[2026-12-23 20:07:49.833] [I] [18060] YieldMonitor: Registered 6 Ext Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.833] [I] [18060] BrawlManager: Registered 9 Ext Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.833] [I] [18060] Registered BrawlChallengeMonitor functions (5 functions)
+[2026-12-23 20:07:49.833] [I] [18060] CeasefireMonitor: Registered Papyrus functions
+[2026-12-23 20:07:49.833] [I] [18060] CeasefireMonitor: Registered 6 Ext Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.834] [I] [18060] CombatCooldownStore: Registered 3 Ext Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.834] [I] [18060] Registered off-screen tracker functions
+[2026-12-23 20:07:49.834] [I] [18060] TeammateMonitor: Registered Papyrus functions (4 core monitoring)
+[2026-12-23 20:07:49.834] [I] [18060] Registered SituationMonitor functions (12 functions)
+[2026-12-23 20:07:49.834] [I] [18060] Registered FriendlyFireMonitor functions (5 functions)
+[2026-12-23 20:07:49.834] [I] [18060] ArrivalMonitor: Registered Papyrus functions (9 arrival monitoring)
+[2026-12-23 20:07:49.834] [I] [18060] Registered guard finder + Wave 3/8 engine API functions
+[2026-12-23 20:07:49.834] [I] [18060] PackageManager: Registered Papyrus functions (9 functions)
+[2026-12-23 20:07:49.834] [I] [18060] Registered PackageManager ext functions (1 function) on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.835] [I] [18060] HomeSandboxVerifier: Registered Papyrus functions (4 functions)
+[2026-12-23 20:07:49.835] [I] [18060] TravelOrchestrator: Registered Papyrus functions (15)
+[2026-12-23 20:07:49.835] [I] [18060] VentureMonitor: Registered 65 Papyrus functions on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.836] [I] [18060] AmbientActionScanner: registered 16 Papyrus functions on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.836] [I] [18060] MarkerStore: registered 7 Papyrus functions on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.836] [I] [18060] ScheduleTickFilter: registered 7 Papyrus functions on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.836] [I] [18060] HomeSandboxVerifier: Registered Papyrus functions (1 function) on 'SeverActionsNativeExt2'
+[2026-12-23 20:07:49.836] [I] [18060] Letters: registered 4 natives on 'SeverActionsNativeExt' and 3 on SeverActionsNativeExt2
+[2026-12-23 20:07:49.836] [I] [18060] Courier: registered 2 natives on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.836] [I] [18060] Registered crafting orchestrator functions
+[2026-12-23 20:07:49.836] [I] [18060] HealerPoll: Registered Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.836] [I] [18060] CellCatchup: Registered Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.837] [I] [18060] Registered FollowerDataStore functions (111 functions)
+[2026-12-23 20:07:49.837] [I] [18060] Registered FollowerSystemHydrator Papyrus functions (5)
+[2026-12-23 20:07:49.837] [I] [18060] BedAssignment: Registered 3 Papyrus functions
+[2026-12-23 20:07:49.837] [I] [18060] AmbientBanterScanner: Registered 8 Papyrus functions on 'SeverActionsNativeExt' (now SeverActionsNativeExt; scriptName arg='SeverActionsNative' is informational)
+[2026-12-23 20:07:49.837] [I] [18060] AmbientBanterScanner: Registered 5 Ext Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.837] [I] [18060] Registered OutfitDataStore functions (phase5: lock + presets + situations + schemaVer + DressStash + isFollowerLock)
+[2026-12-23 20:07:49.838] [I] [18060] Registered OutfitSlotStore functions on SeverActionsNative, SeverActionsNativeExt and SeverActionsNativeExt2
+[2026-12-23 20:07:49.838] [I] [18060] Registered SurvivalDataStore functions (18 functions; 9 on SeverActionsNative, 3 on SeverActionsNativeExt, 6 on SeverActionsNativeExt2)
+[2026-12-23 20:07:49.838] [I] [18060] Registered PromptAvailability functions (1 function)
+[2026-12-23 20:07:49.838] [I] [18060] Registered BlacklistStore functions (5 functions)
+[2026-12-23 20:07:49.838] [I] [18060] Registered spell database functions
+[2026-12-23 20:07:49.838] [I] [18060] SpellDB: Registered 4 shout-teaching functions
+[2026-12-23 20:07:49.838] [I] [18060] Registered spell cast manager functions
+[2026-12-23 20:07:49.838] [I] [18060] Registered ArmorCatalog functions (3 functions)
+[2026-12-23 20:07:49.838] [I] [18060] Registered SkyrimNet bridge functions (config + PublicAPI data queries + memory + reputation queue)
+[2026-12-23 20:07:49.838] [I] [18060] Registered UI bridge functions (16 functions; 2 on SeverActionsNativeExt2)
+[2026-12-23 20:07:49.838] [I] [18060] MagelightDiaryBridge: Registered Papyrus functions
+[2026-12-23 20:07:49.838] [I] [18060] MagelightBrawlPromptBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.838] [I] [18060] MagelightCollectPaymentBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.839] [I] [18060] MagelightArrestPromptBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.839] [I] [18060] MagelightRetainerAssignBridge: Registered 4 Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.839] [I] [18060] MagelightTravelPromptBridge: Registered 4 Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.839] [I] [18060] Registered UI data builder functions (15 functions)
+[2026-12-23 20:07:49.839] [I] [18060] Registered UI data gatherer functions (12 functions; 4 on SeverActionsNativeExt, 4 on SeverActionsNativeExt2)
+[2026-12-23 20:07:49.839] [I] [18060] Registered OffScreenLifeDataStore functions (16 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered item resolver functions (2 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered home search & evidence functions
+[2026-12-23 20:07:49.840] [I] [18060] Registered PropertyOwnership functions
+[2026-12-23 20:07:49.840] [I] [18060] Registered PropertyStore functions (2 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered KnowledgeStore functions (1 function)
+[2026-12-23 20:07:49.840] [I] [18060] Registered QuestAwarenessStore functions (11 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered ArrestSessionStore functions (16 functions; 2 on SeverActionsNativeExt)
+[2026-12-23 20:07:49.840] [I] [18060] Registered PersuasionMonitor functions (4 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered ResistArrestMonitor functions (3 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered EscortPackageReapplier functions (3 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered HoldResolver functions
+[2026-12-23 20:07:49.840] [I] [18060] Registered JailedNPCStore functions (9 functions)
+[2026-12-23 20:07:49.840] [I] [18060] Registered BountyStore functions (14 functions)
+[2026-12-23 20:07:49.840] [I] [18060] KidnapStore: Registered Papyrus functions on 'SeverActionsNativeExt'
+[2026-12-23 20:07:49.841] [I] [18060] Registered DebtStore functions (42 functions; 41 on SeverActionsNativeExt, 1 on SeverActionsNativeExt2)
+[2026-12-23 20:07:49.841] [I] [18060] Registered LedgerStore functions (4 functions)
+[2026-12-23 20:07:49.841] [I] [18060] Registered CommissionStore functions (30 functions)
+[2026-12-23 20:07:49.841] [I] [18060] MagelightCommissionPromptBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.841] [I] [18060] MagelightTradePromptBridge: Registered 4 Papyrus functions
+[2026-12-23 20:07:49.841] [I] [18060] TaskletAllowlist: 97 native(s) callable from tasklets
+[2026-12-23 20:07:49.841] [I] [18060] Registered all Papyrus native functions for SeverActionsNative
+[2026-12-23 20:09:18.912] [I] [19628] Data loaded — initializing native subsystems...
+[2026-12-23 20:09:18.913] [I] [19628] ModuleRegistry: mode Legacy - 22 of 22 modules installed
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('owned_properties') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('custom_bio_blocks') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('custom_bio_blocks_seen') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_known_adult') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_intimate_persona') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_intimate_trade') registered
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_intimacy_stance') registered
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('conditional_knowledge') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_sever_follower') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_follow_state') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_camp_held') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_has_appearance_state') returned true (PublicHasDecorator true)
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_travel_allowed') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_furniture_taken') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_hidden_items') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_ambush_thug') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_tax_collector') returned true
+[2026-12-23 20:09:18.913] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_audit_refuses_follow') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('tax_audit_state') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('tax_audit_pending') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('tax_audit_script') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('tax_demand') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_kidnap_enabled') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_restrain_enabled') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('kidnap_context') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_kidnap_leash') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_kidnap_victim') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('has_captive_in_hand') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_holds_captive') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: Registered 7 follower-state decorators (Phase 5a)
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('quest_awareness') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('tracked_bounty') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_is_escorted_prisoner') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_in_custody') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_recruit_request') returned true
+[2026-12-23 20:09:18.914] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_recruit_declines') returned true
+[2026-12-23 20:09:18.915] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_parley_role') returned true
+[2026-12-23 20:09:18.915] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_parley_state') returned true
+[2026-12-23 20:09:18.915] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_is_dispatched') returned true
+[2026-12-23 20:09:18.915] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('fence_crime_notice') returned true
+[2026-12-23 20:09:18.916] [I] [19628] SkyrimNetBridge: Registered Enterprises decorators (retainer_status, enterprises_summary, has_pending_payout, has_arrears, has_loan_ask, has_loan_debt, has_raise_ask, sever_former_retainer, sever_retainer_letter, retainer_grievance, retainer_hearing, retainer_inspection)
+[2026-12-23 20:09:18.916] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_hold_name') returned true
+[2026-12-23 20:09:18.916] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_jarl') returned true
+[2026-12-23 20:09:18.916] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_hold_noble') returned true
+[2026-12-23 20:09:18.916] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_guard') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('hold_tax_rate') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('is_guard_or_authority') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('outfit_context') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_combat_cooldown') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_letter_writing') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_missing_limb') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_missing_limb_seen') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_wounded_nearby') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_recent_foes') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_reputation_blurb') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_in_scene') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_on_errand') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_at_shop') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_brawl_state') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_companion_opinions') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_life_event_history') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_player_blurb') returned true
+[2026-12-23 20:09:18.917] [I] [19628] SkyrimNetBridge: registered relationship-assess watermark decorators (event=true memory=true diary=true)
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_life_summary') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_story_place') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_work_location') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_play_location') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_attending') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_attended_by') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_hunger') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_fatigue') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_cold') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('player_familiarity') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('get_arousal_state') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('debt_context') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('debt_complaints') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_is_creditor') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('sever_is_debtor') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('crafting_commission') returned true
+[2026-12-23 20:09:18.918] [I] [19628] SkyrimNetBridge: PublicRegisterDecorator('has_ready_commission') returned true
+[2026-12-23 20:09:18.925] [I] [19628] BioBlockStore: library loaded — 181 block(s), 10 tab(s), 0 legacy seed NPC(s), 0 faction rule(s), 0 NPC(s) with every-save blocks, 0 provided block(s) hidden by the player
+[2026-12-23 20:09:18.932] [I] [19628] BioBlockStore: 180 shipped block(s) in 2 starter pack(s)
+[2026-12-23 20:09:18.938] [I] [19628] FurnitureManager: Registered for cell events
+[2026-12-23 20:09:18.938] [I] [19628] FurnitureManager: Registered for menu events
+[2026-12-23 20:09:18.938] [I] [19628] FurnitureManager: Registered for input events
+[2026-12-23 20:09:18.938] [I] [19628] FurnitureManager initialized
+[2026-12-23 20:09:18.938] [I] [19628] FurnitureOccupancy initialized (furniture event + heartbeat)
+[2026-12-23 20:09:18.939] [I] [19628] TravelOrchestrator: Registered speed packages walk=CE07C068 jog=CE07C069 run=CE076F60 default=CE076F60
+[2026-12-23 20:09:18.939] [I] [19628] CustomAIList: 78 entries loaded (77 editorIDs); SPID present - native fallback supplements it
+[2026-12-23 20:09:18.939] [I] [19628] BlacklistStore: 0 undress protection list file(s) in Data\SKSE\Plugins\SeverActions\UndressProtection: 0 entries (0 not in this load order)
+[2026-12-23 20:09:18.940] [I] [19628] TrespassMonitor: VR runtime - vfunc index unverified, keeping vanilla trespass
+[2026-12-23 20:09:18.940] [I] [19628] CombatSpellPreference: combat spell score hook installed (15 caster vtables, slot 0x0C)
+[2026-12-23 20:09:18.940] [I] [19628] WeaponStrict: combat weapon score hook installed (18 item vtables, slot 0x0C)
+[2026-12-23 20:09:18.940] [I] [19628] SandboxManager: Registered for TESCellFullyLoadedEvent
+[2026-12-23 20:09:18.940] [I] [19628] SandboxManager: Registered for input events
+[2026-12-23 20:09:18.940] [I] [19628] SandboxManager initialized
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager: Registered for input events
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager: Using 4 vanilla dialogue animation events
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager:   [0] IdleDialogueStart
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager:   [1] IdleDialogueAngryStart
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager:   [2] IdleDialogueExpressiveStart
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager:   [3] IdleDialogueHappyStart
+[2026-12-23 20:09:18.940] [I] [19628] DialogueAnimManager initialized
+[2026-12-23 20:09:18.940] [I] [19628] SurvivalUtils: Registered for TESEquipEvent
+[2026-12-23 20:09:18.940] [I] [19628] SurvivalUtils initialized
+[2026-12-23 20:09:18.940] [I] [19628] SunHelmWaterskins: SunHelm found, an NPC's drink leaves the next waterskin
+[2026-12-23 20:09:18.941] [I] [19628] OutfitDataStore: Registered for TESCellFullyLoadedEvent + TESObjectLoadedEvent
+[2026-12-23 20:09:18.941] [I] [19628] OutfitSettle: registered the sleep-stop, Sleep/Wait Menu, combat and container sinks
+[2026-12-23 20:09:18.941] [I] [19628] StripCover: registered the equip and container sinks
+[2026-12-23 20:09:18.941] [I] [19628] PropertyOwnership: registered container + cell-loaded sinks
+[2026-12-23 20:09:18.941] [I] [19628] GoldDeltaMonitor: registered TESContainerChangedEvent sink
+[2026-12-23 20:09:18.941] [I] [19628] ForeignOutfitMarks: registered TESContainerChangedEvent sink
+[2026-12-23 20:09:18.941] [I] [19628] VanillaFollowTopicMonitor: registered TESTopicInfoEvent sink
+[2026-12-23 20:09:18.941] [I] [19628] DialoguePartnerTracker: registered MenuOpenCloseEvent sink
+[2026-12-23 20:09:18.941] [I] [19628] Initializing outfit slot store...
+[2026-12-23 20:09:18.944] [I] [19628] OutfitSlotStore: Indexed 1600 outfits, 1600 lvlitems; linked 1600, flagged 1600; 200 of 200 slots usable
+[2026-12-23 20:09:18.944] [I] [19628] LentKeys: reading keys only (VR 1.4.15.0) - the ExtraUniqueID vtable's RTTI names ExtraUniqueID, but new lent copies are not tagged on VR, so their take-backs take plain copies as before
+[2026-12-23 20:09:18.944] [I] [19628] BondageBridge: resolved 0 bondage-control faction(s) of 4 candidates
+[2026-12-23 20:09:18.949] [I] [19628] SettingsStore: loaded 30 global setting(s) from %USERPROFILE%\Documents\My Games\Skyrim VR\SKSE\SeverActions_Settings.json
+[2026-12-23 20:09:18.949] [I] [19628] Eager-loading database subsystems...
+[2026-12-23 20:09:18.958] [I] [19628] L10n: loaded 10 languages
+[2026-12-23 20:09:18.958] [I] [19628] L10n: native strings in 'en' from the game's language (845 keys; game 'en', UI 'auto')
+[2026-12-23 20:09:18.959] [I] [19628] SpellDB: Scanning spell items...
+[2026-12-23 20:09:18.959] [I] [19628] SpellDB: 3608 spell tome(s) index 821 distinct spell(s)
+[2026-12-23 20:09:18.963] [I] [19628] SpellDB: Scanned 4774 spell records, filtered 1930 non-castable
+[2026-12-23 20:09:18.964] [I] [19628] SpellDB: Indexed 2798 castable spells:
+[2026-12-23 20:09:18.964] [I] [19628]   - Destruction: 984
+[2026-12-23 20:09:18.964] [I] [19628]   - Restoration: 328
+[2026-12-23 20:09:18.964] [I] [19628]   - Alteration: 178
+[2026-12-23 20:09:18.964] [I] [19628]   - Illusion: 147
+[2026-12-23 20:09:18.964] [I] [19628]   - Conjuration: 328
+[2026-12-23 20:09:18.964] [I] [19628]   - Enchanting: 0
+[2026-12-23 20:09:18.964] [I] [19628]   - Other/None: 833
+[2026-12-23 20:09:18.964] [I] [19628]   - hand-locked (NPC-only LH/RH variants): 294
+[2026-12-23 20:09:18.964] [I] [19628]   - tome-taught (player-learnable): 817
+[2026-12-23 20:09:18.964] [I] [19628]   - tome name index: 805 entries
+[2026-12-23 20:09:18.964] [I] [19628] RecipeDB: Scanning constructible objects...
+[2026-12-23 20:09:18.970] [I] [19628] RecipeDB: Scanned 10389 COBJ records
+[2026-12-23 20:09:18.970] [I] [19628] RecipeDB: Found 10364 recipes total:
+[2026-12-23 20:09:18.970] [I] [19628]   - Cooking: 161
+[2026-12-23 20:09:18.970] [I] [19628]   - Smithing: 3189
+[2026-12-23 20:09:18.970] [I] [19628]   - Smelting: 24
+[2026-12-23 20:09:18.970] [I] [19628]   - Tanning: 1007
+[2026-12-23 20:09:18.970] [I] [19628]   - Tempering: 4098
+[2026-12-23 20:09:18.970] [I] [19628]   - Other/Unknown: 1885
+[2026-12-23 20:09:18.970] [I] [19628] AlchemyDB: Scanning alchemy items...
+[2026-12-23 20:09:18.971] [I] [19628] AlchemyDB: Scan complete
+[2026-12-23 20:09:18.971] [I] [19628]   - Potions: 313
+[2026-12-23 20:09:18.971] [I] [19628]   - Poisons: 104
+[2026-12-23 20:09:18.971] [I] [19628]   - Foods: 177
+[2026-12-23 20:09:18.971] [I] [19628]   - Drinks: 49
+[2026-12-23 20:09:18.971] [I] [19628]   - Ingredients: 154
+[2026-12-23 20:09:18.971] [I] [19628]   - Total: 797
+[2026-12-23 20:09:18.971] [I] [19628] ArmorCatalog: Scanning armor records...
+[2026-12-23 20:09:18.985] [I] [19628] ArmorCatalog: Scanned 12771 records, indexed 10876 armor pieces from 164 plugins (skipped: 1895 nameless, 0 deleted, 0 Levy - enterprises absent)
+[2026-12-23 20:09:18.985] [I] [19628] WeaponCatalog: Scanning weapon records...
+[2026-12-23 20:09:18.993] [I] [19628] WeaponCatalog: Scanned 7166 records, indexed 7115 weapons from 79 plugins (skipped: 51 nameless, 0 deleted, 0 Levy - enterprises absent)
+[2026-12-23 20:09:19.016] [I] [19628] ItemCatalog: indexed 26777 items (7285 in the Misc band)
+[2026-12-23 20:09:19.017] [I] [19628] LocationResolver: Scanning game records...
+[2026-12-23 20:09:19.022] [I] [19628] LocationResolver: Building door-to-cell index...
+[2026-12-23 20:09:19.144] [I] [19628] LocationResolver: Door index built - scanned 4362 doors, found 1081 interior->exterior mappings, 63 city gate(s) in 35 city worldspace(s) (city teleport doors 426: far door unresolved 0, far side interior 335, far side the city itself 28, far worldspace left to resolve live 0)
+[2026-12-23 20:09:19.177] [I] [19628] LocationResolver: Location index built - 165196 persistent refs, 520 locations, 2129 persistent actors, 0 location ref(s) outside their worldspace skipped
+[2026-12-23 20:09:19.181] [I] [19628] LocationResolver: Indexed 1496 cells (84 disambiguated), 1270 locations, 2766 total entries, 1081 door mappings
+[2026-12-23 20:09:19.182] [I] [19628] Database subsystems initialized
+[2026-12-23 20:09:19.182] [I] [19628] Scanning SkyrimNet prompts directory...
+[2026-12-23 20:09:19.410] [I] [19628] PromptAvailability: scan complete — 13/13 prompts present
+[2026-12-23 20:09:19.410] [I] [19628] Initializing actor finder (name index)...
+[2026-12-23 20:09:19.411] [I] [19628] ActorFinder: Scanning NPC records (name index)...
+[2026-12-23 20:09:19.419] [I] [19628] ActorFinder: Skipped 36 mannequin NPC records from name index
+[2026-12-23 20:09:19.419] [I] [19628] ActorFinder: Resolved 616 duplicate unique NPC name conflicts (preferred lower FormID)
+[2026-12-23 20:09:19.419] [I] [19628] ActorFinder: Registered for cell detach events (position snapshots)
+[2026-12-23 20:09:19.419] [I] [19628] ActorFinder: Name index ready — 10132 NPCs (2796 unique)
+[2026-12-23 20:09:19.419] [I] [19628] Launching background cell mapping scan...
+[2026-12-23 20:09:19.420] [I] [19628] LetterDescHook: ImmersiveReading.dll detected - hook skipped (BookMenu-close CTD interaction, field report 2026-08-14); Prisma letter reader stays active
+[2026-12-23 20:09:19.420] [I] [19628] Initializing DBF bridge...
+[2026-12-23 20:09:19.420] [I] [19628] DBFBridge: Dynamic Book Framework.esp not found — integration disabled
+[2026-12-23 20:09:19.420] [I] [19628] Dynamic Book Framework not detected — standard book text only
+[2026-12-23 20:09:19.420] [I] [19628] Initializing yield monitor...
+[2026-12-23 20:09:19.420] [I] [19628] YieldMonitor: Registered for TESHitEvent + TESObjectLoadedEvent
+[2026-12-23 20:09:19.420] [I] [19628] YieldMonitor initialized (hit threshold: 3)
+[2026-12-23 20:09:19.420] [I] [19628] Initializing brawl manager...
+[2026-12-23 20:09:19.420] [I] [19628] BrawlManager: Registered for Equip/Bleedout/Hit events
+[2026-12-23 20:09:19.420] [I] [19628] BrawlManager: Registered for InputEvent heartbeat
+[2026-12-23 20:09:19.420] [I] [19628] BrawlManager: Cached DGIntimidateFaction = 0004CFA6
+[2026-12-23 20:09:19.420] [I] [19628] BrawlManager: Cached csWEBrawler = 0010555D
+[2026-12-23 20:09:19.420] [I] [19628] Initializing brawl challenge monitor...
+[2026-12-23 20:09:19.420] [I] [19628] BrawlChallengeMonitor: registered for InputEvents
+[2026-12-23 20:09:19.420] [I] [19628] Initializing duel manager...
+[2026-12-23 20:09:19.420] [I] [19628] DuelManager: registered for TESHitEvent
+[2026-12-23 20:09:19.420] [I] [19628] Initializing ceasefire monitor...
+[2026-12-23 20:09:19.420] [I] [19628] CeasefireMonitor: Registered for TESHitEvent + TESCombatEvent + TESObjectLoadedEvent
+[2026-12-23 20:09:19.420] [I] [19628] CeasefireMonitor initialized
+[2026-12-23 20:09:19.420] [I] [19628] TruceMonitor: registered (cell-attach sink + 3000ms backup heartbeat, radius 8000u)
+[2026-12-23 20:09:19.420] [I] [28340] ActorFinder: Starting background cell mapping scan...
+[2026-12-23 20:09:19.420] [I] [28340] ActorFinder: Scanning 964101 total forms for NPC placement...
+[2026-12-23 20:09:19.421] [I] [28340] ActorFinder: Could not map 'Ra'zhinda' (base 0001B1D3) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.421] [I] [28340] ActorFinder: Could not map 'Auryen Morellus' (base 08270365) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.421] [I] [28340] ActorFinder: Could not map 'Fairwen' (base FE74E800) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.421] [I] [28340] ActorFinder: Could not map 'Fenrig' (base 00038287) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Virvelvind' (base 7214A4ED) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Frofnir Trollsbane' (base 0003E8AD) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Tough Old Bear' (base 6E0942E8) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Sabre Cat Guardian Spirit' (base 000E7EAD) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Y'tharil' (base 140CB642) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Tusky' (base 14058EA4) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.422] [I] [28340] ActorFinder: Could not map 'Fisherman' (base 780101D9) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Madras' (base 08270368) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Mirae' (base FE749800) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Riften Guard' (base FE22385C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Hrongar the Bow-Stringer' (base 141A9125) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Faraelyn' (base FE2F9828) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Madras' (base 084D1807) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Freja Eyjolfsdottir' (base FE723800) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.423] [I] [28340] ActorFinder: Could not map 'Mikayla' (base FE71A800) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.424] [I] [28340] ActorFinder: Could not map 'Ganniel' (base FE71B800) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.424] [I] [28340] ActorFinder: Could not map 'Shimmerscale' (base 4A06172C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.424] [I] [28340] ActorFinder: Could not map 'Glathriel' (base 1400D6EE) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.424] [I] [28340] ActorFinder: Could not map 'Karl the Excavator' (base C30244A1) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.424] [I] [28340] ActorFinder: Could not map 'Feral Draugr' (base 87000DE5) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Paarthurnax' (base 0003C57C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Misha' (base 141D3602) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Toderik' (base 4A0942B2) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Farlan' (base C3089716) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Latoria' (base 0827036A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Eyjsla' (base FE2FB80A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Traveler' (base FE22385B) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.425] [I] [28340] ActorFinder: Could not map 'Patero Marassi' (base 084D1808) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Lleyara' (base 1403E916) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Riften Guard' (base FE22385D) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Beatrice' (base 1405F77C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'S'gazi' (base 4607AF34) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Guloth' (base 461415D4) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Thunder' (base FE2528F6) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Ma'dran' (base 0001B1D1) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Unfortunate Hunter' (base 6E0C1C63) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.426] [I] [19628] TruceSkip: 1 place(s) and 0 NPC(s) skipped (0 entries not loaded)
+[2026-12-23 20:09:19.426] [I] [19628] CampStore: registered (death sink)
+[2026-12-23 20:09:19.426] [I] [28340] ActorFinder: Could not map 'Alduin' (base 0004424A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.427] [I] [19628] DismemberAwareness: Dismembering Framework found - deaths near the player are checked
+[2026-12-23 20:09:19.427] [I] [28340] ActorFinder: Could not map 'Rinori Imaryn' (base 1417DC3A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.427] [I] [28340] ActorFinder: Could not map 'Stormcloak Soldier' (base FE223820) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.427] [I] [28340] ActorFinder: Could not map 'Okapi' (base FE252B06) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.427] [I] [28340] ActorFinder: Could not map 'Mammoth Guardian Spirit' (base 000E7EAF) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.427] [I] [28340] ActorFinder: Could not map 'High King Torygg' (base A0077AC9) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.427] [I] [28340] ActorFinder: Could not map 'Brandrel the Berserker' (base FE22385A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Fjord' (base 140CDC75) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Anjiir' (base 6D0EC014) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Eyjsla' (base FE2FB80A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Kjalnar' (base FE2FB845) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Illdnja' (base FE2FB848) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Illdnja' (base FE2FB848) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Fjora' (base FE2FBB57) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Frida the Younger' (base 81296CD7) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Treads-the-Ashes' (base 14312F73) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Ugshar' (base FE1EAE77) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Laura Ravencrone' (base A026F204) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Nord' (base 14312F78) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [3440] EmploymentRegistry: curation — 251 assigns, 2 blocked workers
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Zebra' (base FE252B03) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.428] [I] [28340] ActorFinder: Could not map 'Kyre Oldenson' (base 08270367) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Renni' (base 141D2AB7) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Shinkicker' (base FE25295F) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Truffles' (base FE252965) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Whinnie' (base FE252966) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Black Beauty' (base FE252925) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Celestial Unicorn' (base FE252918) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Ruin' (base FE25290F) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Kelpie' (base FE252919) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Eldar Voreyn' (base 1402E210) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Wraith' (base FE25290D) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Meresine' (base 1425EAB6) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Imperial Archer' (base FE22381B) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Stormcloak Soldier' (base FE22381E) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Imperial Soldier' (base FE22381D) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Stormcloak Commander' (base FE22381F) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Imperial Archer' (base FE223821) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Imperial Soldier' (base FE22381C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Ameana' (base FE2F9844) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Child' (base 1421746A) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.429] [I] [28340] ActorFinder: Could not map 'Ursine Guardian' (base 000E7EA9) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Dakkug' (base FE1EAD1F) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Palonimo' (base 7D0D2AD2) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Rakkhat' (base FE71BD61) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Kjalnar' (base FE2FB845) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Bryldir' (base FE2FB808) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Latoria' (base 084D1806) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Ma'jhad' (base 0001B1D5) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Gleda the Goat' (base 0001CB2C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Mauelis Phians' (base FE1D0C42) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Karita' (base 000BC07C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.430] [I] [28340] ActorFinder: Could not map 'Santus' (base FE06183C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.431] [I] [28340] ActorFinder: Could not map 'Prisoner' (base 00000007) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.431] [I] [28340] ActorFinder: Could not map 'Dro'bar' (base 142A24AB) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.431] [I] [28340] ActorFinder: Could not map 'Bryldir' (base FE2FB808) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.431] [I] [28340] ActorFinder: Could not map 'Eriana' (base 08270369) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.431] [I] [28340] ActorFinder: Could not map 'Misha' (base 141CD224) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.431] [I] [28340] ActorFinder: Could not map 'Nasrin' (base 141D9C93) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Nord' (base 14312F77) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Kyre Oldenson' (base 084D1805) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Courier' (base 00039F83) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Brakh' (base 140C2D78) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Carmella' (base 1401DE4D) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Argus Fenneric' (base 0812156C) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.432] [I] [28340] ActorFinder: Could not map 'Shelah' (base 461415D6) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Utei' (base 1424CEDC) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Alduin' (base 00032B94) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Thief' (base 000E93D3) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Auryen Morellus' (base 084D1803) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Niklas' (base FE061838) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Knight-Vigilant Baldra' (base 4A0EFAB2) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Grok' (base 0001F3BB) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.433] [I] [28340] ActorFinder: Could not map 'Hesirnar' (base 4607AF2B) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.434] [I] [28340] ActorFinder: Could not map 'Brun Jaw-Crusher' (base 141A8B2D) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.434] [I] [28340] ActorFinder: Could not map 'Urzub' (base 1405F780) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.434] [I] [28340] ActorFinder: Could not map 'Ghagash' (base 461415D5) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.434] [I] [28340] ActorFinder: Could not map 'Eriana' (base 084D1804) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.434] [I] [28340] ActorFinder: Could not map 'Hulgard the Hawk' (base FE223859) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.434] [I] [28340] ActorFinder: Could not map 'Torben' (base FE2FB933) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.435] [I] [28340] ActorFinder: Could not map 'Hjolm' (base 141A8B4E) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.435] [I] [28340] ActorFinder: Could not map 'Asplund' (base FE2F9843) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.435] [I] [28340] ActorFinder: Could not map 'Frygg' (base 141A8B80) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.435] [I] [28340] ActorFinder: Could not map 'Sevrilla the Mute' (base 141A8B2E) at kDataLoaded - queued for post-load rescan
+[2026-12-23 20:09:19.435] [I] [28340] ActorFinder: NPC-to-cell index: 964101 total forms, scanned 8481 actor refs, found 2216 unique NPC refs, mapped 2093 to locations, 119 unmapped (queued for rescan)
+[2026-12-23 20:09:19.442] [I] [28340] ActorFinder: Home index: mapped 1763 unique NPCs to home cells via sleep packages
+[2026-12-23 20:09:19.442] [I] [28340] ActorFinder: Background cell mapping complete — 2093 cell-mapped, 1763 home-mapped
+[2026-12-23 20:09:19.446] [I] [3440] EmploymentRegistry: 251 bios parsed, 140 edges (0 explicit / 0 workplace / 140 curated), 111 dropped-unresolved, 215 candidate NPCs
+EmploymentRegistry:   Hjoromir -> Delphine (trader, 140g/wk)
+EmploymentRegistry:   Dravynea the Stoneweaver -> Kjeld (worker, 100g/wk)
+EmploymentRegistry:   Drovas Relvi -> Geldis Sadri (worker, 100g/wk)
+EmploymentRegistry:   Mikael -> Hulda (bard, 90g/wk)
+EmploymentRegistry:   Reunald -> Iddra (worker, 100g/wk)
+EmploymentRegistry:   Kai Wet-Pommel -> Korir (military advisor, 175g/wk)
+EmploymentRegistry:   Anuriel -> Laila Law-Giver (steward, 200g/wk)
+EmploymentRegistry:   Legate Emmanuel Admand -> Igmund (military advisor, 175g/wk)
+EmploymentRegistry:   Gorm -> Idgrod Ravencrone (housecarl, 175g/wk)
+EmploymentRegistry:   Calcelmo -> Igmund (court wizard, 200g/wk)
+EmploymentRegistry:   Proventus Avenicci -> Balgruuf the Greater (steward, 200g/wk)
+EmploymentRegistry:   Orgnar -> Delphine (barkeeper, 110g/wk)
+EmploymentRegistry:   Erik -> Rorik (farmhand, 90g/wk)
+EmploymentRegistry:   Bassianus Axius -> Klimmek (worker, 100g/wk)
+EmploymentRegistry:   Devran -> Maven Black-Briar (inn staff, 110g/wk)
+EmploymentRegistry:   Fianna -> Balgruuf the Greater (servant, 90g/wk)
+EmploymentRegistry:   Farengar Secret-Fire -> Balgruuf the Greater (court wizard, 200g/wk)
+EmploymentRegistry:   Malborn -> Elenwen (worker, 100g/wk)
+EmploymentRegistry:   Gonnar Oath-Giver -> Laila Law-Giver (military advisor, 175g/wk)
+EmploymentRegistry:   Adelaisa Vendicci -> Vittoria Vici (worker, 100g/wk)
+[2026-12-23 20:09:19.530] [I] [19628] LivingDismember: equip detours - EquipObject on, EquipSpell on
+[2026-12-23 20:09:19.530] [I] [19628] LivingDismember: VR - the attack-hand hook's vtable slot is unverified there, not installed
+[2026-12-23 20:09:19.530] [I] [19628] LivingDismember: ready (off until the livingDismember setting is on)
+[2026-12-23 20:09:19.530] [I] [19628] Initializing friendly-fire monitor...
+[2026-12-23 20:09:19.530] [I] [19628] FriendlyFireMonitor: load order ally-hit settings 1000 (combat) / 5 (out of combat)
+[2026-12-23 20:09:19.530] [I] [19628] FriendlyFireMonitor: Registered for TESHitEvent + TESCombatEvent + the input heartbeat
+[2026-12-23 20:09:19.530] [I] [19628] RetainerDefense: registered for TESCombatEvent, TESHitEvent and the input heartbeat
+[2026-12-23 20:09:19.530] [I] [19628] Initializing forced-combat monitor...
+[2026-12-23 20:09:19.530] [I] [19628] ForcedCombatMonitor: Registered for TESCombatEvent
+[2026-12-23 20:09:19.530] [I] [19628] Initializing teammate monitor...
+[2026-12-23 20:09:19.530] [I] [19628] TeammateMonitor: Registered for input events
+[2026-12-23 20:09:19.530] [I] [19628] TeammateMonitor: Registered for TESPackageEvent
+[2026-12-23 20:09:19.530] [I] [19628] TeammateMonitor initialized (scan interval: 1000ms)
+[2026-12-23 20:09:19.530] [I] [19628] Initializing situation monitor...
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Cached keyword 'LocTypeCity'
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Cached keyword 'LocTypeTown'
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Cached keyword 'LocTypeSettlement'
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Cached keyword 'LocTypeHabitation'
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Cached safe interior keyword 'LocTypePlayerHouse'
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Cached 4 town keywords, 1 safe interior keywords
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Registered for input events
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor: Registered for cell-load (+ fast-travel on SE/AE) events
+[2026-12-23 20:09:19.531] [I] [19628] SituationMonitor initialized (scan: 3000ms, stability: 5000ms)
+[2026-12-23 20:09:19.531] [I] [19628] HoldResolver: 9 of 9 holds seeded at kDataLoaded
+[2026-12-23 20:09:19.531] [I] [19628] Initializing arrest session store...
+[2026-12-23 20:09:19.531] [I] [19628] ArrestSessionStore: Watchdog registered for InputEvents
+[2026-12-23 20:09:19.531] [I] [19628] Initializing jailed NPC store...
+[2026-12-23 20:09:19.531] [I] [19628] JailedNPCStore: TESDeathEvent sink registered
+[2026-12-23 20:09:19.531] [I] [19628] Initializing arrival monitor...
+[2026-12-23 20:09:19.531] [I] [19628] ArrivalMonitor: Registered for input events
+[2026-12-23 20:09:19.531] [I] [19628] ArrivalMonitor initialized (check interval: 1000ms, grace: 2000ms)
+[2026-12-23 20:09:19.531] [I] [19628] Initializing persuasion monitor...
+[2026-12-23 20:09:19.531] [I] [19628] PersuasionMonitor: registered for InputEvents
+[2026-12-23 20:09:19.531] [I] [19628] ParleyDriver: registered for InputEvents and hits
+[2026-12-23 20:09:19.531] [I] [19628] Initializing resist-arrest monitor...
+[2026-12-23 20:09:19.531] [I] [19628] ResistArrestMonitor: registered for TESCombatEvent
+[2026-12-23 20:09:19.531] [I] [19628] ResistArrestMonitor: registered InputEvent watchdog
+[2026-12-23 20:09:19.531] [I] [19628] Initializing escort package reapplier...
+[2026-12-23 20:09:19.531] [I] [19628] EscortPackageReapplier: registered for TESCellAttachDetachEvent + TESCombatEvent
+[2026-12-23 20:09:19.531] [I] [19628] Initializing offscreen escort finalizer...
+[2026-12-23 20:09:19.531] [I] [19628] OffscreenEscortFinalizer: registered for TESCellAttachDetachEvent
+[2026-12-23 20:09:19.531] [I] [19628] Initializing guard finder...
+[2026-12-23 20:09:19.531] [I] [19628] GuardFinder: Initialized with 8 guard factions
+[2026-12-23 20:09:19.531] [I] [19628] Initializing package manager...
+[2026-12-23 20:09:19.531] [I] [19628] PackageManager: Registered for TESDeathEvent and TESObjectLoadedEvent
+[2026-12-23 20:09:19.531] [I] [19628] PackageManager: Registered for InputEvent heartbeat
+[2026-12-23 20:09:19.531] [I] [19628] PackageManager: Initialized — cosave persistence active
+[2026-12-23 20:09:19.531] [I] [19628] Initializing travel orchestrator...
+[2026-12-23 20:09:19.532] [I] [19628] TravelOrchestrator: Registered for InputEvent heartbeat
+[2026-12-23 20:09:19.532] [I] [19628] TravelOrchestrator: Registered for TESDeathEvent
+[2026-12-23 20:09:19.532] [I] [19628] TravelOrchestrator: Initialized (tick=1000ms, departure-grace=2000ms)
+[2026-12-23 20:09:19.543] [I] [19628] RoadRouter: loaded 1830 nodes / 1772 edges — road routing ACTIVE (P0 spike)
+[2026-12-23 20:09:19.543] [I] [19628] CourierManager initialized
+[2026-12-23 20:09:19.543] [I] [19628] Initializing crafting orchestrator (skeleton)...
+[2026-12-23 20:09:19.543] [I] [19628] CraftingOrchestrator: InputEvent sink registered
+[2026-12-23 20:09:19.543] [I] [19628] CraftingOrchestrator: ModCallbackEvent sink registered
+[2026-12-23 20:09:19.543] [I] [19628] Initializing home sandbox verifier...
+[2026-12-23 20:09:19.543] [I] [19628] HomeSandboxVerifier: Registered for InputEvent heartbeat (scan interval 10000ms)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing follower vital guard...
+[2026-12-23 20:09:19.543] [I] [19628] FollowerVitalGuard: registered for InputEvent heartbeat (15000ms)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing combat spoils scanner...
+[2026-12-23 20:09:19.543] [I] [19628] CombatSpoilsScanner: registered for InputEvent heartbeat (2000ms)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing follow drift monitor...
+[2026-12-23 20:09:19.543] [I] [19628] FollowDriftMonitor: Registered for InputEvent heartbeat (scan interval 5000ms)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing venture monitor (Enterprises)...
+[2026-12-23 20:09:19.543] [I] [19628] VentureMonitor: Registered for InputEvent heartbeat (check interval 30000ms)
+[2026-12-23 20:09:19.543] [I] [19628] VentureMonitor: Registered for TESObjectLoadedEvent (buyer-equip heal)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing healer poll...
+[2026-12-23 20:09:19.543] [I] [19628] HealerPoll: Registered for input events
+[2026-12-23 20:09:19.543] [I] [19628] HealerPoll: Registered for TESEnterBleedoutEvent (bleedout fail-safe)
+[2026-12-23 20:09:19.543] [I] [19628] HealerPoll initialized (interval: 1000ms, range: 2400u)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing cell catchup...
+[2026-12-23 20:09:19.543] [I] [19628] CellCatchup: Registered for TESCellFullyLoadedEvent
+[2026-12-23 20:09:19.543] [I] [19628] CellCatchup: Registered for InputEvent (heartbeat)
+[2026-12-23 20:09:19.543] [I] [19628] CellCatchup initialized (grace=1500ms, max=16, radius=100u)
+[2026-12-23 20:09:19.543] [I] [19628] Initializing knowledge store factions...
+[2026-12-23 20:09:19.548] [I] [19628] KnowledgeStore: Initialized faction cache for 71 groups, 3061 factions scanned (3061 with EditorID, 0 fallback)
+[2026-12-23 20:09:19.548] [I] [19628] Initializing quest awareness store...
+[2026-12-23 20:09:19.548] [I] [19628] QuestAwarenessStore: Registered for TESQuestStageEvent + TESQuestStartStopEvent
+[2026-12-23 20:09:19.548] [I] [19628] QuestAwarenessStore initialized (event-driven)
+[2026-12-23 20:09:19.548] [I] [19628] IntimacyStanceStore: listening for SeverActionsNSFW_SceneEnded
+[2026-12-23 20:09:19.548] [I] [19628] ExternalHold: listening for SeverActions_HoldActor / SeverActions_ReleaseActor
+[2026-12-23 20:09:19.548] [I] [19628] QuestAwarenessStore: bridge dispatchers wired (prompt=true, memory=true)
+[2026-12-23 20:09:19.548] [I] [19628] VrPause: menu 'SeverActionsPause' registered - SA pauses its own pages
+[2026-12-23 20:09:19.548] [I] [19628] Creating config view...
+[2026-12-23 20:09:19.548] [I] [19628] MagelightBridge: input sink registered - the menu key, the quick wheel and the action hotkeys are live
+[2026-12-23 20:09:19.549] [I] [19628] MagelightBridge: menu hotkey seeded from settings file — key=-1 modifier=1
+[2026-12-23 20:09:19.549] [I] [19628] MagelightBridge: VR menu chord bound (hand: hold Grip, press B/Y)
+[2026-12-23 20:09:19.550] [I] [19628] MagelightBridge: listed in Magelight's mod list
+[2026-12-23 20:09:19.550] [I] [19628] MagelightBridge: Config view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] Creating diary view...
+[2026-12-23 20:09:19.550] [I] [19628] MagelightDiaryBridge: Diary view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] MagelightLetterBridge: Letter view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] MagelightBrawlPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] Creating collect-payment prompt view...
+[2026-12-23 20:09:19.550] [I] [19628] MagelightCollectPaymentBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] Creating arrest prompt view...
+[2026-12-23 20:09:19.550] [I] [19628] MagelightArrestPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] Creating commission prompt view...
+[2026-12-23 20:09:19.550] [I] [19628] MagelightCommissionPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] MagelightBountyPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] MagelightDebtPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.550] [I] [19628] MagelightTagAlongPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.551] [I] [19628] MagelightChallengePromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.551] [I] [19628] MagelightTradePromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.551] [I] [19628] Creating retainer-assign prompt view...
+[2026-12-23 20:09:19.551] [I] [19628] MagelightRetainerAssignBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.551] [I] [19628] Creating travel prompt view...
+[2026-12-23 20:09:19.551] [I] [19628] MagelightTravelPromptBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.551] [I] [19628] Creating quick wheel view...
+[2026-12-23 20:09:19.551] [I] [19628] QuickWheelBridge: prompt view created (hidden)
+[2026-12-23 20:09:19.551] [I] [19628] QuickWheelBridge: wheel key seeded from settings file — key=-1 modifier=0
+[2026-12-23 20:09:19.551] [I] [19628] QuickWheelBridge: VR wheel chord bound (hand: hold Grip, press A/X)
+[2026-12-23 20:09:19.551] [I] [19628] QuickWheelBridge: VR wheel opens where you look
+[2026-12-23 20:09:19.551] [I] [19628] GamepadUIBridge: input sink registered (15 UI surfaces)
+[2026-12-23 20:09:19.552] [I] [19628] MagelightBridge: Data request callback registered
+[2026-12-23 20:09:19.552] [I] [19628] PrismaUI DataGatherer ↔ Bridge callbacks wired
+[2026-12-23 20:09:19.552] [I] [19628] ModuleGuardProbes: 12 live-state probes registered (guard disarmed)
+[2026-12-23 20:09:19.552] [I] [19628] PhantasmClient: Phantasm 10304 found, client 'sa' registered as 1
+[2026-12-23 20:09:20.965] [I] [16748] DialogueAnimManager: Cached TalkToPlayer package CD000003
+[2026-12-23 20:09:20.965] [I] [16748] DialogueAnimManager: Cached TalkToNPC package CD000004
+[2026-12-23 20:09:34.634] [I] [27864] NeverResetGuard (heartbeat): 0 kept, 0 put on NoResetZone, 0 already on it, 0 released, 0 records dropped, 0 not in memory
+[2026-12-23 20:09:44.818] [I] [27864] KernelSession: session start (kPostLoadGame)
+[2026-12-23 20:09:44.818] [I] [27864] CellCatchup: game load — pending sweep cancelled, 8s quiet window
+[2026-12-23 20:09:44.818] [I] [27864] Game loaded - running post-load rescan for unmapped NPCs...
+[2026-12-23 20:09:44.818] [I] [27864] ActorFinder: PostLoadRescan - attempting to map 119 previously unmapped NPCs...
+[2026-12-23 20:09:44.833] [I] [27864] ActorFinder: PostLoadRescan - mapped 'Mirae' -> 'Four Shields Tavern'
+[2026-12-23 20:09:44.833] [I] [27864] ActorFinder: PostLoadRescan complete - 1 new mappings, 118 still unmapped
+[2026-12-23 20:09:44.833] [I] [27864] TruceMonitor: post-load sweep - truce ON for this save
+[2026-12-23 20:09:44.834] [I] [27864] CampChallenge: no challenge — disabled
+[2026-12-23 20:09:44.834] [I] [27864] TeammateMonitor: Cleared all tracking data
+[2026-12-23 20:09:44.834] [I] [27864] InventoryUtils: merchant-container cache cleared
+[2026-12-23 20:09:44.834] [I] [27864] KernelSession: schedule quests at priority 101/101/101 (plugin 101)
+[2026-12-23 20:09:44.834] [I] [27864] PackageManager: No LinkedRefs to restore from cosave
+[2026-12-23 20:09:44.834] [I] [27864] CompanionSeating: session start - holding 3000 ms before adopting seated companions
+[2026-12-23 20:09:44.834] [I] [27864] FollowerSystemHydrator: hydrated 0 follower(s) — essential 0, combatStyle 0, healers 0, opinions 0, vitals 0
+[2026-12-23 20:09:44.834] [I] [27864] QuestAwarenessStore: Game loaded — suppressing stage events for 15000ms
+[2026-12-23 20:09:44.834] [I] [27864] QuestAwarenessStore: Prune complete — 0 stale awareness entries removed across 0 followers, 0 stale catalog entries removed (catalog now 0)
+[2026-12-23 20:09:44.834] [I] [27864] MigrationLedger: 'PropertyBogusHomePrune' v1 claimed
+[2026-12-23 20:09:44.834] [I] [27864] MigrationLedger: 'PropertyBogusHomePrune' v1 done
+[2026-12-23 20:09:44.834] [I] [27864] Game loaded - native databases ready for Papyrus queries
+[2026-12-23 20:09:44.836] [I] [29988] EmploymentRegistry: curation — 251 assigns, 2 blocked workers
+[2026-12-23 20:09:44.852] [I] [29988] EmploymentRegistry: 251 bios parsed, 140 edges (0 explicit / 0 workplace / 140 curated), 111 dropped-unresolved, 215 candidate NPCs
+EmploymentRegistry:   Reunald -> Iddra (worker, 100g/wk)
+EmploymentRegistry:   Kai Wet-Pommel -> Korir (military advisor, 175g/wk)
+EmploymentRegistry:   Anuriel -> Laila Law-Giver (steward, 200g/wk)
+EmploymentRegistry:   Legate Emmanuel Admand -> Igmund (military advisor, 175g/wk)
+EmploymentRegistry:   Gorm -> Idgrod Ravencrone (housecarl, 175g/wk)
+EmploymentRegistry:   Calcelmo -> Igmund (court wizard, 200g/wk)
+EmploymentRegistry:   Proventus Avenicci -> Balgruuf the Greater (steward, 200g/wk)
+EmploymentRegistry:   Orgnar -> Delphine (barkeeper, 110g/wk)
+EmploymentRegistry:   Erik -> Rorik (farmhand, 90g/wk)
+EmploymentRegistry:   Mikael -> Hulda (bard, 90g/wk)
+EmploymentRegistry:   Bassianus Axius -> Klimmek (worker, 100g/wk)
+EmploymentRegistry:   Devran -> Maven Black-Briar (inn staff, 110g/wk)
+EmploymentRegistry:   Fianna -> Balgruuf the Greater (servant, 90g/wk)
+EmploymentRegistry:   Farengar Secret-Fire -> Balgruuf the Greater (court wizard, 200g/wk)
+EmploymentRegistry:   Malborn -> Elenwen (worker, 100g/wk)
+EmploymentRegistry:   Gonnar Oath-Giver -> Laila Law-Giver (military advisor, 175g/wk)
+EmploymentRegistry:   Adelaisa Vendicci -> Vittoria Vici (worker, 100g/wk)
+EmploymentRegistry:   Falk Firebeard -> Elisif the Fair (steward, 200g/wk)
+EmploymentRegistry:   Aicantar -> Calcelmo (apprentice, 120g/wk)
+EmploymentRegistry:   Wuunferth the Unliving -> Ulfric Stormcloak (court wizard, 200g/wk)
+[2026-12-23 20:09:45.117] [I] [27864] ModuleRegistry: corroboration started
+[2026-12-23 20:09:45.123] [I] [27864] ModuleRegistry: mode Legacy - 22 of 22 modules installed
+[2026-12-23 20:09:45.123] [I] [27864] ModuleRegistry: corroboration - 32 quest scripts usable, 0 refused, 0 state change(s), 0 YAML(s) of absent modules present, 0 diagnostic(s)
+[2026-12-23 20:09:45.123] [I] [27864] FollowPool: session start - 0 filled seat(s) (0 companion, 0 camp, 0 other holder); 0 claim(s) backfilled
+[2026-12-23 20:09:45.125] [I] [27864] SettingsAuthority: session-start migration - 110 row(s) migrated, 0 already migrated, 158 answering their default until a write (StorageUtil-hosted, RAM-only without a file record, or refused)
+[2026-12-23 20:09:45.125] [I] [27864] MagelightSettingsHandler: Quest references resolved — ready
+[2026-12-23 20:09:45.125] [I] [27864] TruceMonitor: scope bandits=on nec=true fors=true vamp=true leaders=true questNPCs=true dungeons=true temperament=false (share 40%, strength 100%)
+[2026-12-23 20:09:45.125] [I] [27864] TruceMonitor: ON
+[2026-12-23 20:09:45.125] [I] [27864] MagelightSettingsHandler: applied 30 persisted global setting(s)
+[2026-12-23 20:09:45.125] [I] [27864] DialogueAnimManager: Enabled
+[2026-12-23 20:09:45.125] [I] [27864] SettingsAuthority: per-save replay - 0 RAM-only value(s) the global file lacks pushed, 3 native setter(s) called from the per-save value, 0 skipped (owner absent)
+[2026-12-23 20:09:45.125] [I] [27864] SituationMonitor: session settings loaded - arrival, bed and retry commits enabled
+[2026-12-23 20:09:45.126] [I] [27864] MagelightBridge: menu hotkey stays at the settings file's key=-1 modifier=1 (save held key=9 modifier=1)
+[2026-12-23 20:09:45.126] [I] [27864] QuickWheelBridge: wheel key stays at the settings file's key=-1 modifier=0 (save held -1 / 0)
+[2026-12-23 20:09:45.126] [I] [27864] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:45.130] [I] [27864] PortraitCategories: 0 categories, 0 NPCs
+[2026-12-23 20:09:45.133] [I] [27864] SkyrimNetEvents: dispatched 103 of 103 event schemas to SkyrimNet
+[2026-12-23 20:09:45.133] [I] [27864] PropertyOwnership: resolved SeverActions_PropertyFaction = CE13768A
+[2026-12-23 20:09:45.134] [I] [27864] SandboxManager: SyncFromPluginConfig — distance=2000u, cooldown=30s
+[2026-12-23 20:09:45.134] [I] [27864] Attendance: 0 row(s) after load (0 added, 0 dropped)
+[2026-12-23 20:09:45.134] [I] [27864] MigrationLedger: 'SurvivalPenaltyLedgerReset' v1 claimed
+[2026-12-23 20:09:45.134] [I] [27864] MigrationLedger: 'SurvivalPenaltyLedgerReset' v1 done
+[2026-12-23 20:09:45.134] [I] [27864] Survival: penalty ledger clean start - hunger and fatigue reset for 0 follower(s), 0 refilled
+[2026-12-23 20:09:45.155] [I] [27864] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:45.156] [I] [27864] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:45.156] [I] [27864] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:45.156] [I] [27864] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:45.158] [I] [27864] MutationLane: first job running on thread 27864 (SKSE UI-task queue — outside the task drain)
+[2026-12-23 20:09:45.634] [I] [27864] MagelightBridge: DOM ready — registering JS listeners
+[2026-12-23 20:09:45.634] [I] [27864] MagelightBridge: JS listeners registered — viewReady set immediately
+[2026-12-23 20:09:45.716] [I] [27864] MagelightBrawlPromptBridge: DOM ready
+[2026-12-23 20:09:45.716] [I] [27864] MagelightBrawlPromptBridge: JS listeners registered
+[2026-12-23 20:09:45.739] [I] [27864] MagelightDiaryBridge: DOM ready
+[2026-12-23 20:09:45.739] [I] [27864] MagelightDiaryBridge: JS listeners registered
+[2026-12-23 20:09:45.742] [I] [27864] MagelightBridge: SendPageData — delivering directly (viewReady=true, 5089 bytes)
+[2026-12-23 20:09:45.742] [I] [27864] MagelightBridge: SendPageDataDirect — InteropCall(5089 bytes), view=3
+[2026-12-23 20:09:45.743] [I] [27864] MagelightBridge: OnRequestPageData('dashboard') — viewReady=true, hasCallback=true
+[2026-12-23 20:09:45.759] [I] [27864] MagelightDataGatherer: Self-resolved SeverActions quest 0xCE000D62 — setting up ScriptReaders
+[2026-12-23 20:09:45.759] [I] [27864] MagelightDataGatherer: Quest references set — ready for data gathering
+[2026-12-23 20:09:45.760] [I] [27864] MagelightBridge: SendPageData — delivering directly (viewReady=true, 917 bytes)
+[2026-12-23 20:09:45.760] [I] [27864] MagelightBridge: SendPageDataDirect — InteropCall(917 bytes), view=3
+[2026-12-23 20:09:45.881] [I] [27864] MagelightDiaryBridge: React diary viewer ready
+[2026-12-23 20:09:45.939] [I] [27864] MagelightLetterBridge: DOM ready, JS listeners registered
+[2026-12-23 20:09:45.946] [I] [27864] MagelightArrestPromptBridge: DOM ready
+[2026-12-23 20:09:45.946] [I] [27864] MagelightArrestPromptBridge: JS listeners registered
+[2026-12-23 20:09:46.382] [I] [27864] PackageManager: Cosave reverted — cleared all tracking
+[2026-12-23 20:09:46.382] [I] [27864] FollowerDataStore: Cosave reverted — cleared all data
+[2026-12-23 20:09:46.382] [I] [27864] OutfitDataStore: Cosave reverted — cleared all data + transient state
+[2026-12-23 20:09:46.382] [I] [27864] SurvivalDataStore: Cosave reverted — cleared all data
+[2026-12-23 20:09:46.382] [I] [27864] BlacklistStore: Reverted (cleared the save's blacklists)
+[2026-12-23 20:09:46.382] [I] [27864] OffScreenLifeDataStore: Cosave reverted — cleared all data
+[2026-12-23 20:09:46.382] [I] [27864] PropertyStore: Reverted (cleared all properties)
+[2026-12-23 20:09:46.382] [I] [27864] MarkerStore: reverted
+[2026-12-23 20:09:46.382] [I] [27864] KnowledgeStore: Reverted (cleared entries + custom groups, predefined factions preserved)
+[2026-12-23 20:09:46.383] [I] [27864] FamiliarityStore: Reverted (cleared all records)
+[2026-12-23 20:09:46.383] [I] [27864] IntimacyGate: reverted (cleared snapshots)
+[2026-12-23 20:09:46.383] [I] [27864] ModuleRegistry: mode Legacy - 22 of 22 modules installed
+[2026-12-23 20:09:46.383] [I] [27864] BondageBridge: defer-to-bondage-mods = true
+[2026-12-23 20:09:46.820] [I] [27864] SituationMonitor: Cell load detected — forcing immediate scan
+[2026-12-23 20:09:46.820] [I] [27864] CellCatchup: sweep (cell load) suppressed — post-load quiet window
+[2026-12-23 20:09:54.530] [I] [16748] AnimationScene: SexLabAnimatingFaction 00000000, OStimExcitementFaction FE2D4D93 (0 = absent)
+[2026-12-23 20:09:55.945] [I] [27864] PackageManager: Loaded 0 of ~0 LinkedRef entries from cosave (v3)
+[2026-12-23 20:09:55.945] [I] [27864] FollowerDataStore: Loaded 0 follower entries from cosave (v23)
+[2026-12-23 20:09:55.945] [I] [27864] FollowerDataStore: Loaded 0 pair relationships from cosave (v2)
+[2026-12-23 20:09:55.945] [I] [27864] OutfitDataStore: loaded with schemaVersion=3 (cosave v8)
+[2026-12-23 20:09:55.945] [I] [27864] OutfitDataStore: Restored 0 original outfit records from cosave
+[2026-12-23 20:09:55.945] [I] [27864] OutfitDataStore: Restored 0 Dress session entries from cosave
+[2026-12-23 20:09:55.945] [I] [27864] OutfitDataStore: Restored lock provenance for 0 actor entries
+[2026-12-23 20:09:55.945] [I] [27864] OutfitDataStore: Restored 0 cleared DefaultOutfit(s)
+[2026-12-23 20:09:55.945] [I] [27864] OutfitDataStore: Loaded 0 actor entries from cosave (v8)
+[2026-12-23 20:09:55.945] [I] [27864] OutfitSlotStore: Loaded 0 assigned slots from cosave (v3)
+[2026-12-23 20:09:55.945] [I] [27864] SurvivalDataStore: Loaded 0 follower entries and 0 penalty rows from cosave
+[2026-12-23 20:09:55.945] [I] [27864] BlacklistStore: Loaded 0 plugins, 0 items from cosave
+[2026-12-23 20:09:55.945] [I] [27864] InventoryPinStore: loaded 0 pins
+[2026-12-23 20:09:55.946] [I] [27864] OffScreenLifeDataStore: Loaded 0 actor entries, 0 gossip locations, 0 read keys, 0 archived keys, 0 overrides, 0 hidden, 0 story subjects from cosave (v7)
+[2026-12-23 20:09:55.946] [I] [27864] PropertyStore: Loaded 0 properties from cosave
+[2026-12-23 20:09:55.946] [I] [27864] MarkerStore: loaded 0 marker(s) (0 pruned)
+[2026-12-23 20:09:55.946] [I] [27864] KnowledgeStore: Loaded 0 entries + 0 custom groups from cosave (v5, nextId=1, migrated=false)
+[2026-12-23 20:09:55.946] [I] [27864] BioBlockStore: loaded 0 assignment(s) (0 dropped) [v1]
+[2026-12-23 20:09:55.946] [I] [27864] QuestAwarenessStore: Loaded 0 followers, 0 tracked quests, 0 deny / 0 allow filters
+[2026-12-23 20:09:55.946] [I] [27864] ArrestSessionStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] ArrestSessionStore: Loaded ActiveArrest (state=0)
+[2026-12-23 20:09:55.946] [I] [27864] ArrestSessionStore: Loaded DispatchContext (active=00000000, 0 per-guard entries)
+[2026-12-23 20:09:55.946] [I] [27864] ArrestSessionStore: Loaded PendingEvidence (deferred=00000000, 0 per-sender entries)
+[2026-12-23 20:09:55.946] [I] [27864] JailedNPCStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] BountyStore: Loaded 0 entry(ies) (v3)
+[2026-12-23 20:09:55.946] [I] [27864] TravelOrchestrator: Loaded 0 travels (next handle = 1), 0 journey records
+[2026-12-23 20:09:55.946] [I] [27864] FamiliarityStore: Loaded 1/1 records from cosave (v6)
+[2026-12-23 20:09:55.946] [I] [27864] IntimacyStanceStore: loaded 0/0 stances (v2)
+[2026-12-23 20:09:55.946] [I] [27864] NeverResetGuard: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] CeasefireMonitor: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] TruceMonitor: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] CampStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] YieldMonitor: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] CombatCooldownStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] CombatUndoStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] SceneYield: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] DebtStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] LedgerStore: Loaded raw=1 daily=1 names=0 lifetimeIn=72 lifetimeOut=0
+[2026-12-23 20:09:55.946] [I] [27864] CommissionStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] CommissionStore: Loaded 0 history row(s)
+[2026-12-23 20:09:55.946] [I] [27864] VentureStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] EmploymentStore: Loaded 0 entry(ies)
+[2026-12-23 20:09:55.946] [I] [27864] VentureMonitor: loaded 0 steward seat(s)
+[2026-12-23 20:09:55.947] [I] [27864] VentureMonitor: loaded story pacing (0.00 game-days, 0 retainer(s) stamped, renown 0)
+[2026-12-23 20:09:55.947] [I] [27864] StoryMuteStore: loaded 0 retainer, 0 hold and 0 camp mute(s), 0 unresolved dropped (VSMU v1)
+[2026-12-23 20:09:55.947] [I] [27864] LetterStore: Loaded 0 letter(s)
+[2026-12-23 20:09:55.947] [I] [27864] RetainerLetterStore: Loaded 0 matter(s), 0 raise letter(s)
+[2026-12-23 20:09:55.947] [I] [27864] GlobalPresetStore: loaded 0 uniform(s)
+[2026-12-23 20:09:55.947] [I] [27864] CustomAIList: loaded 0/0 custom-AI override(s) (CAIO v1)
+[2026-12-23 20:09:55.947] [I] [27864] CourierManager: kept courier 00000000 (CRPR v1)
+[2026-12-23 20:09:55.947] [I] [27864] ModuleRegistry: loaded 22 ever-seen module id(s) (MODS v1)
+[2026-12-23 20:09:55.947] [I] [27864] MigrationLedger: loaded 31 done record(s) (MIGR v1)
+[2026-12-23 20:09:55.947] [I] [27864] SettingsAuthority: loaded 112 value(s), 112 migrated row(s) (STNG v1)
+[2026-12-23 20:09:55.947] [I] [27864] FollowPool: loaded 0 claim(s), 0 dropped (actor unresolved) (FPOL v1)
+[2026-12-23 20:09:56.082] [I] [27864] KernelSession: session start (kPostLoadGame)
+[2026-12-23 20:09:56.082] [I] [27864] CellCatchup: game load — pending sweep cancelled, 8s quiet window
+[2026-12-23 20:09:56.082] [I] [27864] Game loaded - running post-load rescan for unmapped NPCs...
+[2026-12-23 20:09:56.082] [I] [27864] ActorFinder: PostLoadRescan - attempting to map 118 previously unmapped NPCs...
+[2026-12-23 20:09:56.096] [I] [27864] ActorFinder: PostLoadRescan - mapped 'Freja Eyjolfsdottir' -> 'The Bannered Mare'
+[2026-12-23 20:09:56.096] [I] [27864] ActorFinder: PostLoadRescan - mapped 'Mikayla' -> 'Radiant Raiment'
+[2026-12-23 20:09:56.096] [I] [27864] ActorFinder: PostLoadRescan - mapped 'Mona' -> 'The Resting Pilgrim'
+[2026-12-23 20:09:56.096] [I] [27864] ActorFinder: PostLoadRescan complete - 3 new mappings, 115 still unmapped
+[2026-12-23 20:09:56.097] [I] [27864] TruceMonitor: post-load sweep - truce ON for this save
+[2026-12-23 20:09:56.097] [I] [27864] CampChallenge: no challenge — not standing in a registered camp
+[2026-12-23 20:09:56.097] [I] [27864] TeammateMonitor: Cleared all tracking data
+[2026-12-23 20:09:56.097] [I] [27864] InventoryUtils: merchant-container cache cleared
+[2026-12-23 20:09:56.097] [I] [27864] KernelSession: schedule quests at priority 101/101/101 (plugin 101)
+[2026-12-23 20:09:56.097] [I] [27864] PackageManager: No LinkedRefs to restore from cosave
+[2026-12-23 20:09:56.097] [I] [27864] CompanionSeating: session start - holding 3000 ms before adopting seated companions
+[2026-12-23 20:09:56.097] [I] [27864] FollowerSystemHydrator: hydrated 0 follower(s) — essential 0, combatStyle 0, healers 0, opinions 0, vitals 0
+[2026-12-23 20:09:56.097] [I] [27864] QuestAwarenessStore: Game loaded — suppressing stage events for 15000ms
+[2026-12-23 20:09:56.097] [I] [27864] QuestAwarenessStore: Prune complete — 0 stale awareness entries removed across 0 followers, 0 stale catalog entries removed (catalog now 0)
+[2026-12-23 20:09:56.097] [I] [27864] MigrationLedger: 'PropertyBogusHomePrune' v1 not claimable (done, already claimed this session, or invalid)
+[2026-12-23 20:09:56.097] [I] [27864] Game loaded - native databases ready for Papyrus queries
+[2026-12-23 20:09:56.100] [I] [29972] EmploymentRegistry: curation — 251 assigns, 2 blocked workers
+[2026-12-23 20:09:56.116] [I] [29972] EmploymentRegistry: 251 bios parsed, 145 edges (0 explicit / 0 workplace / 145 curated), 106 dropped-unresolved, 221 candidate NPCs (save dynamics folded in)
+EmploymentRegistry:   Reunald -> Iddra (worker, 100g/wk)
+EmploymentRegistry:   Kai Wet-Pommel -> Korir (military advisor, 175g/wk)
+EmploymentRegistry:   Anuriel -> Laila Law-Giver (steward, 200g/wk)
+EmploymentRegistry:   Legate Emmanuel Admand -> Igmund (military advisor, 175g/wk)
+EmploymentRegistry:   Gorm -> Idgrod Ravencrone (housecarl, 175g/wk)
+EmploymentRegistry:   Calcelmo -> Igmund (court wizard, 200g/wk)
+EmploymentRegistry:   Proventus Avenicci -> Balgruuf the Greater (steward, 200g/wk)
+EmploymentRegistry:   Mikael -> Hulda (bard, 90g/wk)
+EmploymentRegistry:   Bassianus Axius -> Klimmek (worker, 100g/wk)
+EmploymentRegistry:   Devran -> Maven Black-Briar (inn staff, 110g/wk)
+EmploymentRegistry:   Fianna -> Balgruuf the Greater (servant, 90g/wk)
+EmploymentRegistry:   Farengar Secret-Fire -> Balgruuf the Greater (court wizard, 200g/wk)
+EmploymentRegistry:   Malborn -> Elenwen (worker, 100g/wk)
+EmploymentRegistry:   Gonnar Oath-Giver -> Laila Law-Giver (military advisor, 175g/wk)
+EmploymentRegistry:   Adelaisa Vendicci -> Vittoria Vici (worker, 100g/wk)
+EmploymentRegistry:   Falk Firebeard -> Elisif the Fair (steward, 200g/wk)
+EmploymentRegistry:   Aicantar -> Calcelmo (apprentice, 120g/wk)
+EmploymentRegistry:   Wuunferth the Unliving -> Ulfric Stormcloak (court wizard, 200g/wk)
+EmploymentRegistry:   Irileth -> Balgruuf the Greater (housecarl, 175g/wk)
+EmploymentRegistry:   Fastred -> Boti (farmhand, 90g/wk)
+[2026-12-23 20:09:56.806] [I] [28988] FurnitureOccupancy: base 000A4ABB 'Bench' markers read (sit 2, sleep 0, total 2; engine finder -1)
+[2026-12-23 20:09:56.806] [I] [28988] FurnitureOccupancy: base 000F507A '' markers read (sit 1, sleep 0, total 1; engine finder -1)
+[2026-12-23 20:09:56.808] [I] [28988] VentureMonitor: Final Audit exits NOT installed (optional actions group declined) — the audit stays dormant
+[2026-12-23 20:09:56.809] [I] [28988] NeverResetGuard (heartbeat): 0 kept, 0 put on NoResetZone, 0 already on it, 0 released, 0 records dropped, 0 not in memory
+[2026-12-23 20:09:57.132] [I] [28988] ModuleRegistry: corroboration started
+[2026-12-23 20:09:57.141] [I] [28988] ModuleRegistry: mode Legacy - 22 of 22 modules installed
+[2026-12-23 20:09:57.141] [I] [28988] ModuleRegistry: corroboration - 32 quest scripts usable, 0 refused, 0 state change(s), 0 YAML(s) of absent modules present, 0 diagnostic(s)
+[2026-12-23 20:09:57.141] [I] [28988] FollowPool: session start - 0 filled seat(s) (0 companion, 0 camp, 0 other holder); 0 claim(s) backfilled
+[2026-12-23 20:09:57.141] [I] [28988] SettingsAuthority: session-start migration - 0 row(s) migrated, 112 already migrated, 156 answering their default until a write (StorageUtil-hosted, RAM-only without a file record, or refused)
+[2026-12-23 20:09:57.141] [I] [28988] TruceMonitor: scope bandits=on nec=true fors=true vamp=true leaders=true questNPCs=true dungeons=true temperament=false (share 40%, strength 100%)
+[2026-12-23 20:09:57.141] [I] [28988] TruceMonitor: ON
+[2026-12-23 20:09:57.141] [I] [28988] MagelightSettingsHandler: applied 30 persisted global setting(s)
+[2026-12-23 20:09:57.142] [I] [28988] MagelightSettingsHandler: hotkey modifier ConfigMenuKeyMod = 1
+[2026-12-23 20:09:57.142] [I] [28988] MagelightSettingsHandler: hotkey modifier WheelMenuKeyMod = 0
+[2026-12-23 20:09:57.142] [I] [28988] DialogueAnimManager: Enabled
+[2026-12-23 20:09:57.142] [I] [28988] SettingsAuthority: per-save replay - 2 RAM-only value(s) the global file lacks pushed, 3 native setter(s) called from the per-save value, 0 skipped (owner absent)
+[2026-12-23 20:09:57.142] [I] [28988] SituationMonitor: session settings loaded - arrival, bed and retry commits enabled
+[2026-12-23 20:09:57.142] [I] [28988] MagelightBridge: menu hotkey stays at the settings file's key=-1 modifier=1 (save held key=-1 modifier=1)
+[2026-12-23 20:09:57.142] [I] [28988] QuickWheelBridge: wheel key stays at the settings file's key=-1 modifier=0 (save held -1 / 0)
+[2026-12-23 20:09:57.142] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:57.143] [I] [28988] SandboxManager: SyncFromPluginConfig — distance=2000u, cooldown=30s
+[2026-12-23 20:09:57.143] [I] [28988] Attendance: 0 row(s) after load (0 added, 0 dropped)
+[2026-12-23 20:09:57.143] [I] [28988] MigrationLedger: 'SurvivalPenaltyLedgerReset' v1 not claimable (done, already claimed this session, or invalid)
+[2026-12-23 20:09:57.192] [I] [28988] SkyrimNetPlaces: 0 marker(s) sent, SkyrimNet kept 0
+[2026-12-23 20:09:57.192] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:57.192] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:57.192] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:57.193] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:57.193] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:57.193] [I] [28988] HotkeySink: refreshed - 0 of 15 action row(s) bound, 0 with a modifier
+[2026-12-23 20:09:59.063] [I] [27864] MagelightCollectPaymentBridge: DOM ready
+[2026-12-23 20:09:59.063] [I] [27864] MagelightCollectPaymentBridge: JS listeners registered
+[2026-12-23 20:09:59.079] [I] [27864] MagelightCommissionPromptBridge: DOM ready
+[2026-12-23 20:09:59.079] [I] [27864] MagelightCommissionPromptBridge: JS listeners registered
+[2026-12-23 20:10:02.904] [I] [27864] MagelightBountyPromptBridge: DOM ready
+[2026-12-23 20:10:02.904] [I] [27864] MagelightBountyPromptBridge: JS listeners registered
+[2026-12-23 20:10:02.918] [I] [27864] MagelightDebtPromptBridge: DOM ready
+[2026-12-23 20:10:02.918] [I] [27864] MagelightDebtPromptBridge: JS listeners registered
+[2026-12-23 20:10:05.971] [I] [27864] MagelightTagAlongPromptBridge: DOM ready
+[2026-12-23 20:10:05.971] [I] [27864] MagelightTagAlongPromptBridge: JS listeners registered

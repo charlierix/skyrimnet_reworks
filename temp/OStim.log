@@ -1,0 +1,180 @@
+[2026-12-23 20:06:13.907] [Global] [info] [27864] [Main.cpp:207] OStim 7-5-2-1 is loading...
+[2026-12-23 20:06:13.912] [Global] [info] [27864] [Settings.cpp:42] loading ui settings
+[2026-12-23 20:06:13.916] [Global] [info] [27864] [OStimMenu.cpp:45] Registered OStimAlignMenu
+[2026-12-23 20:06:13.916] [Global] [info] [27864] [OStimMenu.cpp:45] Registered OstimSceneMenu
+[2026-12-23 20:06:13.916] [Global] [info] [27864] [OStimMenu.cpp:45] Registered OStimSearchMenu
+[2026-12-23 20:06:13.917] [Global] [info] [27864] [Main.cpp:237] OStim has finished loading.
+[2026-12-23 20:06:16.665] [Global] [info] [27864] [Config.cpp:7] loading config
+[2026-12-23 20:06:16.665] [Global] [info] [27864] [Config.cpp:11] no config file found
+[2026-12-23 20:06:18.006] [Global] [info] [27864] [Globals.cpp:17] scene integrity is verified
+[2026-12-23 20:06:18.019] [Global] [info] [27864] [Globals.cpp:22] translation integrity is verified
+[2026-12-23 20:06:18.019] [Global] [info] [27864] [Main.cpp:91] Registered OstimVR interface handler for SpellWheelVR
+[2026-12-23 20:06:20.463] [Global] [info] [27864] [Main.cpp:71] Provided OstimVR plugin interface to SpellWheelVR
+[2026-12-23 20:06:20.498] [Global] [info] [27864] [Main.cpp:100] Got VRIK interface
+[2026-12-23 20:06:20.498] [Global] [info] [27864] [Main.cpp:106] Got PLANCK interface
+[2026-12-23 20:06:20.498] [Global] [info] [27864] [Main.cpp:112] Got HIGGS interface
+[2026-12-23 20:06:20.498] [Global] [info] [27864] [Main.cpp:118] Got Spell Wheel VR interface
+[2026-12-23 20:06:20.498] [Global] [info] [27864] [Main.cpp:124] Got Controller Fix VR interface
+[2026-12-23 20:07:49.561] [Global] [info] [27864] [OStimMenu.h:48] Error: ProcessDeclDict(66, 106) - DeclDict was already processed at 0
+[2026-12-23 20:07:49.561] [Global] [info] [27864] [OStimMenu.h:48] Error: ProcessDeclDict(62, 98) - DeclDict was already processed at 0
+[2026-12-23 20:07:49.561] [Global] [info] [27864] [OStimMenu.h:48] Error: ProcessDeclDict(62, 98) - DeclDict was already processed at 0
+[2026-12-23 20:09:00.224] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set defaultfemale with ID 1
+[2026-12-23 20:09:00.227] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set defaultmale with ID 0
+[2026-12-23 20:09:00.230] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set mute with ID fe2d4eed
+[2026-12-23 20:09:00.277] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOCustom with ID fe2d5820
+[2026-12-23 20:09:00.282] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOCustom2 with ID fe2d5859
+[2026-12-23 20:09:00.286] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaleAlt with ID fe2d5835
+[2026-12-23 20:09:00.291] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaleCute with ID fe2d5838
+[2026-12-23 20:09:00.295] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaledefault with ID fe2d582f
+[2026-12-23 20:09:00.298] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaleExcited with ID fe2d5844
+[2026-12-23 20:09:00.302] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaleSensitive with ID fe2d587a
+[2026-12-23 20:09:00.305] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaleShy with ID fe2d5842
+[2026-12-23 20:09:00.308] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOfemaleSoft with ID fe2d584d
+[2026-12-23 20:09:00.311] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOmaleDefault with ID fe2d5830
+[2026-12-23 20:09:00.314] [Global] [info] [19628] [SoundTable.cpp:65] registering voice set OSSOmaleOrc with ID fe2d583c
+[2026-12-23 20:09:00.767] [Global] [warning] [19628] [GraphTableActions.cpp:206] Action tag 'toy' of action 'vaginaltoying' not found, generating empty.
+[2026-12-23 20:09:01.194] [Global] [info] [19628] [Alignments.cpp:8] loading alignment data
+[2026-12-23 20:09:01.195] [Global] [info] [19628] [Alignments.cpp:58] alignment data loaded
+[2026-12-23 20:09:01.248] [Global] [info] [19628] [LegacyUtil.cpp:413] loading legacy scenes
+[2026-12-23 20:09:01.248] [Global] [info] [19628] [LegacyUtil.cpp:419] no legacy scenes installed
+[2026-12-23 20:09:01.258] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.262] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.266] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.269] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.285] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.289] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.297] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.302] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.313] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.313] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.313] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.330] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.330] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.330] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.334] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.334] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.337] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.337] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.340] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.340] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.348] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.348] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.348] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.352] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.352] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.352] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.355] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.355] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.355] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.358] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.358] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.358] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.363] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.366] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.366] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.366] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.403] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.406] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.410] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.413] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.417] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.424] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.428] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.431] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.438] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.442] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.445] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.445] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:01.448] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.448] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.452] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.452] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.456] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.459] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.463] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.467] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.467] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.490] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.493] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.496] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.500] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:01.500] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.504] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.507] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:01.514] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:02.125] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:02.192] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:03.517] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for holdinleg using default
+[2026-12-23 20:09:04.379] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for anilingus using default
+[2026-12-23 20:09:04.383] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for anilingus using default
+[2026-12-23 20:09:04.596] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:04.654] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:04.670] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:04.675] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:04.701] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:05.144] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:05.304] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:05.778] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:06.056] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:06.545] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:07.504] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for holdinghigh using default
+[2026-12-23 20:09:08.270] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:08.292] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:08.295] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:08.299] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:08.302] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:08.306] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:08.936] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for fingeringmouth using default
+[2026-12-23 20:09:09.166] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:10.260] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:10.278] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:10.791] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.794] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.798] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.802] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.806] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.809] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.813] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.817] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.820] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.824] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.828] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.831] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.835] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.839] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.843] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.848] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.851] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.855] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.858] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.862] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.865] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.868] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.872] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:10.875] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:11.494] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:12.113] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:12.687] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for holdinead using default
+[2026-12-23 20:09:12.897] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for  using default
+[2026-12-23 20:09:14.215] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for teasing using default
+[2026-12-23 20:09:14.836] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:14.836] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:15.042] [Global] [warning] [19628] [JsonUtil.cpp:239] action 0 of node MLCTableGoToFReverseDoggyGrindRev doesn't have property 'type' defined
+[2026-12-23 20:09:15.042] [Global] [warning] [19628] [GraphTableSetupNodes.cpp:434] action 0 of scene MLCTableGoToFReverseDoggyGrindRev doesn't have an actor property
+[2026-12-23 20:09:15.042] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for  using default
+[2026-12-23 20:09:15.718] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for heavybreathing using default
+[2026-12-23 20:09:15.851] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:15.854] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:15.859] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:15.917] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:15.917] [Global] [warning] [19628] [GraphTableActions.cpp:238] No action found for sleeping using default
+[2026-12-23 20:09:16.302] [Global] [warning] [19628] [GraphTableNodes.cpp:51] Couldn't add navigation from DrG_furnitureLTN_Cha!Ir_Sx_DragoReverseCowgirlLarger to DrG_furnitureLTN_Cha!Ir_Sx_DragoReverseCowgirlLeanBackLarger because DrG_furnitureLTN_Cha!Ir_Sx_DragoReverseCowgirlLeanBackLarger doesn't exist.
+[2026-12-23 20:09:16.696] [Global] [info] [19628] [CompatibilityTable.cpp:13] SoS full is not installed.
+[2026-12-23 20:09:16.799] [Global] [info] [19628] [OstimNG-API-Thread.cpp:674] OStim::RequestPluginAPI_Thread called, InterfaceVersion 0, Plugin: OStimNet, Version: 2-9-0-0
+[2026-12-23 20:09:55.906] [Global] [info] [27864] [Manager.cpp:237] deserializing data
+[2026-12-23 20:09:55.906] [Global] [info] [27864] [Manager.cpp:249] reading undressing mask: 3d8bc39d
+[2026-12-23 20:09:55.906] [Global] [info] [27864] [Manager.cpp:254] closing old threads: 0
+[2026-12-23 20:09:55.906] [Global] [info] [27864] [Manager.cpp:260] reading actor data
+[2026-12-23 20:09:55.906] [Global] [info] [27864] [Manager.cpp:279] reading toy settings
+[2026-12-23 20:09:55.907] [Global] [info] [27864] [Manager.cpp:287] done deserializing data
+[2026-12-23 20:09:59.107] [Global] [info] [28988] [Globals.cpp:28] papyrus undressing is disabled

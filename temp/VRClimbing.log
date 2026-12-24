@@ -1,0 +1,85 @@
+[2026-12-23 20:06:16.373] [log] [info] VRClimbing loading...
+[2026-12-23 20:06:16.373] [log] [debug] [Trampoline.cpp:225] Default Trampoline => 0B / 16B (00.00%)
+[2026-12-23 20:06:16.373] [log] [debug] [Trampoline.cpp:225] Default Trampoline => 14B / 16B (87.50%)
+[2026-12-23 20:06:16.373] [log] [info] ClimbManager: Installed main thread hook at 7ff75b17ab10 + 0x7ee
+[2026-12-23 20:06:16.373] [log] [info] Config: Path set to C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\VRClimbing.ini
+[2026-12-23 20:06:16.373] [log] [info] Config: Reading config from C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\VRClimbing.ini
+[2026-12-23 20:06:16.378] [log] [debug] Config: [Climbing] enabled = true
+[2026-12-23 20:06:16.378] [log] [debug] Config: latchHapticsEnabled not found in [Climbing], using default true
+[2026-12-23 20:06:16.378] [log] [debug] Config: latchHapticDuration not found in [Climbing], using default 14.4
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] minLaunchSpeed = 5
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] horizontalLaunchBoost = 1
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] velocityHistoryTime = 0.2
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] maxVelocitySamples = 10
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] velocityWeightExponent = 1
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] launchDirectionFilter = 60
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] ghostModeDuration = 0
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] ghostModeMinSpeed = 50
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] minFlightTime = 0.5
+[2026-12-23 20:06:16.379] [log] [debug] Config: [Climbing] maxLandingVelocity = 50
+[2026-12-23 20:06:16.379] [log] [debug] Config: [ClimbingAbility] smoothingSpeed = 13
+[2026-12-23 20:06:16.379] [log] [debug] Config: [ClimbingAbility] baseLaunchSpeed = 450
+[2026-12-23 20:06:16.379] [log] [debug] Config: [ClimbingAbility] maxLaunchMultiplier = 1.15
+[2026-12-23 20:06:16.379] [log] [debug] Config: [ClimbingAbility] baseStaminaCost = 1
+[2026-12-23 20:06:16.380] [log] [debug] Config: [ClimbingAbility] grabRayLength = 6.75
+[2026-12-23 20:06:16.380] [log] [debug] Config: [ClimbingAbilityPerWornWeight] enabled = true
+[2026-12-23 20:06:16.380] [log] [debug] Config: [ClimbingAbilityPerWornWeight] minLaunchSpeed = 350
+[2026-12-23 20:06:16.380] [log] [debug] Config: [ClimbingAbilityPerWornWeight] minLaunchMultiplier = 1.15
+[2026-12-23 20:06:16.380] [log] [debug] Config: [ClimbingAbilityPerWornWeight] maxStaminaCost = 16
+[2026-12-23 20:06:16.380] [log] [debug] Config: [Overencumbered] enabled = true
+[2026-12-23 20:06:16.380] [log] [debug] Config: [Overencumbered] maxLaunchSpeed = 200
+[2026-12-23 20:06:16.380] [log] [debug] Config: [Overencumbered] staminaCost = 20
+[2026-12-23 20:06:16.380] [log] [debug] Config: [BeastForm] maxLaunchSpeed = 880
+[2026-12-23 20:06:16.380] [log] [debug] Config: [BeastForm] launchMultiplier = 1.25
+[2026-12-23 20:06:16.380] [log] [debug] Config: [BeastForm] grabRayLength = 6.75
+[2026-12-23 20:06:16.380] [log] [debug] Config: [BeastForm] khajiitMaxLaunchSpeedBonus = 100
+[2026-12-23 20:06:16.380] [log] [debug] Config: [BeastForm] argonianMaxLaunchSpeedBonus = 50
+[2026-12-23 20:06:16.381] [log] [debug] Config: [ClimbingDamage] enabled = true
+[2026-12-23 20:06:16.381] [log] [debug] Config: [ClimbingDamage] damageThresholdPercent = 7
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] enabled = true
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] angleCheckEnabled = true
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] checkInterval = 3
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] minSpeed = 1
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] minDiveAngle = 30
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] rayDistance = 270
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] detectionRadius = 80
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] hmdAlignmentAngle = 140
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] hostilesOnly = false
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] endOnLand = true
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] slowdownDuration = 4
+[2026-12-23 20:06:16.381] [log] [debug] Config: [CriticalStrike] worldSlowdown = 0.15
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] playerSlowdown = 0.15
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] ragdollMagnitude = 5
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] ragdollRadius = 300
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] ragdollOnHit = true
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] disableNPCCollision = true
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] postLandDuration = 1.2
+[2026-12-23 20:06:16.382] [log] [debug] Config: [CriticalStrike] postHitDuration = 1.5
+[2026-12-23 20:06:16.382] [log] [debug] Config: [Launching] exitCorrectionSpeedThreshold = 150
+[2026-12-23 20:06:16.382] [log] [debug] Config: [ExitCorrection] maxPenetration = 90
+[2026-12-23 20:06:16.382] [log] [debug] Config: [ExitCorrection] secondsPerUnit = 0.004
+[2026-12-23 20:06:16.382] [log] [debug] Config: [ExitCorrection] controlPointScale = 0.25
+[2026-12-23 20:06:16.382] [log] [debug] Config: [Sound] enabled = true
+[2026-12-23 20:06:16.382] [log] [debug] Config: [Sound] volume = 0.9
+[2026-12-23 20:06:16.382] [log] [debug] Config: [Debug] hotReloadEnabled = true
+[2026-12-23 20:06:16.382] [log] [info] Config: Loaded successfully
+[2026-12-23 20:06:16.382] [log] [info] VRClimbing loaded successfully
+[2026-12-23 20:06:20.463] [log] [info] PostLoad
+[2026-12-23 20:06:20.501] [log] [info] PostPostLoad - Getting HIGGS interface
+[2026-12-23 20:06:20.502] [log] [info] HIGGS message dispatch result: true
+[2026-12-23 20:06:20.502] [log] [info] Successfully obtained HIGGS interface (build 1101000)
+[2026-12-23 20:06:20.502] [log] [info] Got HIGGS interface! Build number: 1101000
+[2026-12-23 20:09:26.626] [log] [info] DataLoaded - Initializing managers
+[2026-12-23 20:09:26.626] [log] [info] InputManager initialized with raw OpenVR hook API
+[2026-12-23 20:09:26.626] [log] [info] HiggsCompatManager: Original disableGravityGlovesLooting = 0
+[2026-12-23 20:09:26.626] [log] [info] HiggsCompatManager: Original enableTwoHandedGrabbing = 1
+[2026-12-23 20:09:26.626] [log] [info] HiggsCompatManager: Original enableWeaponTwoHanding = 1
+[2026-12-23 20:09:26.626] [log] [info] HiggsCompatManager: Original EnableGrip = 1
+[2026-12-23 20:09:26.626] [log] [info] HiggsCompatManager: Initialized
+[2026-12-23 20:09:26.626] [log] [info] Added VR button callback 1 for mask 0x4
+[2026-12-23 20:09:26.626] [log] [info] ClimbManager initialized
+[2026-12-23 20:09:26.626] [log] [info] CriticalStrikeManager: Registered for hit events
+[2026-12-23 20:09:26.626] [log] [info] ClimbingDamageManager: Registered for hit events
+[2026-12-23 20:09:26.626] [log] [info] MenuChecker: Registered menu event sink
+[2026-12-23 20:09:44.842] [log] [info] VRClimbing: PostLoadGame - Enabling world collision for HIGGS hands
+[2026-12-23 20:09:56.110] [log] [info] VRClimbing: PostLoadGame - Enabling world collision for HIGGS hands

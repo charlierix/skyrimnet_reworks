@@ -1,0 +1,88 @@
+[2026-12-23 20:06:13.848] [Global] [info] [27864] [main.cpp:132] OBody 4.3.0.1 is loading...
+[2026-12-23 20:06:13.851] [Global] [info] [27864] [main.cpp:142] OBody has finished loading.
+[2026-12-23 20:06:20.496] [Global] [info] [27864] [main.cpp:52] BodyMorph Version 4
+[2026-12-23 20:08:56.005] [Global] [info] [19628] [JSONParser.cpp:232] ------Starting: Removing Not-Loaded Items------
+[2026-12-23 20:08:56.026] [Global] [info] [19628] [JSONParser.cpp:253] ----------------------npc----------------------
+[2026-12-23 20:08:56.026] [Global] [info] [19628] [JSONParser.cpp:266] ----------------blacklistedNpcs----------------
+[2026-12-23 20:08:56.026] [Global] [info] [19628] [JSONParser.cpp:280] -----------------factionFemale-----------------
+[2026-12-23 20:08:56.026] [Global] [info] [19628] [JSONParser.cpp:293] ------------------factionMale------------------
+[2026-12-23 20:08:56.026] [Global] [info] [19628] [JSONParser.cpp:306] ----------------npcPluginFemale----------------
+[2026-12-23 20:08:56.026] [Global] [info] [19628] [JSONParser.cpp:319] -----------------npcPluginMale-----------------
+[2026-12-23 20:08:56.027] [Global] [info] [19628] [JSONParser.cpp:340] ------------------raceFemale-------------------
+[2026-12-23 20:08:56.027] [Global] [info] [19628] [JSONParser.cpp:353] -------------------raceMale--------------------
+[2026-12-23 20:08:56.027] [Global] [info] [19628] [JSONParser.cpp:366] ------------blacklistedRacesFemale-------------
+[2026-12-23 20:08:56.027] [Global] [info] [19628] [JSONParser.cpp:379] -------------blacklistedRacesMale--------------
+[2026-12-23 20:08:56.027] [Global] [info] [19628] [JSONParser.cpp:393] ----------blacklistedNpcsPluginFemale----------
+[2026-12-23 20:08:56.027] [Global] [info] [19628] [JSONParser.cpp:406] -----------blacklistedNpcsPluginMale-----------
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:424] ---------blacklistedOutfitsFromORefit----------
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:429] removed 'LS Force Naked'
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:437] ---------------outfitsForceRefit---------------
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:451] ------blacklistedOutfitsFromORefitPlugin-------
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:463] ------Finished: Removing Not-Loaded Items------
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:495] After Filtering: 
+{
+    "npcFormID": {},
+    "npc": {},
+    "factionFemale": {},
+    "factionMale": {},
+    "npcPluginFemale": {},
+    "npcPluginMale": {},
+    "raceFemale": {},
+    "raceMale": {},
+    "blacklistedNpcs": [],
+    "blacklistedNpcsFormID": {},
+    "blacklistedNpcsPluginFemale": [],
+    "blacklistedNpcsPluginMale": [],
+    "blacklistedRacesFemale": [
+        "ElderRace"
+    ],
+    "blacklistedRacesMale": [
+        "ElderRace"
+    ],
+    "blacklistedOutfitsFromORefitFormID": {},
+    "blacklistedOutfitsFromORefit": [
+        "OBody Nude 32"
+    ],
+    "blacklistedOutfitsFromORefitPlugin": [],
+    "outfitsForceRefitFormID": {},
+    "outfitsForceRefit": [],
+    "blacklistedPresetsFromRandomDistribution": [
+        "- Zeroed Sliders -",
+        "-Zeroed Sliders-",
+        "Zeroed Sliders",
+        "HIMBO Zero for OBody"
+    ],
+    "blacklistedPresetsShowInOBodyMenu": true
+}
+[2026-12-23 20:08:56.030] [Global] [info] [19628] [JSONParser.cpp:475] Time Taken in 'void __cdecl Parser::JSONParser::ProcessJSONCategories(void)' is 25124900 nanoseconds or 25124 microseconds or 25 milliseconds or 0 seconds or 0 minutes
+[2026-12-23 20:08:56.551] [Global] [info] [19628] [PresetManager.cpp:78] Female presets: 95
+[2026-12-23 20:08:56.551] [Global] [info] [19628] [PresetManager.cpp:79] Male presets: 35
+[2026-12-23 20:08:56.551] [Global] [info] [19628] [PresetManager.cpp:80] Blacklisted: Female presets: 1, Male Presets: 1
+[2026-12-23 20:08:56.551] [Global] [info] [19628] [main.cpp:95] OBody has finished parsing the JSON config file.
+[2026-12-23 20:08:56.551] [Global] [info] [19628] [main.cpp:104] Synthesis installed value is false.
+[2026-12-23 20:09:44.804] [Global] [info] [27864] [main.cpp:118] Game finished loading
+[2026-12-23 20:09:54.093] [Global] [info] [27864] [Body.cpp:149] Trying to find and apply preset to Mona
+[2026-12-23 20:09:54.094] [Global] [info] [27864] [PresetManager.cpp:141] Preset names size is empty, returning a random one
+[2026-12-23 20:09:54.095] [Global] [info] [27864] [Body.cpp:192] Preset CBBE SevenBase will be applied to Mona
+[2026-12-23 20:09:54.096] [Global] [info] [27864] [Body.cpp:219] Applying preset: CBBE SevenBase
+[2026-12-23 20:09:54.096] [Global] [info] [27864] [Body.cpp:238] Not naked, adding cloth preset
+[2026-12-23 20:09:54.250] [Global] [info] [27864] [Body.cpp:149] Trying to find and apply preset to Vilod
+[2026-12-23 20:09:54.250] [Global] [info] [27864] [PresetManager.cpp:141] Preset names size is empty, returning a random one
+[2026-12-23 20:09:54.250] [Global] [info] [27864] [Body.cpp:192] Preset HIMBO Endomorph (by Miggyluv) will be applied to Vilod
+[2026-12-23 20:09:54.250] [Global] [info] [27864] [Body.cpp:219] Applying preset: HIMBO Endomorph (by Miggyluv)
+[2026-12-23 20:09:54.250] [Global] [info] [27864] [Body.cpp:238] Not naked, adding cloth preset
+[2026-12-23 20:09:54.273] [Global] [info] [27864] [Body.cpp:149] Trying to find and apply preset to Torolf
+[2026-12-23 20:09:54.273] [Global] [info] [27864] [PresetManager.cpp:141] Preset names size is empty, returning a random one
+[2026-12-23 20:09:54.273] [Global] [info] [27864] [Body.cpp:192] Preset HIMBO Hideo will be applied to Torolf
+[2026-12-23 20:09:54.273] [Global] [info] [27864] [Body.cpp:219] Applying preset: HIMBO Hideo
+[2026-12-23 20:09:54.273] [Global] [info] [27864] [Body.cpp:238] Not naked, adding cloth preset
+[2026-12-23 20:09:54.295] [Global] [info] [27864] [Body.cpp:149] Trying to find and apply preset to Matlara
+[2026-12-23 20:09:54.296] [Global] [info] [27864] [PresetManager.cpp:141] Preset names size is empty, returning a random one
+[2026-12-23 20:09:54.297] [Global] [info] [27864] [Body.cpp:192] Preset Slim and Realistic CBBE 3BA MINUS - Type 2A will be applied to Matlara
+[2026-12-23 20:09:54.297] [Global] [info] [27864] [Body.cpp:219] Applying preset: Slim and Realistic CBBE 3BA MINUS - Type 2A
+[2026-12-23 20:09:54.297] [Global] [info] [27864] [Body.cpp:238] Not naked, adding cloth preset
+[2026-12-23 20:09:56.075] [Global] [info] [27864] [main.cpp:118] Game finished loading
+[2026-12-23 20:09:57.098] [Global] [info] [30076] [Body.cpp:66] Actor Mona is valid, updating morphs now
+[2026-12-23 20:09:58.275] [Global] [info] [30676] [Body.cpp:66] Actor Torolf is valid, updating morphs now
+[2026-12-23 20:09:58.298] [Global] [info] [29916] [Body.cpp:66] Actor Matlara is valid, updating morphs now
+[2026-12-23 20:10:00.252] [Global] [info] [27148] [Body.cpp:66] Actor Vilod is valid, updating morphs now

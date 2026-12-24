@@ -1,0 +1,243 @@
+[21:06:45.107] [31648] [I] ImGuiVRHelper v1-9-3-0
+[21:06:45.107] [31648] [I] ImGuiVRHelper 1.9.3 loading
+[21:06:45.107] [31648] [I] ImGuiVRHelper loaded
+[21:06:45.230] [31648] [I] SKSE lifecycle: type=0 sender='SKSE' dataLen=0
+[21:06:45.230] [31648] [I] LoadSettings: loaded Data/SKSE/Plugins/ImGuiVRHelper.toml
+[21:06:45.230] [31648] [I] ApplyLogLevel: spdlog level set to 'info'
+[21:06:45.233] [31648] [I] Plugin message: type=1346590210 sender='PhysicalCollisionVR' dataLen=8
+[21:06:47.119] [31648] [I] Plugin message: type=0 sender='hdtsmp64' dataLen=0
+[21:06:47.121] [31648] [I] SKSE lifecycle: type=1 sender='SKSE' dataLen=0
+[21:06:47.121] [31648] [I] OpenVR runtime detection:
+[21:06:47.121] [31648] [I]   available=true compatible=false probing_ok=false
+[21:06:47.121] [31648] [I]   runtime=OpenComposite version=1.0.10.0 dll_size=598816
+[21:06:47.121] [31648] [I]   dll_path=D:\SteamLibrary\steamapps\common\SkyrimVR\openvr_api.dll
+[21:06:47.121] [31648] [I]   interfaces: system=false overlay=false compositor=false
+[21:06:47.121] [31648] [I] Hooks::Install - writing BSGraphics::Renderer::InitD3D thunk
+[21:06:47.121] [31648] [I] Hooks::Install - writing BSInputDeviceManager::PollInputDevices thunk
+[21:06:47.121] [31648] [I] VrikCompat: VRIK interface acquired (build 80400)
+[21:06:47.121] [31648] [W] Failed to dispatch message to devbench
+[21:06:47.121] [31648] [I] devbench not installed; helper tools not registered
+[21:06:47.121] [31648] [I] Plugin message: type=1346590210 sender='PhysicalCollisionVR' dataLen=8
+[21:06:47.121] [31648] [I] Plugin message: type=3939183610 sender='SKSEMenuFramework' dataLen=8
+[21:06:47.121] [31648] [I] Handshake from 'SKSEMenuFramework' -> GetApiFunction installed
+[21:06:47.121] [31648] [I] RegisterClient(SKSE Menu Framework v3.14.0) -> client_id=1 flags=0x88
+[21:06:47.121] [31648] [I] Plugin message: type=3939183610 sender='SKSEMenuFramework' dataLen=8
+[21:06:47.121] [31648] [I] Handshake from 'SKSEMenuFramework' -> GetApiFunction installed
+[21:06:47.121] [31648] [I] Plugin message: type=3939183610 sender='SKSEMenuFramework' dataLen=8
+[21:06:47.121] [31648] [I] Handshake from 'SKSEMenuFramework' -> GetApiFunction installed
+[21:06:47.121] [31648] [I] Plugin message: type=3939183610 sender='SKSEMenuFramework' dataLen=8
+[21:06:47.121] [31648] [I] Handshake from 'SKSEMenuFramework' -> GetApiFunction installed
+[21:06:47.121] [31648] [I] Plugin message: type=3939183610 sender='SKSEMenuFramework' dataLen=8
+[21:06:47.121] [31648] [I] Handshake from 'SKSEMenuFramework' -> GetApiFunction installed
+[21:06:47.122] [31648] [I] Plugin message: type=40008 sender='SkyrimVRTools' dataLen=128
+[21:06:50.471] [31648] [I] BSGraphics::Renderer::InitD3D - calling original
+[21:06:50.472] [31648] [I] D3D refs captured: device=0x23ef40c7b60, context=0x23ef40c8ee8, swapchain=0x23edcd39260
+[21:06:50.474] [31648] [I] OpenVR runtime detection corrected after D3D init:
+[21:06:50.474] [31648] [I] OpenVR runtime detection:
+[21:06:50.474] [31648] [I]   available=true compatible=true probing_ok=true
+[21:06:50.474] [31648] [I]   runtime=SteamVR version=1.0.10.0 dll_size=598816
+[21:06:50.474] [31648] [I]   dll_path=D:\SteamLibrary\steamapps\common\SkyrimVR\openvr_api.dll
+[21:06:50.474] [31648] [I]   interfaces: system=true overlay=true compositor=true
+[21:06:50.474] [31648] [I] IDXGISwapChain::Present detour installed (original=0x7ff9bcc99530)
+[21:06:50.626] [31648] [I] SKSE lifecycle: type=6 sender='SKSE' dataLen=0
+[21:06:52.756] [42608] [I] InSceneOverlay: IVRCompositor::Submit detour installed (original=0x7ff8ac762710)
+[21:06:52.758] [42608] [I] SettingsUI: WndProc hook installed (hwnd=0x100922)
+[21:06:52.758] [42608] [I] SettingsUI initialized (helper ImGui context @ 0x2426b42c160)
+[21:06:52.758] [42608] [I] RegisterClient(ImGuiVRHelper.Settings) -> client_id=2 flags=0x88
+[21:06:52.758] [42608] [I] RegisterClient(ImGuiVRHelper.HUDDemo) -> client_id=3 flags=0x2
+[21:06:52.758] [42608] [I] RegisterClient(ImGuiVRHelper.Toast) -> client_id=4 flags=0x2
+[21:06:52.758] [42608] [I] RegisterClient(ImGuiVRHelper.Welcome) -> client_id=5 flags=0x2
+[21:06:52.758] [42608] [I] RegisterClient(ImGuiVRHelper.Rebind) -> client_id=6 flags=0x2
+[21:06:52.758] [42608] [I] RegisterCombo(client=2, keys=2, timeout=0s) -> combo=1048185184
+[21:06:52.758] [42608] [I] RegisterCombo(client=2, keys=1, timeout=0s) -> combo=2619573171
+[21:06:52.758] [42608] [I] Self-client registered: id=2 (toggle: Shift+F4; bind controller combo via settings)
+[21:06:52.763] [42608] [I] Allocated panel texture for client 'ImGuiVRHelper.Welcome' (3840x2160 RGBA8)
+[21:06:52.768] [42608] [I] RuntimeOverlay: SteamVR detected; submitting from the input thread
+[21:06:52.819] [42608] [I] InSceneOverlay resources initialized
+[21:06:54.746] [29540] [I] SKSE lifecycle: type=8 sender='SKSE' dataLen=0
+[21:06:59.593] [42608] [I] Allocated panel texture for client 'SKSE Menu Framework' (1920x1080 RGBA8)
+[21:08:00.827] [31648] [I] SKSE lifecycle: type=2 sender='SKSE' dataLen=77
+[21:08:27.126] [31648] [I] SKSE lifecycle: type=3 sender='SKSE' dataLen=1
+[21:08:27.126] [31648] [I] Plugin message: type=1178861568 sender='powerofthree's Papyrus Extender' dataLen=8
+[21:08:27.126] [31648] [I] Plugin message: type=1145523712 sender='powerofthree's Papyrus Extender' dataLen=8
+[21:38:57.190] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[21:39:16.449] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[21:45:32.678] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[21:49:42.596] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=69
+[21:49:49.830] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=80
+[21:50:22.597] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[21:50:52.587] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[21:52:51.675] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=68
+[21:53:10.056] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=85
+[21:55:40.956] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[21:57:37.140] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=84
+[21:58:28.919] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[21:59:13.936] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=81
+[21:59:31.203] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[21:59:44.521] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=82
+[22:00:36.110] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[22:00:58.742] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=85
+[22:01:19.454] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[22:04:12.589] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[22:08:08.875] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[22:11:23.242] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[22:12:25.061] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[22:16:30.315] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[22:19:12.810] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[22:21:00.999] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:01.032] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:02.099] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:03.132] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:09.506] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:13.163] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:19.281] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:21:22.532] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:23:47.085] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[22:23:53.385] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=78
+[22:25:48.353] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[22:26:00.529] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:26:01.445] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:27:39.238] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[22:32:02.290] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=79
+[22:36:39.128] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:36:44.459] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:37:53.277] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=78
+[22:38:38.520] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=79
+[22:39:59.698] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:40:13.493] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:40:47.303] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:40:49.628] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:42:47.697] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=79
+[22:44:14.032] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[22:44:53.612] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:44:53.634] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:44:56.079] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:44:57.306] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:46:09.217] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:46:11.080] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:48:48.236] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[22:49:32.549] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:49:34.833] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:49:37.111] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:51:53.722] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[22:52:46.618] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:52:48.764] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:52:50.826] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:54:03.304] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[22:54:07.514] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=78
+[22:54:44.860] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:55:05.787] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:55:08.204] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[22:56:07.191] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[23:02:35.393] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[23:03:05.427] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[23:06:37.599] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=79
+[23:06:43.208] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[23:07:19.402] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[23:08:32.978] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:11:29.326] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=74
+[23:11:43.988] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=84
+[23:12:26.066] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:12:31.050] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=89
+[23:13:14.928] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:14:10.186] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=80
+[23:18:41.489] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=77
+[23:22:41.517] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:25:17.665] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[23:27:36.354] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[23:32:52.040] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[23:35:54.997] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[23:36:03.118] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:36:49.211] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=78
+[23:37:49.609] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:38:59.943] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=80
+[23:44:11.408] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[23:46:24.536] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=70
+[23:46:32.373] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=80
+[23:51:49.289] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=80
+[00:00:34.739] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=80
+[00:02:17.991] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=77
+[00:02:21.604] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[00:03:21.225] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=73
+[00:07:40.343] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=68
+[00:08:45.851] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:08:45.944] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:08:50.589] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:08:50.672] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:08:50.720] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:08:51.073] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:05.817] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:05.817] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:15.539] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:44.422] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:44.462] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:50.367] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:52.642] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:09:57.117] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:09.620] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:11.736] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:11.737] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:11.783] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:12.208] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:12.253] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:12.774] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:13.951] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:14.188] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:14.343] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:22.789] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:23.478] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:23.499] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:30.370] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:10:31.658] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:13:34.828] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=67
+[00:15:35.792] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[00:17:25.514] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:19:53.554] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[00:23:17.992] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=68
+[00:24:48.128] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:24:48.170] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:26:40.398] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:26:40.398] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:26:48.191] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:26:50.317] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:28:16.846] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[00:32:17.732] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=64
+[00:33:06.069] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[00:36:29.851] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:37:36.555] [31648] [I] SKSE lifecycle: type=2 sender='SKSE' dataLen=79
+[00:39:26.589] [31648] [I] SKSE lifecycle: type=3 sender='SKSE' dataLen=1
+[00:39:26.589] [31648] [I] Plugin message: type=1178861568 sender='powerofthree's Papyrus Extender' dataLen=8
+[00:39:26.589] [31648] [I] Plugin message: type=1145523712 sender='powerofthree's Papyrus Extender' dataLen=8
+[00:40:33.336] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=75
+[00:44:57.401] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:44:57.874] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:44:58.946] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:44:58.946] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:44:59.980] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:45:03.664] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:49:24.676] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[00:49:41.112] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:49:43.208] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:52:41.048] [31648] [I] SKSE lifecycle: type=2 sender='SKSE' dataLen=76
+[00:53:38.545] [31648] [I] SKSE lifecycle: type=3 sender='SKSE' dataLen=1
+[00:53:38.545] [31648] [I] Plugin message: type=1178861568 sender='powerofthree's Papyrus Extender' dataLen=8
+[00:53:38.545] [31648] [I] Plugin message: type=1145523712 sender='powerofthree's Papyrus Extender' dataLen=8
+[00:54:40.259] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:54:48.536] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:54:49.030] [33836] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[00:57:14.742] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[00:58:10.925] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[01:01:07.724] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[01:02:18.574] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[01:02:28.859] [38952] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:02:35.321] [42544] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:02:39.597] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:02:40.249] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:04:13.076] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:06:14.408] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[01:07:13.041] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:09:28.600] [32920] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:09:55.458] [14236] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32
+[01:13:49.944] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[01:17:20.711] [31648] [I] SKSE lifecycle: type=4 sender='SKSE' dataLen=72
+[01:18:23.225] [42636] [I] Plugin message: type=1346590211 sender='PhysicalCollisionVR' dataLen=32

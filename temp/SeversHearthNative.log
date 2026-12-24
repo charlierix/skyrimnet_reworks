@@ -1,0 +1,15 @@
+[20:06:15.032] [info] Sever's Hearth Native v0.1.0 loading...
+[20:06:15.032] [info] Serialization callbacks registered (cosave ID 'SHRT').
+[20:06:15.032] [info] Papyrus registration callback installed.
+[20:06:15.032] [info] SKSE message listener registered.
+[20:06:15.032] [info] Sever's Hearth Native v0.1.0 loaded.
+[20:07:49.842] [info] CampStore: registered 43 Papyrus functions on SeversHearth_Camp
+[20:09:19.552] [info] kDataLoaded — initializing SkyrimNet bridge...
+[20:09:19.552] [info] SkyrimNetBridge: SkyrimNet PublicAPI version 19
+[20:09:19.553] [info] SkyrimNetBridge: decorators registered current_camp=true camp_quality=true camp_distance=true camp_occupant_count=true camp_threats_nearby=true camp_base=true camp_base_tier=true
+[20:09:19.553] [info] kDataLoaded — initializing CampSurvivalTick...
+[20:09:19.553] [info] CampSurvivalTick: worker started (interval 60s)
+[20:09:19.553] [info] kDataLoaded — initializing CampThreatWatch...
+[20:09:19.553] [info] CampThreatWatch: registered TESCombatEvent + TESCellAttachDetachEvent sinks
+[20:09:46.383] [info] CampStore: reverted
+[20:09:55.947] [warning] CampStore: unsupported version 7 (expected 1..6) — discarding record

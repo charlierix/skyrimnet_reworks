@@ -1,0 +1,8 @@
+[20:06:16.539] [info] VR Reins 1.1.1 loaded
+[20:09:26.635] [info] Another plugin asked for the VR Reins API (revision 1)
+[20:09:26.641] [info] Config loaded
+[20:09:26.641] [info] HIGGS interface found (build 1101000)
+[20:09:26.655] [info] Rope: loaded VRReins\reinsegment.nif
+[20:09:26.655] [info] Hooked PlayerCharacter::Update
+[20:09:56.317] [info] First frame - per-frame update is running
+[20:09:56.318] [info] OpenVR IVRSystem_019: ok, reading the Grip buttons directly

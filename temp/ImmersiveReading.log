@@ -1,0 +1,6 @@
+[2026-12-23 20:06:13.079] [info] [MAIN] Plugin loaded successfully
+[2026-12-23 20:08:54.110] [info] [PROXY] Proxy models standard='ImmersiveReading\clutter\books\book01.nif' tall='ImmersiveReading\clutter\books\book02.nif' journal='ImmersiveReading\clutter\books\journal01.nif' note='ImmersiveReading\clutter\books\note01.nif'
+[2026-12-23 20:08:54.110] [info] [PROXY] Proxy activate on=trigger coverSwap=on
+[2026-12-23 20:08:54.111] [info] [PROXY] Proxy weapon resolved by model name='book01.nif' formID=0xFE300800
+[2026-12-23 20:08:54.111] [info] [VR] VR input enabled via SkyrimVRTools
+[2026-12-23 20:08:54.313] [info] [MAIN] Book Covers Skyrim=True | Read The Spell Incantation=True (files=3)

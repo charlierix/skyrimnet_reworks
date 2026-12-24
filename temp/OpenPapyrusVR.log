@@ -1,0 +1,16 @@
+[18:59:50.080] [30148] [I] OpenPapyrusVR
+[18:59:50.081] [30148] [I] DLL initialized
+[18:59:50.081] [30148] [I] VirtualMachineCtorHook hooked at address 7ff635efb742
+[18:59:50.081] [30148] [I] VirtualMachineCtorHook hooked at offset 95b742
+[18:59:50.081] [30148] [I] SkyrimVMCtorHook hooked at address 7ff635b5d5e5
+[18:59:50.081] [30148] [I] SkyrimVMCtorHook hooked at offset 5bd5e5
+[18:59:50.081] [30148] [I] SkyrimVMCtorHook hooked at address 7ff635b670c0
+[18:59:50.081] [30148] [I] SkyrimVMCtorHook hooked at offset 5c70c0
+[18:59:50.081] [30148] [I] VRPlayroomScriptDisableMainMenuCallback hooked at address 7ff635ec35a8
+[18:59:50.081] [30148] [I] VRPlayroomScriptDisableMainMenuCallback hooked at offset 9235A8
+[19:01:06.507] [26192] [I] Constructing replacement VM
+[19:01:06.507] [26192] [I] Starting up tasklet management with 6 workers
+[19:01:06.507] [26192] [I] Stack memory policy: 2048 byte slab pages, 209715200 byte cap, up to 4096 cached slabs
+[19:01:06.507] [26192] [I] VM replacement set!
+[19:01:06.507] [26192] [C] Failed to find the id within the address library: 97540
+This means this script extender plugin is incompatible with the address library for this version of the game, and thus does not support it.

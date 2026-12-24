@@ -1,0 +1,13 @@
+[2026-12-23 20:06:16.241] [log] [info] [log.h:23] tesfankeepup log started
+[2026-12-23 20:06:16.241] [log] [info] [keepup.cpp:1457] tesfankeepup 4.2.0
+[2026-12-23 20:06:16.245] [log] [info] [keepup.cpp:274] [tesfankeepup] config: observe=0 pathBudget=12 pathFallback=1 sprintDist=-1 catchUpMult=-1.00 recalcDist=150 deepNet=0 creatureBoost=1 bonus=35 on=500 off=120 sprintWithPlayer=1 sprintFollowDist=300 detailedLog=1
+[2026-12-23 20:06:16.245] [log] [info] [keepup.cpp:1227] [tesfankeepup] hooks OK: FollowTick/A (timer path) + FollowTick/B (main path) -> FollowRouter; PathCorridor type resolved
+[2026-12-23 20:06:16.245] [log] [info] [keepup.cpp:1238] [tesfankeepup] StandUpCatchUp vfunc OK (rescue teleport available)
+[2026-12-23 20:09:26.602] [log] [info] [keepup.cpp:1272] [tesfankeepup] iPathRequestsAllowedPerFrame 2 -> 12
+[2026-12-23 20:09:26.602] [log] [info] [keepup.cpp:1299] [tesfankeepup] bSlowDownForActorAvoidance -> 1
+[2026-12-23 20:09:26.602] [log] [info] [keepup.cpp:1334] [tesfankeepup] sprint-with-player ON: base=500 sprintDist=300
+[2026-12-23 20:09:26.602] [log] [info] [keepup.cpp:1355] [tesfankeepup] fAIMoveDistanceToRecalcFollowPath 300 -> 150
+[2026-12-23 20:09:26.602] [log] [info] [keepup.cpp:1373] [tesfankeepup] settings: bUseActorAvoidance=1 bSlowDownForActorAvoidance=1 iPathRequestsAllowedPerFrame=12 bWarpOnConsecutiveFailures=1 iWarpMaxPathFailureCount=3 fWarpMaxTime=5.000000 fFollowerTeleportOffsetFudge=10.000000 fAIMoveDistanceToRecalcFollowPath=150.000000
+[2026-12-23 20:09:26.602] [log] [info] [keepup.cpp:1385] [tesfankeepup] follow: SpaceBetweenFollowers=16.000000 StartSprintDistance=500.000000 ExtraCatchUpSpeedMult=5.000000 MatchSpeedZoneWidth=128.000000 SlowdownZoneWidth=150.000000 StopZoneMinMult=0.500000 WalkZoneMult=1.000000 SpacingAtDoors=200.000000 WalkSpeedup/Slowdown=1.500000/0.750000 RunSpeedup/Slowdown=1.250000/0.750000
+[2026-12-23 20:09:44.842] [log] [info] [keepup.cpp:1442] [tesfankeepup] State reset
+[2026-12-23 20:09:56.110] [log] [info] [keepup.cpp:1442] [tesfankeepup] State reset

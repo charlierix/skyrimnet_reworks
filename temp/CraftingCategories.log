@@ -1,0 +1,4 @@
+SKSEPlugin.cpp(77): [info] CraftingCategories v1-1-1-0
+Translation.cpp(51): [warning] Failed to import translation for CraftingCategories
+ConfigLoader.cpp(68): [error] Parse errors in file: Sorcerer.json
+ConfigLoader.cpp(68): [error] Parse errors in file: Sorcerer.json

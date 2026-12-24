@@ -1,0 +1,27 @@
+sksevr loader 020000C0 01DD934B58AF5838 6.2 (9200)
+config path = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\skse.ini
+procPath = C:\Games\Steam\steamapps\common\SkyrimVR\\SkyrimVR.exe
+launching: SkyrimVR.exe (C:\Games\Steam\steamapps\common\SkyrimVR\\SkyrimVR.exe)
+dwSignature = FEEF04BD
+dwStrucVersion = 00010000
+dwFileVersionMS = 00010000
+dwFileVersionLS = 00000000
+dwProductVersionMS = 00010000
+dwProductVersionLS = 00000000
+dwFileFlagsMask = 00000017
+dwFileFlags = 00000000
+dwFileOS = 00000004
+dwFileType = 00000001
+dwFileSubtype = 00000000
+dwFileDateMS = 00000000
+dwFileDateLS = 00000000
+productVersionStr = 1.4.15.0
+version = 00010004000F0000
+product name = TESV: Skyrim VR
+steam exe
+dll = C:\Games\Steam\steamapps\common\SkyrimVR\\sksevr_1_4_15.dll
+main thread id = 27864
+hookBase = 0000020A14BD0000
+loadLibraryAAddr = 00007FFBBDC42BE0
+hook thread complete
+launching

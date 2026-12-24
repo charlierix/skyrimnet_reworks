@@ -3,7 +3,7 @@
 # Form-ID policy: no hardcoded IDs anywhere. The script resolves forms cache-first
 # (per-save StorageUtil cache -> SKSE editor-ID lookup on miss -> store), so the
 # action survives load-order changes in heavily modded installs.
-customCategory: partyfavors_followers
+customCategory: pf_spawn
 name: SpawnRabbit
 description: "Use when you decide or agree, in this very line, to conjure a small live rabbit beside you for {{ player.name }} - a playful impromptu summon, not a spell you were taught. The rabbit behaves like a wild critter, does not follow the party, and is not for hunting, food or keeping."
 questEditorId: PartyFavors_QST

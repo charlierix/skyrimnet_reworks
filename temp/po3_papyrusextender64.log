@@ -1,0 +1,98 @@
+[20:06:14] [info] po3_PapyrusExtender v6.4.0.0
+[20:06:14] [info] Game version : 1-4-15-1
+[20:06:20] [info] *********POSTLOAD API*********
+[20:06:20] [warning] Failed to dispatch message to DescriptionFramework
+[20:06:20] [info] Description Framework installed: false
+[20:07:49] [info] **********FUNCTIONS***********
+[20:07:49] [info] Registered object types
+[20:07:49] [info] 	FootstepSet : true
+[20:07:49] [info] 	LightingTemplate : true
+[20:07:49] [info] 	Debris : true
+[20:07:49] [info] 	MaterialObject : true
+[20:07:49] [info] Registered 71 activemagiceffect event functions
+[20:07:49] [info] Registered 3 activemagiceffect functions
+[20:07:49] [info] Patching missing Actor.GetEquippedArmorInSlot in VR
+[20:07:49] [info] Registered 64 actor functions
+[20:07:49] [info] Registered 6 actorbase functions
+[20:07:49] [info] Registered 1 ammo functions
+[20:07:49] [info] Registered 2 armor addon functions
+[20:07:49] [info] Registered 71 alias event functions
+[20:07:49] [info] Registered 2 alias functions
+[20:07:49] [info] Registered 6 array functions
+[20:07:49] [info] Registered 4 book functions
+[20:07:49] [info] Registered 4 cell functions
+[20:07:49] [info] Registered 3 debug functions
+[20:07:49] [info] Registered 9 detection functions
+[20:07:49] [info] Registered 20 effect shader functions
+[20:07:49] [info] Registered 6 enchantment functions
+[20:07:49] [info] Registered 71 form event functions
+[20:07:49] [info] Registered 24 form functions
+[20:07:49] [info] Registered 2 faction functions
+[20:07:49] [info] Registered 1 furniture functions
+[20:07:49] [info] Registered 27 game functions
+[20:07:49] [info] Registered 25 graphic functions
+[20:07:49] [info] Registered 24 hazard functions
+[20:07:49] [info] Registered 2 idle functions
+[20:07:49] [info] Registered 3 leveled item functions
+[20:07:49] [info] Registered 14 light functions
+[20:07:49] [info] Registered 2 location functions
+[20:07:49] [info] Registered 8 magiceffect functions
+[20:07:49] [info] Registered 57 object reference functions
+[20:07:49] [info] Registered 4 package functions
+[20:07:49] [info] Registered 5 potion functions
+[20:07:49] [info] Registered 9 projectile functions
+[20:07:49] [info] Registered 3 quest functions
+[20:07:49] [info] Registered 2 scene functions
+[20:07:49] [info] Registered 5 scroll functions
+[20:07:49] [info] Registered 1 sound functions
+[20:07:49] [info] Registered 9 spell functions
+[20:07:49] [info] Registered 2 string functions
+[20:07:49] [info] Registered 7 UI functions
+[20:07:49] [info] Registered 3 utility functions
+[20:07:49] [info] Registered 3 visual effect functions
+[20:07:49] [info] Registered 3 weather functions
+[20:07:49] [info] Total number of functions : 375
+[20:07:49] [info] Total number of event functions : 213
+[20:09:18] [info] ********SCRIPT EVENTS*********
+[20:09:18] [info] Registered struct RE::TESCellFullyLoadedEvent handler
+[20:09:18] [info] Registered struct RE::TESQuestStartStopEvent handler
+[20:09:18] [info] Registered struct RE::TESQuestStageEvent handler
+[20:09:18] [info] Registered struct RE::TESObjectLoadedEvent handler
+[20:09:18] [info] Registered struct RE::TESGrabReleaseEvent handler
+[20:09:18] [info] Registered struct RE::TESFurnitureEvent handler
+[20:09:18] [info] *********STORY EVENTS*********
+[20:09:18] [info] Registered struct RE::ActorKill::Event handler
+[20:09:18] [info] Registered struct RE::CriticalHit::Event handler
+[20:09:18] [info] Registered struct RE::DisarmedEvent::Event handler
+[20:09:18] [info] Registered struct RE::DragonSoulsGained::Event handler
+[20:09:18] [info] Registered struct RE::TESHarvestedEvent::ItemHarvested handler
+[20:09:18] [info] Registered struct RE::LevelIncrease::Event handler
+[20:09:18] [info] Registered struct RE::LocationDiscovery::Event handler
+[20:09:18] [info] Registered struct RE::ShoutAttack::Event handler
+[20:09:18] [info] Registered struct RE::SkillIncrease::Event handler
+[20:09:18] [info] Registered struct RE::SoulsTrapped::Event handler
+[20:09:18] [info] Registered struct RE::SpellsLearned::Event handler
+[20:09:18] [info] ********HOOKED EVENTS*********
+[20:09:18] [info] Hooked Book Read
+[20:09:18] [info] Hooked Fall Damage
+[20:09:18] [info] Hooked Item Crafted
+[20:09:18] [info] Hooked Poison Object
+[20:09:18] [info] Hooked Actor Resurrect
+[20:09:18] [info] Hooked Actor Reanimate Start
+[20:09:18] [info] Hooked Actor Reanimate Stop
+[20:09:18] [info] Hooked Weather Change
+[20:09:18] [info] Hooked Magic Effect Apply
+[20:09:18] [info] Hooked Magic Hit
+[20:09:18] [info] Hooked Weapon Hit
+[20:09:18] [info] Hooked Fast Travel Start
+[20:09:18] [info] Hooked Fast Travel End for VR
+[20:09:18] [info] Installing detection hook
+[20:09:18] [info] Registered form deletion event handler
+[20:09:44] [info] *********POSTLOAD API*********
+[20:09:44] [info] Dismembering Framework installed: true (version 65538)
+[20:09:44] [info] Next Gen Decapitations installed: true (version 65537)
+[20:09:46] [info] Finished reverting data
+[20:09:55] [info] Finished loading data
+[20:09:56] [info] *********POSTLOAD API*********
+[20:09:56] [info] Dismembering Framework installed: true (version 65538)
+[20:09:56] [info] Next Gen Decapitations installed: true (version 65537)

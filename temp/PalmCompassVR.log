@@ -1,0 +1,26 @@
+[20:06:13:963] Palm Compass VR 1.0.1 loading
+[20:06:13:963] Detected runtime 1.4.15.1
+[20:06:13:965] Palm Compass VR loaded
+[20:06:18:022] Config: position=(0.00, 0.00, 14.00), horizontalOffset=2.00, palmForwardOffset=6.00, scale=0.120, minimumUpDot=0.866, invertPalmNormal=false, requireFacingHeadset=false, lockOrientationToHeadset=true
+[20:06:18:022] Connected to HIGGS build 1101000
+[20:06:18:022] Registered post-VRIK/post-HIGGS palm compass callback
+[20:09:56:801] HIGGS frame callback is active; beginning compass-node search
+[20:09:56:801] Search root PlayerWorldNode: address=0x20f698d1f00, name=PlayerWorldNode
+[20:09:56:802] Search root FollowNode: address=0x20f698d1c00, name=FollowNode
+[20:09:56:802] Search root RoomNode: address=0x20f698d1600, name=RoomNode
+[20:09:56:802] Search root uiNode: address=0x20f6987be80, name=UINode
+[20:09:56:802] Search root DialogueUINode: address=0x20f698d1480, name=DialogueUINode
+[20:09:56:802] Search root HmdNode: address=0x20f6987bd00, name=HmdNode
+[20:09:56:802] Search root UprightHmdNode: address=0x20f6987bb80, name=UprightHmdNode
+[20:09:56:802] Search root LeftWandNode: address=0x20f698d0e80, name=LeftWandNode
+[20:09:56:802] Search root RightWandNode: address=0x20f698d0700, name=RightWandNode
+[20:09:56:802] Search root NPCLHnd: address=0x212b62ff100, name=NPC L Hand [LHnd]
+[20:09:56:802] Search root NPCRHnd: address=0x212b6309c00, name=NPC R Hand [RHnd]
+[20:09:56:802] Found 2 total skyVR_HUD01 candidate(s)
+[20:09:56:802] Candidate 0: address=0x2113880b740, vertices=144, culled=false, compassPath=false, path=PlayerWorldNode/PlayerWorldNode/FollowNode/FollowOffset/HeightOffsetNode/SnapWalkOffsetNode/RoomNode/UprightHmdNode/skyvr_hmd_info.nif/skyVR_HUD01
+[20:09:56:802] Candidate 1: address=0x2113880b3c0, vertices=172, culled=false, compassPath=true, path=PlayerWorldNode/PlayerWorldNode/FollowNode/FollowOffset/HeightOffsetNode/SnapWalkOffsetNode/RoomNode/UprightHmdNode/skyvr_hmd_info.nif/skyvr_hmd_compass.nif/skyVR_HUD01
+[20:09:56:802] Accepted 1 skyVR_HUD01 candidate(s) under skyvr_hmd_compass.nif
+[20:09:56:802] Selected verified compass HUD candidate: PlayerWorldNode/PlayerWorldNode/FollowNode/FollowOffset/HeightOffsetNode/SnapWalkOffsetNode/RoomNode/UprightHmdNode/skyvr_hmd_info.nif/skyvr_hmd_compass.nif/skyVR_HUD01
+[20:09:56:802] Selected compass mesh 0x2113880b3c0 (skyVR_HUD01)
+[20:09:56:802] Captured native compass correction for process-lifetime face tracking
+[20:09:56:802] Acquired right-hand palm bones; gesture detection is active

@@ -1,0 +1,7 @@
+MISVR v1.2.0.0
+MISVR loaded
+config path = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\misvr.ini
+Successfully read config parameters
+Registering for SKSE messages
+Post magic node update hook complete
+Post Wand Update hook complete

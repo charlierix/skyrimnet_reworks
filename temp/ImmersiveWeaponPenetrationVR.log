@@ -1,0 +1,10 @@
+[20:06:13.086] [info] =====================================================
+[20:06:13.086] [info] Immersive Weapon Penetration VR v1.6.0 loaded
+[20:06:13.086] [info] Skyrim runtime 1.4.15
+[20:06:13.086] [info] =====================================================
+[20:06:16.659] [info] VR Address Library 0.259.0 ok (14223 ids, all 8 we need present)
+[20:06:16.659] [info] HIGGS interface acquired (build 1101000)
+[20:06:20.495] [info] PLANCK interface acquired (build 80100)
+[20:08:54.313] [info] Registered TESHitEvent sink
+[20:08:54.320] [info] settings: enabled=true maxInsert=0.75 slideRes=70 exitGrab=55 maxStretch=35 wristStiff=70 wristMax=30 bodyDrag=70 haptic=1.2 bodypart=false armor=true bleed=true(4) push=true(0.8) stagger=true downedCrit=true(50) fadeFix=true leftHanded=-1 sneakCrit=true(x3.0)
+[20:08:54.320] [info] planck weapon-fade fix applied: true

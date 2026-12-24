@@ -1,0 +1,24 @@
+main.cpp(116): [info] PayloadInterpreter v1-0-0-0
+PayloadInterpreter.cpp(10): [info] Loading predefined payload instructions...
+PayloadInterpreter.cpp(14): [info] Loading from Data/SKSE/PayloadInterpreter/Config\Werewolf.ini
+PayloadInterpreter.cpp(58): [info] @CAST|0xD67|Fear.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $fear
+PayloadInterpreter.cpp(58): [info] @CAST|0xD67|Fear.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $fear2
+PayloadInterpreter.cpp(58): [info] @CAST|0x80C|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLblood
+PayloadInterpreter.cpp(58): [info] @CAST|0x80B|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLblood2
+PayloadInterpreter.cpp(58): [info] @CAST|0x81D|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLblood3
+PayloadInterpreter.cpp(58): [info] @CAST|0x81C|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLbloodeffect
+PayloadInterpreter.cpp(58): [info] @CAST|0X801|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLdodge
+PayloadInterpreter.cpp(58): [info] @CAST|0X818|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLnododge
+PayloadInterpreter.cpp(58): [info] @CAST|0x807|Werewolf_New_Anim.esp|1|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $SPLpush
+PayloadInterpreter.cpp(20): [info] Predefined instructions loaded.
+hooks.h(12): [info] Installing animation event hook...
+hooks.h(18): [info] ...animation event hook installed

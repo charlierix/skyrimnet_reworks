@@ -13,7 +13,7 @@
 # companion" lives in the text. No caster-side is_in_combat gate either:
 # shrinking the thing you are fighting is half the point (SpawnRabbit keeps
 # its own no-combat gate).
-customCategory: partyfavors_followers
+customCategory: pf_modify
 name: SetNPCScale
 description: "Use when you decide or agree, in this very line, to magically enlarge or shrink one NPC right here - matching a kin, a quiet shoe-height prank, humbling a charging enemy mid-fight, or a size {{ player.name }} asked to see. Name that one exactly as listed and the size, 0 (shin-height bottom, weakest hit) up to 4.0 (colossal); smaller is softer and bigger is harder, in proportion. Never at {{ player.name }}, never at another who shares these powers; naming yourself is allowed - reshape your own body whenever the moment calls."
 questEditorId: PartyFavors_QST

@@ -1,0 +1,12 @@
+[20:06:16.558] [info] VRTouchEvents plugin v1.0.0 loaded
+[20:07:49.845] [info] Registered Papyrus natives VRTouchEvents_Native.TakePushContact / TakeGestureLanes / SetScenePaused / WasHitRecently / GetErectionLevel / CountReplies / FormIDDec / SetPromptState.
+[20:09:26.655] [info] DataLoaded — CBPC hook NOT installed (PPB is the sole sensor); arming the hit sink + PPB bridge.
+[20:09:26.655] [info] [CBPC] TESHitEvent sink installed (player-hit tracker for the weapon-touch gate).
+[20:09:26.655] [info] [PPB-BRIDGE] IPpbTouchInterface1 acquired (PPB build 20101) — coalescer armed (window 1.0s, update 1.0s, stale 0.6s, 8 session slots, 2 source lanes - PPB < 20102: head/genital share the hand lanes).
+[20:09:26.655] [info] [GRIP-GRACE] listening to PPB_GestureUndressGrip / GripEnd / UndressArm (grace 1.0s - PPB < 20105 sends no Grip, only the Arm take applies).
+[20:09:26.656] [info] [SN-REPLIES] SkyrimNet API v19 - listening to 'dialogue' (cbId=19) to count owed replies
+[20:09:26.656] [info] [PROMPT-STATE] SkyrimNet API v19 - FormIDToUUID resolved
+[20:09:26.658] [info] [PROMPT-STATE] data loaded - empty -> {"version":1,"npcs":[]}
+[20:09:26.658] [info] [SPEECH] listening for SkyrimNet's speech and audio signals - an interrupt cuts only the NPC who is talking
+[20:09:44.736] [info] [PROMPT-STATE] load boundary - empty -> {"version":1,"npcs":[]}
+[20:09:46.100] [info] [PROMPT-STATE] load boundary - empty -> {"version":1,"npcs":[]}

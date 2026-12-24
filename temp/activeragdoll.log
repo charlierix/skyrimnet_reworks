@@ -1,0 +1,26 @@
+PLANCK v0.8.1.0
+PLANCK loaded
+config path = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\activeragdoll.ini
+Successfully read config parameters
+Registering for SKSE messages
+Successfully registered papyrus functions
+Got higgs interface!
+Provided PLANCK plugin interface to "DurabilityVR"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "ImmersiveWeaponPenetrationVR"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "OStim"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "PhysicalCollisionVR"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "PPB"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "SteedsOfUltimaVR"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "VRIK"
+Interface revision 1 requested
+Provided PLANCK plugin interface to "WeaponThrowVR"
+Interface revision 1 requested
+Successfully loaded all forms
+2476: Havok world changed
+2476: Player Character Proxy changed

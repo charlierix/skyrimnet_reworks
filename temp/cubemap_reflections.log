@@ -1,0 +1,7 @@
+Cubemap Reflections v1.0.0.0
+Cubemap Reflections loaded
+config path = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\cubemap_reflections.ini
+Successfully read config parameters
+Setting reflection options
+TESWaterSystem::RenderWater TESWaterReflections::RenderCubemapReflections hook complete
+BSCubeMapCamera::Render vtbl hook complete

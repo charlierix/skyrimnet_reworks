@@ -1,0 +1,284 @@
+[20:06:14:396] po3_SeasonsOfSkyrim v1.8.6.1
+[20:06:14:396] Game version : 1-4-15-1
+[20:06:18:850] ***********SETTINGS***********
+[20:06:18:850] Season type is 5
+[20:06:18:851] ************HOOKS*************
+[20:06:18:851] Installed interior-exterior detection
+[20:06:18:851] Installed form swapper
+[20:06:18:851] Installed dynamic snow manager
+[20:06:20:499] ************MERGES************
+[20:06:20:499] Failed to dispatch message to MergeMapper
+[20:06:20:499] MergeMapper not detected
+[20:07:49:823] **********FUNCTIONS***********
+[20:07:49:823] Registered season functions
+[20:09:18:012] *********DEPENDENCIES*********
+[20:09:18:012] powerofthree's Tweaks (po3_tweaks) detected : true
+[20:09:18:012] ************CONFIG************
+[20:09:18:022] No .ini files with _SNOW suffix were found in Data/Seasons folder. Snow Shader settings will not be loaded
+[20:09:18:022] Loading main WIN formswap settings
+[20:09:18:040] 	[LandTextures] read 103 variants
+[20:09:18:040] 	[Activators] read 440 variants
+[20:09:18:040] 	[Furniture] read 70 variants
+[20:09:18:040] 	[MovableStatics] read 42 variants
+[20:09:18:041] 	[Statics] read 3268 variants
+[20:09:18:052] 	[Trees] read 8 variants
+[20:09:18:053] Winter
+[20:09:18:063] 	42 matching inis found
+[20:09:18:063] 	INI : Data\Seasons\Diverse Downed Logs Seasons_WIN.ini
+[20:09:18:067] 		[Statics] read 21 variants
+[20:09:18:068] 	INI : Data\Seasons\Diverse HQ PBR shrubs Seasons_WIN.ini
+[20:09:18:071] 		[Trees] read 89 variants
+[20:09:18:072] 		[Flora] read 8 variants
+[20:09:18:072] 	INI : Data\Seasons\DynDOLOD_WIN.ini
+[20:09:18:075] 		[Trees] read 89 variants
+[20:09:18:075] 	INI : Data\Seasons\HQ Ivy for Riverwood Gate_SEASONS_WIN.ini
+[20:09:18:079] 		[Statics] read 1 variants
+[20:09:18:079] 	INI : Data\Seasons\Ivarstead Well Addon_WIN.ini
+[20:09:18:082] 		[Statics] read 4 variants
+[20:09:18:082] 	INI : Data\Seasons\Ivy Replacer BOS_WIN.ini
+[20:09:18:085] 		[Statics] read 29 variants
+[20:09:18:086] 		[Trees] read 25 variants
+[20:09:18:086] 	INI : Data\Seasons\NorthernRoads_WIN.ini
+[20:09:18:089] 		[LandTextures] read 17 variants
+[20:09:18:089] 	INI : Data\Seasons\Seasonal Alchemy_WIN.ini
+[20:09:18:092] 		[Trees] read 26 variants
+[20:09:18:092] 	INI : Data\Seasons\Seasonal Variations - Ryn's Skyrim_WIN.ini
+[20:09:18:094] 		[Trees] read 2 variants
+[20:09:18:094] 	INI : Data\Seasons\Seasonal Variations - Water Lilies_WIN.ini
+[20:09:18:099] 		[Statics] read 26 variants
+[20:09:18:099] 	INI : Data\Seasons\Stone Walls_WIN.ini
+[20:09:18:102] 		[Statics] read 3 variants
+[20:09:18:102] 	INI : Data\Seasons\Turn of the Seasons_WIN.ini
+[20:09:18:105] 		[LandTextures] read 9 variants
+[20:09:18:105] 		[Activators] read 2 variants
+[20:09:18:105] 		[Statics] read 60 variants
+[20:09:18:105] 		[Trees] read 6 variants
+[20:09:18:105] 	INI : Data\Seasons\Unique NVFH - Non Snowy Regions_WIN.ini
+[20:09:18:110] 		[Statics] read 53 variants
+[20:09:18:110] 	INI : Data\Seasons\Updated Seasonal Alchemy - Ants_WIN.ini
+[20:09:18:113] 		[MovableStatics] read 2 variants
+[20:09:18:113] 	INI : Data\Seasons\Updated Seasonal Alchemy - Bird Nests_WIN.ini
+[20:09:18:117] 		[Flora] read 5 variants
+[20:09:18:117] 	INI : Data\Seasons\Updated Seasonal Alchemy - Crops_WIN.ini
+[20:09:18:120] 		[Trees] read 9 variants
+[20:09:18:121] 	INI : Data\Seasons\Updated Seasonal Alchemy - Fungi_WIN.ini
+[20:09:18:124] 		[Flora] read 41 variants
+[20:09:18:124] 	INI : Data\Seasons\Updated Seasonal Alchemy - Water Lilies_WIN.ini
+[20:09:18:127] 		[Statics] read 26 variants
+[20:09:18:127] 	INI : Data\Seasons\flower mod_WIN.ini
+[20:09:18:130] 		[Trees] read 8 variants
+[20:09:18:131] 	INI : Data\Seasons\ttCabbage vanilla_WIN.ini
+[20:09:18:133] 		[Trees] read 1 variants
+[20:09:18:133] 	INI : Data\Seasons\ttCanis Root_WIN.ini
+[20:09:18:136] 		[Trees] read 1 variants
+[20:09:18:136] 	INI : Data\Seasons\ttCathedral - Mushrooms PBR Seasons_WIN.ini
+[20:09:18:139] 		[Flora] read 12 variants
+[20:09:18:139] 	INI : Data\Seasons\ttCathedral 3D Deathbell PBR_WIN.ini
+[20:09:18:141] 		[Trees] read 2 variants
+[20:09:18:142] 	INI : Data\Seasons\ttCathedral 3D Dragons Tongue Seasons_WIN.ini
+[20:09:18:145] 		[Trees] read 8 variants
+[20:09:18:145] 	INI : Data\Seasons\ttCathedral 3D Nightshade PBR Seasons_WIN.ini
+[20:09:18:148] 		[Trees] read 22 variants
+[20:09:18:149] 	INI : Data\Seasons\ttCathedral 3D Snow Berries PBR Seasons_WIN.ini
+[20:09:18:152] 		[Trees] read 2 variants
+[20:09:18:152] 	INI : Data\Seasons\ttCathedral 3D Sword Ferns Seasons_WIN.ini
+[20:09:18:155] 		[Trees] read 10 variants
+[20:09:18:155] 	INI : Data\Seasons\ttCathedral 3D Thistle PBR Seasons_WIN.ini
+[20:09:18:157] 		[Trees] read 1 variants
+[20:09:18:157] 	INI : Data\Seasons\ttCathedral 3D Tundra Cotton PBR Seasons_WIN.ini
+[20:09:18:160] 		[Trees] read 1 variants
+[20:09:18:160] 	INI : Data\Seasons\ttClover_WIN.ini
+[20:09:18:163] 		[Trees] read 1 variants
+[20:09:18:163] 	INI : Data\Seasons\ttCreep Clusters High Poly_WIN.ini
+[20:09:18:166] 		[Flora] read 2 variants
+[20:09:18:166] 	INI : Data\Seasons\ttFungal Pods_WIN.ini
+[20:09:18:168] 		[Flora] read 1 variants
+[20:09:18:168] 	INI : Data\Seasons\ttGiant lichen_WIN.ini
+[20:09:18:171] 		[Flora] read 1 variants
+[20:09:18:171] 	INI : Data\Seasons\ttHanging Moss_WIN.ini
+[20:09:18:173] 		[Trees] read 3 variants
+[20:09:18:174] 	INI : Data\Seasons\ttJazbay Mari_WIN.ini
+[20:09:18:177] 		[Trees] read 1 variants
+[20:09:18:177] 	INI : Data\Seasons\ttLavender ICFurs Alternate textures Seasons PBR_WIN.ini
+[20:09:18:180] 		[Trees] read 1 variants
+[20:09:18:180] 	INI : Data\Seasons\ttNordicBarnacles_WIN.ini
+[20:09:18:183] 		[Flora] read 1 variants
+[20:09:18:183] 	INI : Data\Seasons\ttPotato_WIN.ini
+[20:09:18:185] 		[Trees] read 1 variants
+[20:09:18:185] 	INI : Data\Seasons\ttReach Trees and Driftwoods_WIN.ini
+[20:09:18:188] 		[Trees] read 5 variants
+[20:09:18:188] 	INI : Data\Seasons\ttWheat_WIN.ini
+[20:09:18:191] 		[Trees] read 1 variants
+[20:09:18:191] 	INI : Data\Seasons\yNature of the Wild Lands_WIN.ini
+[20:09:18:194] 		[Statics] read 6 variants
+[20:09:18:195] 		[Trees] read 270 variants
+[20:09:18:195] 	INI : Data\Seasons\zNature of the Wild Lands Seasonal Solstheim_WIN.ini
+[20:09:18:198] 		[Statics] read 15 variants
+[20:09:18:199] 		[Trees] read 17 variants
+[20:09:18:199] Spring
+[20:09:18:207] 	22 matching inis found
+[20:09:18:207] 	INI : Data\Seasons\Diverse HQ PBR shrubs Seasons_SPR.ini
+[20:09:18:210] 		[Trees] read 89 variants
+[20:09:18:210] 	INI : Data\Seasons\DynDOLOD_SPR.ini
+[20:09:18:213] 		[MovableStatics] read 1 variants
+[20:09:18:213] 	INI : Data\Seasons\Seasonal Alchemy_SPR.ini
+[20:09:18:216] 		[Trees] read 13 variants
+[20:09:18:216] 	INI : Data\Seasons\Seasonal Variations - Ryn's Skyrim_SPR.ini
+[20:09:18:218] 		[Trees] read 2 variants
+[20:09:18:219] 	INI : Data\Seasons\Stone Walls_SPR.ini
+[20:09:18:221] 		[Statics] read 3 variants
+[20:09:18:221] 	INI : Data\Seasons\Turn of the Seasons_SPR.ini
+[20:09:18:225] 		[LandTextures] read 10 variants
+[20:09:18:225] 		[Activators] read 84 variants
+[20:09:18:225] 		[Furniture] read 4 variants
+[20:09:18:225] 		[MovableStatics] read 3 variants
+[20:09:18:225] 		[Statics] read 110 variants
+[20:09:18:226] 		[Trees] read 19 variants
+[20:09:18:226] 	INI : Data\Seasons\Updated Seasonal Alchemy - Crops_SPR.ini
+[20:09:18:229] 		[Trees] read 9 variants
+[20:09:18:229] 	INI : Data\Seasons\Updated Seasonal Alchemy - Fungi_SPR.ini
+[20:09:18:232] 		[Flora] read 41 variants
+[20:09:18:232] 	INI : Data\Seasons\ttCabbage vanilla_SPR.ini
+[20:09:18:234] 		[Trees] read 1 variants
+[20:09:18:234] 	INI : Data\Seasons\ttCanis Root_SPR.ini
+[20:09:18:237] 		[Trees] read 1 variants
+[20:09:18:237] 	INI : Data\Seasons\ttCathedral - Mushrooms PBR Seasons_SPR.ini
+[20:09:18:240] 		[Flora] read 12 variants
+[20:09:18:241] 	INI : Data\Seasons\ttClover_SPR.ini
+[20:09:18:243] 		[Trees] read 1 variants
+[20:09:18:243] 	INI : Data\Seasons\ttCreep Clusters High Poly_SPR.ini
+[20:09:18:246] 		[Flora] read 2 variants
+[20:09:18:246] 	INI : Data\Seasons\ttFungal Pods_SPR.ini
+[20:09:18:249] 		[Flora] read 1 variants
+[20:09:18:249] 	INI : Data\Seasons\ttGiant lichen_SPR.ini
+[20:09:18:251] 		[Flora] read 1 variants
+[20:09:18:251] 	INI : Data\Seasons\ttJazbay Mari_SPR.ini
+[20:09:18:254] 		[Trees] read 1 variants
+[20:09:18:254] 	INI : Data\Seasons\ttNordicBarnacles_SPR.ini
+[20:09:18:256] 		[Flora] read 1 variants
+[20:09:18:256] 	INI : Data\Seasons\ttPotato_SPR.ini
+[20:09:18:259] 		[Trees] read 1 variants
+[20:09:18:259] 	INI : Data\Seasons\ttReach Trees and Driftwoods_SPR.ini
+[20:09:18:262] 		[Trees] read 4 variants
+[20:09:18:262] 	INI : Data\Seasons\ttWheat_SPR.ini
+[20:09:18:264] 		[Trees] read 1 variants
+[20:09:18:264] 	INI : Data\Seasons\yNature of the Wild Lands_SPR.ini
+[20:09:18:268] 		[Trees] read 65 variants
+[20:09:18:268] 	INI : Data\Seasons\zNature of the Wild Lands Seasonal Solstheim_SPR.ini
+[20:09:18:271] 		[Statics] read 15 variants
+[20:09:18:271] 		[Trees] read 18 variants
+[20:09:18:271] Summer
+[20:09:18:279] 	14 matching inis found
+[20:09:18:279] 	INI : Data\Seasons\Diverse HQ PBR shrubs Seasons_SUM.ini
+[20:09:18:282] 		[Trees] read 15 variants
+[20:09:18:283] 		[Flora] read 8 variants
+[20:09:18:283] 	INI : Data\Seasons\DynDOLOD_SUM.ini
+[20:09:18:283] 		[MovableStatics] read 1 variants
+[20:09:18:283] 	INI : Data\Seasons\Seasonal Alchemy_SUM.ini
+[20:09:18:286] 		[Trees] read 7 variants
+[20:09:18:286] 	INI : Data\Seasons\Stone Walls_SUM.ini
+[20:09:18:287] 		[Statics] read 3 variants
+[20:09:18:287] 	INI : Data\Seasons\Turn of the Seasons_SUM.ini
+[20:09:18:291] 		[LandTextures] read 9 variants
+[20:09:18:291] 		[Activators] read 86 variants
+[20:09:18:291] 		[Furniture] read 4 variants
+[20:09:18:291] 		[MovableStatics] read 3 variants
+[20:09:18:291] 		[Statics] read 110 variants
+[20:09:18:291] 		[Trees] read 16 variants
+[20:09:18:291] 	INI : Data\Seasons\Unique NVFH - Snowy Regions_SUM.ini
+[20:09:18:296] 		[Statics] read 27 variants
+[20:09:18:296] 	INI : Data\Seasons\ttCathedral 3D Deathbell PBR_SUM.ini
+[20:09:18:298] 		[Trees] read 2 variants
+[20:09:18:298] 	INI : Data\Seasons\ttCathedral 3D Tundra Cotton PBR Seasons_SUM.ini
+[20:09:18:301] 		[Trees] read 1 variants
+[20:09:18:301] 	INI : Data\Seasons\ttCathedral 3D Tundra Scrub PBR_SUM.ini
+[20:09:18:304] 		[Trees] read 10 variants
+[20:09:18:304] 	INI : Data\Seasons\ttClover_SUM.ini
+[20:09:18:306] 		[Trees] read 1 variants
+[20:09:18:306] 	INI : Data\Seasons\ttHanging Moss_SUM.ini
+[20:09:18:309] 		[Trees] read 3 variants
+[20:09:18:309] 	INI : Data\Seasons\ttLavender ICFurs Alternate textures Seasons PBR_SUM.ini
+[20:09:18:312] 		[Trees] read 1 variants
+[20:09:18:312] 	INI : Data\Seasons\yNature of the Wild Lands_SUM.ini
+[20:09:18:315] 		[Trees] read 65 variants
+[20:09:18:315] 	INI : Data\Seasons\zNature of the Wild Lands Seasonal Solstheim_SUM.ini
+[20:09:18:316] 		[Statics] read 15 variants
+[20:09:18:316] 		[Trees] read 18 variants
+[20:09:18:316] Autumn
+[20:09:18:324] 	26 matching inis found
+[20:09:18:324] 	INI : Data\Seasons\Diverse Downed Logs Seasons_AUT.ini
+[20:09:18:328] 		[Statics] read 21 variants
+[20:09:18:328] 	INI : Data\Seasons\Diverse HQ PBR shrubs Seasons_AUT.ini
+[20:09:18:331] 		[Trees] read 89 variants
+[20:09:18:332] 	INI : Data\Seasons\DynDOLOD_AUT.ini
+[20:09:18:335] 		[Trees] read 46 variants
+[20:09:18:335] 	INI : Data\Seasons\HQ Ivy for Riverwood Gate_SEASONS_AUT.ini
+[20:09:18:338] 		[Statics] read 1 variants
+[20:09:18:338] 	INI : Data\Seasons\Ivy Replacer BOS_AUT.ini
+[20:09:18:340] 		[Statics] read 29 variants
+[20:09:18:341] 		[Trees] read 29 variants
+[20:09:18:341] 	INI : Data\Seasons\Seasonal Alchemy_AUT.ini
+[20:09:18:345] 		[Trees] read 14 variants
+[20:09:18:345] 	INI : Data\Seasons\Seasonal Variations - Ryn's Skyrim_AUT.ini
+[20:09:18:347] 		[Trees] read 1 variants
+[20:09:18:347] 	INI : Data\Seasons\Seasonal Variations - Water Lilies_AUT.ini
+[20:09:18:352] 		[Statics] read 25 variants
+[20:09:18:352] 	INI : Data\Seasons\Stone Walls_AUT.ini
+[20:09:18:354] 		[Statics] read 3 variants
+[20:09:18:354] 	INI : Data\Seasons\Turn of the Seasons_AUT.ini
+[20:09:18:358] 		[LandTextures] read 1 variants
+[20:09:18:358] 		[Statics] read 6 variants
+[20:09:18:358] 		[Trees] read 4 variants
+[20:09:18:358] 	INI : Data\Seasons\Updated Seasonal Alchemy - Bird Nests_AUT.ini
+[20:09:18:360] 		[Flora] read 4 variants
+[20:09:18:361] 	INI : Data\Seasons\Updated Seasonal Alchemy - Water Lilies_AUT.ini
+[20:09:18:361] 		[Statics] read 25 variants
+[20:09:18:361] 	INI : Data\Seasons\ttCabbage vanilla_AUT.ini
+[20:09:18:364] 		[Trees] read 1 variants
+[20:09:18:364] 	INI : Data\Seasons\ttCathedral 3D Dragons Tongue Seasons_AUT.ini
+[20:09:18:367] 		[Trees] read 8 variants
+[20:09:18:367] 	INI : Data\Seasons\ttCathedral 3D Nightshade PBR Seasons_AUT.ini
+[20:09:18:371] 		[Trees] read 22 variants
+[20:09:18:371] 	INI : Data\Seasons\ttCathedral 3D Snow Berries PBR Seasons_AUT.ini
+[20:09:18:374] 		[Trees] read 2 variants
+[20:09:18:374] 	INI : Data\Seasons\ttCathedral 3D Sword Ferns Seasons_AUT.ini
+[20:09:18:377] 		[Trees] read 10 variants
+[20:09:18:377] 	INI : Data\Seasons\ttCathedral 3D Thistle PBR Seasons_AUT.ini
+[20:09:18:379] 		[Trees] read 1 variants
+[20:09:18:379] 	INI : Data\Seasons\ttClover_AUT.ini
+[20:09:18:382] 		[Trees] read 1 variants
+[20:09:18:382] 	INI : Data\Seasons\ttCreep Clusters High Poly_AUT.ini
+[20:09:18:385] 		[Flora] read 2 variants
+[20:09:18:385] 	INI : Data\Seasons\ttFungal Pods_AUT.ini
+[20:09:18:388] 		[Flora] read 1 variants
+[20:09:18:388] 	INI : Data\Seasons\ttGiant lichen_AUT.ini
+[20:09:18:390] 		[Flora] read 1 variants
+[20:09:18:390] 	INI : Data\Seasons\ttJazbay Mari_AUT.ini
+[20:09:18:393] 		[Trees] read 1 variants
+[20:09:18:393] 	INI : Data\Seasons\ttPotato_AUT.ini
+[20:09:18:396] 		[Trees] read 1 variants
+[20:09:18:396] 	INI : Data\Seasons\ttReach Trees and Driftwoods_AUT.ini
+[20:09:18:398] 		[Trees] read 4 variants
+[20:09:18:398] 	INI : Data\Seasons\yNature of the Wild Lands_AUT.ini
+[20:09:18:402] 		[Trees] read 157 variants
+[20:09:18:402] *************LOD**************
+[20:09:18:402] Winter
+[20:09:18:410] 	Terrain LOD files found (Loose)
+[20:09:18:417] 	Object LOD files found (Loose)
+[20:09:18:418] 	Tree LOD files found (Loose)
+[20:09:18:418] Spring
+[20:09:18:424] 	Terrain LOD files found (Loose)
+[20:09:18:429] 	Object LOD files found (Loose)
+[20:09:18:429] 	Tree LOD files found (Loose)
+[20:09:18:429] Summer
+[20:09:18:435] 	Terrain LOD files found (Loose)
+[20:09:18:439] 	Object LOD files found (Loose)
+[20:09:18:440] 	Tree LOD files found (Loose)
+[20:09:18:440] Autumn
+[20:09:18:446] 	Terrain LOD files found (Loose)
+[20:09:18:450] 	Object LOD files found (Loose)
+[20:09:18:450] 	Tree LOD files found (Loose)
+[20:09:18:451] ************EVENTS************
+[20:09:18:451] Registered struct RE::TESActivateEvent
+[20:09:18:451] ************SAVES*************
+[20:09:18:451] Save directory is C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\__MO_Saves\

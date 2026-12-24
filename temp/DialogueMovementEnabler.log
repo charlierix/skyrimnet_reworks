@@ -1,0 +1,6 @@
+main.cpp(33): [info] Dialogue Movement Enabler v2.3.0.1 -(Thu Jul  2 05:43:11 2026)
+Trampoline.cpp(225): [debug] Default Trampoline => 0B / 16B (00.00%)
+main.cpp(45): [info] Settings loaded.
+Trampoline.cpp(225): [debug] Default Trampoline => 14B / 16B (87.50%)
+main.cpp(48): [info] Hooks installed.
+main.cpp(50): [info] Dialogue Movement Enabler loaded.

@@ -1,0 +1,30 @@
+[20:06:13.775] [27864] [I] Native EditorID Fix VR v1-1-0-0
+[20:06:13.775] [27864] [I] Initializing Native EditorID Fix VR on Skyrim VR runtime 1-4-15-0
+[20:06:13.775] [27864] [I] Loading settings from Data/SKSE/Plugins/NativeEditorIDFix.ini
+[20:06:13.781] [27864] [I] Installed help command full-name priority patch for Skyrim VR at 0x7FF75AEE3343 (execute=0x7FF75AEE2F60, 30 bytes)
+[20:06:13.781] [27864] [I] Resolved Skyrim VR empty-string anchor at 0x7FF75C17CC82
+[20:06:13.781] [27864] [I] Applying validated VR node naming patch AttachArmorAddon node naming call A (15501 + 0x71B) at 0x7FF75AD97B6B using empty-string 0x7FF75C17CC82 (confidence=medium)
+[20:06:13.781] [27864] [I] Applying validated VR node naming patch AttachArmorAddon node naming call B (15501 + 0x734) at 0x7FF75AD97B84 using empty-string 0x7FF75C17CC82 (confidence=medium)
+[20:06:13.781] [27864] [I] Applying validated VR node naming patch TESForm node naming call (15506 + 0x360) at 0x7FF75AD98F40 using empty-string 0x7FF75C17CC82 (confidence=medium)
+[20:06:13.781] [27864] [I] Applying validated VR node naming patch TESObjectREFR node naming call A (15511 + 0x165) at 0x7FF75AD99605 using empty-string 0x7FF75C17CC82 (confidence=strong)
+[20:06:13.781] [27864] [I] Applying validated VR node naming patch TESObjectREFR node naming call B (15514 + 0x32F) at 0x7FF75AD99B3F using empty-string 0x7FF75C17CC82 (confidence=medium)
+[20:06:13.781] [27864] [I] Applying validated VR node naming patch TESObjectREFR node naming call C (15524 + 0x126) at 0x7FF75AD9A6B6 using empty-string 0x7FF75C17CC82 (confidence=strong)
+[20:06:13.781] [27864] [I] Installed node naming compatibility patches for Skyrim VR
+[20:06:13.781] [27864] [I] Node naming compatibility patches for Skyrim VR: active=true (6/6)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 0 (0x10A7D4) at 0x7FF75ACCA7D4 -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 1 (0x189934) at 0x7FF75AD49934 -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 2 (0x1E54B8) at 0x7FF75ADA54B8 -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 3 (0x2FF0B0) at 0x7FF75AEBF0B0 -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 4 (0x336564) at 0x7FF75AEF6564 -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 5 (0x58BB1B) at 0x7FF75B14BB1B -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 6 (50180 + 0xDB) at 0x7FF75B446ECB -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR normal formatting call 7 (0xA04498) at 0x7FF75B5C4498 -> import 0x7FF75C13FEB0 (bound=0x400)
+[20:06:13.781] [27864] [I] Validated native formatting call VR small formatting call (0x33852A) at 0x7FF75AEF852A -> import 0x7FF75C13FEB0 (bound=0x128)
+[20:06:13.781] [27864] [I] Installed native formatting bounds patches for Skyrim VR: 9/9 site(s)
+[20:06:13.781] [27864] [I] Resolved native EditorID publication target (insert=0x7FF75AD495A0)
+[20:06:13.781] [27864] [I] Installed TESForm::SetFormEditorID hook at 0x7FF75ACC7890
+[20:06:13.781] [27864] [I] Installed TESForm::GetFormEditorID direct hook at 0x7FF75ACC7430
+[20:06:13.781] [27864] [I] Installed TESObjectREFR::GetFormEditorID direct hook at 0x7FF75AE67690
+[20:06:13.781] [27864] [I] Installed lookup setter hook for configured mode NativeNoNodes
+[20:06:13.781] [27864] [I] Lookup mode configured=NativeNoNodes effective=NativeNoNodes (lookup_table=true, native_lookup=true, max_len=128)
+[20:06:13.781] [27864] [I] Native EditorID Fix VR loaded

@@ -1,0 +1,82 @@
+WeaponThrow VR: 1.4.0
+SKSE Version: 17039601
+SKSE PostLoad received, registering for SkyrimVRTools messages
+Registering skse interface...
+...Provided WeaponThrowVR plugin interface to PullArrowsVR
+SkyrimVRTools Init Message received with valid data, registering for callback
+Durability dispatch message returned true...
+Got Durability VR interface
+tactsuit dispatch message returned false...
+Did not get Tactsuit VR interface
+Got PLANCK interface
+Did not get MergeMapper interface
+Got SkyrimVRESL interface
+Building Event Sinks...
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AAEFF00x0000000000000100 failed (000001E7)
+Using legacy SKSE trampoline creation.
+Config file is loaded successfully.
+File found: WeaponThrowVR_Override.ini
+Config file is loaded successfully.
+File found: WeaponThrowVR_Perks.ini
+VR System is alive.
+flMC_BloodSpellsBoarFormIdList not found.
+flMC_BodyPartsBoarFormIdList not found.
+flMC_BodyPartsBoarEffectsFormIdList not found.
+flMC_BodyPartsBoarRFormIdList not found.
+flMC_BodyPartsBoarREffectsFormIdList not found.
+flMC_BoarRiderSkinsFormIdList not found.
+flMC_BoarRiderBisectionFormIdList not found.
+flMC_DragonOutfitsFormIdList not found.
+flMC_DragonPartsFormIdList not found.
+flMC_DragonBloodSpellsFormIdList not found.
+AutoReturnThrownDagger is 1
+DF: messagingInterface=00007FFB8176EBA8 pluginHandle=173 key=46440000
+DF: Dispatch returned true, g_API=0000020A07C072D0
+Got DismemberingFramework interface. Version: 10002
+Hooking function Arrow: 0000000352E0A610
+Hooking function Projectile: 000000000077B440
+AutoReturnThrownDagger is 1

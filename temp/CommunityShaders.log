@@ -1,0 +1,1636 @@
+[20:06:12.251] [27864] [I] CommunityShaders v3-18-0-0
+[20:06:12.257] [27864] [I] Loading default settings from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SettingsDefault.json
+[20:06:12.257] [27864] [I] Attempting to open config file: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SettingsDefault.json
+[20:06:12.267] [27864] [I] Attempting to open config file: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SettingsUser.json
+[20:06:12.274] [27864] [I] Applied user settings from: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SettingsUser.json
+[20:06:12.274] [27864] [I] Discovering override files in: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Overrides
+[20:06:12.275] [27864] [I] Discovered 0 override files (1 processed)
+[20:06:12.275] [27864] [I] Loading core settings
+[20:06:12.276] [27864] [I] Checking base themes directory: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Themes
+[20:06:12.276] [27864] [I] Base themes directory exists, added to search paths
+[20:06:12.276] [27864] [I] Data path: C:\Games\Steam\steamapps\common\SkyrimVR\Data
+[20:06:12.276] [27864] [I] Parent path: C:\Games\Steam\steamapps\common\SkyrimVR
+[20:06:12.276] [27864] [I] Checking MO2 Overwrite path: C:\Games\Steam\steamapps\common\SkyrimVR\overwrite\SKSE\Plugins\CommunityShaders\Themes
+[20:06:12.276] [27864] [I] MO2 Overwrite themes directory does not exist
+[20:06:12.276] [27864] [I] Discovering themes in 1 directories
+[20:06:12.276] [27864] [I] Searching for themes in: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Themes
+[20:06:12.283] [27864] [I] Discovered theme: Default (Default Dark)
+[20:06:12.288] [27864] [I] Discovered theme: DragonBlood (Dragon Blood)
+[20:06:12.296] [27864] [I] Discovered theme: DwemerBronze (Dwemer Bronze)
+[20:06:12.301] [27864] [I] Discovered theme: HighContrast (High Contrast)
+[20:06:12.307] [27864] [I] Discovered theme: Light (Default Light)
+[20:06:12.312] [27864] [I] Discovered theme: NordicFrost (Nordic Frost)
+[20:06:12.312] [27864] [I] Theme discovery complete. Found 6 themes
+[20:06:12.312] [27864] [I] Loaded theme: Default (Default Dark)
+[20:06:12.314] [27864] [I] Applied theme preset: Default
+[20:06:12.315] [27864] [I] Loaded saved theme preset: Default
+[20:06:12.315] [27864] [I] Log Level set to info (2)
+[20:06:12.315] [27864] [I] Feature 'WetnessEffects' is force-disabled at boot by this build
+[20:06:12.315] [27864] [I] Loading 'Disable at Boot' settings
+[20:06:12.315] [27864] [I] Loading Feature: 'TruePBR'
+[20:06:12.321] [27864] [I] TruePBR.ini 1-0-5 successfully loaded
+[20:06:12.321] [27864] [I] Loading Feature: 'AdaptiveBrightness'
+[20:06:12.325] [27864] [I] AdaptiveBrightness.ini 1-6-0 successfully loaded
+[20:06:12.325] [27864] [I] Loading Adaptive Balance settings
+[20:06:12.326] [27864] [I] Loading Feature: 'GrassLighting'
+[20:06:12.330] [27864] [I] GrassLighting.ini 2-0-6 successfully loaded
+[20:06:12.330] [27864] [I] Loading Grass Lighting settings
+[20:06:12.330] [27864] [I] Loading Feature: 'GrassCollision'
+[20:06:12.333] [27864] [I] GrassCollision.ini 3-0-5 successfully loaded
+[20:06:12.333] [27864] [I] Loading Grass Collision settings
+[20:06:12.334] [27864] [I] Loading Feature: 'ScreenSpaceShadows'
+[20:06:12.337] [27864] [I] ScreenSpaceShadows.ini 2-3-0 successfully loaded
+[20:06:12.337] [27864] [I] Loading Screen Space Shadows settings
+[20:06:12.338] [27864] [I] Loading Feature: 'ExtendedMaterials'
+[20:06:12.341] [27864] [I] ExtendedMaterials.ini 1-1-5 successfully loaded
+[20:06:12.341] [27864] [I] Loading Extended Materials settings
+[20:06:12.341] [27864] [I] Feature 'WetnessEffects' is disabled at boot.
+[20:06:12.341] [27864] [I] Loading Feature: 'Wetterness'
+[20:06:12.344] [27864] [I] Wetterness.ini 1-5-0 successfully loaded
+[20:06:12.344] [27864] [I] Loading Wetterness settings
+[20:06:12.345] [27864] [I] Loading Feature: 'LightLimitFix'
+[20:06:12.349] [27864] [I] LightLimitFix.ini 3-5-1 successfully loaded
+[20:06:12.350] [27864] [I] Loading Light Limit Fix settings
+[20:06:12.350] [27864] [I] Loading Feature: 'DynamicCubemaps'
+[20:06:12.354] [27864] [I] DynamicCubemaps.ini 2-3-1 successfully loaded
+[20:06:12.354] [27864] [I] Loading Dynamic Cubemaps settings
+[20:06:12.354] [27864] [W] Failed to load INISettingCollection setting bAutoWaterSilhouetteReflections:Water
+[20:06:12.354] [27864] [W] Failed to load INISettingCollection setting bForceHighDetailReflections:Water
+[20:06:12.354] [27864] [I] Loading Feature: 'CloudShadows'
+[20:06:12.358] [27864] [I] CloudShadows.ini 1-2-1 successfully loaded
+[20:06:12.358] [27864] [I] Loading Cloud Shadows settings
+[20:06:12.358] [27864] [I] Loading Feature: 'WaterEffects'
+[20:06:12.363] [27864] [I] WaterEffects.ini 1-2-0 successfully loaded
+[20:06:12.363] [27864] [I] Loading default settings for Water Effects
+[20:06:12.363] [27864] [I] Loading Feature: 'PerformanceOverlay'
+[20:06:12.364] [27864] [I] PerformanceOverlay.ini 1-2-0 successfully loaded
+[20:06:12.364] [27864] [I] Loading Performance Overlay settings
+[20:06:12.364] [27864] [I] Loading Feature: 'SubsurfaceScattering'
+[20:06:12.368] [27864] [I] SubsurfaceScattering.ini 3-1-6 successfully loaded
+[20:06:12.368] [27864] [I] Loading Subsurface Scattering settings
+[20:06:12.369] [27864] [I] Loading Feature: 'TerrainShadows'
+[20:06:12.372] [27864] [I] TerrainShadows.ini 1-0-6 successfully loaded
+[20:06:12.372] [27864] [I] Loading Terrain Shadows settings
+[20:06:12.372] [27864] [I] Loading Feature: 'ScreenSpaceGI'
+[20:06:12.376] [27864] [I] ScreenSpaceGI.ini 4-3-0 successfully loaded
+[20:06:12.376] [27864] [I] Loading Screen Space GI settings
+[20:06:12.376] [27864] [I] Loading Feature: 'Skylighting'
+[20:06:12.381] [27864] [I] Skylighting.ini 1-3-8 successfully loaded
+[20:06:12.381] [27864] [I] Loading Skylighting settings
+[20:06:12.382] [27864] [I] Loading Feature: 'SkySync'
+[20:06:12.382] [27864] [I] SkySync.ini 1-5-0 successfully loaded
+[20:06:12.382] [27864] [I] Loading Sky Sync settings
+[20:06:12.383] [27864] [I] Loading Feature: 'TerrainBlending'
+[20:06:12.386] [27864] [I] TerrainBlending.ini 1-1-5 successfully loaded
+[20:06:12.386] [27864] [I] Loading Terrain Blending settings
+[20:06:12.386] [27864] [I] Loading Feature: 'TerrainHelper'
+[20:06:12.391] [27864] [I] TerrainHelper.ini 1-0-1 successfully loaded
+[20:06:12.391] [27864] [I] Loading Terrain Helper settings
+[20:06:12.391] [27864] [I] Loading Feature: 'VolumetricLighting'
+[20:06:12.392] [27864] [I] VolumetricLighting.ini 1-1-5 successfully loaded
+[20:06:12.392] [27864] [I] Loading Volumetric Lighting settings
+[20:06:12.392] [27864] [I] Loading Feature: 'VolumetricShadows'
+[20:06:12.396] [27864] [I] VolumetricShadows.ini 2-5-0 successfully loaded
+[20:06:12.396] [27864] [I] Loading Volumetric Shadows settings
+[20:06:12.396] [27864] [I] Loading Feature: 'LODBlending'
+[20:06:12.399] [27864] [I] LODBlending.ini 1-0-0 successfully loaded
+[20:06:12.399] [27864] [I] Loading LOD Blending settings
+[20:06:12.400] [27864] [I] Loading Feature: 'InverseSquareLighting'
+[20:06:12.404] [27864] [I] InverseSquareLighting.ini 1-3-0 successfully loaded
+[20:06:12.404] [27864] [I] Loading Inverse Square Lighting settings
+[20:06:12.404] [27864] [I] Loading Feature: 'HairSpecular'
+[20:06:12.408] [27864] [I] HairSpecular.ini 1-1-2 successfully loaded
+[20:06:12.408] [27864] [I] Loading Hair Specular settings
+[20:06:12.408] [27864] [I] Loading Feature: 'InteriorSun'
+[20:06:12.412] [27864] [I] InteriorSun.ini 1-0-5 successfully loaded
+[20:06:12.412] [27864] [I] Loading Interior Sun settings
+[20:06:12.412] [27864] [I] Loading Feature: 'TerrainVariation'
+[20:06:12.415] [27864] [I] TerrainVariation.ini 1-0-2 successfully loaded
+[20:06:12.415] [27864] [I] Loading Terrain Variation settings
+[20:06:12.415] [27864] [I] Loading Feature: 'ImageBasedLighting'
+[20:06:12.420] [27864] [I] ImageBasedLighting.ini 1-1-2 successfully loaded
+[20:06:12.420] [27864] [I] Loading Image Based Lighting settings
+[20:06:12.420] [27864] [I] Loading Feature: 'ExtendedTranslucency'
+[20:06:12.420] [27864] [I] ExtendedTranslucency.ini 1-0-0 successfully loaded
+[20:06:12.420] [27864] [I] Loading Extended Translucency settings
+[20:06:12.420] [27864] [I] Loading Feature: 'Upscaling'
+[20:06:12.423] [27864] [I] Upscaling.ini 2-5-0 successfully loaded
+[20:06:12.423] [27864] [I] Loading Upscaling settings
+[20:06:12.429] [27864] [I] Loading Feature: 'RenderDoc'
+[20:06:12.433] [27864] [I] RenderDoc.ini 1-1-0 successfully loaded
+[20:06:12.433] [27864] [I] Loading RenderDoc settings
+[20:06:12.433] [27864] [I] Loading Feature: 'CSEditor'
+[20:06:12.434] [27864] [I] CSEditor.ini 2-5-0 successfully loaded
+[20:06:12.434] [27864] [I] Loading default settings for CS Editor
+[20:06:12.434] [27864] [I] Loading Feature: 'WeatherPicker'
+[20:06:12.435] [27864] [I] WeatherPicker.ini 1-5-0 successfully loaded
+[20:06:12.435] [27864] [I] Loading Weather Picker settings
+[20:06:12.435] [27864] [I] Loading Feature: 'Screenshot'
+[20:06:12.438] [27864] [I] Screenshot.ini 1-5-1 successfully loaded
+[20:06:12.438] [27864] [I] Loading Screenshot settings
+[20:06:12.438] [27864] [I] Loading Feature: 'LinearLighting'
+[20:06:12.441] [27864] [I] LinearLighting.ini 1-0-5 successfully loaded
+[20:06:12.441] [27864] [I] Loading Linear Lighting settings
+[20:06:12.442] [27864] [I] Loading Feature: 'UnifiedWater'
+[20:06:12.446] [27864] [I] UnifiedWater.ini 1-5-25 successfully loaded
+[20:06:12.446] [27864] [I] Loading Unified Water settings
+[20:06:12.446] [27864] [I] Loading Feature: 'HorizonFix'
+[20:06:12.449] [27864] [I] HorizonFix.ini 1-0-0 successfully loaded
+[20:06:12.449] [27864] [I] Loading default settings for Horizon Fix
+[20:06:12.449] [27864] [I] Loading Feature: 'CSUtility'
+[20:06:12.452] [27864] [I] CSUtility.ini 1-6-0 successfully loaded
+[20:06:12.452] [27864] [I] Loading CS Utility settings
+[20:06:12.452] [27864] [I] Loading Feature: 'VR'
+[20:06:12.452] [27864] [I] VR.ini 2-5-0 successfully loaded
+[20:06:12.452] [27864] [I] Loading VR settings
+[20:06:12.456] [27864] [I] Loading Settings Complete
+[20:06:12.457] [27864] [I] Ensured themes directory exists: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Themes
+[20:06:12.457] [27864] [I] Theme files already exist, skipping default creation
+[20:06:12.457] [27864] [I] Loading active theme preset: 'Default'
+[20:06:12.457] [27864] [I] Loaded theme: Default (Default Dark)
+[20:06:12.457] [27864] [I] Applied theme preset: Default
+[20:06:12.458] [27864] [I] Ensured themes directory exists: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Themes
+[20:06:12.458] [27864] [I] Theme files already exist, skipping default creation
+[20:06:12.465] [27864] [I] Hooking CreateDXGIFactory
+[20:06:12.465] [27864] [I] Calling feature Load methods
+[20:06:12.465] [27864] [I] [VRRenderScale] Vendor work gated before initial game entry.
+[20:06:16.643] [27864] [I] Registered CSX API message listener during PostLoad
+[20:06:20.464] [27864] [I] [Deferred] Installed hooks
+[20:06:20.464] [27864] [I] Hooking BSInputDeviceManager::PollInputDevices
+[20:06:20.464] [27864] [I] Hooking BSShader::LoadShaders
+[20:06:20.464] [27864] [I] Hooking BSShader::BeginTechnique
+[20:06:20.464] [27864] [I] Hooking BSGraphics::SetDirtyStates
+[20:06:20.464] [27864] [I] Hooking BSGraphics::Renderer::InitD3D
+[20:06:20.464] [27864] [I] Hooking WndProcHandler
+[20:06:20.464] [27864] [I] Hooking BSShaderRenderTargets::Create
+[20:06:20.464] [27864] [I] Hooking BSShaderRenderTargets::Create::CreateRenderTarget(s)
+[20:06:20.464] [27864] [I] Hooking BSImagespaceShader
+[20:06:20.464] [27864] [I] Hooking BSComputeShader
+[20:06:20.464] [27864] [I] Hooking Renderer::DispatchCSShader
+[20:06:20.464] [27864] [I] Hooking TESWaterReflections::Update_Actor::GetLOSPosition for Sky Reflection Fix
+[20:06:20.464] [27864] [I] Installing SetupGeometry hooks
+[20:06:20.464] [27864] [I] Hooking TESObjectLAND
+[20:06:20.464] [27864] [I] Hooking BSLightingShader
+[20:06:20.464] [27864] [I] Hooking BSBatchRenderer::RenderPassImmediately
+[20:06:20.464] [27864] [I] Patching BSLightingShader::SetupGeometry::updateEyePosition
+[20:06:20.464] [27864] [I] [Engine Fixes] Installed Effect Shader No Decals Fix
+[20:06:20.464] [27864] [I] [Engine Fixes] Installed Shadowmap Cascade Culling Fix
+[20:06:20.464] [27864] [I] [Engine Fixes] Installed Shadowmap Cascade Rasterizer Fix
+[20:06:20.464] [27864] [I] Hooking BGSTextureSet
+[20:06:20.464] [27864] [I] Hooking BSLightingShaderProperty
+[20:06:20.465] [27864] [I] Hooking BSLightingShader
+[20:06:20.465] [27864] [I] Hooking TESLandTexture
+[20:06:20.465] [27864] [I] Hooking BSTempEffectSimpleDecal
+[20:06:20.465] [27864] [I] Hooking BSTempEffectGeometryDecal
+[20:06:20.465] [27864] [I] Hooking TESObjectSTAT
+[20:06:20.465] [27864] [I] [GRASS COLLISION] Installed hooks
+[20:06:20.465] [27864] [I] [LLF] Particle lights config conflict policy: legacy first-win
+[20:06:20.465] [27864] [I] [LLF] Loading particle lights configs
+[20:06:20.465] [27864] [I] [LLF] 6 matching inis found
+[20:06:20.465] [27864] [I] [LLF] loading ini : Data\ParticleLights\black.ini
+[20:06:20.470] [27864] [I] [LLF] loading ini : Data\ParticleLights\enblightglow.ini
+[20:06:20.473] [27864] [I] [LLF] loading ini : Data\ParticleLights\fxevgnnsmpglow.ini
+[20:06:20.476] [27864] [I] [LLF] loading ini : Data\ParticleLights\fxglowenb.ini
+[20:06:20.476] [27864] [I] [LLF] loading ini : Data\ParticleLights\glowsoft01_enbl.ini
+[20:06:20.477] [27864] [I] [LLF] loading ini : Data\ParticleLights\po3_fullalpha.ini
+[20:06:20.478] [27864] [I] [LLF] Installed VR non-shadow caster light flags guard
+[20:06:20.478] [27864] [E] [LLF] VR scene-graph culling-object guard not installed: unexpected SkyrimVR.exe instructions
+[20:06:20.478] [27864] [I] [LLF] Installed VR shadow-map camera guard
+[20:06:20.478] [27864] [I] [LLF] Installed VR room-light culling-process guards
+[20:06:20.478] [27864] [I] [LLF] Installed VR room-light entry guards
+[20:06:20.478] [27864] [I] [LLF] Installed VR effect-shader scene-light guards
+[20:06:20.478] [27864] [I] [LLF] Installed hooks
+[20:06:20.478] [27864] [I] [PostPostLoad] Changing bScreenSpaceReflectionEnabled:Display from false to true to support Dynamic Cubemaps
+[20:06:20.478] [27864] [I] [Cloud Shadows] Installed hooks
+[20:06:20.478] [27864] [I] [SSS] Installed hooks
+[20:06:20.478] [27864] [I] [SSGI] Registered loading-screen history reset handler
+[20:06:20.478] [27864] [I] [SKYLIGHTING] Hooking BSLightingShaderProperty::GetPrecipitationOcclusionMapRenderPassesImp
+[20:06:20.478] [27864] [I] Registered class Skylighting::MenuOpenCloseEventHandler
+[20:06:20.478] [27864] [I] [Sky Sync] Moon and Stars detected, compatibility enabled
+[20:06:20.479] [27864] [I] [Sky Sync] Installed hooks
+[20:06:20.479] [27864] [I] [Terrain Blending] Installed hooks
+[20:06:20.479] [27864] [I] [Volumetric Lighting] Hooking CopyResource at 7ff75bee937b
+[20:06:20.479] [27864] [I] [InverseSquareLighting] Installed hooks
+[20:06:20.479] [27864] [I] [Interior Sun] Installed hooks
+[20:06:20.479] [27864] [I] TerrainVariation: Feature initialized
+[20:06:20.479] [27864] [I] [ExtendedTranslucency] Installed hooks - BSLightingShader_SetupGeometry
+[20:06:20.479] [27864] [I] [Upscaling] Installed hooks
+[20:06:20.479] [27864] [I] [CSEditor] Installed atomic SetWeather and ForceWeather lock hooks
+[20:06:20.479] [27864] [I] [LinearLighting] Installed hooks - BSLightingShader_SetupGeometry
+[20:06:20.479] [27864] [I] [Unified Water] Registered MenuOpenCloseEventHandler
+[20:06:20.479] [27864] [I] [Unified Water] Installed hooks
+[20:06:20.479] [27864] [I] [Horizon Fix] HorizonFix plugin not detected, compatibility disabled
+[20:06:20.479] [27864] [I] [CSUtility] Installed hooks
+[20:06:20.479] [27864] [I] [CSUtility] Installed vanilla depth of field hooks
+[20:06:20.480] [27864] [I] [SceneSettings] Registered MenuOpenCloseEventHandler
+[20:06:20.485] [27864] [I] Using disk cache
+[20:07:30.548] [27864] [I] [Streamline] Interposer loaded at address: 0x7ffb35660000
+[20:07:30.557] [27864] [I] [Streamline] nvngx_dlss.dll version: 310.7.0
+[20:07:30.558] [27864] [I] [Streamline] sl.common.dll version: 2.12.0
+[20:07:30.558] [27864] [I] [Streamline] sl.dlss.dll version: 2.12.0
+[20:07:30.558] [27864] [I] [Streamline] sl.interposer.dll version: 2.12.0
+[20:07:30.558] [27864] [I] [Streamline] sl.pcl.dll version: 2.12.0
+[20:07:30.558] [27864] [I] [Streamline] sl.reflex.dll version: 2.12.0
+[20:07:30.558] [27864] [I] [Streamline] Initializing Streamline
+[20:07:30.558] [27864] [I] [Streamline] Plugin search path: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Shaders\Upscaling\Streamline
+[20:07:31.437] [27864] [I] [Streamline] Successfully initialized Streamline
+[20:07:31.447] [27864] [I] [FidelityFX] amd_fidelityfx_framegeneration_dx12.dll version: 4.0.1
+[20:07:31.447] [27864] [I] [FidelityFX] amd_fidelityfx_loader_dx12.dll version: 2.3.0
+[20:07:31.447] [27864] [I] [FidelityFX] amd_fidelityfx_upscaler_dx12.dll version: 4.1.1
+[20:07:31.447] [27864] [I] [FidelityFX] Loader DLL loaded successfully from plugin directory
+[20:07:31.447] [27864] [I] [FidelityFX] Frame generation DLL loaded and available
+[20:07:31.447] [27864] [I] [FidelityFX] Runtime upscaler DLL loaded; runtime availability will be verified during context creation
+[20:07:31.447] [27864] [I] [Streamline] Checking features
+[20:07:31.447] [27864] [I] [Streamline] DLSS feature is loaded
+[20:07:31.447] [27864] [I] [Streamline] Reflex feature is loaded
+[20:07:31.448] [27864] [I] [Streamline] PCL feature is loaded
+[20:07:31.448] [27864] [I] [Streamline] Newer RTX GPU detected, DLSS 4.5 will be used instead of DLSS 4.0
+[20:07:31.448] [27864] [I] [Streamline] DLSS is available
+[20:07:31.448] [27864] [I] [Streamline] Reflex is available
+[20:07:31.448] [27864] [I] [Streamline] PCL is available
+[20:07:32.174] [27864] [I] [Streamline] Checking features
+[20:07:32.174] [27864] [I] [Streamline] DLSS feature is loaded
+[20:07:32.174] [27864] [I] [Streamline] Reflex feature is loaded
+[20:07:32.174] [27864] [I] [Streamline] PCL feature is loaded
+[20:07:32.174] [27864] [I] [Streamline] Newer RTX GPU detected, DLSS 4.5 will be used instead of DLSS 4.0
+[20:07:32.174] [27864] [I] [Streamline] DLSS is available
+[20:07:32.174] [27864] [I] [Streamline] Reflex is available
+[20:07:32.174] [27864] [I] [Streamline] PCL is available
+[20:07:32.174] [27864] [I] [Streamline] Reflex runtime controls are available
+[20:07:32.174] [27864] [I] [Streamline] PCL marker interface is available
+[20:07:32.200] [27864] [I] [TypedUAVLoad] Probing per-format UAV typed-load support:
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R11G11B10_FLOAT — supported (Dynamic Cubemaps (envCapture/Raw/Position) — non-HDR)
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R16G16B16A16_FLOAT — supported (Dynamic Cubemaps (HDR), Skylighting outProbeArray, Grass Collision (collisionTexture))
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R16G16_UNORM — supported (Terrain Shadows (RWTexShadowHeights))
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R16G16_FLOAT — supported (VR Stereo Blend (kMOTION_VECTOR reprojection))
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R8G8B8A8_UNORM — supported (HDR Display UI brightness (uiTexture))
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R8_UINT — supported (Skylighting accumulation frames (outAccumFramesArray))
+[20:07:32.201] [27864] [I] [TypedUAVLoad] R16_FLOAT — supported (Vanilla volumetric lighting density (DensityRW))
+[20:07:32.201] [27864] [I] [TruePBR] loading PBR texture set configs
+[20:07:32.247] [27864] [I] [TruePBR] 524 matching jsons found
+[20:07:32.247] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ClothWhite.json
+[20:07:32.252] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_DecalFieldGrass01.json
+[20:07:32.253] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_DragonTotemOldBlue.json
+[20:07:32.253] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ForswornBanner.json
+[20:07:32.254] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeDirtDry.json
+[20:07:32.254] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeGlacierSnow01.json
+[20:07:32.257] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeHelgenMud.json
+[20:07:32.258] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRTStone.json
+[20:07:32.259] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01.json
+[20:07:32.259] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail0.json
+[20:07:32.260] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail0_WIN.json
+[20:07:32.260] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail113.json
+[20:07:32.261] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail135.json
+[20:07:32.261] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail157.json
+[20:07:32.262] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail22.json
+[20:07:32.262] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail45.json
+[20:07:32.263] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail77.json
+[20:07:32.263] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail90.json
+[20:07:32.264] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail90_WIN.json
+[20:07:32.264] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01_WIN.json
+[20:07:32.265] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDwemer.json
+[20:07:32.265] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadMud01.json
+[20:07:32.266] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadStone01.json
+[20:07:32.266] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadVolcanicTundra.json
+[20:07:32.267] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeWRStone.json
+[20:07:32.268] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ShipWood02.json
+[20:07:32.268] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ShipWoodSide02.json
+[20:07:32.269] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_WindhelmStonewall.json
+[20:07:32.269] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_Wood01Dark.json
+[20:07:32.270] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC02VolcanicAshDarkCliff01.json
+[20:07:32.270] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleFloorStone01.json
+[20:07:32.274] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleFloorStone03.json
+[20:07:32.277] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone01.json
+[20:07:32.280] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone02.json
+[20:07:32.281] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone03.json
+[20:07:32.281] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone04.json
+[20:07:32.284] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone05.json
+[20:07:32.285] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2ApoBookWallTextureSet.json
+[20:07:32.285] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2ApoStoneTextureSet.json
+[20:07:32.286] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerGeneralGoods.json
+[20:07:32.289] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerRedoran.json
+[20:07:32.290] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerTelvanni.json
+[20:07:32.290] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerTemple.json
+[20:07:32.291] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2GlacierSlab01TXT.json
+[20:07:32.291] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2LandscapeMineWalls01.json
+[20:07:32.295] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2MineSecretFix.json
+[20:07:32.295] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2SignRRBlacksmithTSet.json
+[20:07:32.296] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2TextureSetCabbageSoup.json
+[20:07:32.298] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2TextureSetHorkerAshYamStew.json
+[20:07:32.299] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalDragonLanding.json
+[20:07:32.302] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalGiantSymbols01.json
+[20:07:32.305] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalGiantSymbols01Big.json
+[20:07:32.305] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalGiantSymbols01Shallow.json
+[20:07:32.306] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalRiekling.json
+[20:07:32.306] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalSnowTransition.json
+[20:07:32.307] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\DefaultPBRLand.json
+[20:07:32.307] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\Faultier_volcanictundradirtcliffs01.json
+[20:07:32.308] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\Faultier_volcanictundradirtcliffsroots01.json
+[20:07:32.308] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCaveDirt01.json
+[20:07:32.309] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastBeach01.json
+[20:07:32.312] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastBeach02.json
+[20:07:32.313] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastBeachGrass01.json
+[20:07:32.313] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastOceanFloor01.json
+[20:07:32.314] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnBones01.json
+[20:07:32.317] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt01.json
+[20:07:32.317] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt02.json
+[20:07:32.318] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt03.json
+[20:07:32.318] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt05.json
+[20:07:32.322] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnPath01.json
+[20:07:32.322] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnRock01.json
+[20:07:32.322] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirt01.json
+[20:07:32.325] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirt02.json
+[20:07:32.326] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirtCliffs01Mask.json
+[20:07:32.327] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirtPath01.json
+[20:07:32.327] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirtSnowPath01.json
+[20:07:32.330] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestDirt01.json
+[20:07:32.331] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestGrass01.json
+[20:07:32.332] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestLeaves01.json
+[20:07:32.332] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestRocks01.json
+[20:07:32.333] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFieldDirtGrass01.json
+[20:07:32.333] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFieldGrass01.json
+[20:07:32.337] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFieldGrass02.json
+[20:07:32.337] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshDirtSlopes01.json
+[20:07:32.338] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshGrass01.json
+[20:07:32.341] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshIce01.json
+[20:07:32.341] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshLichen01.json
+[20:07:32.342] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeGlowingForestDirt01.json
+[20:07:32.342] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeGrassSnow01.json
+[20:07:32.347] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMineFloorDirt01.json
+[20:07:32.347] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMountainSlab.json
+[20:07:32.348] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMountainSlab01Mask.json
+[20:07:32.348] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMountainSlab02Mask.json
+[20:07:32.349] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapePineForest01.json
+[20:07:32.352] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapePineForest02.json
+[20:07:32.356] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapePineForest03.json
+[20:07:32.356] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachDirt01.json
+[20:07:32.357] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachGrass01.json
+[20:07:32.360] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachMoss01.json
+[20:07:32.361] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachMossyRocks01.json
+[20:07:32.361] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRiverBottom01.json
+[20:07:32.365] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRiverMud01.json
+[20:07:32.368] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRiverbedEdge01.json
+[20:07:32.371] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRocks01.json
+[20:07:32.372] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow01.json
+[20:07:32.375] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow01Landscape.json
+[20:07:32.379] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow02.json
+[20:07:32.382] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow02Landscape.json
+[20:07:32.385] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnowCobble01.json
+[20:07:32.386] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeTundra01.json
+[20:07:32.387] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeTundra02.json
+[20:07:32.387] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeTundraRocks01.json
+[20:07:32.391] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh01.json
+[20:07:32.391] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh03.json
+[20:07:32.392] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh04.json
+[20:07:32.393] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh05.json
+[20:07:32.393] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshRocks01.json
+[20:07:32.394] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra01.json
+[20:07:32.394] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra02.json
+[20:07:32.395] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra03.json
+[20:07:32.396] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra04.json
+[20:07:32.396] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraDirt01.json
+[20:07:32.397] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraDirt02.json
+[20:07:32.397] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraGravel01.json
+[20:07:32.398] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraMineralPool01.json
+[20:07:32.398] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraMinerals01.json
+[20:07:32.399] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraRocks01.json
+[20:07:32.399] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeWinterForestDirt01.json
+[20:07:32.400] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeWinterForestLeaves01.json
+[20:07:32.400] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeWinterForestLeaves02.json
+[20:07:32.401] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkCacheStone01.json
+[20:07:32.401] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkCacheWood01.json
+[20:07:32.402] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkDangerStone01.json
+[20:07:32.402] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkDangerWood01.json
+[20:07:32.403] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEmptyStone01.json
+[20:07:32.403] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEmptyWood01.json
+[20:07:32.404] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEscapeStone01.json
+[20:07:32.404] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEscapeWood01.json
+[20:07:32.405] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkFenceStone01.json
+[20:07:32.405] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkFenceWood01.json
+[20:07:32.406] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkGuildMemberStone01.json
+[20:07:32.406] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkGuildMemberWood01.json
+[20:07:32.407] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkLootStone01.json
+[20:07:32.407] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkLootWood01.json
+[20:07:32.408] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkProtectedStone01.json
+[20:07:32.408] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkProtectedWood01.json
+[20:07:32.409] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkSafeStone01.json
+[20:07:32.409] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkSafeWood01.json
+[20:07:32.410] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\SnowRock01.json
+[20:07:32.413] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetDLC2Road01Ash01.json
+[20:07:32.414] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetReachMoss.json
+[20:07:32.414] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetRoad01FallForest01.json
+[20:07:32.415] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetRoad01Reach01.json
+[20:07:32.419] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetRoad01Snow01.json
+[20:07:32.419] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetStockadePlanks01Snow.json
+[20:07:32.420] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetStockadeWood.json
+[20:07:32.420] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetStockadeWood01Snow.json
+[20:07:32.421] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsArvakL.json
+[20:07:32.423] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsArvakR.json
+[20:07:32.424] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostAshL.json
+[20:07:32.428] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostAshR.json
+[20:07:32.429] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostMudL.json
+[20:07:32.431] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostMudR.json
+[20:07:32.432] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSandL.json
+[20:07:32.434] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSandR.json
+[20:07:32.435] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSnowL.json
+[20:07:32.438] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSnowR.json
+[20:07:32.438] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshL.json
+[20:07:32.441] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshLStrafeL.json
+[20:07:32.441] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshLStrafeR.json
+[20:07:32.442] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshR.json
+[20:07:32.443] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshRStrafeL.json
+[20:07:32.443] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshRStrafeR.json
+[20:07:32.444] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudL.json
+[20:07:32.447] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudLStrafeL.json
+[20:07:32.448] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudLStrafeR.json
+[20:07:32.448] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudR.json
+[20:07:32.449] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudRStrafeL.json
+[20:07:32.449] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudRStrafeR.json
+[20:07:32.450] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandL.json
+[20:07:32.452] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandLStrafeL.json
+[20:07:32.453] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandLStrafeR.json
+[20:07:32.454] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandR.json
+[20:07:32.454] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandRStrafeL.json
+[20:07:32.455] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandRStrafeR.json
+[20:07:32.455] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowL.json
+[20:07:32.458] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowLStrafeL.json
+[20:07:32.460] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowLStrafeR.json
+[20:07:32.460] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowR.json
+[20:07:32.461] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowRStrafRR.json
+[20:07:32.462] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowRStrafeL.json
+[20:07:32.462] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshBL.json
+[20:07:32.463] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshBR.json
+[20:07:32.463] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshFL.json
+[20:07:32.464] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshFR.json
+[20:07:32.464] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudBL.json
+[20:07:32.465] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudBR.json
+[20:07:32.465] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudFL.json
+[20:07:32.466] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudFR.json
+[20:07:32.466] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandBL.json
+[20:07:32.467] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandBR.json
+[20:07:32.468] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandFL.json
+[20:07:32.468] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandFR.json
+[20:07:32.469] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowBL.json
+[20:07:32.470] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowBR.json
+[20:07:32.470] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowFL.json
+[20:07:32.471] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowFR.json
+[20:07:32.471] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarAshL.json
+[20:07:32.472] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarAshR.json
+[20:07:32.472] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarMudL.json
+[20:07:32.473] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarMudR.json
+[20:07:32.473] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSandL.json
+[20:07:32.474] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSandR.json
+[20:07:32.474] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSnowL.json
+[20:07:32.475] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSnowR.json
+[20:07:32.475] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineAshL.json
+[20:07:32.479] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineAshR.json
+[20:07:32.479] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineMudL.json
+[20:07:32.482] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineMudR.json
+[20:07:32.483] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSandL.json
+[20:07:32.486] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSandR.json
+[20:07:32.486] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSnowL.json
+[20:07:32.489] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSnowR.json
+[20:07:32.490] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowAshL.json
+[20:07:32.491] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowAshR.json
+[20:07:32.492] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowMudL.json
+[20:07:32.492] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowMudR.json
+[20:07:32.493] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSandL.json
+[20:07:32.493] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSandR.json
+[20:07:32.494] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSnowL.json
+[20:07:32.494] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSnowR.json
+[20:07:32.495] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundAshL.json
+[20:07:32.496] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundAshR.json
+[20:07:32.496] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundMudL.json
+[20:07:32.497] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundMudR.json
+[20:07:32.497] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSandL.json
+[20:07:32.498] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSandR.json
+[20:07:32.498] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSnowL.json
+[20:07:32.499] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSnowR.json
+[20:07:32.500] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerAshL.json
+[20:07:32.500] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerAshR.json
+[20:07:32.501] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerMudL.json
+[20:07:32.501] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerMudR.json
+[20:07:32.502] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSandL.json
+[20:07:32.502] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSandR.json
+[20:07:32.503] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSnowL.json
+[20:07:32.503] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSnowR.json
+[20:07:32.504] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrAshL.json
+[20:07:32.504] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrAshR.json
+[20:07:32.505] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrMudL.json
+[20:07:32.505] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrMudR.json
+[20:07:32.506] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSandL.json
+[20:07:32.507] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSandR.json
+[20:07:32.507] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSnowL.json
+[20:07:32.508] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSnowR.json
+[20:07:32.508] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerAshL.json
+[20:07:32.509] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerAshR.json
+[20:07:32.509] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerMudL.json
+[20:07:32.510] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerMudR.json
+[20:07:32.510] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSandL.json
+[20:07:32.511] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSandR.json
+[20:07:32.511] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSnowL.json
+[20:07:32.512] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSnowR.json
+[20:07:32.512] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxAshL.json
+[20:07:32.515] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxAshR.json
+[20:07:32.516] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxMudL.json
+[20:07:32.519] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxMudR.json
+[20:07:32.520] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSandL.json
+[20:07:32.522] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSandR.json
+[20:07:32.523] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSnowL.json
+[20:07:32.526] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSnowR.json
+[20:07:32.526] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleAshL.json
+[20:07:32.527] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleAshR.json
+[20:07:32.527] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleMudL.json
+[20:07:32.528] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleMudR.json
+[20:07:32.529] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSandL.json
+[20:07:32.529] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSandR.json
+[20:07:32.530] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSnowL.json
+[20:07:32.530] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSnowR.json
+[20:07:32.531] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantAshL.json
+[20:07:32.531] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantAshR.json
+[20:07:32.532] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantMudL.json
+[20:07:32.532] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantMudR.json
+[20:07:32.533] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSandL.json
+[20:07:32.533] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSandR.json
+[20:07:32.534] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSnowL.json
+[20:07:32.534] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSnowR.json
+[20:07:32.535] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatAshL.json
+[20:07:32.535] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatAshR.json
+[20:07:32.536] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatMudL.json
+[20:07:32.536] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatMudR.json
+[20:07:32.537] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSandL.json
+[20:07:32.537] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSandR.json
+[20:07:32.538] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSnowL.json
+[20:07:32.539] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSnowR.json
+[20:07:32.539] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinAshL.json
+[20:07:32.540] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinAshR.json
+[20:07:32.541] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinMudL.json
+[20:07:32.541] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinMudR.json
+[20:07:32.542] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSandL.json
+[20:07:32.542] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSandR.json
+[20:07:32.542] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSnowL.json
+[20:07:32.543] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSnowR.json
+[20:07:32.543] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenAshL.json
+[20:07:32.544] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenAshR.json
+[20:07:32.544] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenMudL.json
+[20:07:32.545] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenMudR.json
+[20:07:32.545] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSandL.json
+[20:07:32.546] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSandR.json
+[20:07:32.546] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSnowL.json
+[20:07:32.547] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSnowR.json
+[20:07:32.547] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseAshL.json
+[20:07:32.548] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseAshR.json
+[20:07:32.548] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseMudL.json
+[20:07:32.549] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseMudR.json
+[20:07:32.549] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSandL.json
+[20:07:32.550] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSandR.json
+[20:07:32.550] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSnowL.json
+[20:07:32.551] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSnowR.json
+[20:07:32.551] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerAshL.json
+[20:07:32.552] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerAshR.json
+[20:07:32.552] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerMudL.json
+[20:07:32.553] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerMudR.json
+[20:07:32.553] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSandL.json
+[20:07:32.554] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSandR.json
+[20:07:32.555] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSnowL.json
+[20:07:32.555] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSnowR.json
+[20:07:32.556] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothAshL.json
+[20:07:32.559] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothAshR.json
+[20:07:32.559] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothMudL.json
+[20:07:32.563] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothMudR.json
+[20:07:32.564] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSandL.json
+[20:07:32.567] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSandR.json
+[20:07:32.567] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSnowL.json
+[20:07:32.571] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSnowR.json
+[20:07:32.571] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshBL.json
+[20:07:32.572] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshBR.json
+[20:07:32.572] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshFL.json
+[20:07:32.573] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshFR.json
+[20:07:32.573] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudBL.json
+[20:07:32.574] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudBR.json
+[20:07:32.574] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudFL.json
+[20:07:32.575] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudFR.json
+[20:07:32.575] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandBL.json
+[20:07:32.576] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandBR.json
+[20:07:32.576] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandFL.json
+[20:07:32.577] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandFR.json
+[20:07:32.578] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowBL.json
+[20:07:32.578] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowBR.json
+[20:07:32.578] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowFL.json
+[20:07:32.579] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowFR.json
+[20:07:32.579] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshL.json
+[20:07:32.580] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLKid.json
+[20:07:32.580] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLSneak.json
+[20:07:32.581] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLSneakKid.json
+[20:07:32.581] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLStrafeL.json
+[20:07:32.582] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLStrafeR.json
+[20:07:32.582] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshR.json
+[20:07:32.583] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRKid.json
+[20:07:32.583] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRSneak.json
+[20:07:32.584] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRSneakKid.json
+[20:07:32.584] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRStrafeL.json
+[20:07:32.585] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRStrafeR.json
+[20:07:32.585] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudL.json
+[20:07:32.586] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLKid.json
+[20:07:32.587] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLSneak.json
+[20:07:32.587] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLSneakKid.json
+[20:07:32.588] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLStrafeL.json
+[20:07:32.588] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLStrafeR.json
+[20:07:32.589] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudR.json
+[20:07:32.589] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRKid.json
+[20:07:32.590] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRSneak.json
+[20:07:32.590] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRSneakKid.json
+[20:07:32.591] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRStrafeL.json
+[20:07:32.591] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRStrafeR.json
+[20:07:32.592] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandL.json
+[20:07:32.592] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLKid.json
+[20:07:32.593] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLSneak.json
+[20:07:32.593] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLSneakKid.json
+[20:07:32.594] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLStrafeL.json
+[20:07:32.594] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLStrafeR.json
+[20:07:32.595] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandR.json
+[20:07:32.595] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRKid.json
+[20:07:32.596] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRSneak.json
+[20:07:32.597] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRSneakKid.json
+[20:07:32.597] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRStrafeL.json
+[20:07:32.598] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRStrafeR.json
+[20:07:32.598] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowL.json
+[20:07:32.599] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLKid.json
+[20:07:32.599] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLSneak.json
+[20:07:32.599] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLSneakKid.json
+[20:07:32.600] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLStrafeL.json
+[20:07:32.601] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLStrafeR.json
+[20:07:32.601] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowR.json
+[20:07:32.602] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRKid.json
+[20:07:32.602] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRSneak.json
+[20:07:32.602] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRSneakKid.json
+[20:07:32.603] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRStrafeL.json
+[20:07:32.604] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRStrafeR.json
+[20:07:32.604] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshBL.json
+[20:07:32.605] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshBR.json
+[20:07:32.605] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshFL.json
+[20:07:32.606] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshFR.json
+[20:07:32.606] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudBL.json
+[20:07:32.607] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudBR.json
+[20:07:32.607] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudFL.json
+[20:07:32.608] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudFR.json
+[20:07:32.608] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandBL.json
+[20:07:32.609] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandBR.json
+[20:07:32.609] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandFL.json
+[20:07:32.610] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandFR.json
+[20:07:32.610] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowBL.json
+[20:07:32.611] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowBR.json
+[20:07:32.611] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowFL.json
+[20:07:32.612] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowFR.json
+[20:07:32.612] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonAshL.json
+[20:07:32.613] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonAshR.json
+[20:07:32.613] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonMudL.json
+[20:07:32.614] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonMudR.json
+[20:07:32.614] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSandL.json
+[20:07:32.614] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSandR.json
+[20:07:32.615] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSnowL.json
+[20:07:32.615] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSnowR.json
+[20:07:32.616] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganAshL.json
+[20:07:32.616] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganAshR.json
+[20:07:32.617] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganMudL.json
+[20:07:32.617] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganMudR.json
+[20:07:32.618] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSandL.json
+[20:07:32.618] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSandR.json
+[20:07:32.619] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSnowL.json
+[20:07:32.619] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSnowR.json
+[20:07:32.620] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollAshBL.json
+[20:07:32.620] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollAshBR.json
+[20:07:32.621] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollMudBL.json
+[20:07:32.621] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollMudBR.json
+[20:07:32.622] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSandBL.json
+[20:07:32.623] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSandBR.json
+[20:07:32.623] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSnowBL.json
+[20:07:32.624] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSnowBR.json
+[20:07:32.624] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshL.json
+[20:07:32.625] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshLStrafeL.json
+[20:07:32.625] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshLStrafeR.json
+[20:07:32.626] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshR.json
+[20:07:32.626] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshRStrafeL.json
+[20:07:32.626] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshRStrafeR.json
+[20:07:32.627] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudL.json
+[20:07:32.627] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudLStrafeL.json
+[20:07:32.628] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudLStrafeR.json
+[20:07:32.628] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudR.json
+[20:07:32.629] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudRStrafeL.json
+[20:07:32.629] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudRStrafeR.json
+[20:07:32.630] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandL.json
+[20:07:32.630] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandLStrafeL.json
+[20:07:32.631] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandLStrafeR.json
+[20:07:32.631] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandR.json
+[20:07:32.632] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandRStrafeL.json
+[20:07:32.632] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandRStrafeR.json
+[20:07:32.633] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowL.json
+[20:07:32.634] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowLSt.json
+[20:07:32.634] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowR.json
+[20:07:32.635] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowRS.json
+[20:07:32.635] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshBL.json
+[20:07:32.636] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshBR.json
+[20:07:32.636] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshFL.json
+[20:07:32.637] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshFR.json
+[20:07:32.637] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshLStrafeL.json
+[20:07:32.638] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshLStrafeR.json
+[20:07:32.639] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshRStrafeL.json
+[20:07:32.639] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshRStrafeR.json
+[20:07:32.639] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudBL.json
+[20:07:32.640] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudBR.json
+[20:07:32.640] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudFL.json
+[20:07:32.641] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudFR.json
+[20:07:32.641] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudLStrafeL.json
+[20:07:32.642] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudLStrafeR.json
+[20:07:32.642] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudRStrafeL.json
+[20:07:32.643] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudRStrafeR.json
+[20:07:32.643] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandBL.json
+[20:07:32.644] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandBR.json
+[20:07:32.644] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandFL.json
+[20:07:32.645] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandFR.json
+[20:07:32.645] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandLStrafeL.json
+[20:07:32.646] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandLStrafeR.json
+[20:07:32.646] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandRStrafeL.json
+[20:07:32.647] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandRStrafeR.json
+[20:07:32.647] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowBL.json
+[20:07:32.648] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowBR.json
+[20:07:32.648] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowFL.json
+[20:07:32.649] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowFR.json
+[20:07:32.649] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowLStrafeL.json
+[20:07:32.650] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowLStrafeR.json
+[20:07:32.650] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowRStrafeL.json
+[20:07:32.651] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowRStrafeR.json
+[20:07:32.651] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshBL.json
+[20:07:32.652] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshBR.json
+[20:07:32.652] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshFL.json
+[20:07:32.653] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshFR.json
+[20:07:32.653] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshLStrafeL.json
+[20:07:32.654] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshLStrafeR.json
+[20:07:32.654] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshRStrafeL.json
+[20:07:32.655] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshRStrafeR.json
+[20:07:32.655] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudBL.json
+[20:07:32.656] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudBR.json
+[20:07:32.656] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudFL.json
+[20:07:32.657] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudFR.json
+[20:07:32.657] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudLStrafeL.json
+[20:07:32.658] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudLStrafeR.json
+[20:07:32.658] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudRStrafeL.json
+[20:07:32.659] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudRStrafeR.json
+[20:07:32.659] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandBL.json
+[20:07:32.660] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandBR.json
+[20:07:32.660] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandFL.json
+[20:07:32.661] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandFR.json
+[20:07:32.661] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandLStrafeL.json
+[20:07:32.662] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandLStrafeR.json
+[20:07:32.662] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandRStrafeL.json
+[20:07:32.663] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandRStrafeR.json
+[20:07:32.663] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowBL.json
+[20:07:32.664] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowBR.json
+[20:07:32.664] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowFL.json
+[20:07:32.665] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowFR.json
+[20:07:32.665] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowLStrafeL.json
+[20:07:32.665] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowLStrafeR.json
+[20:07:32.666] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowRStrafeL.json
+[20:07:32.666] [27864] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowRStrafeR.json
+[20:07:32.667] [27864] [I] [TruePBR] loading PBR material object configs
+[20:07:32.671] [27864] [I] [TruePBR] 37 matching jsons found
+[20:07:32.671] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshLODMaterialMtns1P.json
+[20:07:32.675] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshMaterialSolstheim1P.json
+[20:07:32.676] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshMaterialSolstheimLight1P.json
+[20:07:32.677] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshMaterialSolstheimMtns1P.json
+[20:07:32.677] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\BDS_SnowMaterialFarmhouseWalkway.json
+[20:07:32.681] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\BDS_SnowMaterialFarmhouseWalkwayRoof.json
+[20:07:32.682] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\BDS_SnowMaterialWalkway.json
+[20:07:32.683] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC1SnowMaterialGlacierINT1P.json
+[20:07:32.683] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC1SnowMaterialIceWall.json
+[20:07:32.684] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC2AshMaterialDusting1P.json
+[20:07:32.684] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC2SnowMaterialLakeSurface.json
+[20:07:32.688] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\IceShader01.json
+[20:07:32.692] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SOS_WIN_SnowMaterialObjectMP.json
+[20:07:32.692] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SOS_WIN_SnowMaterialObjectSP.json
+[20:07:32.693] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowLODMaterial.json
+[20:07:32.693] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowLODMaterialHD.json
+[20:07:32.694] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialFarm.json
+[20:07:32.695] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialGlacier.json
+[20:07:32.695] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialGlacierSlab.json
+[20:07:32.696] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMarkarthCliffs.json
+[20:07:32.696] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountain1P.json
+[20:07:32.697] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountainLight1P.json
+[20:07:32.698] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountainTrim1P.json
+[20:07:32.698] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountainTrimLight1P.json
+[20:07:32.699] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObject1P.json
+[20:07:32.700] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectCustom01_1P.json
+[20:07:32.700] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectCustom02_1P.json
+[20:07:32.701] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectCustom03_1P.json
+[20:07:32.702] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectLight1P.json
+[20:07:32.702] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectNoise1P.json
+[20:07:32.703] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialRoadLight1P.json
+[20:07:32.704] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialSouth1P.json
+[20:07:32.704] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialStockade1P.json
+[20:07:32.705] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialWindhelm1P.json
+[20:07:32.705] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialWinterhold.json
+[20:07:32.706] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\VolcanicSulfurCrystals.json
+[20:07:32.710] [27864] [I] [TruePBR] loading json : Data\PBRMaterialObjects\VolcanicSulfurCrystalsLite.json
+[20:07:37.696] [27864] [I] Blackreach.Terrain.HeightMap.-7.-8.7.12.-284.861.dds loaded.
+[20:07:37.696] [27864] [I] ccBGSSSE067DeadlandsWorld.Terrain.HeightMap.-6.-4.4.7.-140.353.dds loaded.
+[20:07:37.696] [27864] [I] ccKRTSSE001QNWorld.Terrain.HeightMap.-3.-4.2.2.-972.265.dds loaded.
+[20:07:37.696] [27864] [I] DeepwoodRedoubtWorld.Terrain.HeightMap.-39.15.-27.24.-618.472.dds loaded.
+[20:07:37.696] [27864] [I] DLC01FalmerValley.Terrain.HeightMap.-16.-13.10.13.-530.2212.dds loaded.
+[20:07:37.696] [27864] [I] DLC01SoulCairn.Terrain.HeightMap.-52.-43.30.44.-188.245.dds loaded.
+[20:07:37.696] [27864] [I] DLC1HunterHQWorld.Terrain.HeightMap.-31.-8.3.5.-662.308.dds loaded.
+[20:07:37.697] [27864] [I] DLC2ApocryphaWorld.Terrain.HeightMap.-6.-1.7.9.-250.-206.dds loaded.
+[20:07:37.697] [27864] [I] DLC2SolstheimWorld.Terrain.HeightMap.-64.-64.127.127.-1024.6342.dds loaded.
+[20:07:37.697] [27864] [I] JaphetsFollyWorld.Terrain.HeightMap.-7.-6.6.6.-210.163.dds loaded.
+[20:07:37.697] [27864] [I] MarkarthWorld.Terrain.HeightMap.-48.-3.-31.5.-3375.2609.dds loaded.
+[20:07:37.697] [27864] [I] SkuldafnWorld.Terrain.HeightMap.40.-21.62.-1.-285.1876.dds loaded.
+[20:07:37.697] [27864] [I] Sovngarde.Terrain.HeightMap.-23.-32.34.40.-1331.4715.dds loaded.
+[20:07:37.697] [27864] [I] Tamriel.Terrain.HeightMap.-57.-43.61.50.-4629.4924.dds loaded.
+[20:07:43.956] [27864] [I] SSGI resource profile: AO-only resources
+[20:07:44.306] [27864] [I] [RCAS] Creating resources
+[20:07:44.338] [27864] [I] OpenVR DLL detected:
+[20:07:44.338] [27864] [I]   Path: C:\Games\Steam\steamapps\common\SkyrimVR\openvr_api.dll
+[20:07:44.338] [27864] [I]   Version: Unknown
+[20:07:44.338] [27864] [I]   Size: 11746304 bytes
+[20:07:44.338] [27864] [I]   Modified: 2026-08-30 01:24:32
+[20:07:44.338] [27864] [I]   Runtime: OpenComposite
+[20:07:44.338] [27864] [I]   Interfaces: overlay=yes, system=yes, compositor=yes
+[20:07:44.338] [27864] [I]   Compatible: Yes
+[20:07:44.520] [27864] [I] Weathers directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Weathers
+[20:07:44.520] [27864] [I] [SceneSettings] Discovering InteriorOnly overwrites in: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SceneSettings\InteriorOnly
+[20:07:44.520] [27864] [I] [SceneSettings] Overwrites directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SceneSettings\InteriorOnly
+[20:07:44.521] [27864] [I] Calling original Init3D
+[20:07:44.521] [27864] [I] Accessing render device information
+[20:07:44.521] [27864] [I] Detouring virtual function tables
+[20:07:44.522] [27864] [I] Loaded theme: Default (Default Dark)
+[20:07:44.523] [27864] [I] Applied Default.json theme immediately after ImGui context creation
+[20:07:44.523] [27864] [I] Loaded theme: Default (Default Dark)
+[20:07:44.523] [27864] [I] Applied theme preset: Default
+[20:07:44.523] [27864] [I] Re-applied preset 'Default' during Menu::Init
+[20:07:44.545] [27864] [I] InitializeMenuIcons: Loading icons from base path: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface\CommunityShaders\Icons\
+[20:07:44.572] [27864] [I] InitializeMenuIcons: Loaded 23/23 icons successfully
+[20:07:44.699] [27864] [I] BSShader::LoadShaders called on BloodSplatter - ps count 2
+[20:07:44.700] [27864] [I] BSShader::LoadShaders called on DistantTree - ps count 4
+[20:07:44.703] [27864] [I] BSShader::LoadShaders called on RunGrass - ps count 18
+[20:07:44.704] [27864] [I] BSShader::LoadShaders called on Particle - ps count 6
+[20:07:44.705] [27864] [I] BSShader::LoadShaders called on Sky - ps count 9
+[20:07:45.039] [27864] [I] BSShader::LoadShaders called on Effect - ps count 3219
+[20:07:46.456] [27864] [I] BSShader::LoadShaders called on Lighting - ps count 9780
+[20:07:46.499] [27864] [I] BSShader::LoadShaders called on Utility - ps count 165
+[20:07:46.971] [27864] [I] BSShader::LoadShaders called on Water - ps count 2172
+[20:07:46.972] [27864] [I] BSShader::LoadShaders called on OBBOcclusionTesting - ps count 2
+[20:07:46.973] [27864] [I] BSShader::LoadShaders called on ISFXAA - ps count 1
+[20:07:46.974] [27864] [I] BSShader::LoadShaders called on ISCopy - ps count 1
+[20:07:46.975] [27864] [I] BSShader::LoadShaders called on ISCopyDynamicFetchDisabled - ps count 1
+[20:07:46.975] [27864] [I] BSShader::LoadShaders called on ISCopyScaleBias - ps count 1
+[20:07:46.976] [27864] [I] BSShader::LoadShaders called on ISCopyCustomViewport - ps count 1
+[20:07:46.976] [27864] [I] BSShader::LoadShaders called on ISRefraction - ps count 1
+[20:07:46.977] [27864] [I] BSShader::LoadShaders called on ISDoubleVision - ps count 1
+[20:07:46.977] [27864] [I] BSShader::LoadShaders called on ISCopyTextureMask - ps count 1
+[20:07:46.978] [27864] [I] BSShader::LoadShaders called on ISDepthOfField - ps count 1
+[20:07:46.978] [27864] [I] BSShader::LoadShaders called on ISDistantBlur - ps count 1
+[20:07:46.979] [27864] [I] BSShader::LoadShaders called on ISMap - ps count 1
+[20:07:46.980] [27864] [I] BSShader::LoadShaders called on ISWorldMap - ps count 1
+[20:07:46.980] [27864] [I] BSShader::LoadShaders called on ISWorldMapNoSkyBlur - ps count 1
+[20:07:46.981] [27864] [I] BSShader::LoadShaders called on ISRadialBlur - ps count 1
+[20:07:46.981] [27864] [I] BSShader::LoadShaders called on ISRadialBlurMedium - ps count 1
+[20:07:46.982] [27864] [I] BSShader::LoadShaders called on ISRadialBlurHigh - ps count 1
+[20:07:46.982] [27864] [I] BSShader::LoadShaders called on ISCopyGreyScale - ps count 1
+[20:07:46.983] [27864] [I] BSShader::LoadShaders called on ISHDRTonemapBlendCinematic - ps count 1
+[20:07:46.983] [27864] [I] BSShader::LoadShaders called on ISHDRTonemapBlendCinematicFade - ps count 1
+[20:07:46.984] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample16 - ps count 1
+[20:07:46.986] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample4 - ps count 1
+[20:07:46.987] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample16Lum - ps count 1
+[20:07:46.988] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample4RGB2Lum - ps count 1
+[20:07:46.988] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample4LightAdapt - ps count 1
+[20:07:46.989] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample4LumClamp - ps count 1
+[20:07:46.990] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample16LightAdapt - ps count 1
+[20:07:46.990] [27864] [I] BSShader::LoadShaders called on ISHDRDownSample16LumClamp - ps count 1
+[20:07:46.991] [27864] [I] BSShader::LoadShaders called on ISBlur3 - ps count 1
+[20:07:46.991] [27864] [I] BSShader::LoadShaders called on ISBlur5 - ps count 1
+[20:07:46.992] [27864] [I] BSShader::LoadShaders called on ISBlur7 - ps count 1
+[20:07:46.992] [27864] [I] BSShader::LoadShaders called on ISBlur9 - ps count 1
+[20:07:46.993] [27864] [I] BSShader::LoadShaders called on ISBlur11 - ps count 1
+[20:07:46.994] [27864] [I] BSShader::LoadShaders called on ISBlur13 - ps count 1
+[20:07:46.994] [27864] [I] BSShader::LoadShaders called on ISBlur15 - ps count 1
+[20:07:46.995] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur3 - ps count 1
+[20:07:46.995] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur5 - ps count 1
+[20:07:46.996] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur7 - ps count 1
+[20:07:46.996] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur9 - ps count 1
+[20:07:46.997] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur11 - ps count 1
+[20:07:46.998] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur13 - ps count 1
+[20:07:46.998] [27864] [I] BSShader::LoadShaders called on ISNonHDRBlur15 - ps count 1
+[20:07:46.999] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur3 - ps count 1
+[20:07:46.999] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur5 - ps count 1
+[20:07:47.000] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur7 - ps count 1
+[20:07:47.000] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur9 - ps count 1
+[20:07:47.001] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur11 - ps count 1
+[20:07:47.001] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur13 - ps count 1
+[20:07:47.002] [27864] [I] BSShader::LoadShaders called on ISBrightPassBlur15 - ps count 1
+[20:07:47.002] [27864] [I] BSShader::LoadShaders called on ISWaterDisplacementClearSimulation - ps count 1
+[20:07:47.003] [27864] [I] BSShader::LoadShaders called on ISWaterDisplacementTexOffset - ps count 1
+[20:07:47.004] [27864] [I] BSShader::LoadShaders called on ISWaterDisplacementWadingRipple - ps count 1
+[20:07:47.004] [27864] [I] BSShader::LoadShaders called on ISWaterDisplacementRainRipple - ps count 1
+[20:07:47.004] [27864] [I] BSShader::LoadShaders called on ISWaterWadingHeightmap - ps count 1
+[20:07:47.005] [27864] [I] BSShader::LoadShaders called on ISWaterRainHeightmap - ps count 1
+[20:07:47.006] [27864] [I] BSShader::LoadShaders called on ISWaterBlendHeightmaps - ps count 1
+[20:07:47.006] [27864] [I] BSShader::LoadShaders called on ISWaterSmoothHeightmap - ps count 1
+[20:07:47.007] [27864] [I] BSShader::LoadShaders called on ISWaterDisplacementNormals - ps count 1
+[20:07:47.007] [27864] [I] BSShader::LoadShaders called on ISNoiseScrollAndBlend - ps count 1
+[20:07:47.008] [27864] [I] BSShader::LoadShaders called on ISNoiseNormalmap - ps count 1
+[20:07:47.008] [27864] [I] BSShader::LoadShaders called on ISLocalMap - ps count 1
+[20:07:47.009] [27864] [I] BSShader::LoadShaders called on ISAlphaBlend - ps count 1
+[20:07:47.009] [27864] [I] BSShader::LoadShaders called on ISDepthOfFieldFogged - ps count 1
+[20:07:47.010] [27864] [I] BSShader::LoadShaders called on ISDepthOfFieldMaskedFogged - ps count 1
+[20:07:47.011] [27864] [I] BSShader::LoadShaders called on ISDistantBlurFogged - ps count 1
+[20:07:47.011] [27864] [I] BSShader::LoadShaders called on ISDistantBlurMaskedFogged - ps count 1
+[20:07:47.012] [27864] [I] BSShader::LoadShaders called on ISVolumetricLighting - ps count 1
+[20:07:47.013] [27864] [I] BSShader::LoadShaders called on ISDepthBufferCopy - ps count 1
+[20:07:47.013] [27864] [I] BSShader::LoadShaders called on ISDepthBufferCopy - ps count 1
+[20:07:47.014] [27864] [I] BSShader::LoadShaders called on ISDepthBufferCopy - ps count 1
+[20:07:47.015] [27864] [I] BSShader::LoadShaders called on ApplyReflections - ps count 1
+[20:07:47.015] [27864] [I] BSShader::LoadShaders called on ISApplyVolumetricLighting - ps count 1
+[20:07:47.016] [27864] [I] BSShader::LoadShaders called on ISBasicCopy - ps count 1
+[20:07:47.016] [27864] [I] BSShader::LoadShaders called on ISBlur - ps count 1
+[20:07:47.017] [27864] [I] BSShader::LoadShaders called on ISCompositeVolumetricLighting - ps count 1
+[20:07:47.018] [27864] [I] BSShader::LoadShaders called on ISCompositeLensFlare - ps count 1
+[20:07:47.019] [27864] [I] BSShader::LoadShaders called on ISCompositeLensFlareVolumetricLighting - ps count 1
+[20:07:47.019] [27864] [I] BSShader::LoadShaders called on ISDebugSnow - ps count 1
+[20:07:47.020] [27864] [I] BSShader::LoadShaders called on ISDownsample - ps count 1
+[20:07:47.021] [27864] [I] BSShader::LoadShaders called on ISDownsampleIgnoreBrightest - ps count 1
+[20:07:47.021] [27864] [I] BSShader::LoadShaders called on ISExp - ps count 1
+[20:07:47.022] [27864] [I] BSShader::LoadShaders called on ISFullScreenVR - ps count 1
+[20:07:47.023] [27864] [I] BSShader::LoadShaders called on ISIBLensFlares - ps count 1
+[20:07:47.023] [27864] [I] BSShader::LoadShaders called on ISLightingComposite - ps count 1
+[20:07:47.024] [27864] [I] BSShader::LoadShaders called on ISLightingCompositeNoDirectionalLight - ps count 1
+[20:07:47.024] [27864] [I] BSShader::LoadShaders called on ISLightingCompositeMenu - ps count 1
+[20:07:47.026] [27864] [I] BSShader::LoadShaders called on ReflectionsRayTracing - ps count 1
+[20:07:47.027] [27864] [I] BSShader::LoadShaders called on ReflectionsDebugSpecMask - ps count 1
+[20:07:47.027] [27864] [I] BSShader::LoadShaders called on ISSAOBlurH - ps count 1
+[20:07:47.028] [27864] [I] BSShader::LoadShaders called on ISSAOBlurV - ps count 1
+[20:07:47.028] [27864] [I] BSShader::LoadShaders called on ISSAOCameraZ - ps count 1
+[20:07:47.029] [27864] [I] BSShader::LoadShaders called on ISSAOCompositeSAO - ps count 1
+[20:07:47.030] [27864] [I] BSShader::LoadShaders called on ISSAOCompositeFog - ps count 1
+[20:07:47.031] [27864] [I] BSShader::LoadShaders called on ISSAOCompositeSAOFog - ps count 1
+[20:07:47.031] [27864] [I] BSShader::LoadShaders called on ISMinify - ps count 1
+[20:07:47.032] [27864] [I] BSShader::LoadShaders called on ISMinifyContrast - ps count 1
+[20:07:47.032] [27864] [I] BSShader::LoadShaders called on ISSAORawAO - ps count 1
+[20:07:47.033] [27864] [I] BSShader::LoadShaders called on ISSAORawAONoTemporal - ps count 1
+[20:07:47.034] [27864] [I] BSShader::LoadShaders called on ISSILComposite - ps count 1
+[20:07:47.034] [27864] [I] BSShader::LoadShaders called on ISSILRawInd - ps count 1
+[20:07:47.035] [27864] [I] BSShader::LoadShaders called on ISSimpleColor - ps count 1
+[20:07:47.036] [27864] [I] BSShader::LoadShaders called on ISDisplayDepth - ps count 1
+[20:07:47.036] [27864] [I] BSShader::LoadShaders called on ISSnowSSS - ps count 1
+[20:07:47.037] [27864] [I] BSShader::LoadShaders called on ISTemporalAA - ps count 1
+[20:07:47.038] [27864] [I] BSShader::LoadShaders called on ISTemporalAA_UI - ps count 1
+[20:07:47.039] [27864] [I] BSShader::LoadShaders called on ISTemporalAA_Water - ps count 1
+[20:07:47.039] [27864] [I] BSShader::LoadShaders called on ISUpsampleDynamicResolution - ps count 1
+[20:07:47.040] [27864] [I] BSShader::LoadShaders called on ISWaterBlend - ps count 1
+[20:07:47.040] [27864] [I] BSShader::LoadShaders called on ISUnderwaterMask - ps count 1
+[20:07:47.041] [27864] [I] BSShader::LoadShaders called on LensFlare - ps count 1
+[20:07:47.042] [27864] [I] BSShader::LoadShaders called on LensFlareVisibility - ps count 1
+[20:07:47.043] [27864] [I] BSShader::LoadShaders called on ISWaterFlow - ps count 1
+[20:07:49.739] [16748] [I] [TypedUAVLoad] Probing per-format UAV typed-load support:
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R11G11B10_FLOAT — supported (Dynamic Cubemaps (envCapture/Raw/Position) — non-HDR)
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R16G16B16A16_FLOAT — supported (Dynamic Cubemaps (HDR), Skylighting outProbeArray, Grass Collision (collisionTexture))
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R16G16_UNORM — supported (Terrain Shadows (RWTexShadowHeights))
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R16G16_FLOAT — supported (VR Stereo Blend (kMOTION_VECTOR reprojection))
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R8G8B8A8_UNORM — supported (HDR Display UI brightness (uiTexture))
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R8_UINT — supported (Skylighting accumulation frames (outAccumFramesArray))
+[20:07:49.739] [16748] [I] [TypedUAVLoad] R16_FLOAT — supported (Vanilla volumetric lighting density (DensityRW))
+[20:07:49.739] [16748] [I] [TruePBR] loading PBR texture set configs
+[20:07:49.776] [16748] [I] [TruePBR] 524 matching jsons found
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ClothWhite.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_DecalFieldGrass01.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_DragonTotemOldBlue.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ForswornBanner.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeDirtDry.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeGlacierSnow01.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeHelgenMud.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRTStone.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail0.json
+[20:07:49.776] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail0_WIN.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail113.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail135.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail157.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail22.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail45.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail77.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail90.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01Trail90_WIN.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDirt01_WIN.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadDwemer.json
+[20:07:49.777] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadMud01.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadStone01.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeRoadVolcanicTundra.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_LandscapeWRStone.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ShipWood02.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_ShipWoodSide02.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_WindhelmStonewall.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\COTN_Wood01Dark.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC02VolcanicAshDarkCliff01.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleFloorStone01.json
+[20:07:49.778] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleFloorStone03.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone01.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone02.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone03.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone04.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC1CastleWallStone05.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2ApoBookWallTextureSet.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2ApoStoneTextureSet.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerGeneralGoods.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerRedoran.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerTelvanni.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2BannerTemple.json
+[20:07:49.779] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2GlacierSlab01TXT.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2LandscapeMineWalls01.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2MineSecretFix.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2SignRRBlacksmithTSet.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2TextureSetCabbageSoup.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DLC2TextureSetHorkerAshYamStew.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalDragonLanding.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalGiantSymbols01.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalGiantSymbols01Big.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalGiantSymbols01Shallow.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalRiekling.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DecalSnowTransition.json
+[20:07:49.780] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\DefaultPBRLand.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\Faultier_volcanictundradirtcliffs01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\Faultier_volcanictundradirtcliffsroots01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCaveDirt01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastBeach01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastBeach02.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastBeachGrass01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeCoastOceanFloor01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnBones01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt01.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt02.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt03.json
+[20:07:49.781] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnDirt05.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnPath01.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDLC01SoulCairnRock01.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirt01.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirt02.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirtCliffs01Mask.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirtPath01.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeDirtSnowPath01.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestDirt01.json
+[20:07:49.782] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestGrass01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestLeaves01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFallForestRocks01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFieldDirtGrass01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFieldGrass01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFieldGrass02.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshDirtSlopes01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshGrass01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshIce01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeFrozenMarshLichen01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeGlowingForestDirt01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeGrassSnow01.json
+[20:07:49.783] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMineFloorDirt01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMountainSlab.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMountainSlab01Mask.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeMountainSlab02Mask.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapePineForest01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapePineForest02.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapePineForest03.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachDirt01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachGrass01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachMoss01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeReachMossyRocks01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRiverBottom01.json
+[20:07:49.784] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRiverMud01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRiverbedEdge01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeRocks01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow01Landscape.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow02.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnow02Landscape.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeSnowCobble01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeTundra01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeTundra02.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeTundraRocks01.json
+[20:07:49.785] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh01.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh03.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh04.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAsh05.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshRocks01.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra01.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra02.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra03.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicAshTundra04.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraDirt01.json
+[20:07:49.786] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraDirt02.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraGravel01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraMineralPool01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraMinerals01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeVolcanicTundraRocks01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeWinterForestDirt01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeWinterForestLeaves01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\LandscapeWinterForestLeaves02.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkCacheStone01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkCacheWood01.json
+[20:07:49.787] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkDangerStone01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkDangerWood01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEmptyStone01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEmptyWood01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEscapeStone01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkEscapeWood01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkFenceStone01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkFenceWood01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkGuildMemberStone01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkGuildMemberWood01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkLootStone01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkLootWood01.json
+[20:07:49.788] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkProtectedStone01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkProtectedWood01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkSafeStone01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\ShadowMarkSafeWood01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\SnowRock01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetDLC2Road01Ash01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetReachMoss.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetRoad01FallForest01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetRoad01Reach01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetRoad01Snow01.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetStockadePlanks01Snow.json
+[20:07:49.789] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetStockadeWood.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\TextureSetStockadeWood01Snow.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsArvakL.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsArvakR.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostAshL.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostAshR.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostMudL.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostMudR.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSandL.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSandR.json
+[20:07:49.790] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSnowL.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsAtronachFrostSnowR.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshL.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshLStrafeL.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshLStrafeR.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshR.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshRStrafeL.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootAshRStrafeR.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudL.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudLStrafeL.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudLStrafeR.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudR.json
+[20:07:49.791] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudRStrafeL.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootMudRStrafeR.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandL.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandLStrafeL.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandLStrafeR.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandR.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandRStrafeL.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSandRStrafeR.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowL.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowLStrafeL.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowLStrafeR.json
+[20:07:49.792] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowRStrafRR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBarefootSnowRStrafeL.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshBL.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshBR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshFL.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearAshFR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudBL.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudBR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudFL.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearMudFR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandBL.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandBR.json
+[20:07:49.793] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandFL.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSandFR.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowBL.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowBR.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowFL.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBearSnowFR.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarAshL.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarAshR.json
+[20:07:49.794] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarMudL.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarMudR.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSandL.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSandR.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSnowL.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsBoarSnowR.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineAshL.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineAshR.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineMudL.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineMudR.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSandL.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSandR.json
+[20:07:49.795] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSnowL.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCanineSnowR.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowAshL.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowAshR.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowMudL.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowMudR.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSandL.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSandR.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSnowL.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsCowSnowR.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundAshL.json
+[20:07:49.796] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundAshR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundMudL.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundMudR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSandL.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSandR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSnowL.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeathHoundSnowR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerAshL.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerAshR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerMudL.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerMudR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSandL.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSandR.json
+[20:07:49.797] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSnowL.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDeerSnowR.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrAshL.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrAshR.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrMudL.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrMudR.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSandL.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSandR.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSnowL.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsDraugrSnowR.json
+[20:07:49.798] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerAshL.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerAshR.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerMudL.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerMudR.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSandL.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSandR.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSnowL.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFalmerSnowR.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxAshL.json
+[20:07:49.799] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxAshR.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxMudL.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxMudR.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSandL.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSandR.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSnowL.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsFoxSnowR.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleAshL.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleAshR.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleMudL.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleMudR.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSandL.json
+[20:07:49.800] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSandR.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSnowL.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGargoyleSnowR.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantAshL.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantAshR.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantMudL.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantMudR.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSandL.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSandR.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSnowL.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGiantSnowR.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatAshL.json
+[20:07:49.801] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatAshR.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatMudL.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatMudR.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSandL.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSandR.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSnowL.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoatSnowR.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinAshL.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinAshR.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinMudL.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinMudR.json
+[20:07:49.802] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSandL.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSandR.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSnowL.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsGoblinSnowR.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenAshL.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenAshR.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenMudL.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenMudR.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSandL.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSandR.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSnowL.json
+[20:07:49.803] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHagravenSnowR.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseAshL.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseAshR.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseMudL.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseMudR.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSandL.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSandR.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSnowL.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsHorseSnowR.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerAshL.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerAshR.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerMudL.json
+[20:07:49.804] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerMudR.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSandL.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSandR.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSnowL.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsLurkerSnowR.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothAshL.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothAshR.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothMudL.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothMudR.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSandL.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSandR.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSnowL.json
+[20:07:49.805] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsMammothSnowR.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshBL.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshBR.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshFL.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatAshFR.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudBL.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudBR.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudFL.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatMudFR.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandBL.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandBR.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandFL.json
+[20:07:49.806] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSandFR.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowBL.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowBR.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowFL.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSabrecatSnowFR.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshL.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLKid.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLSneak.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLSneakKid.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLStrafeL.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshLStrafeR.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshR.json
+[20:07:49.807] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRKid.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRSneak.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRSneakKid.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRStrafeL.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeAshRStrafeR.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudL.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLKid.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLSneak.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLSneakKid.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLStrafeL.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudLStrafeR.json
+[20:07:49.808] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudR.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRKid.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRSneak.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRSneakKid.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRStrafeL.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeMudRStrafeR.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandL.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLKid.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLSneak.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLSneakKid.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLStrafeL.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandLStrafeR.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandR.json
+[20:07:49.809] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRKid.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRSneak.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRSneakKid.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRStrafeL.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSandRStrafeR.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowL.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLKid.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLSneak.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLSneakKid.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLStrafeL.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowLStrafeR.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowR.json
+[20:07:49.810] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRKid.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRSneak.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRSneakKid.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRStrafeL.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsShoeSnowRStrafeR.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshBL.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshBR.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshFL.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverAshFR.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudBL.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudBR.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudFL.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverMudFR.json
+[20:07:49.811] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandBL.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandBR.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandFL.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSandFR.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowBL.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowBR.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowFL.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeeverSnowFR.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonAshL.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonAshR.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonMudL.json
+[20:07:49.812] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonMudR.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSandL.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSandR.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSnowL.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSkeletonSnowR.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganAshL.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganAshR.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganMudL.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganMudR.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSandL.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSandR.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSnowL.json
+[20:07:49.813] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsSprigganSnowR.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollAshBL.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollAshBR.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollMudBL.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollMudBR.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSandBL.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSandBR.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSnowBL.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsTrollSnowBR.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshL.json
+[20:07:49.814] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshLStrafeL.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshLStrafeR.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshR.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshRStrafeL.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordAshRStrafeR.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudL.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudLStrafeL.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudLStrafeR.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudR.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudRStrafeL.json
+[20:07:49.815] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordMudRStrafeR.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandL.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandLStrafeL.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandLStrafeR.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandR.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandRStrafeL.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSandRStrafeR.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowL.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowLSt.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowR.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsVampireLordSnowRS.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshBL.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshBR.json
+[20:07:49.816] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshFL.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshFR.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshLStrafeL.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshLStrafeR.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshRStrafeL.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearAshRStrafeR.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudBL.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudBR.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudFL.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudFR.json
+[20:07:49.817] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudLStrafeL.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudLStrafeR.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudRStrafeL.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearMudRStrafeR.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandBL.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandBR.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandFL.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandFR.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandLStrafeL.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandLStrafeR.json
+[20:07:49.818] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandRStrafeL.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSandRStrafeR.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowBL.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowBR.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowFL.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowFR.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowLStrafeL.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowLStrafeR.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowRStrafeL.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerebearSnowRStrafeR.json
+[20:07:49.819] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshBL.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshBR.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshFL.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshFR.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshLStrafeL.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshLStrafeR.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshRStrafeL.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfAshRStrafeR.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudBL.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudBR.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudFL.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudFR.json
+[20:07:49.820] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudLStrafeL.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudLStrafeR.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudRStrafeL.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfMudRStrafeR.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandBL.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandBR.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandFL.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandFR.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandLStrafeL.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandLStrafeR.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandRStrafeL.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSandRStrafeR.json
+[20:07:49.821] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowBL.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowBR.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowFL.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowFR.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowLStrafeL.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowLStrafeR.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowRStrafeL.json
+[20:07:49.822] [16748] [I] [TruePBR] loading json : Data\PBRTextureSets\footprintsWerewolfSnowRStrafeR.json
+[20:07:49.822] [16748] [I] [TruePBR] loading PBR material object configs
+[20:07:49.825] [16748] [I] [TruePBR] 37 matching jsons found
+[20:07:49.825] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshLODMaterialMtns1P.json
+[20:07:49.825] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshMaterialSolstheim1P.json
+[20:07:49.825] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshMaterialSolstheimLight1P.json
+[20:07:49.825] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\AshMaterialSolstheimMtns1P.json
+[20:07:49.825] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\BDS_SnowMaterialFarmhouseWalkway.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\BDS_SnowMaterialFarmhouseWalkwayRoof.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\BDS_SnowMaterialWalkway.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC1SnowMaterialGlacierINT1P.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC1SnowMaterialIceWall.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC2AshMaterialDusting1P.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\DLC2SnowMaterialLakeSurface.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\IceShader01.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SOS_WIN_SnowMaterialObjectMP.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SOS_WIN_SnowMaterialObjectSP.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowLODMaterial.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowLODMaterialHD.json
+[20:07:49.826] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialFarm.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialGlacier.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialGlacierSlab.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMarkarthCliffs.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountain1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountainLight1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountainTrim1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialMountainTrimLight1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObject1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectCustom01_1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectCustom02_1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectCustom03_1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectLight1P.json
+[20:07:49.827] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialObjectNoise1P.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialRoadLight1P.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialSouth1P.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialStockade1P.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialWindhelm1P.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\SnowMaterialWinterhold.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\VolcanicSulfurCrystals.json
+[20:07:49.828] [16748] [I] [TruePBR] loading json : Data\PBRMaterialObjects\VolcanicSulfurCrystalsLite.json
+[20:07:54.786] [16748] [W] Blackreach has more than one height maps!
+[20:07:54.786] [16748] [I] Blackreach.Terrain.HeightMap.-7.-8.7.12.-284.861.dds loaded.
+[20:07:54.786] [16748] [W] ccBGSSSE067DeadlandsWorld has more than one height maps!
+[20:07:54.786] [16748] [I] ccBGSSSE067DeadlandsWorld.Terrain.HeightMap.-6.-4.4.7.-140.353.dds loaded.
+[20:07:54.787] [16748] [W] ccKRTSSE001QNWorld has more than one height maps!
+[20:07:54.787] [16748] [I] ccKRTSSE001QNWorld.Terrain.HeightMap.-3.-4.2.2.-972.265.dds loaded.
+[20:07:54.787] [16748] [W] DeepwoodRedoubtWorld has more than one height maps!
+[20:07:54.787] [16748] [I] DeepwoodRedoubtWorld.Terrain.HeightMap.-39.15.-27.24.-618.472.dds loaded.
+[20:07:54.787] [16748] [W] DLC01FalmerValley has more than one height maps!
+[20:07:54.787] [16748] [I] DLC01FalmerValley.Terrain.HeightMap.-16.-13.10.13.-530.2212.dds loaded.
+[20:07:54.787] [16748] [W] DLC01SoulCairn has more than one height maps!
+[20:07:54.787] [16748] [I] DLC01SoulCairn.Terrain.HeightMap.-52.-43.30.44.-188.245.dds loaded.
+[20:07:54.787] [16748] [W] DLC1HunterHQWorld has more than one height maps!
+[20:07:54.787] [16748] [I] DLC1HunterHQWorld.Terrain.HeightMap.-31.-8.3.5.-662.308.dds loaded.
+[20:07:54.787] [16748] [W] DLC2ApocryphaWorld has more than one height maps!
+[20:07:54.787] [16748] [I] DLC2ApocryphaWorld.Terrain.HeightMap.-6.-1.7.9.-250.-206.dds loaded.
+[20:07:54.787] [16748] [W] DLC2SolstheimWorld has more than one height maps!
+[20:07:54.787] [16748] [I] DLC2SolstheimWorld.Terrain.HeightMap.-64.-64.127.127.-1024.6342.dds loaded.
+[20:07:54.788] [16748] [W] JaphetsFollyWorld has more than one height maps!
+[20:07:54.788] [16748] [I] JaphetsFollyWorld.Terrain.HeightMap.-7.-6.6.6.-210.163.dds loaded.
+[20:07:54.788] [16748] [W] MarkarthWorld has more than one height maps!
+[20:07:54.788] [16748] [I] MarkarthWorld.Terrain.HeightMap.-48.-3.-31.5.-3375.2609.dds loaded.
+[20:07:54.788] [16748] [W] SkuldafnWorld has more than one height maps!
+[20:07:54.788] [16748] [I] SkuldafnWorld.Terrain.HeightMap.40.-21.62.-1.-285.1876.dds loaded.
+[20:07:54.788] [16748] [W] Sovngarde has more than one height maps!
+[20:07:54.788] [16748] [I] Sovngarde.Terrain.HeightMap.-23.-32.34.40.-1331.4715.dds loaded.
+[20:07:54.788] [16748] [W] Tamriel has more than one height maps!
+[20:07:54.788] [16748] [I] Tamriel.Terrain.HeightMap.-57.-43.61.50.-4629.4924.dds loaded.
+[20:08:00.905] [16748] [I] SSGI resource profile: AO-only resources
+[20:08:00.913] [16748] [I] OpenVR DLL detected:
+[20:08:00.913] [16748] [I]   Path: C:\Games\Steam\steamapps\common\SkyrimVR\openvr_api.dll
+[20:08:00.913] [16748] [I]   Version: Unknown
+[20:08:00.913] [16748] [I]   Size: 11746304 bytes
+[20:08:00.913] [16748] [I]   Modified: 2026-08-30 01:24:32
+[20:08:00.913] [16748] [I]   Runtime: OpenComposite
+[20:08:00.913] [16748] [I]   Interfaces: overlay=yes, system=yes, compositor=yes
+[20:08:00.913] [16748] [I]   Compatible: Yes
+[20:08:00.916] [16748] [I] Weathers directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Weathers
+[20:08:00.916] [16748] [I] [SceneSettings] Discovering InteriorOnly overwrites in: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SceneSettings\InteriorOnly
+[20:08:00.916] [16748] [I] [SceneSettings] Overwrites directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\SceneSettings\InteriorOnly
+[20:08:03.560] [16748] [I] InitializeMenuIcons: Loading icons from base path: C:\Games\Steam\steamapps\common\SkyrimVR\Data\Interface\CommunityShaders\Icons\
+[20:08:03.583] [16748] [I] InitializeMenuIcons: Loaded 23/23 icons successfully
+[20:08:48.653] [19628] [I] Saved disk cache info (plugin version: CSX 3.18-VR)
+[20:08:48.653] [19628] [I] [TruePBR] replacing default land texture set record with DefaultPBRLand
+[20:08:48.653] [19628] [I] [LLF] Unlocked magic light limit
+[20:08:48.653] [19628] [I] [DC] Changing INISettingCollection:bAutoWaterSilhouetteReflections:Water from false to true to support Dynamic Cubemaps
+[20:08:48.653] [19628] [I] [DC] Changing INISettingCollection:bForceHighDetailReflections:Water from false to true to support Dynamic Cubemaps
+[20:08:48.653] [19628] [I] [DC] Changing bReflectExplosions:Water from false to true to support Dynamic Cubemaps
+[20:08:48.653] [19628] [I] [DC] Changing bUseWaterRefractions:Water from false to true to support Dynamic Cubemaps
+[20:08:48.653] [19628] [I] Registered class MenuOpenCloseEventHandler
+[20:08:48.654] [19628] [I] [Terrain Helper] LandscapeDefault EDID texture set found
+[20:08:48.654] [19628] [I] Force clearing cache due to bDepthBufferCulling
+[20:08:48.673] [16748] [I] VR: Installing IVRCompositor::Submit hook for in-scene overlay rendering
+[20:08:48.673] [16748] [I] VR: In-scene overlay initialized
+[20:08:49.622] [19628] [I] Registered class InteriorSun::MenuOpenCloseEventHandler
+[20:08:49.622] [19628] [I] [Upscaling] Registered MenuOpenCloseEventHandler for DLSS history reset-on-load
+[20:08:49.622] [19628] [I] [CSEditor] Registered MenuOpenCloseEventHandler
+[20:08:49.985] [19628] [I] [Unified Water] [Cache] Caches loaded in 208 ms
+[20:09:27.473] [16748] [I] [Upscaling] Defined the post-compilation startup MainMenu render state: method=None, Render Scale=off.
+[20:09:44.769] [27864] [I] Weathers directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Weathers
+[20:09:44.769] [27864] [I] Reset WeatherManager runtime state and reloaded per-weather settings
+[20:09:44.769] [27864] [I] Handled kPostLoadGame
+[20:09:44.847] [27864] [I] Weathers directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Weathers
+[20:09:44.847] [27864] [I] Reset WeatherManager runtime state and reloaded per-weather settings
+[20:09:44.847] [27864] [I] Applied deferred post-load runtime reset
+[20:09:56.000] [27864] [I] Weathers directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Weathers
+[20:09:56.000] [27864] [I] Reset WeatherManager runtime state and reloaded per-weather settings
+[20:09:56.000] [27864] [I] Handled kPostLoadGame
+[20:09:56.011] [16748] [I] Weathers directory does not exist: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\CommunityShaders\Weathers
+[20:09:56.011] [16748] [I] Reset WeatherManager runtime state and reloaded per-weather settings
+[20:09:56.011] [16748] [I] Applied deferred post-load runtime reset
+[20:09:57.261] [27864] [I] [Upscaling] Released the startup MainMenu render state after the first completed world frame; configured upscaling may now activate.

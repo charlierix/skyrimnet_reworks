@@ -1,0 +1,47 @@
+[20:06:20.500] [WTVR] Interface API obtenue. WTVR build #10401.
+[20:09:18.760] [Assets] Loaded Custom Mappings. Count: 1
+[20:09:18.760] [BrokenFeathers] Mod Detected. Injecting Manual IDs with DLC Fixes...
+[20:09:18.760] [Assets] Patched Misc Model: FE358802 now uses model from FE358814
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 139C0 -> Misc FE358802, Proj FE358814
+[20:09:18.760] [Assets] Patched Misc Model: FE358806 now uses model from FE35881E
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 139BC -> Misc FE358806, Proj FE35881E
+[20:09:18.760] [Assets] Patched Misc Model: FE358807 now uses model from FE358821
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 139BF -> Misc FE358807, Proj FE358821
+[20:09:18.760] [Assets] Patched Misc Model: FE358808 now uses model from FE358824
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 139BD -> Misc FE358808, Proj FE358824
+[20:09:18.760] [Assets] Patched Misc Model: FE358809 now uses model from FE358827
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 38341 -> Misc FE358809, Proj FE358827
+[20:09:18.760] [Assets] Patched Misc Model: FE35880A now uses model from FE35882A
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla CEE9E -> Misc FE35880A, Proj FE35882A
+[20:09:18.760] [Assets] Patched Misc Model: FE35880B now uses model from FE35882D
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 139BE -> Misc FE35880B, Proj FE35882D
+[20:09:18.760] [Assets] Patched Misc Model: FE35880C now uses model from FE358830
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 1397D -> Misc FE35880C, Proj FE358830
+[20:09:18.760] [Assets] Patched Misc Model: FE35880D now uses model from FE358833
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla EAFDF -> Misc FE35880D, Proj FE358833
+[20:09:18.760] [Assets] Patched Misc Model: FE35880F now uses model from FE358839
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 139BB -> Misc FE35880F, Proj FE358839
+[20:09:18.760] [Assets] Patched Misc Model: FE358813 now uses model from FE358843
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 1397F -> Misc FE358813, Proj FE358843
+[20:09:18.760] [Assets] Patched Misc Model: FE358804 now uses model from FE35881A
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 34182 -> Misc FE358804, Proj FE35881A
+[20:09:18.760] [Assets] Patched Misc Model: FE358805 now uses model from FE35881D
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 400D099 -> Misc FE358805, Proj FE35881D
+[20:09:18.760] [Assets] Patched Misc Model: FE358803 now uses model from FE358817
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 40176F4 -> Misc FE358803, Proj FE358817
+[20:09:18.760] [Assets] Patched Misc Model: FE35880E now uses model from FE358836
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 202623B -> Misc FE35880E, Proj FE358836
+[20:09:18.760] [Assets] Patched Misc Model: FE358810 now uses model from FE35883C
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 2017720 -> Misc FE358810, Proj FE35883C
+[20:09:18.760] [Assets] Patched Misc Model: FE358811 now uses model from FE35883F
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 2026239 -> Misc FE358811, Proj FE35883F
+[20:09:18.760] [Assets] Patched Misc Model: FE358812 now uses model from FE358842
+[20:09:18.760] [Assets] Injected Manual Map: Vanilla 4000BB3 -> Misc FE358812, Proj FE358842
+[20:09:18.760] [Assets] Manual Injection Complete. Sound loaded: true
+[20:09:18.760] [Assets] Dynamic Ammo Library Built. Count: 54
+[20:09:18.761] [Assets] Visual Twins Map Built. Count: 2
+[20:09:18.761] [Assets] Projectile Library Built. Count: 96
+[20:09:18.761] [Dragnet] Bypassed. Relying on explicit dynamic fallbacks.
+[20:09:18.761] [Assets] Assets Loaded.
+[20:09:55.944] [Serial] Reglages restaures (break=15% bleed=15%).
+[20:09:56.357] [Mouchard] ContainerChanged: Item 'DF000831' (Flight Armor) moved from 0 to 14 (Count: 1). Reason: 0

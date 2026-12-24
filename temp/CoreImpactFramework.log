@@ -1,0 +1,100 @@
+[2026-12-23 20:06:12] [info] Core Impact Framework v2.1.1.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:12] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:06:12] [info] Successfully registered Papyrus functions.
+[2026-12-23 20:08:49] [info] Applying Game Settings...
+[2026-12-23 20:08:49] [info] Applying Game Settings: DONE
+[2026-12-23 20:08:49] [info] Loading Plugins Froms Data...
+[2026-12-23 20:08:49] [info] Loading Plugins Froms Data: DONE
+[2026-12-23 20:08:49] [info] Loading Difficulty Settings...
+[2026-12-23 20:08:49] [info] Loading Difficulty Settings: DONE
+[2026-12-23 20:08:49] [info] Initialize Process Explosion Markers...
+[2026-12-23 20:08:49] [info] Initialize Process Explosion Markers: DONE
+[2026-12-23 20:08:49] [info] Initialize Process Impact Data...
+[2026-12-23 20:08:49] [info] Initialize Process Impact Data: DONE
+[2026-12-23 20:08:49] [info] Initialize Process Collision Layer...
+[2026-12-23 20:08:49] [info] Initialize Process Collision Layer: DONE
+[2026-12-23 20:08:49] [info] Initialize Process Default Blood Impact...
+[2026-12-23 20:08:49] [info] Initialize Process Default Blood Impact: DONE
+[2026-12-23 20:08:49] [info] Define Materials And Impacts...
+[2026-12-23 20:08:50] [info] Define Materials And Impacts: DONE
+[2026-12-23 20:08:50] [info] ProcessHit hooked at address: 0x7FF75B1EF270
+[2026-12-23 20:08:50] [info] CheckAddEffectTemplate hooked at address: 0x7FF75ABA40F5
+[2026-12-23 20:08:50] [info] AddImpactArrow hooked at address: 0x7FF75B31CE60
+[2026-12-23 20:08:50] [info] AddImpactMissile hooked at address: 0x7FF75B332940
+[2026-12-23 20:08:50] [info] OnMissile3DLoaded hooked at address: 0x7FF75B332A40
+[2026-12-23 20:08:50] [info] Successfully registered API message listener.
+[2026-12-23 20:09:27] [info] Loading JSON files (synchronous)...
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\ContextModifiers\Creature.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\ContextModifiers\Global.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\ContextModifiers\Humanoid.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\ContextModifiers\Player.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\LocalizedDamage\Creature.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\LocalizedDamage\Global.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\LocalizedDamage\Humanoid.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\LocalizedDamage\Player.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\WeaponModifiers\Creature.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\WeaponModifiers\Global.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\WeaponModifiers\Humanoid.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\Accuracy\WeaponModifiers\Player.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_Animals.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_Creatures.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_Creatures_Dawnguard.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_Creatures_Dragonborn.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_Creatures_patch.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_NPCs.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\CIF_BipedMapping\BM_NPCs_patch.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS-Sound patch.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Common\IM_GhostEffects.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Common\IM_NonLethal_Projectile_Headshot_Bounce.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Common\IM_ParrySparks.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_ArmorExtraImpacts.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_ArmorSounds.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_Base.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_Class_HandToHand.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_Class_Magic.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_Class_Ranged.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_Gore.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Default\IM_Default_HealthThreshold.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Dwarven\IM_Dwarven_ArmorSounds.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Dwarven\IM_Dwarven_Base.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Dwarven\IM_Dwarven_Class_Magic.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Dwarven\IM_Dwarven_Class_Ranged.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Dwarven\IM_Dwarven_Gore.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Dwarven\IM_Dwarven_HealthThreshold.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Insect\IM_Insect_Base.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Insect\IM_Insect_Class_HandToHand.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Insect\IM_Insect_Class_Ranged.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Insect\IM_Insect_Gore.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\CoreImpactFramework\SS_Insect\IM_Insect_HealthThreshold.json"
+[2026-12-23 20:09:27] [info] [Legacy] Converting V1 JSON to V2 format...
+[2026-12-23 20:09:27] [info] [Legacy] BipedMapping converted (41/88 entries).
+[2026-12-23 20:09:27] [info] [Legacy] ImpactMapping filters converted (10/88 entries).
+[2026-12-23 20:09:27] [info] [Legacy] Converting V1 JSON to V2 format: DONE
+[2026-12-23 20:09:27] [info] BipedMapping : 88 mapping(s) loaded.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_Status_GV" not found.
+[2026-12-23 20:09:27] [warning] GetFormFromEditorID: "SS_DynamicImpact_ImmersiveSounds_GV" not found.
+[2026-12-23 20:09:27] [info] ImpactMapping : 88 mapping(s) loaded.
+[2026-12-23 20:09:27] [info] HitMapping : 120 mapping(s) loaded.
+[2026-12-23 20:09:27] [info] Loading JSON files (synchronous): DONE after 0.2257116 seconds
+[2026-12-23 20:09:44] [info] RequestPluginAPI called: [InterfaceVersion:V2], [PluginName:Accuracy], [PluginVersion:1.0.0.0]
+[2026-12-23 20:09:44] [info] Death Drop Overhaul API v1.3.4.0 registered successfully.
+[2026-12-23 20:09:44] [info] Dynamic Bloodpool Framework API not found.
+[2026-12-23 20:09:44] [info] RequestPluginAPI called: [InterfaceVersion:V1], [PluginName:SanguineSymphony], [PluginVersion:1.3.3.0]

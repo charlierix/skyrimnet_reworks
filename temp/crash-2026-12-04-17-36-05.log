@@ -1,0 +1,3169 @@
+CRASH TIME: 2026-12-04 17:36:05
+Skyrim VR v1.4.15
+CrashLoggerSSE v1-25-0-0 Aug 21 2026 09:19:20
+
+Unhandled exception "EXCEPTION_ACCESS_VIOLATION" at 0x000000000000
+Exception Flags: 0x00000000 (Continuable)
+Number of Parameters: 2
+Exception Thread ID: 12956
+Access Violation: Tried to execute memory at 0x000000000000
+ACCESS VIOLATION ANALYSIS:
+	RIP = 0x0 -- null function-pointer call (executed an unmapped address).
+	The faulting frame has no unwind data, so the primary call stack below has
+	been reseeded from the return address at [RSP]; the OS exception-dispatch
+	and CrashLogger handler frames are omitted as they are not the cause.
+
+POSSIBLE RELEVANT OBJECTS:
+	R11: (TESObjectARMO*) "Bishop Bodysuit (Brown)" [0xFE70B812] ("[FB] Bishop Armor.esp") "Bishop Bodysuit (Brown)"
+	RSP+80: (ScrapHeap*)
+	RSP+A0: (TESNPC*) "Sybil" [0x00000007] ("Open Inventory Mod.esp") "Sybil"
+	RSP+E8: (TESObjectARMO*) "TNG GenitalCover" [0xFE021AFF] ("TheNewGentleman.esp") "TNG GenitalCover"
+	RSP+168: (InventoryUpdateData*)
+	RSP+1B0: (ExtraContainerChanges*)
+	RSP+208: (Character*) "Maelia" [0xFF002019] ("ISS_Maelia.esp")
+	RSP+218: (ContainerMenu*)
+	RSP+290: (TESObjectARMO*) "Underwear" [0xFE70080B] ("NUDE for DLL.esp") "Underwear"
+	RSP+570: (HUDMenu*)
+	RSP+5C0: (tbb::detail::d1::wait_context_vertex*)
+	RSP+618: (TriShapePackedVertexData*)
+	RSP+6A0: (NiCamera*) "WorldRoot Camera"
+	RSP+738: (BSGeometryListCullingProcess*)
+	RSP+820: (Main*)
+
+PROCESS INFO:
+	Process ID: 5628
+	Crash Thread ID: 12956
+	Process Uptime: 00:05:09 (309531ms)
+	Working Directory: C:\Games\Steam\steamapps\common\SkyrimVR
+	Command Line: "C:\Games\Steam\steamapps\common\SkyrimVR\\SkyrimVR.exe"
+	Executable MD5: 6cc5baea600d6a688a5fa5aa67a54248
+	Executable Size: 35530960 bytes
+	Executable Modified: 2026-09-24 00:24:41
+	Elevated: No
+
+THREAD CONTEXT (HEURISTIC):
+	Thread Priority: 2
+	Likely Role: Unknown (main or worker thread)
+
+SYSTEM SPECS:
+	OS: Microsoft Windows 11 Home v10.0.26300
+	CPU: AuthenticAMD AMD Ryzen 9 7900X 12-Core Processor            
+	CPU Cores: 24 logical, 12 physical, 1 packages
+	GPU #1: Nvidia AD102 [GeForce RTX 4090]
+	GPU #2: AMD Raphael
+	GPU #3: Microsoft Basic Render Driver
+	PHYSICAL MEMORY: 36.68 GB/63.21 GB
+	VIRTUAL MEMORY: 424.32 GB/131072.00 GB
+	PROCESS MEMORY: Working Set: 26917.20 MB, Private: 43537.83 MB, Peak: 26932.23 MB
+	PAGE FAULTS: 9118234 (Peak: 28240490496)
+	GPU MEMORY: 16.96/21.40 GB
+	Detected Virtual Machine: Microsoft Hyper-V (100%)
+
+VR SPECS:
+	Model: <error: TrackedProp_UnknownProperty>
+	Manufacturer: Oculus
+	Hardware Revision: <error: TrackedProp_UnknownProperty>
+	Driver Version: 1.32.0
+	Render Model: oculusHmdRenderModel
+	Tracking System: oculus
+	Display Frequency (Hz): 72.00
+	IPD (meters): 0.07
+	Render Target Size: 5954x5878
+
+CALL STACK ([P]robable / [S]tack scan):
+	[ 0][P] 0x7FF69933D28E            SkyrimVR.exe+011D28E -> 11356+0x74CE	add eax, 0xFFFFFFEA
+	[ 1][P] 0x7FF699417A13            SkyrimVR.exe+01F7A13 -> 15859+0x1563	test al, al
+	[ 2][P] 0x7FF699417E9C            SkyrimVR.exe+01F7E9C -> 15859+0x19EC	mov rbx, rax
+	[ 3][P] 0x7FF699AABB56            SkyrimVR.exe+088BB56 -> 50228+0x76	lea rdx, [rsp+0x20]
+	[ 4][P] 0x7FF699AAACF5            SkyrimVR.exe+088ACF5 -> 50217+0x145	mov byte ptr [rsp+0x48], 0x01
+	[ 5][P] 0x7FF699AAA825            SkyrimVR.exe+088A825 -> 50213+0x565	jmp 0x00007FF699AAA82C
+	[ 6][P] 0x7FF699AA7DE3            SkyrimVR.exe+0887DE3 -> 50180+0xFF3	mov rcx, rsi
+	[ 7][P] 0x7FF69A13ACBD            SkyrimVR.exe+0F1ACBD -> 79944+0x63D	mov r15d, eax
+	[ 8][P] 0x7FF6997DB185            SkyrimVR.exe+05BB185 -> 35565+0x675	mov rcx, rbx
+	[ 9][P] 0x7FFDA01D395E            hdtsmp64.dll+004395E	mov edx, 0x10 |  D:\a\hdtSMP64\hdtSMP64\src\Hooks.cpp:213 static void Hooks::MainHooks::Update(RE::Main * const) [?Update@MainHooks@Hooks@@SAXQEAVMain@RE@@@Z] | params: a_this: const RE::Main*
+	[10][P] 0x7FF6997D6E94            SkyrimVR.exe+05B6E94 -> 35551+0x124	test bl, bl
+	[11][P] 0x7FF6997D42C5            SkyrimVR.exe+05B42C5 -> 35545+0x35	call 0x00007FF61A7A002A
+	[12][P] 0x7FF69A5AAF0A            SkyrimVR.exe+138AF0A -> 101985+0xBBDA	mov ebx, eax
+	[13][P] 0x7FFE795DDDA7            KERNEL32.DLL+002DDA7
+	[14][P] 0x7FFE7A0F9C5C               ntdll.dll+00C9C5C
+	[15][S] 0x7FF699343C9D            SkyrimVR.exe+0123C9D -> 11530+0xFBD	nop
+	[16][S] 0x7FF69988315C            SkyrimVR.exe+066315C -> 38495+0x21C	test rax, rax
+	[17][S] 0x7FF6994CD0C3            SkyrimVR.exe+02AD0C3 -> 19400+0x1683	mov rax, rbx
+	[18][S] 0x7FF699344446            SkyrimVR.exe+0124446 -> 11530+0x1766	nop
+	[19][S] 0x7FFE7A061CFB               ntdll.dll+0031CFB
+	[20][S] 0x7FFD93F23246  SeverActionsNative.dll+04B3246
+	[21][S] 0x7FFE7A057475               ntdll.dll+0027475
+	[22][S] 0x7FF699FA94AD            SkyrimVR.exe+0D894AD -> 74398+0x273D	test al, al
+	[23][S] 0x7FFDA03653B0            hdtsmp64.dll+01D53B0	mov rax, [rbx] |  src\tbb\task_dispatcher.h:267 `tbb::detail::d1::task * tbb::detail::r1::task_dispatcher::local_wait_for_all<1,tbb::detail::r1::coroutine_waiter>(tbb::detail::d1::task *,tbb::detail::r1::coroutine_waiter &)'::`2'::dispatch_loop_guard::~dispatch_loop_guard(void) [??1dispatch_loop_guard@?1???$local_wait_for_all@$00Vcoroutine_waiter@r1@detail@tbb@@@task_dispatcher@r1@detail@tbb@@QEAAPEAVtask@d1@34@PEAV5634@AEAVcoroutine_waiter@234@@Z@QEAA@XZ] src\tbb\thread_control_monitor.h:51 `tbb::detail::d1::task * tbb::detail::r1::task_dispatcher::local_wait_for_all<1,tbb::detail::r1::coroutine_waiter>(tbb::detail::d1::task *,tbb::detail::r1::coroutine_waiter &)'::`2'::dispatch_loop_guard::~dispatch_loop_guard(void) [??1dispatch_loop_guard@?1???$local_wait_for_all@$00Vcoroutine_waiter@r1@detail@tbb@@@task_dispatcher@r1@detail@tbb@@QEAAPEAVtask@d1@34@PEAV5634@AEAVcoroutine_waiter@234@@Z@QEAA@XZ]
+	[24][S] 0x7FFDD42C4361         EngineFixes.dll+0134361	mov r8d, eax |  src\tbbmalloc\frontend.cpp:2574 void * rml::internal::MemoryPool::getFromLLOCache(rml::internal::TLSData *,unsigned __int64,unsigned __int64) [?getFromLLOCache@MemoryPool@internal@rml@@QEAAPEAXPEAVTLSData@23@_K1@Z] | params: memPool: rml::internal::MemoryPool*, size: uint64_t
+	[25][S] 0x7FFD802530B3           SkyrimNet.dll+19D30B3
+	[26][S] 0x7FFD7EA6ECBA           SkyrimNet.dll+01EECBA
+	[27][S] 0x7FFD802915CC           SkyrimNet.dll+1A115CC
+	[28][S] 0x7FFD7F69ABD6           SkyrimNet.dll+0E1ABD6
+	[29][S] 0x7FF699A9F17E            SkyrimVR.exe+087F17E -> 50013+0x19FE	mov rbx, [rsp+0x30]
+	[30][S] 0x7FFDA0226561            hdtsmp64.dll+0096561	add rsp, 0x50 |  D:\a\hdtSMP64\hdtSMP64\out\build\vs2022-windows-avx\vcpkg_installed\x64-windows-static-md-avx\include\oneapi\tbb\task_group.h:606 tbb::detail::d2::task_group_status tbb::detail::d2::task_group_base::wait(void) [?wait@task_group_base@d2@detail@tbb@@QEAA?AW4task_group_status@234@XZ] C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility:478 tbb::detail::d2::task_group_status tbb::detail::d2::task_group_base::wait(void) [?wait@task_group_base@d2@detail@tbb@@QEAA?AW4task_group_status@234@XZ]
+	[31][S] 0x7FF69A13E79E            SkyrimVR.exe+0F1E79E -> 79947+0x304E	mov rax, rbx
+	[32][S] 0x7FFDA01D2FB0            hdtsmp64.dll+0042FB0	mov rbx, [rsp+0x80] |  D:\a\hdtSMP64\hdtSMP64\extern\CommonLibSSE\include\RE\B\BSTEvent.h:164 void RE::BSTEventSource<Events::ArmorAttachEvent>::SendEvent(Events::ArmorAttachEvent const *) [?SendEvent@?$BSTEventSource@UArmorAttachEvent@Events@@@RE@@QEAAXPEBUArmorAttachEvent@Events@@@Z] | params: a_event: Events::ArmorAttachEvent*
+	[33][S] 0x7FFDD32E235E AccuratePenetration.dll+017235E
+	[34][S] 0x7FFE779EF8B0          KERNELBASE.dll+010F8B0
+	[35][S] 0x7FFE7A0F9C30               ntdll.dll+00C9C30
+
+REGISTERS:
+	RAX 0x21F07EB4D60      (void*)
+	RCX 0x21F07EB5060      (void*)
+	RDX 0x1DA43B61C01      (void*)
+	RBX 0x21F07EB50B0      (void*)
+	RSP 0x26C851F548       (void*)
+	RBP 0x1                (size_t) [1]
+	RSI 0x21F07EB5001      (void*)
+	RDI 0x21F07EB5060      (void*)
+	R8  0x10               (size_t) [16]
+	R9  0x0                (size_t) [0]
+	R10 0x1DA41E04E00      (void*)
+	R11 0x1DA41E6C400      (TESObjectARMO*) "Bishop Bodysuit (Brown)" [0xFE70B812] ("[FB] Bishop Armor.esp")
+		Flags: 0x00000008 kInitialized
+		EditorID: "000_Bishop_Bodysuit_Brown"
+		FormType: Armor (26)
+		GetFullName: "Bishop Bodysuit (Brown)"
+	R12 0x0                (size_t) [0]
+	R13 0x22101BA5490      (void*)
+	R14 0x7FF699220000     (void*)
+	R15 0x22101231EA0      (void*)
+
+STACK:
+	[RSP+0  ] 0x7FF69933D28E     (void* -> SkyrimVR.exe+011D28E	add eax, 0xFFFFFFEA)
+	[RSP+8  ] 0x21F07EB50B0      (void*)
+	[RSP+10 ] 0x7FF699343C9D     (void* -> SkyrimVR.exe+0123C9D	nop)
+	[RSP+18 ] 0x21F07EB50B0      (void*)
+	[RSP+20 ] 0x7FF69A7B84F8     (void* -> SkyrimVR.exe+15984F8	test al, 0xBA)
+	[RSP+28 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+30 ] 0x21F05736A60      (void*)
+	[RSP+38 ] 0x21F05736A60      (void*)
+	[RSP+40 ] 0x22101BA6BE0      (void*)
+	[RSP+48 ] 0x21F07EB50A0      (void*)
+	[RSP+50 ] 0x7FF699417A13     (void* -> SkyrimVR.exe+01F7A13	test al, al)
+	[RSP+58 ] 0x21F07EB50B0      (void*)
+	[RSP+60 ] 0x46               (size_t) [70]
+	[RSP+68 ] 0x0                (size_t) [0]
+	[RSP+70 ] 0x10               (size_t) [16]
+	[RSP+78 ] 0x22101BA5EE0      (void*)
+	[RSP+80 ] 0x1D2165F9950      (ScrapHeap*)
+	[RSP+88 ] 0x22101677B00      (void*)
+	[RSP+90 ] 0x7FFD00000010     (size_t) [140724603453456]
+	[RSP+98 ] 0x22100000010      (void*)
+	[RSP+A0 ] 0x1D6D05A2788      (TESNPC*) "Sybil" [0x00000007] ("Open Inventory Mod.esp")
+		Modified by: Skyrim.esm -> Open Inventory Mod.esp
+		Flags: 0x00040009 
+		EditorID: "Player"
+		FormType: NPC (43)
+		Modified by: Skyrim.esm -> Open Inventory Mod.esp
+		EditorID: "Player"
+		GetFullName: "Sybil"
+	[RSP+A8 ] 0x26C851F718       (void*)
+	[RSP+B0 ] 0x7FFD00000046     (size_t) [140724603453510]
+	[RSP+B8 ] 0x1D2165F99E8      (char*) "b"
+	[RSP+C0 ] 0x7FF69A7B84F8     (void* -> SkyrimVR.exe+15984F8	test al, 0xBA)
+	[RSP+C8 ] 0x26C851F5C8       (void*)
+	[RSP+D0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+D8 ] 0x22101232F60      (void*)
+	[RSP+E0 ] 0x21F05736A60      (void*)
+	[RSP+E8 ] 0x1D9979A8400      (TESObjectARMO*) "TNG GenitalCover" [0xFE021AFF] ("TheNewGentleman.esp")
+		Flags: 0x0000000D kDestructible | kNonPlayable | kInitialized
+		EditorID: "TNG_GenitalCover"
+		FormType: Armor (26)
+		GetFullName: "TNG GenitalCover"
+	[RSP+F0 ] 0x7FF69A7B84F8     (void* -> SkyrimVR.exe+15984F8	test al, 0xBA)
+	[RSP+F8 ] 0x7FF69A7B87D8     (void* -> SkyrimVR.exe+15987D8	nop)
+	[RSP+100] 0xAF               (size_t) [175]
+	[RSP+108] 0x26C851F718       (void*)
+	[RSP+110] 0x2210B1A1A00      (void*)
+	[RSP+118] 0x22101232F60      (void*)
+	[RSP+120] 0x7FF699417E9C     (void* -> SkyrimVR.exe+01F7E9C	mov rbx, rax)
+	[RSP+128] 0x21F05736A60      (void*)
+	[RSP+130] 0x221000000AF      (void*)
+	[RSP+138] 0x26000000AF       (size_t) [163208757423]
+	[RSP+140] 0x10               (size_t) [16]
+	[RSP+148] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+150] 0x7FF69988315C     (void* -> SkyrimVR.exe+066315C	test rax, rax)
+	[RSP+158] 0x0                (size_t) [0]
+	[RSP+160] 0x7FF6994CD0C3     (void* -> SkyrimVR.exe+02AD0C3	mov rax, rbx)
+	[RSP+168] 0x22101232320      (InventoryUpdateData*)
+	[RSP+170] 0x0                (size_t) [0]
+	[RSP+178] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+180] 0x0                (size_t) [0]
+	[RSP+188] 0x1D9979A8400      (TESObjectARMO*) See RSP+E8
+	[RSP+190] 0x7FF699AABB56     (void* -> SkyrimVR.exe+088BB56	lea rdx, [rsp+0x20])
+	[RSP+198] 0x21F05736A60      (void*)
+	[RSP+1A0] 0x2210B1A1AE0      (void*)
+	[RSP+1A8] 0x26C851F788       (void*)
+	[RSP+1B0] 0x21F05736A40      (ExtraContainerChanges*)
+	[RSP+1B8] 0x0                (size_t) [0]
+	[RSP+1C0] 0x7FF699344446     (void* -> SkyrimVR.exe+0124446	nop)
+	[RSP+1C8] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+1D0] 0x0                (size_t) [0]
+	[RSP+1D8] 0x1D600000000      (void*)
+	[RSP+1E0] 0x0                (size_t) [0]
+	[RSP+1E8] 0x0                (size_t) [0]
+	[RSP+1F0] 0x221012300A0      (void*)
+	[RSP+1F8] 0x2209E9F6BE0      (void*)
+	[RSP+200] 0x7FF699AAACF5     (void* -> SkyrimVR.exe+088ACF5	mov byte ptr [rsp+0x48], 0x01)
+	[RSP+208] 0x1DD0343B700      (Character*) "Maelia" [0xFF002019] ("ISS_Maelia.esp")
+		Flags: 0x00000548 
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		EditorID: "ISS_Maelia"
+		ParentCell: ---
+			File: "Lux - TNF houses remodel patch.esp"
+			Modified by: Skyrim.esm -> Update.esm -> HearthFires.esm -> Unofficial Skyrim Special Edition Patch.esp -> LegacyoftheDragonborn.esm -> 3DNPC.esp -> SkyrimHouseRemodel.esp -> Paintings for Player Homes.esp -> Book Covers Skyrim.esp -> Embers XD - Patch - TNF Skyrim House Remodel.esp -> Lux.esp -> RemoveInteriorFog.esp -> Lux - TNF houses remodel patch.esp
+			Flags: 0x0004000B 
+			Name: "Vlindrel Hall"
+			EditorID: "MarkarthVlindrelHall"
+			FormID: 0x00016DFA
+			FormType: Cell (60)
+	[RSP+210] 0x1DD00100000      (void*)
+	[RSP+218] 0x2209E9F6B60      (ContainerMenu*)
+	[RSP+220] 0x2209E9F6BE0      (void*)
+	[RSP+228] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+230] 0x221012300A0      (void*)
+	[RSP+238] 0x221012300A0      (void*)
+	[RSP+240] 0x1DD0343B700      (Character*) See RSP+208
+	[RSP+248] 0xFFFFFFFD00000003 (size_t) [uint: 18446744060824649731 int: -12884901885]
+	[RSP+250] 0x0                (size_t) [0]
+	[RSP+258] 0x4                (size_t) [4]
+	[RSP+260] 0x46               (size_t) [70]
+	[RSP+268] 0x2209E9F6B60      (ContainerMenu*) See RSP+218
+	[RSP+270] 0x26C851F8D0       (void*)
+	[RSP+278] 0x100000           (size_t) [1048576]
+	[RSP+280] 0x7FF699AAA825     (void* -> SkyrimVR.exe+088A825	jmp 0x00007FF699AAA82C)
+	[RSP+288] 0x1DD0343B700      (Character*) See RSP+208
+	[RSP+290] 0x1DA41EB6200      (TESObjectARMO*) "Underwear" [0xFE70080B] ("NUDE for DLL.esp")
+		Modified by: Underwear.esp -> NUDE for DLL.esp
+		Flags: 0x00000008 kInitialized
+		EditorID: "zzzUnderwearBlue"
+		FormType: Armor (26)
+		GetFullName: "Underwear"
+	[RSP+298] 0x221012300B8      (void*)
+	[RSP+2A0] 0x221012300B8      (void*)
+	[RSP+2A8] 0x7FFD944A6EA0     (void* -> SeverActionsNative.dll+0A36EA0	add al, [rax])
+	[RSP+2B0] 0x26C851FB20       (void*)
+	[RSP+2B8] 0x0                (size_t) [0]
+	[RSP+2C0] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+2C8] 0x0                (size_t) [0]
+	[RSP+2D0] 0x0                (size_t) [0]
+	[RSP+2D8] 0x1D2165F0000      (void*)
+	[RSP+2E0] 0x30               (size_t) [48]
+	[RSP+2E8] 0x7FF69C20A530     (void* -> SkyrimVR.exe+2FEA530	add [rax], al)
+	[RSP+2F0] 0x26C851FCC0       (void*)
+	[RSP+2F8] 0x0                (size_t) [0]
+	[RSP+300] 0x7FFE7A061CFB     (void* -> ntdll.dll+0031CFB	mov r14, rax)
+	[RSP+308] 0x2600000002       (size_t) [163208757250]
+	[RSP+310] 0x0                (size_t) [0]
+	[RSP+318] 0x26C851FA00       (void*)
+	[RSP+320] 0x26C851FA00       (void*)
+	[RSP+328] 0x26C851F970       (void*)
+	[RSP+330] 0x7FFD93F23246     (void* -> SeverActionsNative.dll+04B3246	nop)
+	[RSP+338] 0xF6B9265B81BE16CD (size_t) [uint: 17778283178482341581 int: -668460895227210035]
+	[RSP+340] 0x7FFD944A1E30     (void* -> SeverActionsNative.dll+0A31E30	add al, [rax])
+	[RSP+348] 0x43CA0000         (size_t) [1137311744]
+	[RSP+350] 0x0                (size_t) [0]
+	[RSP+358] 0x0                (size_t) [0]
+	[RSP+360] 0x7FFE7A057475     (void* -> ntdll.dll+0027475	test eax, eax)
+	[RSP+368] 0x7FF69C20BF68     (void* -> SkyrimVR.exe+2FEBF68	add [rax], al)
+	[RSP+370] 0x7FF699FA94AD     (void* -> SkyrimVR.exe+0D894AD	test al, al)
+	[RSP+378] 0x0                (size_t) [0]
+	[RSP+380] 0x7FF69C20BF20     (void* -> SkyrimVR.exe+2FEBF20	add [rax], ch)
+	[RSP+388] 0x0                (size_t) [0]
+	[RSP+390] 0x7FFDA03653B0     (void* -> hdtsmp64.dll+01D53B0	mov rax, [rbx] |  src\tbb\task_dispatcher.h:267 `tbb::detail::d1::task * tbb::detail::r1::task_dispatcher::local_wait_for_all<1,tbb::detail::r1::coroutine_waiter>(tbb::detail::d1::task *,tbb::detail::r1::coroutine_waiter &)'::`2'::dispatch_loop_guard::~dispatch_loop_guard(void) [??1dispatch_loop_guard@?1???$local_wait_for_all@$00Vcoroutine_waiter@r1@detail@tbb@@@task_dispatcher@r1@detail@tbb@@QEAAPEAVtask@d1@34@PEAV5634@AEAVcoroutine_waiter@234@@Z@QEAA@XZ] src\tbb\thread_control_monitor.h:51 `tbb::detail::d1::task * tbb::detail::r1::task_dispatcher::local_wait_for_all<1,tbb::detail::r1::coroutine_waiter>(tbb::detail::d1::task *,tbb::detail::r1::coroutine_waiter &)'::`2'::dispatch_loop_guard::~dispatch_loop_guard(void) [??1dispatch_loop_guard@?1???$local_wait_for_all@$00Vcoroutine_waiter@r1@detail@tbb@@@task_dispatcher@r1@detail@tbb@@QEAAPEAVtask@d1@34@PEAV5634@AEAVcoroutine_waiter@234@@Z@QEAA@XZ])
+	[RSP+398] 0x2400000004       (size_t) [154618822660]
+	[RSP+3A0] 0x3900000039       (size_t) [244813135929]
+	[RSP+3A8] 0x1                (size_t) [1]
+	[RSP+3B0] 0x1D91231D480      (void*)
+	[RSP+3B8] 0x0                (size_t) [0]
+	[RSP+3C0] 0x7FFDD42C4361     (void* -> EngineFixes.dll+0134361	mov r8d, eax |  src\tbbmalloc\frontend.cpp:2574 void * rml::internal::MemoryPool::getFromLLOCache(rml::internal::TLSData *,unsigned __int64,unsigned __int64) [?getFromLLOCache@MemoryPool@internal@rml@@QEAAPEAXPEAVTLSData@23@_K1@Z])
+	[RSP+3C8] 0x7FFDA056E448     (void* -> hdtsmp64.dll+03DE448	 |  int `static RE::BSTimer * RE::BSTimer::GetSingleton(void)'::`2'::$TSS0 [?$TSS0@?1??GetSingleton@BSTimer@RE@@SAPEAV23@XZ@4HA])
+	[RSP+3D0] 0x1D91231D488      (void*)
+	[RSP+3D8] 0x989680           (size_t) [10000000]
+	[RSP+3E0] 0x7FFD802530B3     (void* -> SkyrimNet.dll+19D30B3	mov rax, [rsp+0x30])
+	[RSP+3E8] 0x26C851FA18       (void*)
+	[RSP+3F0] 0x0                (size_t) [0]
+	[RSP+3F8] 0x7FF69C3ABD80     (void* -> SkyrimVR.exe+318BD80	call 0x00007FF677B56111)
+	[RSP+400] 0x1D9979A8400      (TESObjectARMO*) See RSP+E8
+	[RSP+408] 0x2209E9F6BE0      (void*)
+	[RSP+410] 0x7FFD7EA6ECBA     (void* -> SkyrimNet.dll+01EECBA	mov r9, rax)
+	[RSP+418] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+420] 0x7FF69C20A530     (void* -> SkyrimVR.exe+2FEA530	add [rax], al)
+	[RSP+428] 0x0                (size_t) [0]
+	[RSP+430] 0x0                (size_t) [0]
+	[RSP+438] 0x22101232320      (InventoryUpdateData*) See RSP+168
+	[RSP+440] 0x2                (size_t) [2]
+	[RSP+448] 0x26C851FB60       (void*)
+	[RSP+450] 0x7FFD802915CC     (void* -> SkyrimNet.dll+1A115CC	test eax, eax)
+	[RSP+458] 0x1D2165F0000      (void*)
+	[RSP+460] 0x7FFD00000000     (size_t) [140724603453440]
+	[RSP+468] 0x1D91A107E30      (char*) "C:/WINDOWS/SYSTEM32/MSVCP140_ATOMIC_WAIT.dll"
+	[RSP+470] 0x1DB751FAB80      (void*)
+	[RSP+478] 0x26C851FB60       (void*)
+	[RSP+480] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+488] 0x7FF69C20A530     (void* -> SkyrimVR.exe+2FEA530	add [rax], al)
+	[RSP+490] 0x0                (size_t) [0]
+	[RSP+498] 0x0                (size_t) [0]
+	[RSP+4A0] 0x22101232320      (InventoryUpdateData*) See RSP+168
+	[RSP+4A8] 0x2                (size_t) [2]
+	[RSP+4B0] 0x100003           (size_t) [1048579]
+	[RSP+4B8] 0x26C851FCC0       (void*)
+	[RSP+4C0] 0x7FFD7F69ABD6     (void* -> SkyrimNet.dll+0E1ABD6	lea r11, [rsp+0x180])
+	[RSP+4C8] 0x2600000000       (size_t) [163208757248]
+	[RSP+4D0] 0x0                (size_t) [0]
+	[RSP+4D8] 0x0                (size_t) [0]
+	[RSP+4E0] 0x4506C000C5120000 (size_t) [4973873948016115712]
+	[RSP+4E8] 0x7FFD00000002     (size_t) [140724603453442]
+	[RSP+4F0] 0x7FFD00000008     (size_t) [140724603453448]
+	[RSP+4F8] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+500] 0x7FF69A7B87D8     (void* -> SkyrimVR.exe+15987D8	nop)
+	[RSP+508] 0x2209E9F6BE0      (void*)
+	[RSP+510] 0x0                (size_t) [0]
+	[RSP+518] 0x46               (size_t) [70]
+	[RSP+520] 0x7FF699A9F17E     (void* -> SkyrimVR.exe+087F17E	mov rbx, [rsp+0x30])
+	[RSP+528] 0x22000100003      (void*)
+	[RSP+530] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+538] 0x46               (size_t) [70]
+	[RSP+540] 0x2209E9F6B60      (ContainerMenu*) See RSP+218
+	[RSP+548] 0x26C851FB59       (void*)
+	[RSP+550] 0x7FF699AA7DE3     (void* -> SkyrimVR.exe+0887DE3	mov rcx, rsi)
+	[RSP+558] 0x100000           (size_t) [1048576]
+	[RSP+560] 0x2209E9F6B60      (ContainerMenu*) See RSP+218
+	[RSP+568] 0x100000           (size_t) [1048576]
+	[RSP+570] 0x1DB942EE830      (HUDMenu*)
+	[RSP+578] 0x1                (size_t) [1]
+	[RSP+580] 0x1D22A8E7180      (void*)
+	[RSP+588] 0x1D22A8E7180      (void*)
+	[RSP+590] 0x7FFDA0226561     (void* -> hdtsmp64.dll+0096561	add rsp, 0x50 |  D:\a\hdtSMP64\hdtSMP64\out\build\vs2022-windows-avx\vcpkg_installed\x64-windows-static-md-avx\include\oneapi\tbb\task_group.h:606 tbb::detail::d2::task_group_status tbb::detail::d2::task_group_base::wait(void) [?wait@task_group_base@d2@detail@tbb@@QEAA?AW4task_group_status@234@XZ] C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility:478 tbb::detail::d2::task_group_status tbb::detail::d2::task_group_base::wait(void) [?wait@task_group_base@d2@detail@tbb@@QEAA?AW4task_group_status@234@XZ])
+	[RSP+598] 0x0                (size_t) [0]
+	[RSP+5A0] 0x7FFDA056E448     (void* -> hdtsmp64.dll+03DE448	 |  int `static RE::BSTimer * RE::BSTimer::GetSingleton(void)'::`2'::$TSS0 [?$TSS0@?1??GetSingleton@BSTimer@RE@@SAPEAV23@XZ@4HA])
+	[RSP+5A8] 0x0                (size_t) [0]
+	[RSP+5B0] 0x26C851FC40       (void*)
+	[RSP+5B8] 0x26C851FB18       (void*)
+	[RSP+5C0] 0x7FFDA056E430     (tbb::detail::d1::wait_context_vertex*)
+	[RSP+5C8] 0x1                (size_t) [1]
+	[RSP+5D0] 0x0                (size_t) [0]
+	[RSP+5D8] 0x9FFC72FC615D     (size_t) [175906609717597]
+	[RSP+5E0] 0x0                (size_t) [0]
+	[RSP+5E8] 0x7FFDA056C1E0     (void* -> hdtsmp64.dll+03DC1E0	xor byte ptr [rcx-0x72], 0x2A |  int `void RE::MemoryManager::Deallocate(void *,bool)'::`2'::$TSS0 [?$TSS0@?1??Deallocate@MemoryManager@RE@@QEAAXPEAX_N@Z@4HA])
+	[RSP+5F0] 0x7FF69A13E79E     (void* -> SkyrimVR.exe+0F1E79E	mov rax, rbx)
+	[RSP+5F8] 0x1DB942EE830      (HUDMenu*) See RSP+570
+	[RSP+600] 0x26C851FC38       (void*)
+	[RSP+608] 0x0                (size_t) [0]
+	[RSP+610] 0x29BB83BB02C      (size_t) [2867834105900]
+	[RSP+618] 0x1D91A107E00      (TriShapePackedVertexData*)
+	[RSP+620] 0x0                (size_t) [0]
+	[RSP+628] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+630] 0xF                (size_t) [15]
+	[RSP+638] 0x2                (size_t) [2]
+	[RSP+640] 0x7FF69C20A530     (void* -> SkyrimVR.exe+2FEA530	add [rax], al)
+	[RSP+648] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+650] 0x0                (size_t) [0]
+	[RSP+658] 0x1DB942EE830      (HUDMenu*) See RSP+570
+	[RSP+660] 0x2                (size_t) [2]
+	[RSP+668] 0x26C851FCC0       (void*)
+	[RSP+670] 0x7FF69A13ACBD     (void* -> SkyrimVR.exe+0F1ACBD	mov r15d, eax)
+	[RSP+678] 0x1DB7A7C1780      (void*)
+	[RSP+680] 0x46               (size_t) [70]
+	[RSP+688] 0x1DB7A7C1788      (void*)
+	[RSP+690] 0x1D2165F9280      (void*)
+	[RSP+698] 0x20               (size_t) [32]
+	[RSP+6A0] 0x1D244B23880      (NiCamera*) "WorldRoot Camera"
+		RTTIName: "NiCamera"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Checking Parent: 0
+			Name: "WorldRoot CameraNode"
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Checking Parent: 0
+				Name: "WorldRoot Node"
+				RTTIName: "SceneGraph"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+	[RSP+6A8] 0x20               (size_t) [32]
+	[RSP+6B0] 0x0                (size_t) [0]
+	[RSP+6B8] 0x1                (size_t) [1]
+	[RSP+6C0] 0x1DB942EE830      (HUDMenu*) See RSP+570
+	[RSP+6C8] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+6D0] 0x0                (size_t) [0]
+	[RSP+6D8] 0x200000000        (size_t) [8589934592]
+	[RSP+6E0] 0x7FF69C3ABD80     (void* -> SkyrimVR.exe+318BD80	call 0x00007FF677B56111)
+	[RSP+6E8] 0x0                (size_t) [0]
+	[RSP+6F0] 0x1DB7A7C1780      (void*)
+	[RSP+6F8] 0x7FF69C3ABE20     (void* -> SkyrimVR.exe+318BE20	call 0x00007FF677B561B1)
+	[RSP+700] 0x1D2165FBC90      (void*)
+	[RSP+708] 0x0                (size_t) [0]
+	[RSP+710] 0x1                (size_t) [1]
+	[RSP+718] 0x0                (size_t) [0]
+	[RSP+720] 0x1D22A8E7180      (void*)
+	[RSP+728] 0x7FFDA056C1E0     (void* -> hdtsmp64.dll+03DC1E0	xor byte ptr [rcx-0x72], 0x2A |  int `void RE::MemoryManager::Deallocate(void *,bool)'::`2'::$TSS0 [?$TSS0@?1??Deallocate@MemoryManager@RE@@QEAAXPEAX_N@Z@4HA])
+	[RSP+730] 0x7FFDA01D2FB0     (void* -> hdtsmp64.dll+0042FB0	mov rbx, [rsp+0x80] |  D:\a\hdtSMP64\hdtSMP64\extern\CommonLibSSE\include\RE\B\BSTEvent.h:164 void RE::BSTEventSource<Events::ArmorAttachEvent>::SendEvent(Events::ArmorAttachEvent const *) [?SendEvent@?$BSTEventSource@UArmorAttachEvent@Events@@@RE@@QEAAXPEBUArmorAttachEvent@Events@@@Z])
+	[RSP+738] 0x1D24D80ED40      (BSGeometryListCullingProcess*)
+		Cull Mode: kNormal (0)
+		Object Array Size: 19
+		Alpha Groups Size: 4
+		Recurse to Geometry: true
+		Is Grouping Alphas: false
+		Cull Mode Stack Index: 0
+	[RSP+740] 0x7FFDA056C1E0     (void* -> hdtsmp64.dll+03DC1E0	xor byte ptr [rcx-0x72], 0x2A |  int `void RE::MemoryManager::Deallocate(void *,bool)'::`2'::$TSS0 [?$TSS0@?1??Deallocate@MemoryManager@RE@@QEAAXPEAX_N@Z@4HA])
+	[RSP+748] 0x0                (size_t) [0]
+	[RSP+750] 0x1D2165F99E8      (char*) "b"
+	[RSP+758] 0x7FFDA056C228     (void* -> hdtsmp64.dll+03DC228	add [rax], al |  int `void RE::MemoryManager::Deallocate(void *,bool)'::`2'::$TSS0 [?$TSS0@?1??Deallocate@MemoryManager@RE@@QEAAXPEAX_N@Z@4HA])
+	[RSP+760] 0x9FFC72FC673D     (size_t) [175906609719101]
+	[RSP+768] 0x0                (size_t) [0]
+	[RSP+770] 0x1                (size_t) [1]
+	[RSP+778] 0x0                (size_t) [0]
+	[RSP+780] 0x0                (size_t) [0]
+	[RSP+788] 0x8000             (size_t) [32768]
+	[RSP+790] 0x1                (size_t) [1]
+	[RSP+798] 0x0                (size_t) [0]
+	[RSP+7A0] 0x0                (size_t) [0]
+	[RSP+7A8] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+7B0] 0x7FF69C3AB978     (void* -> SkyrimVR.exe+318B978	)
+	[RSP+7B8] 0x7FF69C20A688     (void* -> SkyrimVR.exe+2FEA688	pushfq)
+	[RSP+7C0] 0x0                (size_t) [0]
+	[RSP+7C8] 0x0                (size_t) [0]
+	[RSP+7D0] 0x1DB7A7C1778      (void*)
+	[RSP+7D8] 0x0                (size_t) [0]
+	[RSP+7E0] 0x7FFDD32E235E     (void* -> AccuratePenetration.dll+017235E	test al, al)
+	[RSP+7E8] 0x0                (size_t) [0]
+	[RSP+7F0] 0x0                (size_t) [0]
+	[RSP+7F8] 0x1                (size_t) [1]
+	[RSP+800] 0x0                (size_t) [0]
+	[RSP+808] 0x0                (size_t) [0]
+	[RSP+810] 0x8000             (size_t) [32768]
+	[RSP+818] 0x1                (size_t) [1]
+	[RSP+820] 0x1D244B23D80      (Main*) See RSP+820
+	[RSP+828] 0x0                (size_t) [0]
+	[RSP+830] 0x7FF6997DB185     (void* -> SkyrimVR.exe+05BB185	mov rcx, rbx)
+	[RSP+838] 0x1D244B23D80      (Main*) See RSP+820
+	[RSP+840] 0x1                (size_t) [1]
+	[RSP+848] 0x1D244B23D01      (void*)
+	[RSP+850] 0x8000             (size_t) [32768]
+	[RSP+858] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+860] 0x0                (size_t) [0]
+	[RSP+868] 0x0                (size_t) [0]
+	[RSP+870] 0x6056E            (size_t) [394606]
+	[RSP+878] 0x0                (size_t) [0]
+	[RSP+880] 0x7FFDA01D395E     (void* -> hdtsmp64.dll+004395E	mov edx, 0x10 |  D:\a\hdtSMP64\hdtSMP64\src\Hooks.cpp:213 static void Hooks::MainHooks::Update(RE::Main * const) [?Update@MainHooks@Hooks@@SAXQEAVMain@RE@@@Z])
+	[RSP+888] 0x1D244B23D80      (Main*) See RSP+820
+	[RSP+890] 0x0                (size_t) [0]
+	[RSP+898] 0x0                (size_t) [0]
+	[RSP+8A0] 0x6056E            (size_t) [394606]
+	[RSP+8A8] 0x0                (size_t) [0]
+	[RSP+8B0] 0x9FFC72FC666D     (size_t) [175906609718893]
+	[RSP+8B8] 0x0                (size_t) [0]
+	[RSP+8C0] 0x7FF6997D6E94     (void* -> SkyrimVR.exe+05B6E94	test bl, bl)
+	[RSP+8C8] 0x0                (size_t) [0]
+	[RSP+8D0] 0x0                (size_t) [0]
+	[RSP+8D8] 0x0                (size_t) [0]
+	[RSP+8E0] 0xA                (size_t) [10]
+	[RSP+8E8] 0x1                (size_t) [1]
+	[RSP+8F0] 0x0                (size_t) [0]
+	[RSP+8F8] 0x0                (size_t) [0]
+	[RSP+900] 0xFFFFFFFFFFFFFF00 (size_t) [uint: 18446744073709551360 int: -256]
+	[RSP+908] 0x329C00007100     (size_t) [55645596315904]
+	[RSP+910] 0x7FF69A8E6D00     (void* -> SkyrimVR.exe+16C6D00	)
+	[RSP+918] 0x6056E            (size_t) [394606]
+	[RSP+920] 0x14FE             (size_t) [5374]
+	[RSP+928] 0x138911BC         (size_t) [327750076]
+	[RSP+930] 0x1                (size_t) [1]
+	[RSP+938] 0x8B1002BBB40      (size_t) [9556305099584]
+	[RSP+940] 0x1F3              (size_t) [499]
+	[RSP+948] 0x0                (size_t) [0]
+	[RSP+950] 0x7FF6997D42C5     (void* -> SkyrimVR.exe+05B42C5	call 0x00007FF61A7A002A)
+	[RSP+958] 0xA                (size_t) [10]
+	[RSP+960] 0x0                (size_t) [0]
+	[RSP+968] 0xA                (size_t) [10]
+	[RSP+970] 0x7FF600000002     (size_t) [140694538682370]
+	[RSP+978] 0x0                (size_t) [0]
+	[RSP+980] 0x7FF69A5AAF0A     (void* -> SkyrimVR.exe+138AF0A	mov ebx, eax)
+	[RSP+988] 0xA                (size_t) [10]
+	[RSP+990] 0x0                (size_t) [0]
+	[RSP+998] 0x0                (size_t) [0]
+	[RSP+9A0] 0x0                (size_t) [0]
+	[RSP+9A8] 0x0                (size_t) [0]
+	[RSP+9B0] 0x0                (size_t) [0]
+	[RSP+9B8] 0x0                (size_t) [0]
+	[RSP+9C0] 0x7FFE795DDDA7     (void* -> KERNEL32.DLL+002DDA7	mov ecx, eax)
+	[RSP+9C8] 0x0                (size_t) [0]
+	[RSP+9D0] 0x0                (size_t) [0]
+	[RSP+9D8] 0x0                (size_t) [0]
+	[RSP+9E0] 0x0                (size_t) [0]
+	[RSP+9E8] 0x0                (size_t) [0]
+	[RSP+9F0] 0x7FFE7A0F9C5C     (void* -> ntdll.dll+00C9C5C	jmp 0x00007FFE7A0F9C86)
+	[RSP+9F8] 0x0                (size_t) [0]
+	[RSP+A00] 0x0                (size_t) [0]
+	[RSP+A08] 0x0                (size_t) [0]
+	[RSP+A10] 0x0                (size_t) [0]
+	[RSP+A18] 0x26C87C2000       (void*)
+	[RSP+A20] 0x7FFE779EF8B0     (void* -> KERNELBASE.dll+010F8B0	mov [rsp+0x10], rbx)
+	[RSP+A28] 0x26C851E030       (void*)
+	[RSP+A30] 0x26C851E030       (void*)
+	[RSP+A38] 0x7FFE7A0F9C30     (void* -> ntdll.dll+00C9C30	sub rsp, 0x48)
+	[RSP+A40] 0x0                (size_t) [0]
+	[RSP+A48] 0x0                (size_t) [0]
+	[RSP+A50] 0x0                (size_t) [0]
+	[RSP+A58] 0x0                (size_t) [0]
+	[RSP+A60] 0x0                (size_t) [0]
+	[RSP+A68] 0x0                (size_t) [0]
+	[RSP+A70] 0x0                (size_t) [0]
+	[RSP+A78] 0x0                (size_t) [0]
+	[RSP+A80] 0x0                (size_t) [0]
+	[RSP+A88] 0x0                (size_t) [0]
+	[RSP+A90] 0x0                (size_t) [0]
+	[RSP+A98] 0x0                (size_t) [0]
+	[RSP+AA0] 0x0                (size_t) [0]
+	[RSP+AA8] 0x0                (size_t) [0]
+	[RSP+AB0] 0x0                (size_t) [0]
+
+MODULES:
+	XINPUT1_3.dll                                    0x000000400000
+	x3daudio1_7.dll                                  0x0000717B0000
+	steam_api64.dll                                  0x0000717C0000
+	amdenc64.dll                                     0x000071800000
+	binkw64.dll                                      0x000180000000
+	Accuracy.dll                                     0x01D22B600000
+	papyrusutil_eslpatch.dll                         0x01D22EDE0000
+	SkyrimVR.exe                                     0x7FF699220000
+	ggml-vulkan.dll                                  0x7FFD73C50000
+	onnxruntime_fateless.dll                         0x7FFD75D60000
+	amd_fidelityfx_framegeneration_dx12.dll          0x7FFD77110000
+	XAudio2_7.dll                                    0x7FFD7A400000
+	avfilter-11.dll                                  0x7FFD7B410000
+	avformat-62.dll                                  0x7FFD7B7E0000
+	avcodec-62.dll                                   0x7FFD7BA50000
+	avutil-60.dll                                    0x7FFD7CDF0000
+	gameoverlayrenderer64.dll                        0x7FFD7CFE0000
+	XEMIUtil.dll                                     0x7FFD7D1C0000
+	WhoseQuestIsItAnyway.dll                         0x7FFD7D2A0000
+	WeaponThrowVR.dll                                0x7FFD7D350000
+	VRTouchEvents.dll                                0x7FFD7D480000
+	vrmapmarkers.dll                                 0x7FFD7D540000
+	VRIK.dll                                         0x7FFD7D640000
+	VRClimbing.dll                                   0x7FFD7D760000
+	Underwear.dll                                    0x7FFD7D830000
+	TMS_ONPCFurnitureGuard.dll                       0x7FFD7D8D0000
+	ThrowingStuffVR.dll                              0x7FFD7D940000
+	TheNewGentleman.dll                              0x7FFD7DBB0000
+	tesfankeepup.dll                                 0x7FFD7DCF0000
+	SwapDropAndHoldRedux.dll                         0x7FFD7DDA0000
+	Subtitles.dll                                    0x7FFD7DE10000
+	STFU.dll                                         0x7FFD7DEB0000
+	SteedsOfUltimaVR.dll                             0x7FFD7E160000
+	SprintJumpVR.dll                                 0x7FFD7E200000
+	SpellWheelVR.dll                                 0x7FFD7E260000
+	SpellBender_VR.dll                               0x7FFD7E3F0000
+	SoundRecordDistributor.dll                       0x7FFD7E450000
+	SmoothCarriageRide.dll                           0x7FFD7E540000
+	SmartTalk.dll                                    0x7FFD7E630000
+	SkyrimNet.dll                                    0x7FFD7E880000
+	SpellAutoAimVR.dll                               0x7FFD92D30000
+	SkyVRaanWeatherPatcher.dll                       0x7FFD92D90000
+	SkyUI-VR.dll                                     0x7FFD92DF0000
+	skyrimvrtools.dll                                0x7FFD92EA0000
+	skyrimvresl.dll                                  0x7FFD92F30000
+	SkyrimScripting.MessageBox.dll                   0x7FFD93040000
+	skyrimnet_MiniGame.dll                           0x7FFD930E0000
+	skyrim-freeze-fix.dll                            0x7FFD931D0000
+	SkyPatcher.dll                                   0x7FFD93260000
+	skeevr.dll                                       0x7FFD934A0000
+	ShowRaceMenu-NG.dll                              0x7FFD93690000
+	SexlabArousedNG.dll                              0x7FFD93880000
+	SeversHearthNative.dll                           0x7FFD93940000
+	SeverActionsNative.dll                           0x7FFD93A70000
+	SeamlessArrowNocking.dll                         0x7FFD94500000
+	SchlongPhysicsSwapper.dll                        0x7FFD94600000
+	ScaleformTranslationPP.dll                       0x7FFD946D0000
+	SanguineSymphony.dll                             0x7FFD947C0000
+	RicochetFramework.dll                            0x7FFD94A00000
+	RecursionFPSFix.dll                              0x7FFD94CD0000
+	PullArrowsVR.dll                                 0x7FFD94DB0000
+	AppCore.dll                                      0x7FFD94E80000
+	Ultralight.dll                                   0x7FFD94EE0000
+	WebCore.dll                                      0x7FFD94F70000
+	UltralightCore.dll                               0x7FFD97A60000
+	PrismaUI.dll                                     0x7FFD97D30000
+	PPB.dll                                          0x7FFD97F70000
+	PoachedBugsVR.dll                                0x7FFD98300000
+	po3_WashThatBloodOff.dll                         0x7FFD983E0000
+	po3_Tweaks.dll                                   0x7FFD98490000
+	po3_SpellPerkItemDistributor.dll                 0x7FFD985B0000
+	po3_SeasonsOfSkyrim.dll                          0x7FFD98790000
+	po3_SaveUnbaker.dll                              0x7FFD988C0000
+	po3_PapyrusExtender.dll                          0x7FFD98970000
+	po3_MoonMod.dll                                  0x7FFD98C80000
+	po3_MagicSneakAttacks.dll                        0x7FFD98D40000
+	po3_LockVariations.dll                           0x7FFD98E20000
+	po3_LightPlacer.dll                              0x7FFD98F60000
+	po3_KeywordItemDistributor.dll                   0x7FFD99130000
+	po3_FEC.dll                                      0x7FFD99320000
+	po3_EssentialFavorites.dll                       0x7FFD99480000
+	po3_EnhancedReanimation.dll                      0x7FFD99530000
+	po3_EnhancedInvisibility.dll                     0x7FFD995E0000
+	po3_DynamicLocationPopups.dll                    0x7FFD996A0000
+	po3_DualCastingFix.dll                           0x7FFD99780000
+	po3_BaseObjectSwapper.dll                        0x7FFD99820000
+	po3_AlchemyXPFix.dll                             0x7FFD99970000
+	PhysicalCollisionVR.dll                          0x7FFD99A40000
+	Phantasm.dll                                     0x7FFD99B30000
+	PayloadInterpreter.dll                           0x7FFD99E00000
+	PapyrusUtil.dll                                  0x7FFD99F50000
+	PapyrusTweaks.dll                                0x7FFD9A0C0000
+	PapyrusIniManipulator.dll                        0x7FFD9A1C0000
+	PalmCompassVR.dll                                0x7FFD9A280000
+	PairedAnimationImprovements.dll                  0x7FFD9A320000
+	OStimNet.dll                                     0x7FFD9A390000
+	OStim.dll                                        0x7FFD9A650000
+	OpenCompositeInput.dll                           0x7FFD9A9D0000
+	OpenAnimationReplacer.dll                        0x7FFD9AAF0000
+	OBody.dll                                        0x7FFD9AEB0000
+	ObjectImpactFramework.dll                        0x7FFD9AF90000
+	NPCSpellVariance.dll                             0x7FFD9B1A0000
+	NPCsLearnToAim.dll                               0x7FFD9B270000
+	NoMenuFadeOutVR.dll                              0x7FFD9B360000
+	NextGenDecapitations.dll                         0x7FFD9B3F0000
+	NavigateVRMapFramework.dll                       0x7FFD9B620000
+	NativeEditorIDFix.dll                            0x7FFD9B6D0000
+	MoreInformativeConsole.dll                       0x7FFD9B770000
+	MMSF.dll                                         0x7FFD9B8A0000
+	mfgfix.dll                                       0x7FFD9B970000
+	MergeMapper.dll                                  0x7FFD9BA30000
+	MCMHelper.dll                                    0x7FFD9BB20000
+	MagelightGPU.dll                                 0x7FFD9BC40000
+	Magelight1.dll                                   0x7FFD9BCF0000
+	MgWCore.dll                                      0x7FFD9BEB0000
+	Magelight1Core.dll                               0x7FFD9EEF0000
+	Magelight.dll                                    0x7FFD9F280000
+	LumaUtil.dll                                     0x7FFD9F570000
+	LocalMapUpgrade.dll                              0x7FFD9F670000
+	LoadingScreenTruce.dll                           0x7FFD9F830000
+	LeveledListCrashPrevention.dll                   0x7FFD9F8D0000
+	KonsumE.dll                                      0x7FFD9F9B0000
+	JContainersVR.dll                                0x7FFD9FAA0000
+	ImmersiveWeaponPenetrationVR.dll                 0x7FFD9FD80000
+	ImmersiveReading.dll                             0x7FFD9FE30000
+	ImmersiveHarvesting.dll                          0x7FFD9FF70000
+	ImmersiveCrossbowReloadVR.dll                    0x7FFDA0020000
+	higgs_vr.dll                                     0x7FFDA00A0000
+	hdtsmp64.dll                                     0x7FFDA0190000
+	hapticskyrimvr_plugin.dll                        0x7FFDA05B0000
+	HandPositionalSound.dll                          0x7FFDA0620000
+	FormListManipulator.dll                          0x7FFDA0690000
+	flayan-Tweaks.dll                                0x7FFDA0780000
+	amd_fidelityfx_upscaler_dx12.dll                 0x7FFDA1360000
+	sl.reflex.dll                                    0x7FFDA2ED0000
+	nvngx_dlss.dll                                   0x7FFDA2F30000
+	sl.common.dll                                    0x7FFDA6790000
+	DbSkseFunctions.dll                              0x7FFDA6870000
+	amdvlk64.dll                                     0x7FFDA75D0000
+	GrassSamplerFix.dll                              0x7FFDB31E0000
+	NavigateVR.dll                                   0x7FFDB3C30000
+	FasterCellLookup.dll                             0x7FFDB3C90000
+	Experience.dll                                   0x7FFDB3E40000
+	ForgetSpell.dll                                  0x7FFDB4570000
+	ggml-cpu-cascadelake.dll                         0x7FFDB4840000
+	SteamOverlayVulkanLayer64.dll                    0x7FFDB49D0000
+	VkLayer_steam_fossilize64.dll                    0x7FFDB4A40000
+	VRPerkExtender.dll                               0x7FFDB4E80000
+	to_your_face.dll                                 0x7FFDB6460000
+	StormLightningVR.dll                             0x7FFDB6E20000
+	sl.pcl.dll                                       0x7FFDB6EA0000
+	FastDecompressSkyrim.dll                         0x7FFDB6F00000
+	EnchantmentArtExtender.dll                       0x7FFDB6F90000
+	DynDOLOD.DLL                                     0x7FFDB7090000
+	DynamicArmorVariants.dll                         0x7FFDB7180000
+	DurabilityVR.dll                                 0x7FFDB7260000
+	DragonbornsCohort.dll                            0x7FFDB7310000
+	DismemberingFramework.dll                        0x7FFDB73B0000
+	DialogueMovementEnabler.dll                      0x7FFDB7650000
+	DeathDropOverhaul.dll                            0x7FFDB7740000
+	CommunityShaders.dll                             0x7FFDB7990000
+	DeathIdleFix.dll                                 0x7FFDC17B0000
+	CrashLogger.dll                                  0x7FFDC19A0000
+	CraftingCategories.dll                           0x7FFDC1CF0000
+	CoreImpactFramework.dll                          0x7FFDC1D70000
+	ConsoleUtilSSE.dll                               0x7FFDC20D0000
+	CompassNavigationOverhaul.dll                    0x7FFDC2390000
+	CombatMusicFixNG.dll                             0x7FFDC25A0000
+	CollisionSentinel.dll                            0x7FFDC2640000
+	cbp.dll                                          0x7FFDC26F0000
+	BladeAndBlunt.dll                                0x7FFDC2820000
+	BehaviorDataInjector.dll                         0x7FFDC28E0000
+	AnimationMotionRevolution.dll                    0x7FFDC2A40000
+	AlphaBloodBlendingBug-Fix-NG.dll                 0x7FFDC2BB0000
+	openvr_api.dll                                   0x7FFDC2D30000
+	sl.dlss.dll                                      0x7FFDD0F00000
+	swresample-6.dll                                 0x7FFDD1410000
+	ggml-base.dll                                    0x7FFDD14A0000
+	FaceGenFixes.dll                                 0x7FFDD2B40000
+	BGSWaterCollisionCrashFix.dll                    0x7FFDD2BA0000
+	AgencyEngine.dll                                 0x7FFDD2C40000
+	VCOMP140.DLL                                     0x7FFDD3130000
+	AccuratePenetration.dll                          0x7FFDD3170000
+	CKPE.dll                                         0x7FFDD33B0000
+	PiOpenXR_64.dll                                  0x7FFDD3B60000
+	ControllerFixVR.dll                              0x7FFDD3D00000
+	AHZmoreHUDPlugin.dll                             0x7FFDD3D60000
+	sksevr_1_4_15.dll                                0x7FFDD4010000
+	EngineFixes.dll                                  0x7FFDD4190000
+	encounter_zones_unlocked_vr.dll                  0x7FFDD44C0000
+	AnimationQueueFix.dll                            0x7FFDD4640000
+	AHZmoreHUDInventory.dll                          0x7FFDD4C20000
+	X3DAudio1_7.dll                                  0x7FFDD4CB0000
+	AuroraFix.dll                                    0x7FFDD4D80000
+	WINHTTP.dll                                      0x7FFDD4DE0000
+	AcGenral.DLL                                     0x7FFDD4E50000
+	DualWieldBlockVR.dll                             0x7FFDD7AB0000
+	activeragdoll.dll                                0x7FFDD7AF0000
+	DINPUT8.dll                                      0x7FFDD92D0000
+	xinput1_4.dll                                    0x7FFDD9320000
+	stuf_vr.dll                                      0x7FFDDA0A0000
+	cubemap_reflections.dll                          0x7FFDDA110000
+	PriorityMod.dll                                  0x7FFDDA260000
+	AnimatedStaticReload.dll                         0x7FFDDA2B0000
+	msdmo.dll                                        0x7FFDDA840000
+	ResampleDmo.DLL                                  0x7FFDDA860000
+	DSOUND.DLL                                       0x7FFDDA920000
+	steamclient64.dll                                0x7FFDDAA20000
+	tier0_s64.dll                                    0x7FFDDD730000
+	vstdlib_s64.dll                                  0x7FFDDFEA0000
+	diskCacheEnabler.dll                             0x7FFDE10E0000
+	nvoglv64.dll                                     0x7FFDEBE70000
+	usvfs_x64.dll                                    0x7FFDF1C50000
+	console_selection_fix.dll                        0x7FFDF4BC0000
+	WSOCK32.dll                                      0x7FFDF5150000
+	nvppex.dll                                       0x7FFDF6640000
+	nvspcap64.dll                                    0x7FFDF6D70000
+	sksevr_steam_loader.dll                          0x7FFDFA280000
+	ggml.dll                                         0x7FFDFB690000
+	crouchtododge.dll                                0x7FFDFB6F0000
+	MSVCP140_ATOMIC_WAIT.dll                         0x7FFE01A00000
+	vulkan-1.dll                                     0x7FFE093E0000
+	mtf.dll                                          0x7FFE101E0000
+	FPSFixPlugin.dll                                 0x7FFE10650000
+	!!!!!!!##$Save&LoadAcceleratorForSKSECosaves.dll 0x7FFE12BE0000
+	InfinityUI.dll                                   0x7FFE15500000
+	InventoryInjector.dll                            0x7FFE15C80000
+	InteriorDALCFix.dll                              0x7FFE15D20000
+	Inertia.dll                                      0x7FFE15DC0000
+	d3dx9_42.dll                                     0x7FFE32B60000
+	d3d12.dll                                        0x7FFE32E60000
+	amdihk64.dll                                     0x7FFE36B40000
+	NPC Water AI Fix.dll                             0x7FFE3B1B0000
+	InteractiveTorchesVR.dll                         0x7FFE3E7F0000
+	Interactive_Water_VR.dll                         0x7FFE3E860000
+	winmmbase.dll                                    0x7FFE3FEB0000
+	MSVCP140_2.dll                                   0x7FFE404E0000
+	ondemandconnroutehelper.dll                      0x7FFE43F70000
+	TextShaping.dll                                  0x7FFE44DD0000
+	Windows.Globalization.dll                        0x7FFE48B40000
+	inputhost.dll                                    0x7FFE4B300000
+	Bcp47Langs.dll                                   0x7FFE4B640000
+	textinputframework.dll                           0x7FFE4DB70000
+	_nvngx.dll                                       0x7FFE4F4D0000
+	nvobjectloader64.dll                             0x7FFE4FDC0000
+	nvdxgdmal64.dll                                  0x7FFE50BD0000
+	nvcuda64.dll                                     0x7FFE512F0000
+	amd_fidelityfx_loader_dx12.dll                   0x7FFE53910000
+	nvcuda.dll                                       0x7FFE53F30000
+	GLU32.dll                                        0x7FFE567E0000
+	OPENGL32.dll                                     0x7FFE56820000
+	libPVRClient64.dll                               0x7FFE56CB0000
+	dbgcore.DLL                                      0x7FFE56DD0000
+	misvr.dll                                        0x7FFE57140000
+	InstantlySkipDialogueNG.dll                      0x7FFE57190000
+	instant_equip_vr.dll                             0x7FFE57240000
+	MPR.dll                                          0x7FFE57AC0000
+	icu.dll                                          0x7FFE58950000
+	WININET.dll                                      0x7FFE590C0000
+	MSVCP140_1.dll                                   0x7FFE596A0000
+	VCRUNTIME140_1.dll                               0x7FFE596D0000
+	MSVCP140.dll                                     0x7FFE59720000
+	VCRUNTIME140.dll                                 0x7FFE597C0000
+	iertutil.dll                                     0x7FFE597F0000
+	NvTelemetryAPI64.dll                             0x7FFE5A480000
+	COMCTL32.dll                                     0x7FFE5AC00000
+	gdiplus.dll                                      0x7FFE5B1D0000
+	MSIMG32.dll                                      0x7FFE5B470000
+	rometadata.dll                                   0x7FFE5B570000
+	NETAPI32.dll                                     0x7FFE5C150000
+	windows.staterepositorycore.dll                  0x7FFE5D1B0000
+	Windows.UI.dll                                   0x7FFE5D910000
+	NvMessageBus.dll                                 0x7FFE5DB50000
+	sl.interposer.dll                                0x7FFE5E200000
+	nvapi64_impl.dll                                 0x7FFE5EA00000
+	nvapi64.dll                                      0x7FFE5F180000
+	AUDIOSES.DLL                                     0x7FFE60020000
+	nvwgf2umx.dll                                    0x7FFE607D0000
+	MMDevApi.dll                                     0x7FFE66580000
+	WINMM.dll                                        0x7FFE66980000
+	srvcli.dll                                       0x7FFE66AA0000
+	NvMemMapStoragex.dll                             0x7FFE671D0000
+	dbghelp.dll                                      0x7FFE682D0000
+	nvgpucomp64.dll                                  0x7FFE69170000
+	fwpuclnt.dll                                     0x7FFE6EF80000
+	onnxruntime_providers_shared.dll                 0x7FFE6F4F0000
+	WINHTTP.DLL                                      0x7FFE6F9F0000
+	rasadhlp.dll                                     0x7FFE6FB20000
+	dhcpcsvc.DLL                                     0x7FFE6FB60000
+	wevtapi.dll                                      0x7FFE6FB90000
+	drvstore.dll                                     0x7FFE6FBF0000
+	cryptnet.dll                                     0x7FFE6FE30000
+	VERSION.dll                                      0x7FFE701C0000
+	nvldumdx.dll                                     0x7FFE70200000
+	wintypes.dll                                     0x7FFE71080000
+	CoreUIComponents.dll                             0x7FFE71270000
+	avrt.dll                                         0x7FFE718B0000
+	directxdatabasehelper.dll                        0x7FFE71BD0000
+	D3DCOMPILER_47.dll                               0x7FFE72290000
+	DWrite.dll                                       0x7FFE72970000
+	d2d1.dll                                         0x7FFE72BF0000
+	CoreMessaging.dll                                0x7FFE73700000
+	Microsoft.Internal.WarpPal.dll                   0x7FFE73910000
+	WINNSI.DLL                                       0x7FFE73930000
+	d3d11.dll                                        0x7FFE73950000
+	dcomp.dll                                        0x7FFE73BC0000
+	Secur32.dll                                      0x7FFE74130000
+	WTSAPI32.dll                                     0x7FFE74150000
+	apphelp.dll                                      0x7FFE74180000
+	uxtheme.dll                                      0x7FFE74260000
+	dxcore.dll                                       0x7FFE74340000
+	dxgi.dll                                         0x7FFE74390000
+	dwmapi.dll                                       0x7FFE74500000
+	resourcepolicyclient.dll                         0x7FFE74890000
+	windows.storage.dll                              0x7FFE74BE0000
+	HID.DLL                                          0x7FFE754B0000
+	SAMCLI.DLL                                       0x7FFE75760000
+	NETUTILS.DLL                                     0x7FFE757C0000
+	IPHLPAPI.DLL                                     0x7FFE757E0000
+	DNSAPI.dll                                       0x7FFE75880000
+	rsaenh.dll                                       0x7FFE75DA0000
+	kernel.appcore.dll                               0x7FFE75E50000
+	ntmarta.dll                                      0x7FFE75F80000
+	SspiCli.dll                                      0x7FFE76110000
+	DSPARSE.dll                                      0x7FFE76210000
+	MSWSOCK.dll                                      0x7FFE76430000
+	gpapi.dll                                        0x7FFE764A0000
+	USERENV.dll                                      0x7FFE764D0000
+	cryptsp.dll                                      0x7FFE76720000
+	CRYPTBASE.DLL                                    0x7FFE76740000
+	wldp.dll                                         0x7FFE76870000
+	MSASN1.dll                                       0x7FFE768F0000
+	NTASN1.dll                                       0x7FFE769B0000
+	ncrypt.dll                                       0x7FFE76A00000
+	UMPDC.dll                                        0x7FFE76A40000
+	powrprof.dll                                     0x7FFE76B60000
+	DEVOBJ.dll                                       0x7FFE76E00000
+	CFGMGR32.dll                                     0x7FFE76E40000
+	bcrypt.dll                                       0x7FFE770B0000
+	profapi.dll                                      0x7FFE770E0000
+	gdi32full.dll                                    0x7FFE771D0000
+	WINTRUST.dll                                     0x7FFE77300000
+	bcryptPrimitives.dll                             0x7FFE77390000
+	CRYPT32.dll                                      0x7FFE77450000
+	msvcp_win.dll                                    0x7FFE775E0000
+	win32u.dll                                       0x7FFE77690000
+	ucrtbase.dll                                     0x7FFE776C0000
+	KERNELBASE.dll                                   0x7FFE778E0000
+	advapi32.dll                                     0x7FFE77CF0000
+	MSCTF.dll                                        0x7FFE77DC0000
+	RPCRT4.dll                                       0x7FFE77F30000
+	USER32.dll                                       0x7FFE780E0000
+	GDI32.dll                                        0x7FFE782D0000
+	ole32.dll                                        0x7FFE78300000
+	OLEAUT32.dll                                     0x7FFE784A0000
+	NSI.dll                                          0x7FFE78590000
+	sechost.dll                                      0x7FFE785A0000
+	combase.dll                                      0x7FFE78650000
+	msvcrt.dll                                       0x7FFE78A00000
+	PSAPI.DLL                                        0x7FFE78AB0000
+	SHELL32.dll                                      0x7FFE78AC0000
+	imagehlp.dll                                     0x7FFE79380000
+	clbcatq.dll                                      0x7FFE79440000
+	IMM32.DLL                                        0x7FFE79500000
+	KERNEL32.DLL                                     0x7FFE795B0000
+	shcore.dll                                       0x7FFE79680000
+	SETUPAPI.dll                                     0x7FFE79780000
+	SHLWAPI.dll                                      0x7FFE79C10000
+	WS2_32.dll                                       0x7FFE79F00000
+	ntdll.dll                                        0x7FFE7A030000
+
+SKSE PLUGINS:
+	Accuracy.dll v1
+	AccuratePenetration.dll
+	activeragdoll.dll
+	AgencyEngine.dll
+	AHZmoreHUDInventory.dll v0.1.0.18
+	AHZmoreHUDPlugin.dll v1.1
+	AlphaBloodBlendingBug-Fix-NG.dll v1
+	AnimatedStaticReload.dll v1.0.1
+	AnimationMotionRevolution.dll
+	AnimationQueueFix.dll v1.0.1
+	AuroraFix.dll v1
+	BehaviorDataInjector.dll v0.1.3
+	BGSWaterCollisionCrashFix.dll
+	BladeAndBlunt.dll v3.5
+	cbp.dll
+	CollisionSentinel.dll
+	CombatMusicFixNG.dll v1.2
+	CommunityShaders.dll v3.18.0.0 
+	CompassNavigationOverhaul.dll
+	console_selection_fix.dll
+	ConsoleUtilSSE.dll v1.6
+	ControllerFixVR.dll
+	CoreImpactFramework.dll v2.0.4
+	CraftingCategories.dll v1.1.1
+	CrashLogger.dll v1.25
+	crouchtododge.dll v1.0.2
+	cubemap_reflections.dll
+	DbSkseFunctions.dll v0.0.1
+	DeathDropOverhaul.dll v1.3.4
+	DeathIdleFix.dll v1.0.1
+	DialogueMovementEnabler.dll v2.3.0.1
+	diskCacheEnabler.dll
+	DismemberingFramework.dll v1.2.2
+	DragonbornsCohort.dll
+	DualWieldBlockVR.dll
+	DurabilityVR.dll
+	DynamicArmorVariants.dll v1.0.5
+	DynDOLOD.DLL v3.0.42
+	EnchantmentArtExtender.dll v2.0.4
+	encounter_zones_unlocked_vr.dll
+	EngineFixes.dll v7.7.1
+	Experience.dll v3.7.3
+	FaceGenFixes.dll v1.0.3
+	FastDecompressSkyrim.dll
+	FasterCellLookup.dll
+	flayan-Tweaks.dll v1
+	ForgetSpell.dll v1.2.6
+	FormListManipulator.dll v1.8.1
+	GrassSamplerFix.dll v1.0.1
+	HandPositionalSound.dll
+	hapticskyrimvr_plugin.dll
+	hdtsmp64.dll v4.0.1
+	higgs_vr.dll
+	ImmersiveCrossbowReloadVR.dll
+	ImmersiveHarvesting.dll v1.5.21
+	ImmersiveReading.dll
+	ImmersiveWeaponPenetrationVR.dll
+	Inertia.dll v1.1
+	InfinityUI.dll v2.0.3
+	instant_equip_vr.dll
+	InstantlySkipDialogueNG.dll v1.1.1
+	Interactive_Water_VR.dll
+	InteractiveTorchesVR.dll
+	InteriorDALCFix.dll
+	InventoryInjector.dll v1.1
+	JContainersVR.dll v4.2.11
+	KonsumE.dll v1.3
+	LeveledListCrashPrevention.dll v1.1
+	LoadingScreenTruce.dll v0.0.1
+	LocalMapUpgrade.dll v2.1
+	LumaUtil.dll
+	Magelight.dll v1.9
+	MCMHelper.dll v1.6.2
+	MergeMapper.dll v1.6
+	mfgfix.dll v1.0.9
+	misvr.dll
+	MMSF.dll
+	MoreInformativeConsole.dll v1.2.2
+	NativeEditorIDFix.dll v1.1
+	NavigateVR.dll
+	NavigateVRMapFramework.dll v0.4
+	NextGenDecapitations.dll v1.4.3
+	NoMenuFadeOutVR.dll
+	NPC Water AI Fix.dll
+	NPCsLearnToAim.dll v1.0.3.1
+	NPCSpellVariance.dll v1
+	ObjectImpactFramework.dll v1.6.7
+	OBody.dll v4.3.0.1
+	OpenAnimationReplacer.dll v3.2
+	OpenCompositeInput.dll
+	OStim.dll v7.5.0.2
+	OStimNet.dll v2.9
+	PairedAnimationImprovements.dll v1.0.2
+	PalmCompassVR.dll v1.0.1
+	PapyrusIniManipulator.dll v1.10
+	PapyrusTweaks.dll v4.1.1
+	PapyrusUtil.dll
+	papyrusutil_eslpatch.dll v1
+	PayloadInterpreter.dll v1
+	Phantasm.dll v1.2
+	PhysicalCollisionVR.dll
+	po3_AlchemyXPFix.dll v1.0.0.1
+	po3_BaseObjectSwapper.dll v3.4.1.1
+	po3_DualCastingFix.dll v1.0.0.1
+	po3_DynamicLocationPopups.dll v1.0.1.1
+	po3_EnhancedInvisibility.dll v1.3.0.1
+	po3_EnhancedReanimation.dll v1.5.1.1
+	po3_EssentialFavorites.dll v2.2.0.1
+	po3_FEC.dll v6.1.1.2
+	po3_KeywordItemDistributor.dll v4.0.6.1
+	po3_LightPlacer.dll v4.2.0.1
+	po3_LockVariations.dll v4.0.0.1
+	po3_MagicSneakAttacks.dll v1.3.0.1
+	po3_MoonMod.dll v2.0.0.1
+	po3_PapyrusExtender.dll v6.4
+	po3_SaveUnbaker.dll v1.0.4.1
+	po3_SeasonsOfSkyrim.dll v1.8.6.1
+	po3_SpellPerkItemDistributor.dll v7.3.0.1415
+	po3_Tweaks.dll v1.15.1.1
+	po3_WashThatBloodOff.dll v2.0.0.1
+	PoachedBugsVR.dll v0.6
+	PPB.dll
+	PriorityMod.dll
+	PrismaUI.dll
+	PullArrowsVR.dll
+	RecursionFPSFix.dll v1.1
+	RicochetFramework.dll v1.1.2
+	SanguineSymphony.dll v1.3.3
+	ScaleformTranslationPP.dll v1.4.1.1
+	SchlongPhysicsSwapper.dll
+	SeamlessArrowNocking.dll
+	SeverActionsNative.dll v4.9
+	SeversHearthNative.dll v0.1.1
+	SexlabArousedNG.dll v3.3.2
+	ShowRaceMenu-NG.dll v1.0.4
+	skeevr.dll
+	SkyPatcher.dll v7
+	skyrim-freeze-fix.dll v0.0.4
+	SkyrimNet.dll
+	skyrimnet_MiniGame.dll v0.5.2
+	SkyrimScripting.MessageBox.dll
+	skyrimvresl.dll v1.3.2
+	skyrimvrtools.dll
+	SkyUI-VR.dll
+	SkyVRaanWeatherPatcher.dll
+	SmartTalk.dll v1.0.5
+	SmoothCarriageRide.dll v0.5
+	SoundRecordDistributor.dll v1.5.3
+	SpellAutoAimVR.dll
+	SpellBender_VR.dll
+	SpellWheelVR.dll
+	SprintJumpVR.dll
+	SteedsOfUltimaVR.dll
+	STFU.dll
+	StormLightningVR.dll
+	stuf_vr.dll
+	Subtitles.dll v0.6.2
+	SwapDropAndHoldRedux.dll
+	tesfankeepup.dll
+	TheNewGentleman.dll v4.2.4
+	ThrowingStuffVR.dll
+	TMS_ONPCFurnitureGuard.dll
+	to_your_face.dll
+	Underwear.dll v1.2.2
+	VRClimbing.dll
+	VRIK.dll
+	vrmapmarkers.dll
+	VRPerkExtender.dll v1.0.1
+	VRTouchEvents.dll
+	WeaponThrowVR.dll
+	WhoseQuestIsItAnyway.dll v1.3.0.1
+	XEMIUtil.dll
+
+PLUGINS:
+	Light: 1878	Regular: 222	Total: 2100
+	[ 0]     Skyrim.esm
+	[ 1]     Update.esm
+	[ 2]     Dragonborn.esm
+	[ 3]     HearthFires.esm
+	[ 4]     Dawnguard.esm
+	[ 5]     SkyrimVR.esm
+	[ 6]     Unofficial Skyrim Special Edition Patch.esp
+	[ 7]     MountainLOD.esp
+	[ 8]     LegacyoftheDragonborn.esm
+	[ 9]     Vigilant.esm
+	[ A]     Wyrmstooth.esp
+	[ B]     Obsidian Mountain Fogs.esm
+	[ C]     Heels Sound.esm
+	[ D]     Better Dynamic Snow SE - DisableRefs.esm
+	[ E]     BetterDynamicAsh-DisableRefs.esm
+	[ F]     GKBWavesReborn.esp
+	[10]     FarmhouseChimneys.esp
+	[11]     Ryn's Snazzy Last Vigil.esp
+	[12]     Children of the North Wind.esm
+	[13]     SnozzResources.esp
+	[14]     3DNPC.esp
+	[15]     High Poly Head.esm
+	[16]     RSkyrimChildren.esm
+	[17]     SexLabAroused.esm
+	[18]     Fertility Mode.esm
+	[19]     Environs Master Plugin.esp
+	[1A]     Campfire.esm
+	[1B]     Embers XD.esm
+	[1C]     DynDOLOD.esm
+	[1D]     BetterResourceWarnings.esp
+	[1E]     Insignificant Object Remover.esp
+	[1F]     I4IconAddon.esp
+	[20]     BoundDaggerCollisionFix.esp
+	[21]     vrik.esp
+	[22]     higgs_vr.esp
+	[23]     [wdrd]ChangeWeather.esp
+	[24]     SpellWheelVR.esp
+	[25]     BeSeated_3.0.0.esp
+	[26]     WeaponThrowVR.esp
+	[27]     Simple Realistic Archery VR.esp
+	[28]     NoStagger.esp
+	[29]     Conduit.esp
+	[2A]     GiftByHandVR.esp
+	[2B]     VR_ImmersiveSmithing.esp
+	[2C]     PhysicalCollisionVR.esp
+	[2D]     SpellInteractionsVR.esp
+	[2E]     Bard VR.esp
+	[2F]     SteedsOfUltimaVR.esp
+	[30]     RaceMenu.esp
+	[31]     RaceMenuPlugin.esp
+	[32]     RaceMenuHH.esp
+	[33]     SkyUI_SE.esp
+	[34]     ImmersiveHarvesting.esp
+	[35]     AHZmoreHUD.esp
+	[36]     AHZmoreHUDInventory.esp
+	[37]     UIExtensions.esp
+	[38]     SkyrimsGotTalent-Bards.esp
+	[39]     js_bard_vr_patch.esp
+	[3A]     DBM_RelicNotifications.esp
+	[3B]     Wyrmstooth PBR.esp
+	[3C]     Wyrmstooth VR Patch.esp
+	[3D]     Amber Guard.esp
+	[3E]     Amol Village.esp
+	[3F]     Dunpar Wall.esp
+	[40]     Granite Hill.esp
+	[41]     Greymoor.esp
+	[42]     Hvislharan.esp
+	[43]     Iggath.esp
+	[44]     Lainalten.esp
+	[45]     Laintar Dale.esp
+	[46]     Neugrad.esp
+	[47]     New Weynon.esp
+	[48]     AnotherOakwood.esp
+	[49]     Reich Corigate.esp
+	[4A]     Shadows over Ilinalta.esp
+	[4B]     Stonehills.esp
+	[4C]     Sunthgat.esp
+	[4D]     MMSF.esp
+	[4E]     IMAGINATOR SSE - Visual Control for Skyrim.esp
+	[4F]     Seasonal Weathers Framework.esp
+	[50]     Azurite III - HDR.esp
+	[51]     Mists of Tamriel.esp
+	[52]     Morning Fogs SSE.esp
+	[53]     LSFX-SSE-Audiosettings.esp
+	[54]     Audio Overhaul Skyrim.esp
+	[55]     Immersive Sounds - Compendium.esp
+	[56]     ambientsoundsrestored.esp
+	[57]     SMIM-SE-Merged-All.esp
+	[58]     Better Dynamic Snow SE.esp
+	[59]     BlendedRoads.esp
+	[5A]     Northern Roads.esp
+	[5B]     Better Dynamic Ash.esp
+	[5C]     Footprints.esp
+	[5D]     Nature of the Wild Lands.esp
+	[5E]     Landscape Fixes For Grass Mods.esp
+	[5F]     Landscape Seam Fixes.esp
+	[60]     No More Dead Shrub.esp
+	[61]     Seasonal Cathedral PBR plants.esp
+	[62]     waterplants_lily.esp
+	[63]     TMD Markarth Fix.esp
+	[64]     Stendarr Rising.esp
+	[65]     Resources - The Great Cities.esp
+	[66]     The Great City of Dawnstar.esp
+	[67]     The Great City of Dragon Bridge.esp
+	[68]     The Great City of Falkreath.esp
+	[69]     The Great Village of Old Hroldan.esp
+	[6A]     The Great Town of Karthwasten.esp
+	[6B]     The Great Village of Kynesgrove.esp
+	[6C]     The Great City of Morthal.esp
+	[6D]     RiftenExtension.esp
+	[6E]     RiftenExtensionNorth.esp
+	[6F]     GG's Thieves Guild Headquarters.esp
+	[70]     The Great City of Rorikstead.esp
+	[71]     The Great Town of Shor's Stone.esp
+	[72]     BluePalaceTerrace.esp
+	[73]     SolitudeDomePaintings.esp
+	[74]     Fortified ramp to the Castle Dour.esp
+	[75]     Solitude decorative Buildings.esp
+	[76]     Solitude Flags on the Towers SSE.esp
+	[77]     Solitude Exterior Addon.esp
+	[78]     Solitude Docks.esp
+	[79]     Tel Mithryn.esp
+	[7A]     Eli_Skaal Village Overhaul.esp
+	[7B]     Undriel_QuaintRavenRock.esp
+	[7C]     SkyrimSewers.esp
+	[7D]     SurWR.esp
+	[7E]     WhiterunDefenses.esp
+	[7F]     RynsWhiterunCityLimits.esp
+	[80]     Icy Windhelm.esp
+	[81]     WindhelmSSE.esp
+	[82]     The Great City of Winterhold v4.esp
+	[83]     JK's College of Winterhold.esp
+	[84]     SkyrimHouseRemodel.esp
+	[85]     TNF Homes + Paintings Patch.esp
+	[86]     IcyCaveRemaster.esp
+	[87]     Unmarked Locations Pack - All In One.esp
+	[88]     Diverse Candles.esp
+	[89]     Book Covers Skyrim.esp
+	[8A]     Book Covers Skyrim - Lost Library.esp
+	[8B]     creatures_resized.esp
+	[8C]     Fluffworks.esp
+	[8D]     zz_HorseOverhaul.esp
+	[8E]     AUTOMATON_GLOW.esp
+	[8F]     AI Overhaul.esp
+	[90]     Immersive Patrols II.esp
+	[91]     High Poly Head Vampire Fix.esp
+	[92]     NVICO - Townies.esp
+	[93]     NVICO - Bandits.esp
+	[94]     GreybeardReplacer.esp
+	[95]     Fresh Faces - USSEP.esp
+	[96]     RSChildren.esp
+	[97]     RSC-SurWR-Patch.esp
+	[98]     Brows.esp
+	[99]     VWA_VanillaWarpaintsAbsolution.esp
+	[9A]     ActionReaction.esp
+	[9B]     RaceMenuMorphsCBBE.esp
+	[9C]     XPMSE.esp
+	[9D]     NewArmoury.esp
+	[9E]     Relationship Dialogue Overhaul.esp
+	[9F]     OStimCommunityResource.esp
+	[A0]     SexLab-AmorousAdventures.esp
+	[A1]     Missives.esp
+	[A2]     GIST soul trap.esp
+	[A3]     trade & barter.esp
+	[A4]     Scarcity SE - Less Loot Mod.esp
+	[A5]     Scarcity SE - 2x Loot Rarity.esp
+	[A6]     Scarcity SE - 2x Merchant Item Rarity.esp
+	[A7]     MysticismMagic.esp
+	[A8]     Pilgrim.esp
+	[A9]     Adamant.esp
+	[AA]     AdamantSmithing.esp
+	[AB]     Thaumaturgy.esp
+	[AC]     Apothecary.esp
+	[AD]     Sorcerer.esp
+	[AE]     ForcefulTongue.esp
+	[AF]     MashiraUndressSpell.esp
+	[B0]     A Better Magelight - Enhanced.esp
+	[B1]     A Better Candlelight - Enhanced.esp
+	[B2]     NSV Spell Copies.esp
+	[B3]     MasterSpellsRunes.esp
+	[B4]     DeadlySpellImpacts.esp
+	[B5]     ArcheryV2.esp
+	[B6]     Archery_Campfire_Patch.esp
+	[B7]     SunHelmSurvival.esp
+	[B8]     SunHelmCampfireSkill.esp
+	[B9]     SunHelmDiseases.esp
+	[BA]     SunHelmWyrmstoothPatch.esp
+	[BB]     FNIS.esp
+	[BC]     Werewolf_New_Anim.esp
+	[BD]     dD-No Spinning Death Animation Merged.esp
+	[BE]     Embers XD.esp
+	[BF]     Lux.esp
+	[C0]     Children of the North Wind - NOTWL Patch.esp
+	[C1]     nwsFollowerFramework.esp
+	[C2]     AlternatePerspective.esp
+	[C3]     DBM_RelicHunter.esp
+	[C4]     IcePenguinWorldMap.esp
+	[C5]     Compass Navigation Overhaul VR.esp
+	[C6]     PalmCompassVR MCM.esp
+	[C7]     Navigate VR - Equipable Dynamic Compass and Maps.esp
+	[C8]     Inigo.esp
+	[C9]     DynDOLOD.esp
+	[CA]     Lucien.esp
+	[CB]     Synthesis.esp
+	[CC]     [ZckeZckT] FollowerPack02.esp
+	[CD]     SkyrimNet.esp
+	[CE]     SeverActions.esp
+	[CF]     StandaloneTopless.esp
+	[D0]     Save Console Commands.esp
+	[D1]     Spyro.esp
+	[D2]     Flight Ring.esp
+	[D3]     newmillerChBikini.esp
+	[D4]     NewmillerHighHeelsBlck.esp
+	[D5]     VtawWardrobe5.esp
+	[D6]     Gwelda Red Riding Hood.esp
+	[D7]     Open Inventory Mod.esp
+	[D8]     PAN_Aumriel.esp
+	[D9]     AnkleBoots.esp
+	[DA]     [FB] Sentinel Knight.esp
+	[DB]     Dark Dreams.esp
+	[DC]     Draugr Wanderer Outfit.esp
+	[DD]     NoteCrafting.esp
+	[FE:  0] SkyPatcher Keyword Framework.esl
+	[FE:  1] OCF.esp
+	[FE:  2] Vigilant Bodyslide.esl
+	[FE:  3] UHDAP - MusicHQ.esp
+	[FE:  4] UHDAP - en0.esp
+	[FE:  5] UHDAP - en1.esp
+	[FE:  6] UHDAP - en2.esp
+	[FE:  7] UHDAP - en3.esp
+	[FE:  8] UHDAP - en4.esp
+	[FE:  9] Landscape and Water Fixes.esp
+	[FE:  A] Landscape and Water Fixes - v1.5.97-Only Fixes.esp
+	[FE:  B] Skyrim Road Reconstruction Project.esl
+	[FE:  C] Snazzy Interiors - Dawnstar Brina's House.esp
+	[FE:  D] Snazzy Interiors - Dawnstar Mortar and Pestle.esp
+	[FE:  E] Snazzy Interiors - Dawnstar Silus Vesuius's House.esp
+	[FE:  F] Snazzy Interiors - Falkreath Gray Pine Goods.esp
+	[FE: 10] Snazzy Interiors - Sarethi Farm.esp
+	[FE: 11] Snazzy Interiors - Morthal Thaumaturgist's Hut.esp
+	[FE: 12] Snazzy Interiors - Riften Aerin's House.esp
+	[FE: 13] Snazzy Interiors - Riften Black-Briar Manor.esp
+	[FE: 14] Snazzy Interiors - Riften Bolli's House.esp
+	[FE: 15] Snazzy Interiors - Riften Snow-Shod Manor.esp
+	[FE: 16] Snazzy Interiors - Frostfruit Inn.esp
+	[FE: 17] Snazzy Interiors - Glover Mallory's House.esp
+	[FE: 18] Snazzy Interiors - The Retching Netch.esp
+	[FE: 19] JKs The Drunken Huntsman.esp
+	[FE: 1A] Snazzy Interiors - Calixto's House of Curiosities.esp
+	[FE: 1B] Snazzy Interiors - Windhelm Viola Giordano's House.esp
+	[FE: 1C] Snazzy Interiors - Winterhold Kraldar's House.esp
+	[FE: 1D] FuzzBeed Resources.esp
+	[FE: 1E] AnimatedCarriage.esm
+	[FE: 1F] BetterAnimals.esl
+	[FE: 20] BIRDS.esl
+	[FE: 21] TheNewGentleman.esp
+	[FE: 22] Sentinel - Master Plugin.esp
+	[FE: 23] RMB SPID - Core Definitions.esp
+	[FE: 24] NPCmagefix.esl
+	[FE: 25] Dismembering Framework.esm
+	[FE: 26] Giant_New_Anim.esl
+	[FE: 27] LurkerAnim.esl
+	[FE: 28] TrollAnim.esl
+	[FE: 29] Lux - Resources.esp
+	[FE: 2A] Lux Orbis - Master plugin.esm
+	[FE: 2B] Lux - Master plugin.esm
+	[FE: 2C] Helios.esp
+	[FE: 2D] PGPatcher.esp
+	[FE: 2E] AnimatedShips.esl
+	[FE: 2F] Aqua.esl
+	[FE: 30] Kireina SSE.esl
+	[FE: 31] StormCalling.esl
+	[FE: 32] Astral.esl
+	[FE: 33] Expressive Facegen Morphs.esl
+	[FE: 34] EnchantmentArtExtender.esl
+	[FE: 35] Lightpower.esl
+	[FE: 36] Experience.esl
+	[FE: 37] Ghostlight.esl
+	[FE: 38] IceBloomNightmare.esl
+	[FE: 39] newquestsound.esl
+	[FE: 3A] TES4WaitMenu.esl
+	[FE: 3B] WizardingTraversal.esl
+	[FE: 3C] FF7 Remake - Aeriths Red Dress.esl
+	[FE: 3D] [ELLE] Wicked Corruption.esp
+	[FE: 3E] ELLE_WC_DremoraAddon.esl
+	[FE: 3F] ForgivingFriends.esp
+	[FE: 40] Unaggressive Dragon Priests Fix.esp
+	[FE: 41] Sonders_Keyword_Distribution.esp
+	[FE: 42] Particle Patch.esp
+	[FE: 43] Sensible Oculory Solution - Logical Mzark Puzzle.esp
+	[FE: 44] NPCInfiniteBlockFix.esp
+	[FE: 45] Arctals VRIK Tweaks.esp
+	[FE: 46] NIBF_SkyPatcher.esp
+	[FE: 47] CrossbowReloadVR.esp
+	[FE: 48] ImmersiveWoodChoppingandMining.esp
+	[FE: 49] Interactive Torches VR.esp
+	[FE: 4A] ArrowPullMod.esp
+	[FE: 4B] RaceMenuVRPositionTweaks.esp
+	[FE: 4C] RaceMenu Undress.esp
+	[FE: 4D] manny_Status.esp
+	[FE: 4E] McmRecorder.esp
+	[FE: 4F] MCMHelper.esp
+	[FE: 50] Smart Talk - MCM.esp
+	[FE: 51] Spell Organizer.esp
+	[FE: 52] DudestiaOutfitChanger.esp
+	[FE: 53] Mountain LOD Helper - Ryn's Last Vigil.esp
+	[FE: 54] Caught Red Handed - Quest Expansion.esp
+	[FE: 55] College Of Winterhold - Quest Expansion.esp
+	[FE: 56] Cow_EasyEditionPatch.esp
+	[FE: 57] COW_VR_Patch.esp
+	[FE: 58] Destroy the Dark Brotherhood - Quest Expansion.esp
+	[FE: 59] FaceSculptorExpanded.esp
+	[FE: 5A] HouseOfHorrorsQuestExpansion.esp
+	[FE: 5B] Infiltration - Quest Expansion.esp
+	[FE: 5C] Nilheim_MiscQuestExpansion.esp
+	[FE: 5D] PaarthurnaxQuestExpansion.esp
+	[FE: 5E] Skyrim On Skooma.esp
+	[FE: 5F] Forsworn Conspiracy Quest Expansion.esp
+	[FE: 60] TheGiftofSaturalia.esp
+	[FE: 61] TheGiftOfSaturalia_Skooma_Patch.esp
+	[FE: 62] TheGiftOfSaturalia_SGT_Patch.esp
+	[FE: 63] The Heart Of Dibella - Quest Expansion.esp
+	[FE: 64] Innocence Lost - Quest Expansion.esp
+	[FE: 65] Innocence Lost QE - USSEP Patch.esp
+	[FE: 66] TheOnlyCureQuestExpansion.esp
+	[FE: 67] The Whispering Door - Quest Expansion.esp
+	[FE: 68] The Whispering Door QE - 3DNPC Patch.esp
+	[FE: 69] The Whispering Door QE - USSEP Patch.esp
+	[FE: 6A] LOTD Exterior Fixes.esp
+	[FE: 6B] better lotd gate.esp
+	[FE: 6C] pierim_lotd_overhaul.esp
+	[FE: 6D] lotd_smim.esp
+	[FE: 6E] fate card retexture.esp
+	[FE: 6F] Wyrmstooth CBBE 3BA and HIMBO Patch.esp
+	[FE: 70] Amber Guard - ERM Patch.esp
+	[FE: 71] Greymoor Fixed.esp
+	[FE: 72] Hvislharan Fixed.esp
+	[FE: 73] Oakwood Fixed.esp
+	[FE: 74] Dunpar Wall Fixed.esp
+	[FE: 75] Amol Village Fixed.esp
+	[FE: 76] Granite Hill Fixed.esp
+	[FE: 77] Iggath Fixed.esp
+	[FE: 78] Neugrad Fixed.esp
+	[FE: 79] Lainalten Fixed.esp
+	[FE: 7A] Stonehills Fixed.esp
+	[FE: 7B] Reich Corigate Fixed.esp
+	[FE: 7C] TerrainHelper.esp
+	[FE: 7D] IMAGINATOR - MCMenu.esp
+	[FE: 7E] SnowOverSkyrim.esp
+	[FE: 7F] Four Seasons.esp
+	[FE: 80] Seasonal Alchemy.esp
+	[FE: 81] Seasonal Alchemy Add-on.esp
+	[FE: 82] SeasonalWildlifeDistribution.esp
+	[FE: 83] Turn of the Seasons.esp
+	[FE: 84] TOTS - Happy Little Trees.esp
+	[FE: 85] TOTS - Icy Waterways.esp
+	[FE: 86] Azurite Weathers III.esp
+	[FE: 87] Azurite Weathers - MCM.esp
+	[FE: 88] Azurite Sunsets.esp
+	[FE: 89] Azurite Weathers III - Darker Nights.esp
+	[FE: 8A] Seasonal Weathers Framework - Vanilla.esp
+	[FE: 8B] StormLightning.esp
+	[FE: 8C] MoonsAndStars.esp
+	[FE: 8D] Real Galaxy.esp
+	[FE: 8E] SkyrimRevoiced Skypatcher.esp
+	[FE: 8F] AOS_ISC_Integration.esp
+	[FE: 90] Regional Sounds Expansion.esp
+	[FE: 91] SilentSoundEffects.esp
+	[FE: 92] SilentSoundEffects_USSEP.esp
+	[FE: 93] Improved Combat Sounds v2.2.esp
+	[FE: 94] Bleeding Edge - AOS Daggers Patch.esp
+	[FE: 95] A Bow's Whisper.esp
+	[FE: 96] Heels Sound Volume.esp
+	[FE: 97] OldPeopleAIO.esp
+	[FE: 98] BA_BardSongs_AIO.esp
+	[FE: 99] Chapter II - Soundtrack mod by Dreyma Music.esp
+	[FE: 9A] AcousticTemplateFixes.esp
+	[FE: 9B] AcousticTemplateFixes_USSEP.esp
+	[FE: 9C] Reverb Interior Sounds Expansion.esp
+	[FE: 9D] AcousticTemplateFixes_ReverbInteriorSounds.esp
+	[FE: 9E] Dlizzio's Mesh Fixes.esp
+	[FE: 9F] Faultier's PBR Clutter.esp
+	[FE: A0] Faultier's PBR DLC01 architecture.esp
+	[FE: A1] Faultier's PBR DLC02 architecture.esp
+	[FE: A2] Landscape and Water Fixes - Patch - SRRP.esp
+	[FE: A3] IcyFixes.esp
+	[FE: A4] Ice is Ice - Material Fix.esp
+	[FE: A5] Better Dynamic Snow SE - No Glacier Snow.esp
+	[FE: A6] Northern Roads - PBR.esp
+	[FE: A7] Tomato's PBR Landscapes.esp
+	[FE: A8] TomatoRim PBR - Better Dynamic Ash.esp
+	[FE: A9] TomatoRim PBR - Seasons patch.esp
+	[FE: AA] Vanaheimr Mountains PBR.esp
+	[FE: AB] Footprints - Player Footprints Fix.esp
+	[FE: AC] FootprintsSand-patch.esp
+	[FE: AD] Footprints - The Soul Cairn.esp
+	[FE: AE] footprints-ultimateFix.esp
+	[FE: AF] Footprints - PBR Patch.esp
+	[FE: B0] Footprints - SandPatch PBR Patch.esp
+	[FE: B1] Footprints - UltimateFix PBR Patch.esp
+	[FE: B2] Nature of the Wild Lands Seasonal Solstheim.esp
+	[FE: B3] Remove2DCattails.esp
+	[FE: B4] Nature of the Wildlands - Wyrmstooth.esp
+	[FE: B5] Diverse Logs BOS.esp
+	[FE: B6] Diverse Logs BOS Seasons.esp
+	[FE: B7] Freak's Floral Fields.esp
+	[FE: B8] Freak's Floral Fields- Volcanic Wasteland.esp
+	[FE: B9] Freak's Floral Fields- Realistic Rift.esp
+	[FE: BA] Freak's Floral Fields- Mixed Reach.esp
+	[FE: BB] Freak's Floral Fields- Marsh Ultra.esp
+	[FE: BC] Freak's Floral Fields-  Realistic Pine.esp
+	[FE: BD] Freak's Floral Solstheim.esp
+	[FE: BE] Freak's Floral Veil.esp
+	[FE: BF] Landscape and Water Fixes - Patch - LFfGM.esp
+	[FE: C0] PBR Flora Overhaul Seasons.esp
+	[FE: C1] Diverse Glowing Mushroom by Mari.esp
+	[FE: C2] Diverse HQ PBR Shrubs.esp
+	[FE: C3] Diverse HQ PBR shrubs Seasons.esp
+	[FE: C4] flower mod.esp
+	[FE: C5] Reimagined Mountain Flowers - Seasonal Alchemy.esp
+	[FE: C6] blendedshrooms.esp
+	[FE: C7] Ivy Replacer BOS.esp
+	[FE: C8] Ivy Replacer BOS - Turn of the Seasons.esp
+	[FE: C9] TMDRiftLeaves.esp
+	[FE: CA] Seasonal Water Lilies.esp
+	[FE: CB] Blended Shorelines.esp
+	[FE: CC] defaultCubemapFix.esp
+	[FE: CD] VRWaterColor-Volcanic.esp
+	[FE: CE] VRWatercolor-Blackreach.esp
+	[FE: CF] NewVRWaterColor-Vanilla-Default.esp
+	[FE: D0] WAVY Waterfalls Effect.esp
+	[FE: D1] Faultier's PBR Soul Cairn.esp
+	[FE: D2] PBR Stonewalls Seasons.esp
+	[FE: D3] JK's Castle Volkihar.esp
+	[FE: D4] JK's Fort Dawnguard.esp
+	[FE: D5] JK's Dark Brotherhood Sanctuary.esp
+	[FE: D6] JK's High Hrothgar.esp
+	[FE: D7] JK's Jorrvaskr.esp
+	[FE: D8] JK's Sky Haven Temple.esp
+	[FE: D9] JK's Sinderion's Field Laboratory.esp
+	[FE: DA] The Great City of Dragon Bridge - USSEP Patch.esp
+	[FE: DB] Snazzy Interiors - Falkreath Dengeir's House.esp
+	[FE: DC] Snazzy Interiors - Falkreath Grave Concoctions.esp
+	[FE: DD] Darkwater Crossing - TGC Addon.esp
+	[FE: DE] Nightgate Inn Revived.esp
+	[FE: DF] The Great Town of Ivarstead.esp
+	[FE: E0] Ivarstead Well Addon.esp
+	[FE: E1] Ryn's Alchemists Shack.esp
+	[FE: E2] Snazzy Interiors - Karthwasten Hall.esp
+	[FE: E3] Markarth - City of Stone.esp
+	[FE: E4] JK's Markarth Outskirts.esp
+	[FE: E5] Markarth Windows.esp
+	[FE: E6] Markarth Windows - City of Stone.esp
+	[FE: E7] Markarth Windows - JKs Markarth Outskirts.esp
+	[FE: E8] JK's Silver-Blood Inn.esp
+	[FE: E9] JK's Temple of Dibella.esp
+	[FE: EA] JK's The Hag's Cure.esp
+	[FE: EB] JK's Understone Keep.esp
+	[FE: EC] JK's Arnleif and Sons Trading Company.esp
+	[FE: ED] Snazzy Interiors - Markarth Endon's House.esp
+	[FE: EE] Snazzy Interiors - Markarth Guard Tower.esp
+	[FE: EF] Snazzy Interiors - Markarth Nepos' House.esp
+	[FE: F0] Snazzy Interiors - Markarth Treasury House.esp
+	[FE: F1] Tem's Houses - Left-Hand Mine.esp
+	[FE: F2] Tem's Houses - Pavo's House.esp
+	[FE: F3] Snazzy Interiors - Morthal Falion's House.esp
+	[FE: F4] RYFTEN - Consistency of windows in Riften.esp
+	[FE: F5] RYFTEN - BBM Epic Balcony.esp
+	[FE: F6] RYFTEN - Back Door East.esp
+	[FE: F7] RYFTEN - Defenses North East Corner.esp
+	[FE: F8] RYFTEN - Defenses Canal West Side South.esp
+	[FE: F9] RYFTEN - Roof Tile.esp
+	[FE: FA] RYFTEN - Back Door Canal North.esp
+	[FE: FB] RYFTEN - Birdhouse.esp
+	[FE: FC] RYFTEN - Defenses North West Corner.esp
+	[FE: FD] RYFTEN - Exposed Beam.esp
+	[FE: FE] RYFTEN - Pathway.esp
+	[FE: FF] RYFTEN - Canal Water Pipe.esp
+	[FE:100] RYFTEN - Back Door South East.esp
+	[FE:101] RYFTEN - Bee and Barb Ship.esp
+	[FE:102] RYFTEN - Defenses East Side.esp
+	[FE:103] RYFTEN - Defenses West Side.esp
+	[FE:104] RYFTEN - Back Door Canal South.esp
+	[FE:105] RYFTEN - Defenses Canal West Side North.esp
+	[FE:106] RYFTEN - Defenses South East Keep.esp
+	[FE:107] RYFTEN - Defenses South West Keep.esp
+	[FE:108] RYFTEN - Back Keep Hole Fix.esp
+	[FE:109] RYFTEN DOWN.esp
+	[FE:10A] JK's Bee and Barb.esp
+	[FE:10B] RYFTEN - Pathway x JK's The Bee and Barb PATCH.esp
+	[FE:10C] RYFTEN - Consistency of windows in Riften - JK's The Bee and Barb PATCH.esp
+	[FE:10D] JK's Elgrims Elixirs.esp
+	[FE:10E] JK's Haelga's Bunkhouse.esp
+	[FE:10F] RYFTEN - Consistency of windows in Riften - JK's Haelga's Bunkhouse PATCH.esp
+	[FE:110] JK's Mistveil Keep.esp
+	[FE:111] JK's Nightingale Hall.esp
+	[FE:112] JK's Temple of Mara.esp
+	[FE:113] JK's The Pawned Prawn.esp
+	[FE:114] RYFTEN - Back Door Canal N x JKs The Pawned P PATCH.esp
+	[FE:115] JK's The Ragged Flagon.esp
+	[FE:116] Snazzy Riftweald Manor.esp
+	[FE:117] Gates of Riverwood.esp
+	[FE:118] Faendal Home Overhaul.esp
+	[FE:119] Riverwood Addon Standalone.esp
+	[FE:11A] Riverwood Addon Standalone - Without Trees Patch.esp
+	[FE:11B] Ivy - Riverwood Well.esp
+	[FE:11C] Ivy - Riverwood Smelter Addon.esp
+	[FE:11D] Ivy - Riverwood Smelter Addon - USSEP Patch.esp
+	[FE:11E] Ivy - Riverwood Windmill Garden.esp
+	[FE:11F] Riverwood Bridge Replacer.esp
+	[FE:120] HQ Ivy for Riverwood Gate_BOS.esp
+	[FE:121] HQ Ivy for Riverwood Gate_BOS_Seasons.esp
+	[FE:122] Riverwood Trader Is A Mess.esp
+	[FE:123] JK's Sleeping Giant Inn.esp
+	[FE:124] Ryn's Alvor's House.esp
+	[FE:125] Ryn's Gerdur's House.esp
+	[FE:126] Ryn's Sven's House.esp
+	[FE:127] Ryn's Anise's Cabin.esp
+	[FE:128] Snazzy Interiors - Rorik's Manor.esp
+	[FE:129] Tem's Houses - Cowflop Farm.esp
+	[FE:12A] Tem's Houses - Lemkil.esp
+	[FE:12B] Tem's Houses - Rorik Manor.esp
+	[FE:12C] MountainLOD - TGC Shor's Stone patch.esp
+	[FE:12D] Faultier's PBR Blue Palace Terrace.esp
+	[FE:12E] Skyfalls BP Courtyard.esp
+	[FE:12F] Solitude Braziers.esp
+	[FE:130] Solitude Clock Tower.esp
+	[FE:131] SCT_Glow_Addon.esp
+	[FE:132] Snazzy Exteriors - Solitude Bryling's House Gardens.esp
+	[FE:133] Snazzy Interiors - Solitude Bryling's House.esp
+	[FE:134] Snazzy Interiors - Solitude Erikur's House.esp
+	[FE:135] Snazzy Interiors - Solitude Vittoria Vici's House.esp
+	[FE:136] JK's Angelines Aromatics.esp
+	[FE:137] JK's Bits and Pieces.esp
+	[FE:138] JK's Castle Dour.esp
+	[FE:139] JK's Radiant Raiment.esp
+	[FE:13A] JK's Temple of the Divines.esp
+	[FE:13B] JK's The Bards College.esp
+	[FE:13C] JK's The Winking Skeever.esp
+	[FE:13D] Undriel_QRR Nav Fixed Patch.esp
+	[FE:13E] Snazzy Interiors - Morvayn Manor.esp
+	[FE:13F] VIGILANT-Sewers.esp
+	[FE:140] SurWR - Boardwalk Disabler.esp
+	[FE:141] SurWR - Cooking Spit Patch.esp
+	[FE:142] SurWR - Whiterun Defenses Patch.esp
+	[FE:143] The Gildergreen Grows.esp
+	[FE:144] The Gildergreen Grows - Nature of the wild Lands Patch.esp
+	[FE:145] The Gildergreen Grows - Nature of the wild Lands - Standalone Patch.esp
+	[FE:146] FYX - Fortified Whiterun Consistency.esp
+	[FE:147] Ivy - Whiterun Exterior Addon.esp
+	[FE:148] Ivy - Whiterun - Well Overhaul.esp
+	[FE:149] Ivy - Whiterun - Well Overhaul - Normal Lantern.esp
+	[FE:14A] Ivy - Whiterun Overhaul - No Easteregg.esp
+	[FE:14B] Ivy - Whiterun - Well Overhaul - Capital Whiterun Patch.esp
+	[FE:14C] JK's Arcadia's Cauldron.esp
+	[FE:14D] JK's The Bannered Mare.esp
+	[FE:14E] JK's Belethor's General Goods.esp
+	[FE:14F] JK's Dragonsreach.esp
+	[FE:150] JK's Temple of Kynareth.esp
+	[FE:151] JK's Warmaiden's.esp
+	[FE:152] Snazzy Drelas Cottage.esp
+	[FE:153] Snazzy Interiors - Whiterun House Battleborn.esp
+	[FE:154] Snazzy Interiors - Whiterun House Gray-Mane.esp
+	[FE:155] Tem's Houses - Amren's House.esp
+	[FE:156] Tem's Houses - Battle-Born Farm.esp
+	[FE:157] Tem's Houses - Chillfurrow Farm.esp
+	[FE:158] Tem's Houses - Carlotta's House.esp
+	[FE:159] TemFuzzHeimskerHome.esp
+	[FE:15A] Tem's Houses - Olava the Feeble.esp
+	[FE:15B] Tem's Houses - Pelagia Farm.esp
+	[FE:15C] Tem's Pelagia Farm USSEP Patch.esp
+	[FE:15D] Tem's Pelagia Farm LOTD Patch.esp
+	[FE:15E] Tem's Houses - Severio Pelagia.esp
+	[FE:15F] Tem's Houses - Uthgerd's House.esp
+	[FE:160] Tem's Houses - Whiterun Stables.esp
+	[FE:161] Tem's Houses - Ysolda's House.esp
+	[FE:162] Ryn's Western Watchtower.esp
+	[FE:163] WindhelmFakeWindowsFix.esp
+	[FE:164] Icy Windhelm - Skyrim Sewers  patch.esp
+	[FE:165] IcyWindhelmFireBrazierThroneFix.esp
+	[FE:166] Mountain LOD Helper - Capital Windhelm Expansion.esp
+	[FE:167] CWE Taluri fix.esp
+	[FE:168] WindhelmSSE  - Exterior NavMesh Fixes.esp
+	[FE:169] CapitalWindhelmExpansion - SkyrimSewers.esp
+	[FE:16A] Icy Windhelm - Capital Windhelm Expansion patch.esp
+	[FE:16B] Windhelm Bridge Revived.esp
+	[FE:16C] Windhelm Bridge Revived - Icy Windhelm.esp
+	[FE:16D] Windhelm Bridge Revived - BOS Snowy Bridge.esp
+	[FE:16E] Windhelm Bridge Revived - Capital Windhelm Expansion.esp
+	[FE:16F] Windhelm Bridge Revived - Wood Roof Addon.esp
+	[FE:170] JK's Candlehearth Hall.esp
+	[FE:171] JK's New Gnisis Cornerclub.esp
+	[FE:172] JK's Palace of the Kings.esp
+	[FE:173] Snazzy Interiors - JKs Palace of the Kings.esp
+	[FE:174] JK's Sadris Used Wares.esp
+	[FE:175] JK's Temple of Talos.esp
+	[FE:176] JK's White Phial.esp
+	[FE:177] Snazzy Interiors - Windhelm Blacksmith.esp
+	[FE:178] Snazzy Interiors - Windhelm House Clan Cruel-Sea.esp
+	[FE:179] Snazzy Interiors - Windhelm House Clan Shattershield.esp
+	[FE:17A] Icy Winterhold Spire.esp
+	[FE:17B] JK's Septimus Signus's Outpost.esp
+	[FE:17C] Snazzy Honningbrew Meadery.esp
+	[FE:17D] Snazzy Interiors - JKs Dragonsreach.esp
+	[FE:17E] Catch of the Day.esp
+	[FE:17F] Paintings for inns.esp
+	[FE:180] Paintings for Cities.esp
+	[FE:181] Paintings for npc houses.esp
+	[FE:182] Paintings for Dragonsreach.esp
+	[FE:183] Paintings for Jorrvaskr.esp
+	[FE:184] Paintings for Mistveil Keep.esp
+	[FE:185] Paintings for shops and misc.esp
+	[FE:186] Paintings for the Bards College.esp
+	[FE:187] Paintings for the Palace of Kings.esp
+	[FE:188] Paintings for the Dawnstar Sanctuary.esp
+	[FE:189] Paintings for the Temple of Mara.esp
+	[FE:18A] Paintings for the Temple of Dibella.esp
+	[FE:18B] Paintings for the College of Winterhold.esp
+	[FE:18C] Paintings for the Thieves Guild.esp
+	[FE:18D] Paintings for inns - JK Merged Patch.esp
+	[FE:18E] Paintings for shops and misc - JKs Merged Patch.esp
+	[FE:18F] ThronesExpandedBOS.esp
+	[FE:190] FarmhouseChimneys - USSEP Patch.esp
+	[FE:191] Diverse Farmhouse Chimneys.esp
+	[FE:192] Arboreum - Riften.esp
+	[FE:193] Arboreum - Morthal.esp
+	[FE:194] Arboreum - Dawnstar.esp
+	[FE:195] Arboreum - Markarth.esp
+	[FE:196] Arboreum - Solitude.esp
+	[FE:197] Arboreum - Whiterun.esp
+	[FE:198] Arboreum - Windhelm.esp
+	[FE:199] Arboreum - Falkreath.esp
+	[FE:19A] Arboreum - Winterhold.esp
+	[FE:19B] Arboreum - Settlements.esp
+	[FE:19C] Arboreum - Orc Settlements.esp
+	[FE:19D] Arboreum - Windhelm - Capital Windhelm.esp
+	[FE:19E] Arboreum - Whiterun - Fortified Whiterun.esp
+	[FE:19F] Arboreum - Solitude - Blue Palace Terrace.esp
+	[FE:1A0] Arboreum - Morthal - Great City of Morthal.esp
+	[FE:1A1] Arboreum - Settlements - Skaal Village Overhaul.esp
+	[FE:1A2] Arboreum - Settlements - Great Town of Ivarstead.esp
+	[FE:1A3] Arboreum - Winterhold - Great City of Winterhold.esp
+	[FE:1A4] Arboreum - Settlements - Great City of Rorikstead.esp
+	[FE:1A5] Arboreum - Solitude - Skyfall Blue Palace Courtyard.esp
+	[FE:1A6] Arboreum - Whiterun - Capital Whiterun.esp
+	[FE:1A7] Arboreum - Dawnstar - Great City of Dawnstar.esp
+	[FE:1A8] Arboreum - Falkreath - Great City of Falkreath.esp
+	[FE:1A9] Arboreum - Settlements - Great City of Dragon Bridge.esp
+	[FE:1AA] Arboreum - Settlements - Great Town of Karthwasten.esp
+	[FE:1AB] Arboreum - Winterhold - JK College of Winterhold.esp
+	[FE:1AC] The Great City of Winterhold V4 - Better Occlusion Planes.esp
+	[FE:1AD] The Great Town of Ivarstead - Better Occlusion.esp
+	[FE:1AE] Better Occlusion Planes - Fortified Capital Whiterun.esp
+	[FE:1AF] Skaal Village Overhaul Occlusion Addon.esp
+	[FE:1B0] Great Town of Karthwasten Occlusion addon.esp
+	[FE:1B1] Paintings for Player Homes.esp
+	[FE:1B2] Proudspire Manor - Paintings for player homes - TNF Homes Patch.esp
+	[FE:1B3] TNF Honeyside + Paintings Patch.esp
+	[FE:1B4] Hjerim - Paintings for Player Homes - TNF Homes Patch.esp
+	[FE:1B5] SkyrimHouseRemodel - USSEP.esp
+	[FE:1B6] Unique NVFH - Non Snowy Regions.esp
+	[FE:1B7] Unique NVFH - Snowy Regions.esp
+	[FE:1B8] Ryn's Azura's Shrine.esp
+	[FE:1B9] Ryn's Azura's Shrine - Better Occlusiuon Addon.esp
+	[FE:1BA] Ryn's Bleakwind Basin.esp
+	[FE:1BB] RynGreymoorBasin.esp
+	[FE:1BC] Ryn's Brandy Mug Farm.esp
+	[FE:1BD] Ryn's Broken Tower Redoubt.esp
+	[FE:1BE] Ryn's Crabber's Shanty.esp
+	[FE:1BF] Ryn's Crabber's Shanty - LFFGM Patch.esp
+	[FE:1C0] Ryn's Dragon Mounds AIO.esp
+	[FE:1C1] Mountain LOD Helper - Ryn's Dragon mounds AIO.esp
+	[FE:1C2] Ryn's Dragon Mounds - USSEP.esp
+	[FE:1C3] Ryn's GoldenGlow Estate.esp
+	[FE:1C4] Ryn's HollyFrost and HlaaluFarms.esp
+	[FE:1C5] Ryn's Loreius Farm.esp
+	[FE:1C6] Ryn's Karthspire.esp
+	[FE:1C7] Ryn's Karthspire - USSEP.esp
+	[FE:1C8] Ryn's Lost Valley Redoubt.esp
+	[FE:1C9] Ryn's Lost Valley Redoubt - SLAWF.esp
+	[FE:1CA] Ryn's Lumber Mills.esp
+	[FE:1CB] RLM - Nature of the Wild Lands_Patch.esp
+	[FE:1CC] Ryn's Lund's Hut.esp
+	[FE:1CD] Ryn's Mehrunes Dagon Shrine.esp
+	[FE:1CE] Ryn's Mistwatch Folly.esp
+	[FE:1CF] Ryn's Saarthal.esp
+	[FE:1D0] Ryn's Sarethi Farm.esp
+	[FE:1D1] Ryn's Secunda's Kiss.esp
+	[FE:1D2] Ryn's Standing Stones.esp
+	[FE:1D3] SOI_RynStone.esp
+	[FE:1D4] Ryn's Ustengrav.esp
+	[FE:1D5] Faultier's PBR Shacks, Stockades, Mines.esp
+	[FE:1D6] Vanaheimr - Mines and Caves - PBR.esp
+	[FE:1D7] Imperial Castles of Skyrim.esp
+	[FE:1D8] Imperial Castles - Shadows Over Ilinalta patch.esp
+	[FE:1D9] Imperial Castles - Ryn's Broken Tower Redoubt.esp
+	[FE:1DA] Imperial Castles of Skyrim - JK's Castle Volkihar patch.esp
+	[FE:1DB] Imperial Castles of Skyrim- Lux Orbis patch.esp
+	[FE:1DC] Medieval Towers of Skyrim.esp
+	[FE:1DD] Medieval Castles of Skyrim Patch.esp
+	[FE:1DE] HAG - Occult Cradle Stone Tower.esp
+	[FE:1DF] HAG - Occult Cradle Stone Tower Fixes and Occlusion.esp
+	[FE:1E0] HAG - Occult Orphan Rock.esp
+	[FE:1E1] HAG - Occult Witchmist Grove.esp
+	[FE:1E2] HAG - Occult Witchmist Grove - Ryn's Dragon Mounds AIO Patch.esp
+	[FE:1E3] Orc Exiles - Bilegulch.esp
+	[FE:1E4] Orc Exiles - Rift Watchtower.esp
+	[FE:1E5] Orc Exiles - Rift Watchtower - Imperial Castles Patch.esp
+	[FE:1E6] Orc Exiles - The Cracked Tusk Keep.esp
+	[FE:1E7] Orc Exiles - Cracked Tusk - LFFGM patch.esp
+	[FE:1E8] Orc Exiles - The Cracked Tusk Keep - Imperial Castles Patch.esp
+	[FE:1E9] Orc Strongholds - Dushnikh Yal.esp
+	[FE:1EA] Orc Strongholds - Largashbur.esp
+	[FE:1EB] Orc Strongholds - Largashbur - Better Occlusions.esp
+	[FE:1EC] Orc Strongholds - Mor Khazgur.esp
+	[FE:1ED] Orc Strongholds - Narzulbur.esp
+	[FE:1EE] Reinforced Civil War Camps.esp
+	[FE:1EF] Reinforced Civil War Camps - USSEP Patch.esp
+	[FE:1F0] SoulCairnRuins.esp
+	[FE:1F1] Awful Abandoned Shack.esp
+	[FE:1F2] Brutuish Boulderfall Cave.esp
+	[FE:1F3] Creepy Crawly Cronvangr Cave.esp
+	[FE:1F4] Enigmatic Eldergleam Sanctuary.esp
+	[FE:1F5] Frigid Frostmere Crypt.esp
+	[FE:1F6] Subzero Skytemple Ruins.esp
+	[FE:1F7] Mythical Mzark.esp
+	[FE:1F8] Wicked Wayward Pass.esp
+	[FE:1F9] Woeful Weynon Stones.esp
+	[FE:1FA] Distinguished Dragon Bridge Overlook.esp
+	[FE:1FB] Dreadful Dead Men's Respite.esp
+	[FE:1FC] Gorgeous Giant Camp Compilation - FuzzBeed's Giant Camps.esp
+	[FE:1FD] Gorgeous Giant Camps Compilation - USSEP patch.esp
+	[FE:1FE] Gorgeous Giant Camps Compilation - LFFGM patch.esp
+	[FE:1FF] Gorgeous Giant Camp Compilation - USSEP Patch.esp
+	[FE:200] Harrowing Hamvir Dustman.esp
+	[FE:201] Harrowing Hamvir Dustman - Northern Roads Patch.esp
+	[FE:202] Heretical Haemars Shame.esp
+	[FE:203] Reclusive Reachcliff Cave.esp
+	[FE:204] The Aetherium Wars - Arkngthamz Overhaul.esp
+	[FE:205] Yngvild - A Buried Past.esp
+	[FE:206] Bannermist.esp
+	[FE:207] BleakFallsBarrow.esp
+	[FE:208] BleakTower.esp
+	[FE:209] LOTD - Bleak Falls Barrow Overhaul Patch.esp
+	[FE:20A] Brittleshin.esp
+	[FE:20B] BrokenFang.esp
+	[FE:20C] USSEP - Broken Fang Patch.esp
+	[FE:20D] Embershard.esp
+	[FE:20E] Fort Dunstad.esp
+	[FE:20F] Medieval Towers - Fort Dunstad Patch.esp
+	[FE:210] Fort Greymoor.esp
+	[FE:211] Medieval Towers - Fort Greymoor Patch.esp
+	[FE:212] GraywinterWatch.esp
+	[FE:213] HaltedStream.esp
+	[FE:214] Redoran.esp
+	[FE:215] SilentMoons.esp
+	[FE:216] LOTD - Silent Moons Camp Patch.esp
+	[FE:217] Sunderstone.esp
+	[FE:218] Snowpoint.esp
+	[FE:219] Swindlers.esp
+	[FE:21A] WhiteRiverWatch.esp
+	[FE:21B] Valtheim.esp
+	[FE:21C] Tem's Dungeons - Liar's  Retreat.esp
+	[FE:21D] Diverse Windmill Sails.esp
+	[FE:21E] ACLine_Whiterun.esp
+	[FE:21F] Gorgeous Giant Camps Compilation - Unmarked Location Pack patch.esp
+	[FE:220] Unmarked Locations Pack AIO - LOTD Patch.esp
+	[FE:221] Unmarked Locations Pack AIO - Ryn's Dragon Mounds Patch.esp
+	[FE:222] Unique Border Gates - Fixes.esp
+	[FE:223] LOTD Unique Border Gates Patch.esp
+	[FE:224] WiZkiD Hunter's Camp Overhaul.esp
+	[FE:225] slightly Better Kettles - Camping Kettles.esp
+	[FE:226] Diverse Campfires BOS.esp
+	[FE:227] Diverse Birds Nests BOS.esp
+	[FE:228] Diverse Fences BOS.esp
+	[FE:229] Khajiit Has Tents.esp
+	[FE:22A] Khajiit Has Tents-Animated.esp
+	[FE:22B] Khajiit Has Tents - Fortified Whiterun - Patch.esp
+	[FE:22C] Khajiit Has Tents - Ryn's Whiterun City Limits - Patch.esp
+	[FE:22D] KR2_CrystalSoulGems_ISC_Patch.esp
+	[FE:22E] JS Dragon Claws AE - Legacy of the Dragonborn.esp
+	[FE:22F] JS Dragon Claws AE - Wyrmstooth.esp
+	[FE:230] JS Dragon Claws AE - Skyrim Sewers.esp
+	[FE:231] TMDWinery.esp
+	[FE:232] Smoking Torches And Candles.esp
+	[FE:233] man_DaedricShrines.esp
+	[FE:234] Daedric Shrines AIO Unique Border Gates Patch.esp
+	[FE:235] Skykings Unique Signs.esp
+	[FE:236] Capital Windhelm Expansion - SK Unique Signs Patch.esp
+	[FE:237] Diverse Firewood Piles.esp
+	[FE:238] Diverse WoodChoppingBlocks.esp
+	[FE:239] Diverse Henges.esp
+	[FE:23A] RopeBridgesRemastered_BOS.esp
+	[FE:23B] Snazzy Common Cupboards Dressers and End Tables.esp
+	[FE:23C] Snazzy Common Wardrobes.esp
+	[FE:23D] Snazzy Noble Cupboards.esp
+	[FE:23E] Snazzy Noble Wardrobes.esp
+	[FE:23F] Snazzy Orc Dressers and End Tables.esp
+	[FE:240] Snazzy Upper Cupboards Dressers and End Tables.esp
+	[FE:241] Snazzy Upper Wardrobes.esp
+	[FE:242] DynamicAnimalVariantsPlus.esp
+	[FE:243] DynamicAnimalVariantsPlus_Fluffworks.esp
+	[FE:244] Smaller insects.esp
+	[FE:245] Butterflies.esp
+	[FE:246] ButterfliesUnchained.esp
+	[FE:247] mihailcrowsandravens.esp
+	[FE:248] RLM - Crows and Ravens_Patch.esp
+	[FE:249] Floating Mihail Crows Abandoned Shack FIX.esp
+	[FE:24A] Crow and Raven VR Resize.esp
+	[FE:24B] HAG - Occult Witchmist Grove - Mihail Crows and Ravens Patch.esp
+	[FE:24C] Skaal Village Overhaul - Mihail Crows and Ravens Patch.esp
+	[FE:24D] Capital Windhelm - Mihail Crows Patch.esp
+	[FE:24E] TGT of Ivarstead - Mihail Crows Patch.esp
+	[FE:24F] mihailfrogs.esp
+	[FE:250] VR Frog resize.esp
+	[FE:251] Witcher Horses 2.0.esp
+	[FE:252] Witcher Horses - Animated Carriage Patch.esp
+	[FE:253] Canidae - Pelt Replacer.esp
+	[FE:254] Canidae - Red Wolf Leveled List Addon.esp
+	[FE:255] Canidae - Dynamic Animal Variants SPID patch.esp
+	[FE:256] EVE - Ghost Mechanics and Shaders Restored.esp
+	[FE:257] HagravenSkinShaders.esp
+	[FE:258] Dragon Races of Skyrim.esp
+	[FE:259] Dragon Races of Skyrim - LotD Patch.esp
+	[FE:25A] Dragon Races of Skyrim - Wyrmstooth Patch.esp
+	[FE:25B] Ancient Dragon Fix.esp
+	[FE:25C] betterdragonmelee.esp
+	[FE:25D] Dragon Races of Skyrim - Better and Realistic Dragon Melee Patch.esp
+	[FE:25E] DragonsUseThuum.esp
+	[FE:25F] DragonsUseThuum - Dragon Races of Skyrim Patch.esp
+	[FE:260] Fortified ramp-AI Overhaul-Patch.esp
+	[FE:261] AI Overhaul - USSEP Patch.esp
+	[FE:262] WindhelmSSE-AIOverhaul Patch.esp
+	[FE:263] 3DNPC0.esp
+	[FE:264] 3DNPC1.esp
+	[FE:265] 3DNPC - AI Overhaul patch.esp
+	[FE:266] interesting npcs ILS fix.esp
+	[FE:267] Skyking Signs - Interesting NPCs Patch.esp
+	[FE:268] HAG Cradle Stone Tower - 3DNPC Patch.esp
+	[FE:269] Brittleshin-3DNPCPatch.esp
+	[FE:26A] GreyWinterWatch-3DNPCPatch.esp
+	[FE:26B] Redoran~3DNPCPatch.esp
+	[FE:26C] 3DNPC - Swindlers Den Patch.esp
+	[FE:26D] Ryn's Alchemist Shack 3DNPCs patch.esp
+	[FE:26E] Ryn's Crabber's Shanty Patch 3DNPCs No Subjective Changes.esp
+	[FE:26F] 3DNPC - LAWF patch.esp
+	[FE:270] 3DNPC - Nature of the Wild Lands patch.esp
+	[FE:271] 3DNPC - USSEP patch.esp
+	[FE:272] AI Overhaul - 3DNPC patch.esp
+	[FE:273] Shadows Over Ilinalta - Ryn's Standing Stones AIO patch.esp
+	[FE:274] SMIM - USSEP patch.esp
+	[FE:275] New Guard Recruits.esp
+	[FE:276] NVICO - AI Overhaul Patch.esp
+	[FE:277] NVICO - LOTD Patch.esp
+	[FE:278] 3DNPC - HPH Patch.esp
+	[FE:279] LOTD - HPH Patch.esp
+	[FE:27A] Bijin - UCMT.esp
+	[FE:27B] RevampedSeranaReplacer.esp
+	[FE:27C] Sanguis Noxius - SerketHetyt's Harkon & Valerica Overhaul.esp
+	[FE:27D] Project ja-Kha'jay- Khajiit Diversity.esp
+	[FE:27E] JKJ - 3DNPC.esp
+	[FE:27F] Children of the Pariah.esp
+	[FE:280] CotP - AIO Patch.esp
+	[FE:281] CotP-USSEP Patch.esp
+	[FE:282] Children of the Hist.esp
+	[FE:283] TheGiftOfSaturalia_RS_Patch.esp
+	[FE:284] RSC 3DNPC Patch.esp
+	[FE:285] RSC Solitude Docks Patch.esp
+	[FE:286] RSC WT Patch.esp
+	[FE:287] RSChildren + AI Overhaul Patch.esp
+	[FE:288] RSChildren - Riften Extension.esp
+	[FE:289] COW_RS_Patch.esp
+	[FE:28A] The Heart of Dibella QE - RS Children Patch.esp
+	[FE:28B] RSChildren - Amber Guard.esp
+	[FE:28C] Hvislharan - RSChildren.esp
+	[FE:28D] RSChildren - Laintar Dale.esp
+	[FE:28E] Neugrad - RSChildren.esp
+	[FE:28F] RSChildren - Reich Corigate.esp
+	[FE:290] Shadows over Ilinalta - RS Children.esp
+	[FE:291] RSChildren - Stonehills.esp
+	[FE:292] Children of the North.esp
+	[FE:293] Brows for High Poly Head.esp
+	[FE:294] Beards of Power.esp
+	[FE:295] Vanilla hair remake SMP NPCs.esp
+	[FE:296] Vanilla hair remake SMP.esp
+	[FE:297] Vanilla hair remake_Unlocked.esp
+	[FE:298] BetterArgonianHorns.esp
+	[FE:299] CBBE.esp
+	[FE:29A] HIMBO.esp
+	[FE:29B] RaceMenuMorphsHIMBO.esp
+	[FE:29C] 3BBB.esp
+	[FE:29D] SOSPhysicsManager.esp
+	[FE:29E] OBody.esp
+	[FE:29F] Sentinel.esp
+	[FE:2A0] Sentinel - City Guards.esp
+	[FE:2A1] Sentinel - Priests and Acolytes.esp
+	[FE:2A2] Sentinel Bodyslide.esp
+	[FE:2A3] DIS_Heavy_Legion.esp
+	[FE:2A4] Fine Clothes Variations.esp
+	[FE:2A5] Miner Clothes Variations.esp
+	[FE:2A6] Merchant Clothes Variations.esp
+	[FE:2A7] Barkeeper Clothing Variations.esp
+	[FE:2A8] Monk and Priest Robes Variations.esp
+	[FE:2A9] Civil War Battlemage Armors.esp
+	[FE:2AA] Court Wizard Robes Variations.esp
+	[FE:2AB] ForswornVarietyArmorPack.esp
+	[FE:2AC] RMB SPID - Forsworn Fashion.esp
+	[FE:2AD] evgnnsmpaccessories.esp
+	[FE:2AE] ReversedDaggers VR.esp
+	[FE:2AF] AI Overhaul - Relationship Dialogue Overhaul Patch.esp
+	[FE:2B0] Bandit Lines Expansion.esp
+	[FE:2B1] Brawl Lines Expansion.esp
+	[FE:2B2] Chatty NPCs.esp
+	[FE:2B3] Civil War Lines Expansion.esp
+	[FE:2B4] Collision Dialogue Overhaul.esp
+	[FE:2B5] Extended Bandit Dialogue.esp
+	[FE:2B6] Extended Guard Dialogue.esp
+	[FE:2B7] Falmer Servant Lines Expansion.esp
+	[FE:2B8] Forsworn and Thalmor Lines Expansion.esp
+	[FE:2B9] Shouts of Stallholders.esp
+	[FE:2BA] Vampire Lines Expansion.esp
+	[FE:2BB] SeranaDialogueExpansion.esp
+	[FE:2BC] FDE Aela.esp
+	[FE:2BD] FDE Aela Part 2.esp
+	[FE:2BE] FDE Aela Vanilla Combat Block.esp
+	[FE:2BF] FDE Aranea.esp
+	[FE:2C0] FDE Borgakh.esp
+	[FE:2C1] FDE Brelyna.esp
+	[FE:2C2] FDE Camilla.esp
+	[FE:2C3] FDE Eola.esp
+	[FE:2C4] FDE Faendal.esp
+	[FE:2C5] FDE Faralda.esp
+	[FE:2C6] FDE Erik.esp
+	[FE:2C7] FDE Illia.esp
+	[FE:2C8] FDE Jenassa.esp
+	[FE:2C9] FDE Jenassa Part 2.esp
+	[FE:2CA] FDE Jordis.esp
+	[FE:2CB] FDE Lydia.esp
+	[FE:2CC] FDE Mjoll.esp
+	[FE:2CD] FDE Rayya.esp
+	[FE:2CE] FDE Roggi.esp
+	[FE:2CF] FDE Sapphire.esp
+	[FE:2D0] FDE Uthgerd.esp
+	[FE:2D1] FDE Ysolda.esp
+	[FE:2D2] IDE Stormcloaks.esp
+	[FE:2D3] IDE Whiterun.esp
+	[FE:2D4] OStim.esp
+	[FE:2D5] OSSO.esp
+	[FE:2D6] OCum.esp
+	[FE:2D7] OStimNPCs.esp
+	[FE:2D8] OStim Romance.esp
+	[FE:2D9] OStimStartScenePowers.esp
+	[FE:2DA] AnubAnimObj.esp
+	[FE:2DB] AnubAnimObjAdaptedFurniture.esp
+	[FE:2DC] SLALAnimObjBillyy.esp
+	[FE:2DD] SLAL_AnimationsByLeito.esp
+	[FE:2DE] NibblesAnimObjects.esp
+	[FE:2DF] SexLab-AmorousAdventures - Script Fix.esp
+	[FE:2E0] CurseBrideFix.esp
+	[FE:2E1] AA_OStim_Sequences.esp
+	[FE:2E2] AmorousPlayerDialogueRewritten.esp
+	[FE:2E3] AAOstimSequenceAndRewrittenPatch.esp
+	[FE:2E4] AA_OStim_Sequences-Vampire_Fix_Patch.esp
+	[FE:2E5] AA Player Dialogue Rewritten for ostim sa patch.esp
+	[FE:2E6] Extended Encounters.esp
+	[FE:2E7] BetterQuestObjectives.esp
+	[FE:2E8] BetterQuestObjectives - NilheimQE  Patch.esp
+	[FE:2E9] BetterQuestObjectives - HouseOfHorrors Patch.esp
+	[FE:2EA] BetterQuestObjectives - LOTD Patch.esp
+	[FE:2EB] BetterQuestObjectives-PaarExpansion Patch.esp
+	[FE:2EC] Missives - AI Overhaul patch.esp
+	[FE:2ED] Missives - Quest Edits for Unique Missive Boards.esp
+	[FE:2EE] Diverse Missives Boards BOS.esp
+	[FE:2EF] missiveriftenpatch.esp
+	[FE:2F0] Missives - Solstheim.esp
+	[FE:2F1] Missives - Wyrmstooth.esp
+	[FE:2F2] Headhunter - Bounties Redone.esp
+	[FE:2F3] BountiesRedone_Missives_Solstheim.esp
+	[FE:2F4] BountiesRedone_Missives_Wyrmstooth.esp
+	[FE:2F5] BountiesRedone_MissivesExtension.esp
+	[FE:2F6] Environs - Abandoned Abodes.esp
+	[FE:2F7] Environs - Hroggars House.esp
+	[FE:2F8] Environs - Kolskeggr.esp
+	[FE:2F9] Environs - Riften Warehouse.esp
+	[FE:2FA] Environs - Greenwood Shack.esp
+	[FE:2FB] Environs - Tundra Farmhouse.esp
+	[FE:2FC] Environs - Shrines of Talos.esp
+	[FE:2FD] SensibleBribes.esp
+	[FE:2FE] Smart_NPC_Potions.esp
+	[FE:2FF] Immersive Speech Dialogues.esp
+	[FE:300] Immersive Rejections.esp
+	[FE:301] ImmersiveReading.esp
+	[FE:302] NPCs_Wear_Amulets_Of_Mara.esp
+	[FE:303] Open World Loot.esp
+	[FE:304] SIMP.esp
+	[FE:305] ThrowStuff.esp
+	[FE:306] Alchemist's Arsenal.esp
+	[FE:307] btl.esp
+	[FE:308] Burn Those Books.esp
+	[FE:309] CoinPursesExplode.esp
+	[FE:30A] Cooking with Fire.esp
+	[FE:30B] Flammable Alcohol.esp
+	[FE:30C] Fires Hurt - OIF.esp
+	[FE:30D] Melt The Ice.esp
+	[FE:30E] cut the wheat.esp
+	[FE:30F] Emergency Firewood.esp
+	[FE:310] Aetherius.esp
+	[FE:311] Mundus.esp
+	[FE:312] MundusUSSEP.esp
+	[FE:313] Subzero Skytemple Ruins - Mysticism.esp
+	[FE:314] Pilgrim - Daedric Shrines Patch.esp
+	[FE:315] AdamantBard.esp
+	[FE:316] Adamant_T&B_Patch.esp
+	[FE:317] Adamant Tweaks for ADXP.esp
+	[FE:318] Adamant Tweaks for ADXP and VR - Bard Addon.esp
+	[FE:319] Ascension.esp
+	[FE:31A] Gourmet.esp
+	[FE:31B] GourmetMysticism.esp
+	[FE:31C] GourmetAdamantBard.esp
+	[FE:31D] Sorcerer - The Great City of Winterhold Patch.esp
+	[FE:31E] Sorcerer - JK CoW Patch.esp
+	[FE:31F] Artificer.esp
+	[FE:320] Artificer - USSEP.esp
+	[FE:321] ArtificerXav.esp
+	[FE:322] SunAffectsNPCVampires.esp
+	[FE:323] SunAffectsNPCVampires - ExcludeFriendlies.esp
+	[FE:324] CoverYourHead - SunAffectsVampires.esp
+	[FE:325] Scion.esp
+	[FE:326] CoverYourHead - Scion.esp
+	[FE:327] Manbeast.esp
+	[FE:328] MBW Dragon Souls to Perk Points - v3-2.esp
+	[FE:329] Natural Learning.esp
+	[FE:32A] Arclight.esp
+	[FE:32B] Arclight - Adamant Patch.esp
+	[FE:32C] Bloodmoon.esp
+	[FE:32D] Desecration.esp
+	[FE:32E] Desecration - Adamant Patch.esp
+	[FE:32F] Lunaris.esp
+	[FE:330] Lunaris - Adamant Patch.esp
+	[FE:331] Natura.esp
+	[FE:332] Natura - Adamant Patch.esp
+	[FE:333] Stellaris.esp
+	[FE:334] Stellaris - Adamant Patch.esp
+	[FE:335] Vulcano.esp
+	[FE:336] Vulcano - Adamant Patch.esp
+	[FE:337] GuidingLight.esp
+	[FE:338] NPC Spell Variance.esp
+	[FE:339] NPC Spell Variance Assets.esp
+	[FE:33A] Plague - Poison Spells.esp
+	[FE:33B] FleshFX.esp
+	[FE:33C] Adamant - FleshFX Patch.esp
+	[FE:33D] Mysticism_FleshFX_Patch.esp
+	[FE:33E] FEC.esp
+	[FE:33F] Vibrant weapons EAE.esp
+	[FE:340] VAEReborn.esp
+	[FE:341] VAER_Artificer_Patch.esp
+	[FE:342] PSI.esp
+	[FE:343] Frost Meshes Patch.esp
+	[FE:344] SkyTactics - Dynamic Combat Styles.esp
+	[FE:345] BladeAndBlunt.esp
+	[FE:346] BBNoSwimCost.esp
+	[FE:347] BBNoSneakCost.esp
+	[FE:348] BBNoJumpCost.esp
+	[FE:349] Realistic AI Detection 3 - Medium Interior, Medium Exterior.esp
+	[FE:34A] NPCs Take Cover.esp
+	[FE:34B] Scared of Shootings.esp
+	[FE:34C] NPCs React To Necromancy.esp
+	[FE:34D] NPCs React To Invisibility.esp
+	[FE:34E] NPCsReactToFrenzy.esp
+	[FE:34F] DF - Official Creature Pack.esp
+	[FE:350] DF - Official Humanoid Pack.esp
+	[FE:351] DF - Xtudo Creature Pack - Canidae - A Wolf Replacer.esp
+	[FE:352] Precision Physic Bodies.esp
+	[FE:353] Next-Gen Decapitations.esp
+	[FE:354] Sanguine Symphony.esp
+	[FE:355] Sanguine Symphony - Sound Patch.esp
+	[FE:356] CIF - Creature Patch.esp
+	[FE:357] Accuracy - MCM.esp
+	[FE:358] Ricochet Framework - MCM.esp
+	[FE:359] Broken Feathers.esp
+	[FE:35A] Dirt and Blood - Dynamic Visuals.esp
+	[FE:35B] Dirt and Blood - Less Dirty Professions.esp
+	[FE:35C] Dirt and Blood - Shader Tweak.esp
+	[FE:35D] Infinite Sprinting Out of Combat.esp
+	[FE:35E] Ivy - Whiterun - Well Overhaul - SunHelm Patch.esp
+	[FE:35F] Smart_NPC_Potions_-_SunHelm_Patch.esp
+	[FE:360] SunHelm_3DNPC.esp
+	[FE:361] SunHelm_Wyrmstooth.esp
+	[FE:362] evgCLAMBER.esp
+	[FE:363] Use Those Blankets.esp
+	[FE:364] Use Those Blankets - Campfire Patch.esp
+	[FE:365] Sleeping Expanded.esp
+	[FE:366] SolitudeThroneFix_BOS.esp
+	[FE:367] Embers XD - Torches Cast Shadows.esp
+	[FE:368] Embers XD - Fire Magick Add-On.esp
+	[FE:369] Embers XD - Patch - Remove Snow.esp
+	[FE:36A] Embers XD - Patch - TNF Skyrim House Remodel.esp
+	[FE:36B] Embers XD - Patch - Capital Windhelm Expansion.esp
+	[FE:36C] Embers XD - Patch - Campfire.esp
+	[FE:36D] Embers XD - Patch - JK's Belethor's General Goods.esp
+	[FE:36E] Embers XD - Patch - JKs Dragonsreach.esp
+	[FE:36F] Embers XD - Patch - Legacy of the Dragonborn.esp
+	[FE:370] Embers XD - Patch - SunHelm Survival.esp
+	[FE:371] EmbersXD-Campfire Patch.esp
+	[FE:372] betterdragonbreath24.esp
+	[FE:373] DragonsUseThuum - Better Dragon Breath Patch.esp
+	[FE:374] Dragon Races of Skyrim - DragonsUseThuum-betterdragonbreath24 Patch.esp
+	[FE:375] CS Light.esp
+	[FE:376] Lux Orbis.esp
+	[FE:377] Riverwood Addon Standalone - Lux Orbis.esp
+	[FE:378] Ivy - Whiterun Exterior Addon - Lux Orbis Patch.esp
+	[FE:379] Ivy - Riverwood Smelter Addon - Lux Orbis Patch.esp
+	[FE:37A] Lux Orbis - Medieval Towers patch.esp
+	[FE:37B] Ivy - Whiterun - Well Overhaul - Normal Lantern - Lux Orbis Patch.esp
+	[FE:37C] Lux Orbis - USSEP patch.esp
+	[FE:37D] Lux Orbis - Embers XD patch.esp
+	[FE:37E] Lux - SLaWF patch.esp
+	[FE:37F] Lux - No grass in caves patch.esp
+	[FE:380] Lux - Even Brighter Templates Houses only.esp
+	[FE:381] Lux - Brighter interior nights.esp
+	[FE:382] Lux - Medieval Towers patch.esp
+	[FE:383] Lux - USSEP patch.esp
+	[FE:384] Lux - Brighter Templates.esp
+	[FE:385] Crossroads of Skyrim.esp
+	[FE:386] Crossroads of Skyrim - Lux Orbis.esp
+	[FE:387] Helios_Lux.esp
+	[FE:388] Helios_Azurite III.esp
+	[FE:389] Helios_Azurite III_Bright.esp
+	[FE:38A] Helios_Azurite III_Seasonal.esp
+	[FE:38B] Helios_Lux_ JK's Temple of Divines.esp
+	[FE:38C] RemoveInteriorFog.esp
+	[FE:38D] QwibNewLanterns.esp
+	[FE:38E] QwibNewLantern_ISL.esp
+	[FE:38F] DBM_JKDrunken_Patch.esp
+	[FE:390] DBM_Adamant_Patch.esp
+	[FE:391] DBM_SkyrimSewers_Patch.esp
+	[FE:392] LOTD_TCC_SkyrimSewers.esp
+	[FE:393] JS_DBM_SkyrimSewers_Patch.esp
+	[FE:394] DBM_RuinsClutterImproved_Patch.esp
+	[FE:395] DBM_NewLegion_Patch.esp
+	[FE:396] DBM_TradeBarter_Patch.esp
+	[FE:397] DBM_ISC_Patch.esp
+	[FE:398] DBM_JKWarmaidens_Patch.esp
+	[FE:399] DBM_Missives_Patch.esp
+	[FE:39A] DBM_Wyrmstooth_Patch.esp
+	[FE:39B] LOTD_TCC_Wyrmstooth.esp
+	[FE:39C] JS_DBM_Wyrmstooth_Patch.esp
+	[FE:39D] DBM_QuaintRavenRock_Patch.esp
+	[FE:39E] DBM_JKArcadia_Patch.esp
+	[FE:39F] DBM_JKBannered_Patch.esp
+	[FE:3A0] DBM_JKBelethor_Patch.esp
+	[FE:3A1] DBM_JKDragonsreach_Patch.esp
+	[FE:3A2] DBM_RBB_Patch.esp
+	[FE:3A3] DBM_RSChildren_Patch.esp
+	[FE:3A4] DBM_SMIM_Patch.esp
+	[FE:3A5] DBM_Vigilant_Patch.esp
+	[FE:3A6] LOTD_TCC_Vigilant.esp
+	[FE:3A7] DBM_3DNPC_Patch.esp
+	[FE:3A8] LOTD_TCC_3DNPC.esp
+	[FE:3A9] Wyrmstooth Dragonborn Compatibility Patch.esp
+	[FE:3AA] Revoiced USSEP.esp
+	[FE:3AB] RevoicedSkyP NPCsReactToNecro.esp
+	[FE:3AC] RevoicedSkyp SkyrimsGotTalent.esp
+	[FE:3AD] RevoicedSkyp Immersive Rejections.esp
+	[FE:3AE] RevoicedSkyp NPCsReactToInvis.esp
+	[FE:3AF] RevoicedSkyp Sleeping Expanded.esp
+	[FE:3B0] RevoicedSkyp BrawlLinesExpansion.esp
+	[FE:3B1] RevoicedSkyp RDOPatch.esp
+	[FE:3B2] Witcher Horse Expansion - Stendarr Rising compability patch.esp
+	[FE:3B3] TGCF-Missives.esp
+	[FE:3B4] 3DNPC - TGV Old Hroldan patch.esp
+	[FE:3B5] Great Village of Old Hroldan - USSEP Patch.esp
+	[FE:3B6] Great Village of Old Hroldan - Embers XD [XD ESP] Patch.esp
+	[FE:3B7] Great Village of Old Hroldan - Landscape and Water Fixes Patch.esp
+	[FE:3B8] Great Village of Old Hroldan - AI Overhaul Patch.esp
+	[FE:3B9] TGV Darkwater Crossing - Landscape and Grass Patch.esp
+	[FE:3BA] Nightgate Inn Revived - 3DNPC.esp
+	[FE:3BB] Nightgate Inn Revived - Lux Orbis.esp
+	[FE:3BC] Nightgate Inn Revived - AI Overhaul.esp
+	[FE:3BD] Nightgate Inn Revived - Embers XD.esp
+	[FE:3BE] Nightgate Inn Revived - Legacy of the Dragonborn.esp
+	[FE:3BF] Lux - Nightgate Inn Revived patch.esp
+	[FE:3C0] Great Town of Ivarstead - Nature of the Wild Lands patch.esp
+	[FE:3C1] Great Town of Ivarstead - Landscape and Water Fixes Patch.esp
+	[FE:3C2] Great Town of Ivarstead - AI Overhaul Patch.esp
+	[FE:3C3] Great Town of Ivarstead - 3DNPC Patch.esp
+	[FE:3C4] Great Town of Ivarstead - Children of the North Wind patch.esp
+	[FE:3C5] Great Town of Ivarstead - Embers XD Patch.esp
+	[FE:3C6] Great Town of Ivarstead - Farmhouse Chimneys patch.esp
+	[FE:3C7] Great Town of Ivarstead - Landscape Grass Patch.esp
+	[FE:3C8] Great Town of Ivarstead - LOTD Patch.esp
+	[FE:3C9] Great Town of Karthwasten - Farmhouse Chimneys patch.esp
+	[FE:3CA] Great Town of Karthwasten - Landscape and Water Fixes Patch.esp
+	[FE:3CB] Great Town of Karthwasten - USSEP Patch.esp
+	[FE:3CC] Great Town of Karthwasten - 3DNPC Patch.esp
+	[FE:3CD] Great Town of Karthwasten - AI Overhaul Patch.esp
+	[FE:3CE] Great Town of Karthwasten - Nature of the Wild Lands patch.esp
+	[FE:3CF] Great Village of Kynesgrove - AI Overhaul Patch.esp
+	[FE:3D0] Great Village of Kynesgrove - 3DNPC Patch.esp
+	[FE:3D1] Great Village of Kynesgrove - Embers XD [XD ESP] Patch.esp
+	[FE:3D2] Great Village of Kynesgrove - Landscape and Water Fixes Patch.esp
+	[FE:3D3] Great Village of Kynesgrove - LOTD Patch.esp
+	[FE:3D4] Great Village of Kynesgrove - RS Children Patch.esp
+	[FE:3D5] JKs Markarth Outskirts - LFfGM patch.esp
+	[FE:3D6] JKs Markarth Outskirts - Lux Orbis patch.esp
+	[FE:3D7] JKs Markarth Outskirts - Nature of the Wild Lands patch.esp
+	[FE:3D8] JKs Markarth Outskirts - LotD patch.esp
+	[FE:3D9] JKs Markarth Outskirts - Witcher Horses patch.esp
+	[FE:3DA] Fortified Morthal.esp
+	[FE:3DB] Fortified Morthal - Missives Patch.esp
+	[FE:3DC] Arboreum - Morthal - Fortified Morthal.esp
+	[FE:3DD] Fortified Morthal - AI Overhaul Patch.esp
+	[FE:3DE] Fortified Morthal - The Great City of Morthal Patch.esp
+	[FE:3DF] Fortified Morthal - Farmhouse Chimney Patch.esp
+	[FE:3E0] Fortified Morthal - Environs - Hroggar's House Patch.esp
+	[FE:3E1] Fortified Morthal - Mihail's Crows and Ravens Patch.esp
+	[FE:3E2] Fortified Morthal - Environs - Abandoned Abodes Patch.esp
+	[FE:3E3] Fortified Morthal - Nature of the Wild Lands Patch.esp
+	[FE:3E4] Fortified Morthal - The Great City of Morthal - Nature of the Wild Lands Patch.esp
+	[FE:3E5] GG's Thieves Guild HQ - LOTD patch.esp
+	[FE:3E6] GG's Thieves Guild HQ - USSEP Patch.esp
+	[FE:3E7] GG's Thieves Guild Headquarters Lux patch.esp
+	[FE:3E8] GG's Thieves Guild HQ - Environs Abandoned Abodes patch.esp
+	[FE:3E9] Faendal Home Overhaul - Gates of Riverwood.esp
+	[FE:3EA] Ivy - Riverwood Windmill Garden - Nature of the Wild Lands.esp
+	[FE:3EB] Ivarstead Well Addon - The Great Town of Ivarstead Patch.esp
+	[FE:3EC] Ivy - Riverwood Windmill Garden - Lux Patch.esp
+	[FE:3ED] Gates of Riverwood - Lux Orbis Patch.esp
+	[FE:3EE] Ivy - Riverwood Well - Lux Orbis Patch.esp
+	[FE:3EF] Gates of Riverwood - Northern Road Patch.esp
+	[FE:3F0] Faendal Home Overhaul - Nature of the Wild Lands Patch.esp
+	[FE:3F1] Faendal Home Overhaul - Embers XD Patch.esp
+	[FE:3F2] Faendal Home Overhaul - Lux Patch.esp
+	[FE:3F3] Faendal Home Overhaul - Lux Orbis Patch.esp
+	[FE:3F4] Ivy - Riverwood Windmill Garden - Lux Orbis Patch.esp
+	[FE:3F5] Ivarstead Well Addon - Lux Orbis Patch.esp
+	[FE:3F6] Ivarstead Well Addon - SunHelm Patch.esp
+	[FE:3F7] Ivarstead Well Addon - The Great Town of Ivarstead - SunHelm Patch.esp
+	[FE:3F8] Ivarstead Well Addon - The Great Town of Ivarstead - Lux Orbis Patch.esp
+	[FE:3F9] Ivy - Riverwood Well - SunHelm Patch.esp
+	[FE:3FA] Ivy - Riverwood Windmill Garden - AI Overhaul Patch.esp
+	[FE:3FB] Ivy - Riverwood Windmill Garden - USSEP Patch.esp
+	[FE:3FC] Riverwood Bridge Replacer - Lux Orbis Patch.esp
+	[FE:3FD] Ryn's Alvor's House - USSEP patch.esp
+	[FE:3FE] Ryn's Sven's House - Embers XD patch.esp
+	[FE:3FF] Ryn's Alvor's House - Embers XD patch.esp
+	[FE:400] Ryn's Alvor's House - LOTD patch.esp
+	[FE:401] Lux - Ryn's Gerdur's House patch.esp
+	[FE:402] Lux - Ryn's Sven's House patch.esp
+	[FE:403] Ryn's Gerdur's House - USSEP patch.esp
+	[FE:404] Ryn's Gerdur's House - LOTD patch.esp
+	[FE:405] Ryn's Sven's House - LOTD patch.esp
+	[FE:406] Great Town of Shor's Stone - AI Overhaul Patch.esp
+	[FE:407] Great Town of Shor's Stone - 3DNPC Patch.esp
+	[FE:408] Great Town of Shor's Stone - Embers XD [XD ESP] Patch.esp
+	[FE:409] Great Town of Shor's Stone - RS Children Patch.esp
+	[FE:40A] Great Town of Shor's Stone - USSEP Patch.esp
+	[FE:40B] BluePalaceTerrace-LegacyOfTheDragonborn-Patch.esp
+	[FE:40C] BluePalaceTerrace-LotD-Patch - Fixes.esp
+	[FE:40D] Blue Palace Terrace - Animated Armoury patch.esp
+	[FE:40E] Blue Palace Terrace - 3DNPC patch.esp
+	[FE:40F] Blue Palace Terrace - LOTD patch.esp
+	[FE:410] Skyfalls BP Courtyard - Drengins BP Terrace Patch.esp
+	[FE:411] Elis Skaal Village Overhaul - USSEP Patch.esp
+	[FE:412] Elis Skaal Village Overhaul - AIO Patch.esp
+	[FE:413] Elis Skaal Village Overhaul - Embers XD Patch.esp
+	[FE:414] Elis Skaal Village Overhaul - LOTD Patch.esp
+	[FE:415] Quaint Raven Rock - Better Dynamic Ash.esp
+	[FE:416] Quaint Raven Rock - Embers XD [XD ESP] Patch.esp
+	[FE:417] Quaint Raven Rock - AI Overhaul Patch.esp
+	[FE:418] Quaint Raven Rock - USSEP Patch.esp
+	[FE:419] AIO - CWrE Patch.esp
+	[FE:41A] Nature of the Wild Lands - Capital Whiterun patch.esp
+	[FE:41B] SurWR - LFfGM patch.esp
+	[FE:41C] JKs Drunken Huntsman - CWrE Patch.esp
+	[FE:41D] Ryns Whiterun City Limits - Iggath Patch.esp
+	[FE:41E] Ryns Whiterun City Limits - Capital Whiterun patch.esp
+	[FE:41F] Ryns Whiterun City Limits - Landscape Fixes for Grass Mods patch.esp
+	[FE:420] Ryn's Whiterun City Limits - Capital Whiterun - LFfGM patch.esp
+	[FE:421] Ryns Whiterun City Limits - LAWF Patch.esp
+	[FE:422] Ryns Whiterun City Limits - LOTD Patch.esp
+	[FE:423] Ryns Whiterun City Limits - Nature of the Wild Lands patch.esp
+	[FE:424] Ryn's Whiterun City Limits - Capital Whiterun_NotWL patch.esp
+	[FE:425] Ryns Whiterun City Limits - Skyrim Sewers patch.esp
+	[FE:426] Ryns Whiterun City Limits - Capital Whiterun + SSewers patch.esp
+	[FE:427] Ryns Whiterun City Limits - Windmill placement fix.esp
+	[FE:428] Ryn's_Whiterun_City_Limits_Ryn's_Bleakwind_Basin_Patch.esp
+	[FE:429] TGC Winterhold - Missives patch.esp
+	[FE:42A] TGC Winterhold - LAWF Patch.esp
+	[FE:42B] TGC Winterhold - Embers XD patch.esp
+	[FE:42C] TGC Winterhold - AI Overhaul patch.esp
+	[FE:42D] TGC Winterhold - COW Quest Expansion Patch.esp
+	[FE:42E] TGC Winterhold - 3DNPC patch.esp
+	[FE:42F] TGC Winterhold - Animated Armoury patch.esp
+	[FE:430] TGC Winterhold - Farmhouse Chimneys patch.esp
+	[FE:431] TGC Winterhold - JKs CoW Patch.esp
+	[FE:432] TGC Winterhold - RS Children patch.esp
+	[FE:433] TGC Winterhold - Snazzy Interiors - Winterhold Kraldars House patch.esp
+	[FE:434] TGC Winterhold - LOTD patch.esp
+	[FE:435] Orc Exiles - Bilegulch Fixes.esp
+	[FE:436] Orc Exiles - Bilegulch - 3DNPCs patch.esp
+	[FE:437] Orc Exiles - Bilegulch - Ryn's Lost Valley Redoubt patch.esp
+	[FE:438] Orc Exiles - Bilegulch - Embers XD patch.esp
+	[FE:439] Orc Exiles - Bilegulch - LFFGM patch.esp
+	[FE:43A] Orc Exiles - Bilegulch - USSEP patch.esp
+	[FE:43B] Nature of The Wild Lands - Orc Exiles Bilegulch Patch.esp
+	[FE:43C] Ryn's Standing Stones - Landscape Patch.esp
+	[FE:43D] Ryn's Standing Stones - Landscape and Water Fixes Patch.esp
+	[FE:43E] Ryn's Standing Stones - LOTD Patch.esp
+	[FE:43F] Ryn's Standing Stones - USSEP patch.esp
+	[FE:440] Seasonal Alchemy - Ryn's Skyrim addon.esp
+	[FE:441] Ryn's Bleakwind Basin - TOTS patch.esp
+	[FE:442] Ryn's Azura's Shrine - 3DNPC patch.esp
+	[FE:443] Ryn's Lund's Hut - LOTD patch.esp
+	[FE:444] Nature of the Wild Lands - Ryn's Karthspire patch.esp
+	[FE:445] Ryn's Lost Valley Redoubt - LOTD patch.esp
+	[FE:446] Nature of the Wild Lands - Ryn's Snazzy Last Vigil patch.esp
+	[FE:447] Ryn's Goldenglow Estate - USSEP patch.esp
+	[FE:448] Nature of the Wild Lands - Ryn's Saarthal patch.esp
+	[FE:449] Nature of the Wild Lands - Ryn's Mistwatch Folly patch.esp
+	[FE:44A] Nature of the Wild Lands - Ryn's Broken Tower Redoubt patch.esp
+	[FE:44B] Ryn's Ustengrav - USSEP patch.esp
+	[FE:44C] Ryn's Lumber Mills - LAWF patch.esp
+	[FE:44D] Ryn's Alchemists Shack - Vigilant patch.esp
+	[FE:44E] Nature of the Wild Lands - Ryn' Lost Valley Redoubt patch.esp
+	[FE:44F] Nature of the Wild Lands - Ryn's Goldenglow Estate patch.esp
+	[FE:450] Nature of the Wild Lands - Ryn's Western Watchtower patch.esp
+	[FE:451] Ryn's Karthspire - LAWF patch.esp
+	[FE:452] Ryn's Anise's Cabin - USSEP patch.esp
+	[FE:453] Ryn's Goldenglow Estate - LAWF patch.esp
+	[FE:454] Ryn's Lumber Mills - USSEP patch.esp
+	[FE:455] Ryn's Lund's Hut - USSEP patch.esp
+	[FE:456] Ryn's Saarthal - USSEP_USMP patch.esp
+	[FE:457] Ryn's Western Watchtower - USSEP patch.esp
+	[FE:458] Children of the North Wind - BDS.esp
+	[FE:459] Children of the Northwind - Pilgrim Daedric Shrines AIO.esp
+	[FE:45A] Children of the North Wind - HAG Occult Orphan Rock Patch.esp
+	[FE:45B] Children of the North Wind - Northern Roads Patch.esp
+	[FE:45C] Children of the North Wind - Lux Orbis Patch.esp
+	[FE:45D] Children of the North Wind - Ryn's Standing Stones Patch.esp
+	[FE:45E] Children of the North Wind - Great Town Of Ivarstead Patch.esp
+	[FE:45F] Children of the North Wind - Landscape & Water Fixes Patch.esp
+	[FE:460] Children of the North Wind - LFFGM Patch.esp
+	[FE:461] Children of the North Wind - Lux Patch.esp
+	[FE:462] Children of the North Wind - USSEP Patch.esp
+	[FE:463] Orc Strongholds - Narzulbur - Pilgrim - Daedric Shrines patch.esp
+	[FE:464] Orc Strongholds - Mor Khazgur - 3DNPCs patch.esp
+	[FE:465] Orc Strongholds - Mor Khazgur - Pilgrim - Daedric Shrines patch.esp
+	[FE:466] Orc Strongholds - Dushnikh Yal - LFFGM patch.esp
+	[FE:467] Orc Strongholds - Dushnikh Yal - Pilgrim - Daedric Shrines patch.esp
+	[FE:468] Orc Strongholds - Largashbur - Daedric Shrines - Pilgrim patch.esp
+	[FE:469] Orc Strongholds - Largashbur - LFFGM patch.esp
+	[FE:46A] JKs Dragonsreach - AI Overhaul.esp
+	[FE:46B] JKs Understone Keep - 3DNPC.esp
+	[FE:46C] JKs Bee and Barb - Vigilant patch.esp
+	[FE:46D] JKs Belethors General Goods - AI Overhaul Patch.esp
+	[FE:46E] JKs Ragged Flagon - Embers XD Patch.esp
+	[FE:46F] JKs Sleeping Giant Inn - Embers XD Patch.esp
+	[FE:470] JKs Winking Skeever - 3DNPC Patch.esp
+	[FE:471] JKs Hags Cure - AI Overhaul Patch.esp
+	[FE:472] JKs New Gnisis Cornerclub - 3DNPC Patch.esp
+	[FE:473] JKs Temple of the Divines - Nature of the Wild Landspatch.esp
+	[FE:474] JKs Sadris Used Wares - Rugnarok patch.esp
+	[FE:475] JKs Candlehearth Hall - Rugnarok patch.esp
+	[FE:476] JKs Bits and Pieces - USSEP Patch.esp
+	[FE:477] JKs Understone Keep - USSEP patch.esp
+	[FE:478] JKs Temple of Talos - 3DNPC patch.esp
+	[FE:479] JKs Belethors General Goods - Rugnarok patch.esp
+	[FE:47A] JKs Arcadias Cauldron - USSEP Patch.esp
+	[FE:47B] JKs Haelgas Bunkhouse - 3DNPC Patch.esp
+	[FE:47C] JKs Dragonsreach - Rudy HQ Miscellaneous Patch.esp
+	[FE:47D] JKs Bee and Barb - 3DNPC Patch.esp
+	[FE:47E] JKs Temple of Mara - 3DNPC Patch.esp
+	[FE:47F] JKs Understone Keep - AI Overhaul patch.esp
+	[FE:480] JKs Bits and Pieces - AI Overhaul Patch.esp
+	[FE:481] JKs Bannered Mare - Immersion Patch.esp
+	[FE:482] JKs Temple of Mara - Nature of the Wild Landspatch.esp
+	[FE:483] JKs Ragged Flagon - AI Overhaul Patch.esp
+	[FE:484] JKs Sleeping Giant Inn - 3DNPC Patch.esp
+	[FE:485] JKs Temple of Dibella - AI Overhaul patch.esp
+	[FE:486] JKs White Phial - Embers XD Patch.esp
+	[FE:487] JKs White Phial - Rugnarok patch.esp
+	[FE:488] JKs Palace of the Kings - LAWF patch.esp
+	[FE:489] JKs Silver-Blood Inn - Embers XD Patch.esp
+	[FE:48A] JKs Temple of the Divines - 3DNPC Patch.esp
+	[FE:48B] JKs Candlehearth Hall - Embers XD Patch.esp
+	[FE:48C] JKs Bee and Barb - Embers XD Patch.esp
+	[FE:48D] JKs Candlehearth Hall - AI Overhaul Patch.esp
+	[FE:48E] JKs Winking Skeever - Skyrim Sewers Patch.esp
+	[FE:48F] JKs Dragonsreach - Relationship Dialogue Overhaul Patch.esp
+	[FE:490] JKs Temple of Talos - Capital Windhelm Expansion patch.esp
+	[FE:491] JKs Haelgas Bunkhouse - Animated Armory Patch.esp
+	[FE:492] JKs Temple of the Divines - Pilgrim patch.esp
+	[FE:493] JKs Arcadias Cauldron - AI Overhaul Patch.esp
+	[FE:494] JKs Bannered Mare - AI Overhaul patch.esp
+	[FE:495] JKs Temple of Mara - AI Overhaul Patch.esp
+	[FE:496] JKs Mistveil Keep - Animated Armory Patch.esp
+	[FE:497] JKs Bits and Pieces - Rugnarok patch.esp
+	[FE:498] JKs Drunken Huntsman - USSEP Patch.esp
+	[FE:499] JKs Sleeping Giant Inn - AI Overhaul SSE Patch.esp
+	[FE:49A] JKs Palace of the Kings - Skyrim Sewers Patch.esp
+	[FE:49B] JKs Palace of the Kings - Capital Windhelm Expansion patch.esp
+	[FE:49C] JKs Angelines Aromatics - USSEP Patch.esp
+	[FE:49D] JKs Palace of the Kings - AI Overhaul patch.esp
+	[FE:49E] JKs Winking Skeever - AI Overhaul Patch.esp
+	[FE:49F] JKs Angelines Aromatics - AI Overhaul Patch.esp
+	[FE:4A0] JKs Arnleif and Sons - AI Overhaul Patch.esp
+	[FE:4A1] JKs Haelgas Bunkhouse - AI Overhaul patch.esp
+	[FE:4A2] JKs New Gnisis Cornerclub - Gourmet Patch.esp
+	[FE:4A3] JKs Bee and Barb - AI Overhaul Patch.esp
+	[FE:4A4] JKs Mistveil Keep - 3DNPC Patch.esp
+	[FE:4A5] JKs Candlehearth Hall - Capital Windhelm Expansion patch.esp
+	[FE:4A6] JKs Elgrims Elixirs - Bee and Barb Patch.esp
+	[FE:4A7] JKs Elgrims Elixirs - Embers XD Patch.esp
+	[FE:4A8] JKs Elgrims Elixirs - Rugnarok patch.esp
+	[FE:4A9] JKs Haelgas Bunkhouse - Rugnarok patch.esp
+	[FE:4AA] JKs Hags Cure - Embers XD Patch.esp
+	[FE:4AB] JKs Temple of the Divines - Rugnarok patch.esp
+	[FE:4AC] JKs Mistveil Keep - AI Overhaul Patch.esp
+	[FE:4AD] JKs Mistveil Keep - Embers XD Patch.esp
+	[FE:4AE] JKs New Gnisis Cornerclub - Capital Windhelm Expansion patch.esp
+	[FE:4AF] JKs New Gnisis Cornerclub - Rugnarok patch.esp
+	[FE:4B0] JKs Palace of the Kings - Embers XD Patch.esp
+	[FE:4B1] JKs Palace of the Kings - USSEP Patch.esp
+	[FE:4B2] JKs Pawned Prawn - Embers XD Patch.esp
+	[FE:4B3] JKs Pawned Prawn - Rugnarok patch.esp
+	[FE:4B4] JKs Radiant Raiment - 3DNPC Patch.esp
+	[FE:4B5] JKs Radiant Raiment - Immersion Patch.esp
+	[FE:4B6] JKs Ragged Flagon - USSEP Patch.esp
+	[FE:4B7] JKs Sadris Used Wares - 3DNPC Patch.esp
+	[FE:4B8] JKs Silver-Blood Inn - 3DNPC Patch.esp
+	[FE:4B9] JKs Silver-Blood Inn - AI Overhaul Patch.esp
+	[FE:4BA] JKs Silver-Blood Inn - Immersion patch.esp
+	[FE:4BB] JKs Temple of Kynareth - 3DNPC patch.esp
+	[FE:4BC] JKs Temple of Mara - Rugnarok patch.esp
+	[FE:4BD] JKs Temple of Talos - AI Overhaul patch.esp
+	[FE:4BE] JKs Temple of Talos - USSEP patch.esp
+	[FE:4BF] JKs Temple of the Divines - Skyrim Sewers patch.esp
+	[FE:4C0] JKs Temple of the Divines - USSEP Patch.esp
+	[FE:4C1] JKs Understone Keep - Embers XD Patch.esp
+	[FE:4C2] JKs Winking Skeever - Immersion Patch.esp
+	[FE:4C3] JKs Winking Skeever - Nature of the Wild Landspatch.esp
+	[FE:4C4] JKs Winking Skeever - USSEP Patch.esp
+	[FE:4C5] JKs Septimus Signus Outpost - LOTD Patch.esp
+	[FE:4C6] JKs Arnleif and Sons - LOTD Patch.esp
+	[FE:4C7] JKs Bits and Pieces - LOTD Patch.esp
+	[FE:4C8] JKs Pawned Prawn - LOTD Patch.esp
+	[FE:4C9] JKs Temple of the Divines - LOTD patch.esp
+	[FE:4CA] JKs Sadris Used Wares - LOTD Patch.esp
+	[FE:4CB] JKs Silver-Blood Inn - LOTD Patch.esp
+	[FE:4CC] JKs Sinderions Field Laboratory - LOTD patch.esp
+	[FE:4CD] JKs Castle Volkihar - Embers XD patch.esp
+	[FE:4CE] JKs Bards College - Pilgrim Patch.esp
+	[FE:4CF] JKs Dark Brotherhood Sanctuary - Destroy the Dark Brotherhood Quest Expasnion patch.esp
+	[FE:4D0] JKs Castle Volkihar - Sorcerer patch.esp
+	[FE:4D1] JKs Castle Dour - New Armoury patch.esp
+	[FE:4D2] JKs Sky Haven Temple - Landscape Grass Patch.esp
+	[FE:4D3] JKs Castle Dour - 3DNPC patch.esp
+	[FE:4D4] JKs Castle Dour - Nature of the Wild Lands patch.esp
+	[FE:4D5] JKs Dark Brotherhood Sanctuary - AI Overhaul patch.esp
+	[FE:4D6] JKs Castle Volkihar - LAWF patch.esp
+	[FE:4D7] JKs Fort Dawnguard - LFFGM patch.esp
+	[FE:4D8] JKs Castle Volkihar - Nature of the Wild Lands patch.esp
+	[FE:4D9] JKs High Hrothgar - Embers XD patch.esp
+	[FE:4DA] JKs Dark Brotherhood Sanctuary - USSEP patch.esp
+	[FE:4DB] JKs Jorrvaskr - AI Overhaul Patch.esp
+	[FE:4DC] JKs College of Winterhold - Rugnarok patch.esp
+	[FE:4DD] JKs Nightingale Hall - Daedric Shrines patch.esp
+	[FE:4DE] JKs Bards College - 3DNPC patch.esp
+	[FE:4DF] JKs Bards College - AA patch.esp
+	[FE:4E0] JKs Bards College - AI Overhaul patch.esp
+	[FE:4E1] JKs Bards College - USSEP patch.esp
+	[FE:4E2] JKs Castle Dour - New Legion patch.esp
+	[FE:4E3] JKs College of Winterhold - 3DNPC Patch.esp
+	[FE:4E4] JKs College of Winterhold - AA Patch.esp
+	[FE:4E5] JKs College of Winterhold - AI Overhaul Patch.esp
+	[FE:4E6] JKs College of Winterhold - Animated Armory Patch.esp
+	[FE:4E7] JKs College of Winterhold - HLT patch.esp
+	[FE:4E8] JKs College of Winterhold - Nature of the Wild Lands patch.esp
+	[FE:4E9] JKs College of Winterhold - USSEP patch.esp
+	[FE:4EA] JKs Dark Brotherhood Sanctuary - Animated Armoury patch.esp
+	[FE:4EB] JKs Fort Dawnguard - Animated Armoury patch.esp
+	[FE:4EC] JKs Fort Dawnguard - LAWF patch.esp
+	[FE:4ED] JKs Fort Dawnguard - RDO patch.esp
+	[FE:4EE] JKs Jorrvaskr - Skyrim Sewers Patch.esp
+	[FE:4EF] JKs Sky Haven Temple - 3DNPC Patch.esp
+	[FE:4F0] JKs Sky Haven Temple - Animated Armory Patch.esp
+	[FE:4F1] JKs Sky Haven Temple - Nature of the Wild Lands patch.esp
+	[FE:4F2] JKs Sky Haven Temple - USSEP Patch.esp
+	[FE:4F3] JKs Fort Dawnguard - LOTD patch.esp
+	[FE:4F4] JKs High Hrothgar - LOTD Patch.esp
+	[FE:4F5] JKs Jorrvaskr - LOTD patch.esp
+	[FE:4F6] JKs Sky Haven Temple - LOTD Patch.esp
+	[FE:4F7] JKs Castle Dour - LOTD patch.esp
+	[FE:4F8] JKs Bards College - LOTD patch.esp
+	[FE:4F9] JKs Bards College - Skyrim Sewers patch.esp
+	[FE:4FA] JKs Castle Volkihar - LOTD patch.esp
+	[FE:4FB] JKs College of Winterhold - LOTD Patch.esp
+	[FE:4FC] Swindlers Den - Legacy of the Dragonborn patch.esp
+	[FE:4FD] BrokenFang - Legacy of the Dragonborn patch.esp
+	[FE:4FE] Fort Dunstad - Legacy of the Dragonborn patch.esp
+	[FE:4FF] Fort Greymoor - LOTD patch.esp
+	[FE:500] Sunderstone - LFFGM patch.esp
+	[FE:501] Lux Orbis - Snozz Swindlers Den patch.esp
+	[FE:502] Redoran's Retreat - LOTD patch.esp
+	[FE:503] Sunderstone - 3DNPCs patch.esp
+	[FE:504] Tem Fuzz Heimskr House - Capital Whiterun patch.esp
+	[FE:505] Tem's Ysolda's House - USSEP patch.esp
+	[FE:506] Tems Amren's House - LOTD patch.esp
+	[FE:507] Tem Fuzz Heimskr Home - LOTD patch.esp
+	[FE:508] Tem's Olava's House - Capital Whiterun patch.esp
+	[FE:509] Tem's Olava's House - LOTD patch.esp
+	[FE:50A] Tem's Ysolda's House - LOTD patch.esp
+	[FE:50B] Nature of the Wild Lands - Pilgrim.esp
+	[FE:50C] Nature of the Wild Lands - Bannermist.esp
+	[FE:50D] Nature of the Wild Lands - Daedric Shrines.esp
+	[FE:50E] Nature of the Wild Lands - Wizkid Hunters Camp Overhaul.esp
+	[FE:50F] Nature of the Wild Lands - Northern Roads Patch.esp
+	[FE:510] Environs - Abandoned Abodes - Legacy of the Dragonborn.esp
+	[FE:511] Environs - Abandoned Abodes - Snazzy Nepos House Patch.esp
+	[FE:512] Environs - Abandoned Abodes - 3DNPCs Patch.esp
+	[FE:513] Environs - Abandoned Abodes - RSChildren Patch.esp
+	[FE:514] Environs - Hroggars House - Farmhouse Chimneys Patch.esp
+	[FE:515] Environs - Hroggars House - Lux Orbis Patch.esp
+	[FE:516] Environs - Hroggars House - Lux Patch.esp
+	[FE:517] Environs - Hroggars House - Mihail's Crows and Ravens Patch.esp
+	[FE:518] Environs - Tundra Farmhouse - 3DNPCs Patch.esp
+	[FE:519] Environs - Tundra Farmhouse - Farmhouse Chimneys Patch.esp
+	[FE:51A] Environs - Tundra Farmhouse - Lux Patch.esp
+	[FE:51B] Environs - Tundra Farmhouse - RS Children Patch.esp
+	[FE:51C] Snazzy Interiors - Markarth Treasury House - LOTD patch.esp
+	[FE:51D] Snazzy Riftweald Manor - GG's Thieves Guild HQ patch.esp
+	[FE:51E] Snazzy Interiors - Windhelm House Clan Cruel-Sea - USSEP patch.esp
+	[FE:51F] Snazzy Interiors - Riften Black-Briar Manor - 3DNPC patch.esp
+	[FE:520] Snazzy Interiors - Solitude Bryling's House - Lux patch.esp
+	[FE:521] Snazzy Interiors - Glover Mallory's House - Daedric Shrines patch.esp
+	[FE:522] Snazzy Interiors - Falkreath Dengeir's House - Lux patch.esp
+	[FE:523] Snazzy Interiors - Windhelm House Clan Cruel-Sea - Embers XD patch.esp
+	[FE:524] Snazzy Drelas Cottage - 3DNPC patch.esp
+	[FE:525] Snazzy Interiors - Morthal Falion's House - Animated Armoury patch.esp
+	[FE:526] Snazzy Interiors - Whiterun House Battleborn - Embers XD patch.esp
+	[FE:527] Snazzy Interiors - JKs Palace of the Kings - Animated Armoury patch.esp
+	[FE:528] Snazzy Interiors - Falkreath Grave Concoctions - Lux patch.esp
+	[FE:529] Snazzy Interiors - The Retching Netch - Lux patch.esp
+	[FE:52A] Snazzy Interiors - Glover Mallory's House - QRR patch.esp
+	[FE:52B] Snazzy Interiors - Windhelm House Clan Cruel-Sea - Capital Windhelm patch.esp
+	[FE:52C] Snazzy Interiors - Windhelm Viola Giordano's House - USSEP patch.esp
+	[FE:52D] Snazzy Interiors - Whiterun House Gray-Mane - AI Overhaul patch.esp
+	[FE:52E] Snazzy Interiors - Glover Mallory's House - QRR + Embers XD patch.esp
+	[FE:52F] Snazzy Interiors - Morvayn Manor - AI Overhaul patch.esp
+	[FE:530] Snazzy Interiors - Frostfruit Inn - Embers XD patch.esp
+	[FE:531] Snazzy Interiors - Sarethi Farm - Lux patch.esp
+	[FE:532] Snazzy Interiors - Markarth Treasury House - Lux patch.esp
+	[FE:533] Snazzy Interiors - Riften Black-Briar Manor - LOTD patch.esp
+	[FE:534] Snazzy Interiors - Morthal Thaumaturgist's Hut - Lux patch.esp
+	[FE:535] Snazzy Interiors - Riften Bolli's House - LotD patch.esp
+	[FE:536] Snazzy Interiors - Riften Black-Briar Manor - RYFTEN BBM Epic Balcony patch.esp
+	[FE:537] Snazzy Interiors - Riften Snow-Shod Manor - Environs Shrines of Talos patch.esp
+	[FE:538] Snazzy Interiors - Sarethi Farm - 3DNPC patch.esp
+	[FE:539] Snazzy Interiors - Morthal Thaumaturgist's Hut - AI Overhaul patch.esp
+	[FE:53A] Snazzy Interiors - Dawnstar Mortar and Pestle - 3DNPC patch.esp
+	[FE:53B] Snazzy Riftweald Manor - Lux patch.esp
+	[FE:53C] Snazzy Interiors - Sarethi Farm - Lux Orbis patch.esp
+	[FE:53D] Snazzy Interiors - Falkreath Gray Pine Goods - LOTD patch.esp
+	[FE:53E] Snazzy Interiors - Morthal Falion's House - 3DNPC patch.esp
+	[FE:53F] Snazzy Interiors - JKs Palace of the Kings - 3DNPC patch.esp
+	[FE:540] Snazzy Interiors - JKs Dragonsreach - Nature of the Wild Lands patch.esp
+	[FE:541] Snazzy Interiors - Calixto's House of Curiosities - Environs Abandoned Abodes patch.esp
+	[FE:542] Snazzy Interiors - Riften Black-Briar Manor - Lux patch.esp
+	[FE:543] Snazzy Interiors - Karthwasten Hall - The Great Town of Karthwasten patch.esp
+	[FE:544] Snazzy Honningbrew Meadery - Lux patch.esp
+	[FE:545] Snazzy Interiors - Windhelm House Clan Cruel-Sea - Lux patch.esp
+	[FE:546] Snazzy Interiors - Solitude Erikur's House - Lux patch.esp
+	[FE:547] Snazzy Interiors - Dawnstar Brina's House - Lux patch.esp
+	[FE:548] Snazzy Interiors - Morvayn Manor - QRR patch.esp
+	[FE:549] Snazzy Interiors - Markarth Guard Tower - Lux patch.esp
+	[FE:54A] Snazzy Interiors - Riften Snow-Shod Manor - Embers XD patch.esp
+	[FE:54B] Snazzy Drelas Cottage - Lux patch.esp
+	[FE:54C] Snazzy Interiors - Windhelm House Clan Shattershield - USSEP patch.esp
+	[FE:54D] Snazzy Interiors - Calixto's House of Curiosities - USSEP patch.esp
+	[FE:54E] Snazzy Interiors - Windhelm Viola Giordano's House - Lux patch.esp
+	[FE:54F] Snazzy Riftweald Manor - Abandoned Abodes Patch.esp
+	[FE:550] Snazzy Interiors - Windhelm Blacksmith - Embers XD patch.esp
+	[FE:551] Snazzy Interiors - Dawnstar Silus Vesuius's House - LotD patch.esp
+	[FE:552] Snazzy Interiors - Markarth Endon's House - Lux patch.esp
+	[FE:553] Snazzy Interiors - Whiterun House Battleborn - Lux patch.esp
+	[FE:554] Snazzy Interiors - Frostfruit Inn - 3DNPC patch.esp
+	[FE:555] Snazzy Interiors - Frostfruit Inn - AI Overhaul patch.esp
+	[FE:556] Snazzy Interiors - Solitude Vittoria Vici's House - LAWF patch.esp
+	[FE:557] Snazzy Interiors - Solitude Vittoria Vici's House - Lux patch.esp
+	[FE:558] Snazzy Bryling's House - Interior-Exterior Synergy patch.esp
+	[FE:559] Snazzy Interiors - Riften Bolli's House - Lux patch.esp
+	[FE:55A] Snazzy Interiors - Calixto's House of Curiosities - Lux patch.esp
+	[FE:55B] Snazzy Interiors - Calixto's House of Curiosities - Environs Abandoned Abodes + Lux patch.esp
+	[FE:55C] Snazzy Interiors - Calixto's House of Curiosities - Skyrim's Got Talent patch.esp
+	[FE:55D] Snazzy Interiors - Dawnstar Mortar and Pestle - AI Overhaul patch.esp
+	[FE:55E] Snazzy Interiors - Dawnstar Mortar and Pestle - Lux patch.esp
+	[FE:55F] Snazzy Interiors - Dawnstar Silus Vesuius's House - Environs Abandoned Abodes patch.esp
+	[FE:560] Snazzy Interiors - Dawnstar Silus Vesuius's House - Environs Abandoned Abodes + LotD patch.esp
+	[FE:561] Snazzy Interiors - Dawnstar Silus Vesuius's House - Lux patch.esp
+	[FE:562] Snazzy Interiors - Falkreath Gray Pine Goods - AI Overhaul patch.esp
+	[FE:563] Snazzy Interiors - Falkreath Gray Pine Goods - Lux patch.esp
+	[FE:564] Snazzy Interiors - Frostfruit Inn - LotD patch.esp
+	[FE:565] Snazzy Interiors - Frostfruit Inn - Lux patch.esp
+	[FE:566] Snazzy Interiors - Glover Mallory's House - Lux patch.esp
+	[FE:567] Snazzy Interiors - JKs Dragonsreach - USSEP patch.esp
+	[FE:568] Snazzy Interiors - JKs Palace of the Kings - Embers XD patch.esp
+	[FE:569] Snazzy Interiors - JKs Palace of the Kings - Skyrim Sewers patch.esp
+	[FE:56A] Snazzy Interiors - JKs Palace of the Kings - USSEP patch.esp
+	[FE:56B] Snazzy Interiors - Karthwasten Hall - 3DNPC (TGTK) patch.esp
+	[FE:56C] Snazzy Interiors - Markarth Endon's House - Children of the North patch.esp
+	[FE:56D] Snazzy Interiors - Markarth Nepos' House - Lux patch.esp
+	[FE:56E] Snazzy Interiors - Markarth Treasury House - 3DNPC patch.esp
+	[FE:56F] Snazzy Interiors - Markarth Treasury House - Embers XD patch.esp
+	[FE:570] Snazzy Interiors - Morthal Falion's House - AI Overhaul patch.esp
+	[FE:571] Snazzy Interiors - Morthal Falion's House - Lux patch.esp
+	[FE:572] Snazzy Interiors - Morvayn Manor - Lux patch.esp
+	[FE:573] Snazzy Interiors - Riften Aerin's House - Lux patch.esp
+	[FE:574] Snazzy Interiors - Riften Black-Briar Manor - Embers XD patch.esp
+	[FE:575] Snazzy Interiors - Riften Snow-Shod Manor - Lux Orbis patch.esp
+	[FE:576] Snazzy Interiors - Riften Snow-Shod Manor - Lux patch.esp
+	[FE:577] Snazzy Interiors - Riften Snow-Shod Manor - RYFTEN Consistency of Windows patch.esp
+	[FE:578] Snazzy Interiors - Rorik's Manor - Lux patch.esp
+	[FE:579] Snazzy Interiors - Solitude Bryling's House - Embers XD patch.esp
+	[FE:57A] Snazzy Interiors - Solitude Erikur's House - LOTD patch.esp
+	[FE:57B] Snazzy Interiors - Solitude Erikur's House - USSEP patch.esp
+	[FE:57C] Snazzy Interiors - Solitude Vittoria Vici's House - LOTD patch.esp
+	[FE:57D] Snazzy Interiors - The Retching Netch - AI Overhaul patch.esp
+	[FE:57E] Snazzy Interiors - The Retching Netch - LotD patch.esp
+	[FE:57F] Snazzy Interiors - The Retching Netch - USSEP patch.esp
+	[FE:580] Snazzy Interiors - Whiterun House Gray-Mane - Embers XD patch.esp
+	[FE:581] Snazzy Interiors - Whiterun House Gray-Mane - Lux patch.esp
+	[FE:582] Snazzy Interiors - Windhelm Blacksmith - Lux patch.esp
+	[FE:583] Snazzy Interiors - Windhelm Blacksmith - USSEP patch.esp
+	[FE:584] Snazzy Interiors - Windhelm House Clan Shattershield - Embers XD patch.esp
+	[FE:585] Snazzy Interiors - Windhelm House Clan Shattershield - Lux patch.esp
+	[FE:586] Snazzy Interiors - Windhelm House Clan Shattershield - NotWL patch.esp
+	[FE:587] Snazzy Interiors - Windhelm Viola Giordano's House - 3DNPC patch.esp
+	[FE:588] Snazzy Interiors - Windhelm Viola Giordano's House - Gift of Saturalia patch.esp
+	[FE:589] Snazzy Riften - Aerin's House + Bolli's House navpatch.esp
+	[FE:58A] Snazzy Riften - Riftweald Manor + Snow-Shod Manor navpatch.esp
+	[FE:58B] Snazzy Riftweald Manor - LOTD patch.esp
+	[FE:58C] Lux Orbis - Greymoor.esp
+	[FE:58D] Lux Orbis - Sunthgat.esp
+	[FE:58E] Lux Orbis - Stonehills.esp
+	[FE:58F] Lux Orbis - Wyrmstooth.esp
+	[FE:590] Lux Orbis - Dunpar Wall.esp
+	[FE:591] Lux Orbis - Amol Village.esp
+	[FE:592] Lux Orbis - Granite Hill.esp
+	[FE:593] Lux Orbis - Reich Corigate.esp
+	[FE:594] Lux Orbis - Stendarr Rising.esp
+	[FE:595] Lux Orbis - Ryn's Karthspire.esp
+	[FE:596] Lux Orbis - Ryn's Azura's Shrine.esp
+	[FE:597] Lux Orbis - Ryn's Bleakwind Basin.esp
+	[FE:598] Lux Orbis - Ryn's Saarthal.esp
+	[FE:599] Lux Orbis - Schlitzohr Oakwood.esp
+	[FE:59A] Lux Orbis - Amber Guard.esp
+	[FE:59B] Lux Orbis - Iggath.esp
+	[FE:59C] Lux Orbis - Lainalten.esp
+	[FE:59D] Lux Orbis - Laintar Dale.esp
+	[FE:59E] Lux Orbis - Ryn's Alchemist's Shack.esp
+	[FE:59F] Lux Orbis - Ryn's Dragon Mounds.esp
+	[FE:5A0] Lux Orbis - Ryn's Crabber's Shanty.esp
+	[FE:5A1] Lux Orbis - Ryn's Lund's Hut.esp
+	[FE:5A2] Lux Orbis - Ryn's Mistwatch Folly.esp
+	[FE:5A3] Lux Orbis - Skaal Village Overhaul.esp
+	[FE:5A4] Lux Orbis - Ryn's Western Watchtower.esp
+	[FE:5A5] Lux Orbis - Ryns Secundas Kiss.esp
+	[FE:5A6] Lux Orbis - Unique Border Gates Fixes.esp
+	[FE:5A7] Lux Orbis - Schlitzohr's Shadows over Ilinalta.esp
+	[FE:5A8] Lux Orbis - The Great City of Morthal no light.esp
+	[FE:5A9] Lux Orbis - The Great City of Dawnstar no light.esp
+	[FE:5AA] Lux Orbis - The Great City of Falkreath no light.esp
+	[FE:5AB] Lux Orbis - The Great City of Rorikstead no light.esp
+	[FE:5AC] Lux Orbis - Embershard patch.esp
+	[FE:5AD] Lux Orbis - Riften Southwoods District patch.esp
+	[FE:5AE] Lux Orbis - Great Village of Kynesgrove patch.esp
+	[FE:5AF] Lux Orbis - JK's Bannered Mare patch.esp
+	[FE:5B0] Lux Orbis - JK's College patch.esp
+	[FE:5B1] Lux Orbis - JK's Bards College patch.esp
+	[FE:5B2] Lux Orbis - JK's Sky Haven Temple patch.esp
+	[FE:5B3] Lux Orbis - Ryn's Lost Valley Redoubt Patch.esp
+	[FE:5B4] Lux Orbis - Riften Northshore District patch.esp
+	[FE:5B5] Lux Orbis - JK's Candlehearth Hall patch.esp
+	[FE:5B6] Lux Orbis - Redoran's Retreat patch.esp
+	[FE:5B7] Lux Orbis - Hvislharan Whistling Mine patch.esp
+	[FE:5B8] Lux Orbis - Great Village of Old Hroldan patch.esp
+	[FE:5B9] Lux Orbis - Bleak Falls Tower patch.esp
+	[FE:5BA] Lux Orbis - JK's Mistveil Keep patch.esp
+	[FE:5BB] Lux Orbis - JK's Drunken Huntsman patch.esp
+	[FE:5BC] Lux Orbis - 3DNPC patch.esp
+	[FE:5BD] Lux Orbis - Bannermist 2.0 patch.esp
+	[FE:5BE] Lux Orbis - Bleak Falls Barrow Overhaul patch.esp
+	[FE:5BF] Lux Orbis - Capital Whiterun patch.esp
+	[FE:5C0] Lux Orbis - Capital Windhelm Bridge Revived patch.esp
+	[FE:5C1] Lux Orbis - Capital Windhelm Expansion patch.esp
+	[FE:5C2] Lux Orbis - Daedric Shrines AiO Patch.esp
+	[FE:5C3] Lux Orbis - Darkwater Crossing TGC Addon patch.esp
+	[FE:5C4] Lux Orbis - Environs - Greenwood Shack Patch.esp
+	[FE:5C5] Lux Orbis - Fortified Morthal patch.esp
+	[FE:5C6] Lux Orbis - Fortified Whiterun patch.esp
+	[FE:5C7] Lux Orbis - Great Town of Ivarstead patch.esp
+	[FE:5C8] Lux Orbis - Great Town of Karthwasten patch.esp
+	[FE:5C9] Lux Orbis - Great Town of Shor's Stone patch.esp
+	[FE:5CA] Lux Orbis - JK's Bee and Barb patch.esp
+	[FE:5CB] Lux Orbis - JK's Castle Volkihar patch.esp
+	[FE:5CC] Lux Orbis - JK's Fort Dawnguard patch.esp
+	[FE:5CD] Lux Orbis - JK's High Hrothgar patch.esp
+	[FE:5CE] Lux Orbis - JK's Winking Skeever patch.esp
+	[FE:5CF] Lux Orbis - Markarth City of Stone patch.esp
+	[FE:5D0] Lux Orbis - Neugrad patch.esp
+	[FE:5D1] Lux Orbis - New Weynon patch.esp
+	[FE:5D2] Lux Orbis - Quaint Raven Rock patch.esp
+	[FE:5D3] Lux Orbis - Ryn's Goldenglow Estate patch.esp
+	[FE:5D4] Lux Orbis - Ryn's Standing Stones patch.esp
+	[FE:5D5] Lux Orbis - Snozz Silent Moons patch.esp
+	[FE:5D6] Lux Orbis - Solitude Docks Updated patch.esp
+	[FE:5D7] Lux Orbis - Solitude Fortified Ramp patch.esp
+	[FE:5D8] Lux Orbis - Tel Mithryn patch.esp
+	[FE:5D9] Lux Orbis - The Great City of Dawnstar patch.esp
+	[FE:5DA] Lux Orbis - The Great City of Dragon Bridge patch.esp
+	[FE:5DB] Lux Orbis - The Great City of Dragon Bridge no light.esp
+	[FE:5DC] Lux Orbis - The Great City of Falkreath patch.esp
+	[FE:5DD] Lux Orbis - The Great City of Morthal patch.esp
+	[FE:5DE] Lux Orbis - The Great City of Rorikstead patch.esp
+	[FE:5DF] Lux Orbis - The Great City of Winterhold V4 patch.esp
+	[FE:5E0] Lux Orbis - TNF Remodel Houses patch.esp
+	[FE:5E1] Lux Orbis - Valtheim 2.0 ESL patch.esp
+	[FE:5E2] Lux Orbis - White River Watch patch.esp
+	[FE:5E3] Lux Orbis - Whiterun City Limits patch.esp
+	[FE:5E4] Lux Orbis - Capital Whiterun City Limits patch.esp
+	[FE:5E5] Ryns Whiterun City Limits - Lux Orbis + CWE Patch.esp
+	[FE:5E6] Lux Orbis - Windhelm Bridge Revived patch.esp
+	[FE:5E7] Lux Orbis - LotD patch.esp
+	[FE:5E8] Lux Orbis - Blue Palace Terrace patch.esp
+	[FE:5E9] Blue Palace Terrace - LOTD + Lux Orbis patch.esp
+	[FE:5EA] Icy Windhelm - Lux Orbis patch.esp
+	[FE:5EB] Lux Orbis - HAG - Occult Cradle Stone Tower Patch.esp
+	[FE:5EC] Lux Orbis - HAG - Occult Orphan Rock.esp
+	[FE:5ED] Lux Orbis - Orc Exiles - Bilegulch Patch.esp
+	[FE:5EE] Lux Orbis - Orc Exiles - Rift Watchtower Patch.esp
+	[FE:5EF] Lux Orbis - Orc Exiles - The Cracked Tusk Keep Patch.esp
+	[FE:5F0] Lux Orbis - Orc Strongholds Dushnikh Yal Patch.esp
+	[FE:5F1] Lux Orbis - Orc Strongholds - Largashbur2.0 Patch.esp
+	[FE:5F2] Lux Orbis - Orc Strongholds - Mor Khazgur II.esp
+	[FE:5F3] Lux Orbis - Orc Strongholds - Narzulbur.esp
+	[FE:5F4] Deadly Dragon Lair Locations.esp
+	[FE:5F5] HAG - Occult Witchmist Grove - Deadly Dragon Lair Patch.esp
+	[FE:5F6] Deadly Dragon Lairs - LOTD patch.esp
+	[FE:5F7] Deadly Dragon Lair Locations - Better Dynamic Snow Patch.esp
+	[FE:5F8] Dreadful Dead Men's Respite - Lux Orbis Patch.esp
+	[FE:5F9] Gorgeous Giant Camps Compilation - Lux Orbis Embers XD 3 way.esp
+	[FE:5FA] Distinguished Dragon Bridge Overlook - LFFGM patch.esp
+	[FE:5FB] Distinguished Dragon Bridge Overlook - Lux Orbis patch.esp
+	[FE:5FC] Lux Orbis - Fort Dunstad Patch.esp
+	[FE:5FD] Lux Orbis - Fort Greymoor Patch.esp
+	[FE:5FE] Lux Orbis - Halted Steam Patch.esp
+	[FE:5FF] Lux Orbis - Snowpoint Patch.esp
+	[FE:600] Lux Orbis - Sunderstone Patch.esp
+	[FE:601] Fixed Meshes for Capital Whiterun Expansion.esp
+	[FE:602] lotd_luxorbis_stalkinglanternsfix.esp
+	[FE:603] Lux - Iggath.esp
+	[FE:604] Lux - Amol Village.esp
+	[FE:605] Lux - Granite Hill.esp
+	[FE:606] Lux - Greymoor.esp
+	[FE:607] Lux - Laintar Dale.esp
+	[FE:608] Lux - Sunthgat.esp
+	[FE:609] Lux - Dunpar Wall.esp
+	[FE:60A] Lux - Lainalten.esp
+	[FE:60B] Lux - Schlitzohr Oakwood.esp
+	[FE:60C] Lux - Schlitzohr's Shadows over Ilinalta.esp
+	[FE:60D] Lux - Stonehills.esp
+	[FE:60E] Lux - Wyrmstooth.esp
+	[FE:60F] Lux - Skyrim Sewers.esp
+	[FE:610] Lux - Reich Corigate.esp
+	[FE:611] Lux - The Great City of Rorikstead patch.esp
+	[FE:612] Lux - Pilgrims Patch.esp
+	[FE:613] Lux - Ryn's Alvor's House patch.esp
+	[FE:614] Lux - JK's High Hrothgar patch.esp
+	[FE:615] Lux - Embers XD patch.esp
+	[FE:616] Lux - JK's Haelga's Bunkhouse patch.esp
+	[FE:617] Helios_Lux_JK's Haelga Bunkhouse.esp
+	[FE:618] Lux - The Great City of Winterhold V4 patch.esp
+	[FE:619] TGC Winterhold - Snazzy Interiors - Winterhold Kraldars House + Lux patch.esp
+	[FE:61A] Lux - Neugrad patch.esp
+	[FE:61B] Lux - Great Village of Karthwasten patch.esp
+	[FE:61C] Snazzy Interiors - Karthwasten Hall - Lux (TGTK) patch.esp
+	[FE:61D] Lux - Quaint Raven Rock patch.esp
+	[FE:61E] Snazzy Interiors - Morvayn Manor - QRR + Lux patch.esp
+	[FE:61F] Snazzy Interiors - The Retching Netch - QRR + Lux patch.esp
+	[FE:620] Snazzy Interiors - Glover Mallory's House - QRR + Lux patch.esp
+	[FE:621] Lux - Ryn's Western Watchtower patch.esp
+	[FE:622] Lux - Amber Guard patch.esp
+	[FE:623] Lux - JK's Castle Dour patch.esp
+	[FE:624] Lux - JK's Nightingale Hall patch.esp
+	[FE:625] Lux - TNF houses remodel patch.esp
+	[FE:626] Lux - JK's Bee and Barb patch.esp
+	[FE:627] Lux - 3DNPC patch.esp
+	[FE:628] Snazzy Interiors - Windhelm Viola Giordano's House - 3DNPC - Lux consistency patch.esp
+	[FE:629] Lux - Ryn's Crabber's Shanty patch.esp
+	[FE:62A] Lux - Redoran's Retreat patch.esp
+	[FE:62B] Lux - JK's Temple of Mara patch.esp
+	[FE:62C] Lux - Eli Skaal Village patch.esp
+	[FE:62D] Lux - Graywinter Watch patch.esp
+	[FE:62E] Lux - Daedric Shrines AiO Patch.esp
+	[FE:62F] Lux - Ryn's Mehrunes Dagon Shrine patch.esp
+	[FE:630] Lux - Riften Southwoods District patch.esp
+	[FE:631] Lux - JK's Temple of Divines patch.esp
+	[FE:632] Lux - Riften Northshore District patch.esp
+	[FE:633] Lux - JK's Fort Dawnguard patch.esp
+	[FE:634] Lux - JK's Mistveil Keep patch.esp
+	[FE:635] Helios_Lux_ JK's Mistveil Keep.esp
+	[FE:636] Lux - JK's Understone Keep patch.esp
+	[FE:637] Lux - JK's Bards College patch.esp
+	[FE:638] Helios_Lux_JK's Bards College.esp
+	[FE:639] Lux - JK's Dragonsreach patch.esp
+	[FE:63A] Snazzy Interiors - JKs Dragonsreach - Lux patch.esp
+	[FE:63B] Helios_Lux_ JK's Dragonsreach.esp
+	[FE:63C] Lux - New Weynon patch.esp
+	[FE:63D] Lux - JK's Winking Skeever patch.esp
+	[FE:63E] Helios_Lux_JK's Winking Skeever.esp
+	[FE:63F] Lux - JK's Castle Volkihar patch.esp
+	[FE:640] Lux - The Great City of Dragon Bridge patch.esp
+	[FE:641] Lux - Great Village of Ivarstead patch.esp
+	[FE:642] Lux - JK's Elgrims Elixirs patch.esp
+	[FE:643] Lux - JK's Palace of Kings patch.esp
+	[FE:644] Snazzy Interiors - JKs Palace of the Kings - Lux patch.esp
+	[FE:645] Lux - JK's Pawned Prawn patch.esp
+	[FE:646] Lux - Snozz Silent Moons patch.esp
+	[FE:647] Lux - JK's Temple of Talos patch.esp
+	[FE:648] Environs - Shrines of Talos - Lux - JK's Temple of Talos Patch.esp
+	[FE:649] Lux - Ryn's Whiterun City Limits patch.esp
+	[FE:64A] Lux - JK's College patch.esp
+	[FE:64B] Lux - JK's Sleeping Giant inn patch.esp
+	[FE:64C] Lux - JK's Jorrvaskr patch.esp
+	[FE:64D] Lux - JK's White Phial patch.esp
+	[FE:64E] Lux - The Great City of Dawnstar patch.esp
+	[FE:64F] Lux - Tel Mithryn patch.esp
+	[FE:650] Lux - Bleak Falls Barrow Overhaul Patch.esp
+	[FE:651] Lux - Brittleshin patch.esp
+	[FE:652] Lux - Capital Whiterun patch.esp
+	[FE:653] Lux - Darkwater Crossing TGC patch.esp
+	[FE:654] Lux - Embershard patch.esp
+	[FE:655] Lux - JK's Angelines Aromatics patch.esp
+	[FE:656] Lux - JK's Sky Haven patch.esp
+	[FE:657] Lux - JK's Blood Inn patch.esp
+	[FE:658] Lux - Great Village of Kynesgrove patch.esp
+	[FE:659] Lux - Great Village of Old Hroldan patch.esp
+	[FE:65A] Lux - Great Village of Shor's Stone patch.esp
+	[FE:65B] Lux - Hvislharan Whistling Mine patch.esp
+	[FE:65C] Lux - Innocence Lost USSEP patch.esp
+	[FE:65D] Lux - JK's Arcadia's Cauldron patch.esp
+	[FE:65E] Lux - JK's Arnleif and Sons Trading Company patch.esp
+	[FE:65F] Lux - JK's Bannered Mare patch.esp
+	[FE:660] Lux - JK's Belethor's General Goods patch.esp
+	[FE:661] Lux - JK's Bits and Pieces patch.esp
+	[FE:662] Lux - JK's Candlehearth Hall patch.esp
+	[FE:663] Lux - JK's DB Sanctuary patch.esp
+	[FE:664] Lux - JK's Drunken Huntsman patch.esp
+	[FE:665] Lux - JK's New Gnisis Cornerclub patch.esp
+	[FE:666] Lux - JK's Radiant Raiment patch.esp
+	[FE:667] Lux - JK's Ragged Flagon patch.esp
+	[FE:668] Lux - JK's Sadris Used Wares patch.esp
+	[FE:669] Lux - JK's Septimus Signus Outpost patch.esp
+	[FE:66A] Lux - JK's Sinderion's Lab patch.esp
+	[FE:66B] Lux - JK's Temple of Dibella patch.esp
+	[FE:66C] Lux - JK's Temple of Kynareth patch.esp
+	[FE:66D] Lux - JK's The Hag's Cure patch.esp
+	[FE:66E] Lux - JK's Warmaidens patch.esp
+	[FE:66F] Lux - Ryften Windows patch.esp
+	[FE:670] Snazzy Interiors - Riften Bolli's House - RYFTEN Consistency of Windows (Lux) patch.esp
+	[FE:671] Snazzy Interiors - Riften Aerin's House - RYFTEN Consistency of Windows (Lux) patch.esp
+	[FE:672] Snazzy Interiors - Riften Black-Briar Manor - RYFTEN Consistency of Windows (Lux) patch.esp
+	[FE:673] Snazzy Riftweald Manor - RYFTEN Consistency of Windows (Lux) patch.esp
+	[FE:674] Lux - Ryften Windows JK's Bee and Barb patch.esp
+	[FE:675] Lux - Ryften Windows JK's Haelgas patch.esp
+	[FE:676] Lux - Ryften Windows JK's Temple of Mara patch.esp
+	[FE:677] Lux - Ryn's Azura's Shrine patch.esp
+	[FE:678] Ryn's Azura's Shrine - Lux - Encounter Zone Overhaul consistency patch.esp
+	[FE:679] Lux - Ryn's Mistwatch Folly patch.esp
+	[FE:67A] Ryn's Mistwatch Folly - USSEP - Lux patch.esp
+	[FE:67B] Lux - Snozz Swindlers Den patch.esp
+	[FE:67C] Lux - Solitude Docks patch.esp
+	[FE:67D] Lux - Solitude Fortified Ramp patch.esp
+	[FE:67E] Lux - Stendarr Rising patch.esp
+	[FE:67F] Lux - The Great City of Morthal patch.esp
+	[FE:680] Lux - The Great City of Falkreath patch.esp
+	[FE:681] Lux - White River Watch patch.esp
+	[FE:682] Lux - WindhelmSSE patch.esp
+	[FE:683] Lux - Blue Palace Terrace patch 3.esp
+	[FE:684] Blue Palace Terrace - LOTD + Lux patch.esp
+	[FE:685] Lux - Legacy of the Dragonborn patch.esp
+	[FE:686] Lux - Vigilant patch.esp
+	[FE:687] Lux - JK's Dragonsreach Alternate Lighting.esp
+	[FE:688] Lux - Understone Keep overhaul.esp
+	[FE:689] Lux - JK's Understone Keep Feuer Frei version.esp
+	[FE:68A] Lux - Silver Blood inn overhaul.esp
+	[FE:68B] Lux - Silver Blood inn AIOverhaul patch.esp
+	[FE:68C] Lux - Lightweight patch.esp
+	[FE:68D] Lux - JK's Blood & Silver overhaul patch.esp
+	[FE:68E] Lux - Lightweight JK's version patch.esp
+	[FE:68F] Witcher Horse Expansion - Nether's Follower Framework compability patch.esp
+	[FE:690] Lux - nwsFollowerFramework Patch.esp
+	[FE:691] Lux - HAG - Occult Orphan Rock Patch.esp
+	[FE:692] Lux - Orc Exiles - Bilegulch Patch.esp
+	[FE:693] Awful Abandoned Shack - Lux Patch.esp
+	[FE:694] Deadly Dragon Lair Locations - Lux Patch.esp
+	[FE:695] Lux - Gorgeous Giant Camp Compilation Patch.esp
+	[FE:696] Heretical Haemars Shame - Lux Patch.esp
+	[FE:697] Mythical Mzark - Lux Patch.esp
+	[FE:698] Reclusive Reachcliff Cave - Lux Patch.esp
+	[FE:699] Lux - Broken Fang Patch.esp
+	[FE:69A] Lux - Fort Dunstad Patch.esp
+	[FE:69B] Lux - Fort Greymoor Patch.esp
+	[FE:69C] Lux - Halted Stream Patch.esp
+	[FE:69D] Lux - Redorans Retreat Patch.esp
+	[FE:69E] Lux - Sunderstone Patch.esp
+	[FE:69F] Lux - Tem's Houses - Amren's House.esp
+	[FE:6A0] Lux - Tem's Houses - Carlotta.esp
+	[FE:6A1] Lux - TemBeed - Heimskr's House.esp
+	[FE:6A2] Lux - Tem's Houses - Left-Hand Mine.esp
+	[FE:6A3] Lux - Tem's Houses - Olava The Feeble.esp
+	[FE:6A4] Tems Houses - Rorik Manor - Lux.esp
+	[FE:6A5] Lux - Tem's Houses - Severio Pelagia.esp
+	[FE:6A6] Lux - Tem's Houses - Uthgerd.esp
+	[FE:6A7] Lux - Tem's Houses - Ysolda.esp
+	[FE:6A8] MGO - Morthal Exterior Mountain Patch.esp
+	[FE:6A9] MGO - Morthal Exterior Object Placement Patches.esp
+	[FE:6AA] MGO - Morthal City Landscape Patches.esp
+	[FE:6AB] MGO - Morthal Exterior Lux Orbis Patch.esp
+	[FE:6AC] MGO - Solitude Blue Palace Interior Fixes.esp
+	[FE:6AD] MGO - Solitude Blue Palace Exterior Fixes.esp
+	[FE:6AE] MGO - Solitude Interior City Flora and Tree Patches.esp
+	[FE:6AF] MGO - Solitude Exterior Main Entrace Patches.esp
+	[FE:6B0] MGO - Solitude LoTD Exterior Patches.esp
+	[FE:6B1] MGO - Breezehome Fixes.esp
+	[FE:6B2] MGO - Whiterun Exterior City Northern Roads Lux Patch.esp
+	[FE:6B3] MGO - Whiterun Exterior City Northern Roads Patch.esp
+	[FE:6B4] MGO - Whiterun Interior City Flora Patches.esp
+	[FE:6B5] MGO - Whiterun Interior City Lux Orbis Patch.esp
+	[FE:6B6] MGO - Whiterun Interior City Occ Plane Fix.esp
+	[FE:6B7] MGO - Windhelm Interior City Birds.esp
+	[FE:6B8] MGO - Windhelm City Nav Patches.esp
+	[FE:6B9] MGO - Windhelm Exterior City Northern Roads Patches.esp
+	[FE:6BA] MGO - Windhelm Interior City Lux Orbis Patches.esp
+	[FE:6BB] MGO - Windhelm Interior City Structure and Object Patches.esp
+	[FE:6BC] MGO - Windhelm Interior City Capital Winhelm Lux Fix Patch.esp
+	[FE:6BD] MGO - Windhelm Interior City Palace Collision Fix Patch.esp
+	[FE:6BE] MGO - Windhelm Interior City Graveyard Fix Patch.esp
+	[FE:6BF] MGO - Northern Roads Specific Patches.esp
+	[FE:6C0] MGO - Frostfruit Inn Patches.esp
+	[FE:6C1] MGO - Karthwasten City Exterior Patch.esp
+	[FE:6C2] MGO - New Weynon Exterior Patches.esp
+	[FE:6C3] MGO - Oakwood Exterior Patches.esp
+	[FE:6C4] MGO - Ragged Flagon Embers Patch.esp
+	[FE:6C5] MGO - Lady Stone and Shadows Over Ilinalta Patches.esp
+	[FE:6C6] MGO - Riverwood Exterior Patches.esp
+	[FE:6C7] MGO - Bleak Falls Barrow Interior Patches.esp
+	[FE:6C8] MGO - Dragons Bridge Exterior Patches.esp
+	[FE:6C9] MGO - Lady Stone and Shadows Over Ilinalta Lux Orbis Patches.esp
+	[FE:6CA] MGO - Riften Exterior City Northern Roads Patches.esp
+	[FE:6CB] MGO - Riften Interior City Flora Patches.esp
+	[FE:6CC] MGO - Rorikstead City Exterior Patches.esp
+	[FE:6CD] MGO - Solitude Exterior ZDocks Patches.esp
+	[FE:6CE] MGO - Helgen Exterior Road Patches.esp
+	[FE:6CF] MGO - Helgen Exterior Landscape Patches.esp
+	[FE:6D0] Lux Orbis - Alternate Perspective.esp
+	[FE:6D1] Imperial Castles of Skyrim - Alternate Perspective patch.esp
+	[FE:6D2] DragonsUseThuum - Alternate Perspective Patch.esp
+	[FE:6D3] Lux - Alternate Perspective.esp
+	[FE:6D4] Alternate Perspective - NVICO Patch.esp
+	[FE:6D5] Alternate Perspective - Gate to Sovngarde Edition.esp
+	[FE:6D6] ld_alternateperspective_holefix.esp
+	[FE:6D7] AP - USSEP patch.esp
+	[FE:6D8] Alternate Perspective - RDO Patch.esp
+	[FE:6D9] AP Solstheim Fix.esp
+	[FE:6DA] LD_NoBoundHands.esp
+	[FE:6DB] Alternate Perspective Border Starts.esp
+	[FE:6DC] TAL_ThalmorStart.esp
+	[FE:6DD] Start in the Midden with Alternate Perspective.esp
+	[FE:6DE] AP - Missile Additional Starts.esp
+	[FE:6DF] LOTD_AP.esp
+	[FE:6E0] Weather of World.esp
+	[FE:6E1] atlas map markers.esp
+	[FE:6E2] vrmapmarkers.esp
+	[FE:6E3] NavigateVR - City Maps.esp
+	[FE:6E4] NavigateVR - Dawnguard Maps.esp
+	[FE:6E5] NavigateVR - Coldharbour by Limon.esp
+	[FE:6E6] Arena.esp
+	[FE:6E7] Adjusted Difficulty Scaling for Blade and Blunt.esp
+	[FE:6E8] Markarth LOD Unlock - LO.esp
+	[FE:6E9] Occlusion.esp
+	[FE:6EA] FDE Brelyna Inigo.esp
+	[FE:6EB] Lux - Inigo.esp
+	[FE:6EC] Great Village of Kynesgrove - Inigo Patch.esp
+	[FE:6ED] SunHelm_Inigo.esp
+	[FE:6EE] FDE Illia Inigo.esp
+	[FE:6EF] FDE Jenassa Inigo.esp
+	[FE:6F0] Inigo - Snowpoint Patch.esp
+	[FE:6F1] Witcher Horse Expansion - Lucien compability patch.esp
+	[FE:6F2] Lux - Lucien.esp
+	[FE:6F3] FDE Brelyna Lucien.esp
+	[FE:6F4] NUDE Thongs Addon.esp
+	[FE:6F5] PG_1.esp
+	[FE:6F6] [CV] Follower Pack 3.esp
+	[FE:6F7] Madison_follower.esp
+	[FE:6F8] Nina Follower.esp
+	[FE:6F9] Aethernaf.esp
+	[FE:6FA] Wintef.esp
+	[FE:6FB] [CV] Reverie Follower.esp
+	[FE:6FC] AIO-SeverActions-Patch.esp
+	[FE:6FD] SeversHearth.esp
+	[FE:6FE] AutoSave_Minimalistic.esp
+	[FE:6FF] UnreadBooksGlow.esp
+	[FE:700] Underwear.esp
+	[FE:701] NUDE for DLL.esp
+	[FE:702] MagicMining.esp
+	[FE:703] PayYourRespects.esp
+	[FE:704] SoulGems_Filled.esp
+	[FE:705] AgencyEngine.esp
+	[FE:706] [FB] Kestrel Armor.esp
+	[FE:707] [FB] Sellsword Armor.esp
+	[FE:708] [FB] Manticore Armor.esp
+	[FE:709] [FB] Templar Assassin.esp
+	[FE:70A] [FB] Master Thief Armor.esp
+	[FE:70B] [FB] Bishop Armor.esp
+	[FE:70C] STFU.esp
+	[FE:70D] Paraphernalia - VR Dragon Ride.esp
+	[FE:70E] TT_OStimNet.esp
+	[FE:70F] Elyn Child Follower.esp
+	[FE:710] 1daemien_divintegrationRS.esp
+	[FE:711] naked_comments_begone.esp
+	[FE:712] sick_comments_begone.esp
+	[FE:713] MawAssets.esp
+	[FE:714] milfactory asset hub.esp
+	[FE:715] Milfactory Gwynesha The Blessed.esp
+	[FE:716] Valariel Alter.esp
+	[FE:717] AwBrigitGuardFollower.esp
+	[FE:718] AwElenBosmerFollower.esp
+	[FE:719] AwMichelleFollower.esp
+	[FE:71A] AwIldaFollower.esp
+	[FE:71B] YAN_Mikayla.esp
+	[FE:71C] MW Nightwood Part1.esp
+	[FE:71D] MW Adele.esp
+	[FE:71E] MW Svidi.esp
+	[FE:71F] MVC Dremora Summon Replacer Danika.esp
+	[FE:720] FeminineFootwear.esp
+	[FE:721] CharmingHighHeels.esp
+	[FE:722] [ELLE] Abyss.esp
+	[FE:723] skyrimnet_MiniGame.esp
+	[FE:724] LRZ_FrejaEyjolfsdottir.esp
+	[FE:725] Pure Afra Follower.esp
+	[FE:726] Comatozze Follower.esp
+	[FE:727] [ELLE] X-Fashion Lingerie.esp
+	[FE:728] [ELLE] Attractive Underwear Collection.esp
+	[FE:729] [ELLE] Love Potion.esp
+	[FE:72A] [ELLE] Dark Rebel.esp
+	[FE:72B] [ELLE] Dangerous.esp
+	[FE:72C] [ELLE] Tavern Maid.esp
+	[FE:72D] [ELLE] ZK Rogue.esp
+	[FE:72E] [ELLE] Elven Assasin.esp
+	[FE:72F] [ELLE] Roca.esp
+	[FE:730] [ELLE] Sena.esp
+	[FE:731] [ELLE] Mageali.esp
+	[FE:732] [ELLE] Dilirogue.esp
+	[FE:733] [ELLE] Lastriem.esp
+	[FE:734] [ELLE] Demon.esp
+	[FE:735] [ELLE] Elf.esp
+	[FE:736] [ZckeZckT] Replacer Assets.esp
+	[FE:737] [ZckeZckT] Sheila Follower.esp
+	[FE:738] [ZckeZckT] Anastassija Follower.esp
+	[FE:739] [ZckeZckT] Jacqueline Follower.esp
+	[FE:73A] [ZckeZckT] Kira Follower.esp
+	[FE:73B] [ZckeZckT] Polina Follower.esp
+	[FE:73C] TrisHeels.esp
+	[FE:73D] [FB] Viper Armor.esp
+	[FE:73E] RegaliaOfTheScorned.esp
+	[FE:73F] BDE_Armor.esp
+	[FE:740] Asuras Guard [Armor].esp
+	[FE:741] ZerofrostNorthstriderArmor.esp
+	[FE:742] ksws03.esp
+	[FE:743] KSA_vdk.esp
+	[FE:744] KSA_vdkS.esp
+	[FE:745] kho_wol.esp
+	[FE:746] Obi's Leather Outfit.esp
+	[FE:747] ufokReinforcedLeatherArmour.esp
+	[FE:748] Obi's Zamorian Thief 3BA.esp
+	[FE:749] ISS_Maelia.esp
+	[FE:74A] PIP_Mirae.esp
+	[FE:74B] VRTouchEvents.esp
+	[FE:74C] AwFarengarApprentice.esp
+	[FE:74D] AwMaidenLoomFamily.esp
+	[FE:74E] AwhAllisonFollower.esp
+	[FE:74F] AwDarkTriadGhost.esp
+	[FE:750] AwIngaFollower.esp
+	[FE:751] AwAstraFollower.esp
+	[FE:752] AwLiyaFollower.esp
+	[FE:753] ModernShoesPack.esp
+	[FE:754] WFIllusionDisguise.esp
+	[FE:755] [ZckeZckT] Ulrike Gudrun Followers.esp

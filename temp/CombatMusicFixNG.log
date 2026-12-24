@@ -1,0 +1,18 @@
+[20:06:12.225] [27864] [I] CombatMusicFixNG v1-2-0-0
+[20:06:12.229] [27864] [I] Loaded 8 combat music tracks from config
+[20:09:49.770] [29960] [I] Sending command: removemusic MUScombat
+[20:09:49.770] [29960] [I] Sending command: removemusic MUScombatCivilWar
+[20:09:49.770] [29960] [I] Sending command: removemusic MUScombatBossUmbra
+[20:09:49.770] [29960] [I] Sending command: removemusic MUScombatBossDLC1
+[20:09:49.770] [29960] [I] Sending command: removemusic MUScombatBossChargen
+[20:09:49.770] [29960] [I] Sending command: removemusic MUScombatBoss
+[20:09:49.770] [29960] [I] Sending command: removemusic DLC2MUScombatKarstaag
+[20:09:49.770] [29960] [I] Sending command: removemusic DLC2MUScombatBoss
+[20:10:01.001] [30308] [I] Sending command: removemusic MUScombat
+[20:10:01.001] [30308] [I] Sending command: removemusic MUScombatCivilWar
+[20:10:01.001] [30308] [I] Sending command: removemusic MUScombatBossUmbra
+[20:10:01.001] [30308] [I] Sending command: removemusic MUScombatBossDLC1
+[20:10:01.001] [30308] [I] Sending command: removemusic MUScombatBossChargen
+[20:10:01.001] [30308] [I] Sending command: removemusic MUScombatBoss
+[20:10:01.001] [30308] [I] Sending command: removemusic DLC2MUScombatKarstaag
+[20:10:01.001] [30308] [I] Sending command: removemusic DLC2MUScombatBoss

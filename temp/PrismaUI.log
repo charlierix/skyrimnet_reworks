@@ -1,0 +1,13 @@
+[2026-12-23 20:06:14.601] [info] [27864] [main.cpp:23] ---------------- PrismaUI 1-5-0-0 by StarkMP <discord: starkmp> ----------------
+[2026-12-23 20:06:14.601] [info] [27864] [main.cpp:24] -------------------- Docs and Guides: https://prismaui.dev -------------------
+[2026-12-23 20:06:14.601] [info] [27864] [main.cpp:25] ------------------- built using CommonLibSSE-NG v4.20.0 -------------------
+[2026-12-23 20:06:14.601] [info] [27864] [main.cpp:26] ------------------- Running on Skyrim v1-4-15-0 -------------------
+[2026-12-23 20:06:14.617] [info] [27864] [DllLoader.h:73] Loaded Ultralight DLL: UltralightCore.dll
+[2026-12-23 20:06:14.714] [info] [27864] [DllLoader.h:73] Loaded Ultralight DLL: WebCore.dll
+[2026-12-23 20:06:14.730] [info] [27864] [DllLoader.h:73] Loaded Ultralight DLL: Ultralight.dll
+[2026-12-23 20:06:14.745] [info] [27864] [DllLoader.h:73] Loaded Ultralight DLL: AppCore.dll
+[2026-12-23 20:06:14.745] [info] [27864] [DllLoader.h:77] All Ultralight DLLs loaded successfully!
+[2026-12-23 20:06:19.821] [info] [27864] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-12-23 20:09:23.248] [info] [19628] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-12-23 20:09:25.260] [info] [19628] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-12-23 20:09:57.369] [info] [27780] [main.cpp:55] RequestPluginAPI returned V1 interface

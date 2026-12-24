@@ -1,0 +1,1009 @@
+[2026-12-23 20:06:13.276] [I] [27864] Magelight v1.12.5 loading (built Dec 16 2026 00:14:55)
+[2026-12-23 20:06:13.281] [I] [27864] Magelight: vectored exception telemetry armed
+[2026-12-23 20:06:13.281] [I] [27864] Magelight: stall watchdog armed (threshold 1500 ms; Magelight.json "stallWatchdog": false disables)
+[2026-12-23 20:06:13.281] [I] [27864] Magelight: Skyrim VR 1.4.15.0, SKSE 2.0.12
+[2026-12-23 20:06:13.281] [I] [27864] Magelight: Windows 10.0.26300.10251 (26H2)
+[2026-12-23 20:06:13.281] [I] [27864] Magelight: AMD Ryzen 9 7900X 12-Core Processor (12 cores, 24 threads), 63.2 GB RAM
+[2026-12-23 20:06:13.282] [I] [27864] Magelight: main thread 27864
+[2026-12-23 20:06:13.424] [I] [27864] Magelight: Ultralight 2.0.0 (WebKit 615.1.18.100.1)
+[2026-12-23 20:06:13.446] [I] [27864] Magelight: GPU backend loaded (MagelightGPU.dll, contract 5, Ultralight 2.0.0)
+[2026-12-23 20:06:13.446] [I] [27864] Magelight: Ultralight runtime preloaded from C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\Magelight
+[2026-12-23 20:06:13.446] [I] [27864] Magelight: loaded; awaiting kDataLoaded to install the Present hook
+[2026-12-23 20:06:19.820] [I] [27864] Magelight[v4]: 8 plugin storage jar(s) on record; scripts stay out of them
+[2026-12-23 20:06:19.820] [I] [27864] Magelight[v4]: mod 1 registered — 'SeverActions' (SeverActions) v0, session 'default' (events on the emitting thread)
+[2026-12-23 20:07:44.643] [I] [27864] Magelight: keyboard device poll NOT hooked (VR — the sink is the typing path)
+[2026-12-23 20:07:44.643] [I] [27864] Magelight: input sink registered
+[2026-12-23 20:07:49.565] [I] [27864] Magelight: menu 'OStimAlignMenu' depth 0 flags 0x942 [alwaysOpen]
+[2026-12-23 20:07:49.586] [I] [27864] Magelight: menu 'OstimSceneMenu' depth 0 flags 0x942 [alwaysOpen]
+[2026-12-23 20:07:49.595] [I] [27864] Magelight: menu 'OStimSearchMenu' depth 0 flags 0x700957 [pauses,alwaysOpen,usesCursor,modal]
+[2026-12-23 20:07:49.598] [I] [27864] Magelight: menu 'Loading Menu' depth 9 flags 0x20843 [pauses,alwaysOpen,application]
+[2026-12-23 20:07:49.607] [I] [27864] Magelight: menu 'Cursor Menu' depth 14 flags 0x8840 [customRendering]
+[2026-12-23 20:07:49.630] [I] [27864] Magelight: menu 'Mist Menu' depth 10 flags 0x48C0 [keepsCursor]
+[2026-12-23 20:07:49.632] [I] [27864] Magelight: menu 'Fader Menu' depth 4 flags 0x8842 [alwaysOpen,customRendering]
+[2026-12-23 20:07:49.660] [I] [16748] Magelight: menu 'LoadWaitSpinner' depth 11 flags 0x842 [alwaysOpen]
+[2026-12-23 20:07:49.779] [I] [18060] Magelight[papyrus]: 30 natives registered on script 'Magelight'
+[2026-12-23 20:08:03.592] [I] [16748] Magelight: no Magelight.json (looked in %USERPROFILE%\Documents\My Games\Skyrim VR\SKSE\Magelight.json and C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\Magelight\Magelight.json) — defaults in effect
+[2026-12-23 20:08:03.592] [I] [16748] Magelight: toggle key PageUp (scancode 201)
+[2026-12-23 20:08:55.721] [I] [19628] Magelight: GPU 0 NVIDIA GeForce RTX 4090 [10DE:2684], 24138 MB VRAM, driver 32.0.16.1088 (NVIDIA 610.88) - the game's
+[2026-12-23 20:08:55.722] [I] [19628] Magelight: GPU 1 AMD Radeon(TM) Graphics [1002:164E], 485 MB VRAM, driver 32.0.21042.62
+[2026-12-23 20:08:55.722] [I] [19628] Magelight: hooked Present was sl.interposer.dll+0x2A700 (NVIDIA Streamline) (vtable in sl.interposer.dll+0x78438 (NVIDIA Streamline)); game swapchain 1024x1024 format 28 buffers 2 swapEffect 4 flags 0x2 windowed 1 hwnd 0x7055a
+[2026-12-23 20:08:55.722] [I] [19628] Magelight: Present hook installed (swapchain 0x20a05e16740)
+[2026-12-23 20:08:55.723] [I] [19628] Magelight: window subclassed for input (hwnd 0x7055a)
+[2026-12-23 20:08:55.723] [I] [19628] Magelight: ANSI shim on top of the input subclass
+[2026-12-23 20:08:55.763] [I] [16748] Magelight: Present on swapchain 0x20a05e16740 (the game's) from SkyrimVR.exe+0xDBBE19 - 1024x1024 format 28 buffers 2 swapEffect 4 flags 0x2 windowed 1 hwnd 0x7055a
+[2026-12-23 20:08:55.763] [I] [16748] Magelight: present thread now 16748 (was 0)
+[2026-12-23 20:08:55.819] [I] [19628] Magelight: polled-key filter on - other plugins' GetAsyncKeyState / GetKeyState read keys as up while a page holds UI mode
+[2026-12-23 20:08:55.819] [I] [19628] Magelight: the game's cursor draw is left alone (VR)
+[2026-12-23 20:08:55.819] [I] [19628] Magelight: the game's Cursor Menu stays open while a page holds UI mode (Cursor Menu ProcessMessage)
+[2026-12-23 20:08:55.819] [I] [19628] Magelight: the game's cursor is hidden in its own menu's update while a page holds the mouse (Cursor Menu AdvanceMovie)
+[2026-12-23 20:08:55.820] [I] [19628] Magelight: presentHook 'auto' - VR, compositing in the vtable hook
+[2026-12-23 20:08:55.820] [I] [19628] Magelight: composite 'auto' - views draw at Present
+[2026-12-23 20:08:55.820] [I] [19628] Magelight: engine menu 'MagelightFocus' registered
+[2026-12-23 20:08:55.821] [I] [19628] Magelight[manifest]: 0 manifest mod(s) under C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight
+[2026-12-23 20:09:16.803] [I] [19628] Magelight[v4]: mod 2 registered — 'OStimNet' (OStimNet) v10000, session 'OStimNet' (events on the game thread)
+[2026-12-23 20:09:16.803] [I] [19628] Magelight: view 1 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\OStimNet\views\OStimNet\index.html' fullscreen)
+[2026-12-23 20:09:16.803] [I] [19628] Magelight: view 1 device scale 1.000 (applies at its next load)
+[2026-12-23 20:09:16.803] [I] [19628] Magelight[v4]: view 1 'main' belongs to mod 2 ('OStimNet'), layer 2
+[2026-12-23 20:09:16.803] [I] [19628] Magelight: view 1 prepaint on - painted while hidden after it loads, and once more when its page settles
+[2026-12-23 20:09:16.803] [I] [19628] Magelight: view 1 focus sharing: takes
+[2026-12-23 20:09:16.808] [I] [19628] Magelight[v4]: mod 3 registered — 'Phantasm' (Phantasm) v0, session 'Phantasm' (events on the game thread)
+[2026-12-23 20:09:16.808] [I] [19628] Magelight: view 2 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\Phantasm\views\settings\index.html' fullscreen)
+[2026-12-23 20:09:16.808] [I] [19628] Magelight[v4]: view 2 'settings' belongs to mod 3 ('Phantasm'), layer 1
+[2026-12-23 20:09:16.808] [I] [19628] Magelight: view 2 load-on-show set - first load waits for a show
+[2026-12-23 20:09:16.808] [I] [19628] Magelight[v4]: hotkey 70 -> view 2 (toggle UI mode, paused)
+[2026-12-23 20:09:19.548] [I] [19628] Magelight: view 3 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActions\index.html' fullscreen)
+[2026-12-23 20:09:19.549] [I] [19628] Magelight[v4]: view 3 'SeverActions' belongs to mod 1 ('SeverActions'), layer 1
+[2026-12-23 20:09:19.549] [I] [19628] Magelight: view 3 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.549] [I] [19628] Magelight VR: view 3 bound to controller button 1 (modifier 2, hand 0) -> mod callback
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 4 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsDiary\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 4 'SeverActionsDiary' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 4 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 5 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsLetter\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 5 'SeverActionsLetter' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 5 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 6 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsBrawlPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 6 'SeverActionsBrawlPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 6 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 7 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 7 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 7 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 8 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsArrestPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 8 'SeverActionsArrestPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 8 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 9 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 9 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 9 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 10 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 10 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 10 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 11 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 11 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 11 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 12 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.550] [I] [19628] Magelight[v4]: view 12 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.550] [I] [19628] Magelight: view 12 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 13 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight[v4]: view 13 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 13 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 14 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight[v4]: view 14 'SeverActionsPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 14 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 15 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsRetainerPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight[v4]: view 15 'SeverActionsRetainerPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 15 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 16 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsTravelPrompt\index.html' fullscreen)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight[v4]: view 16 'SeverActionsTravelPrompt' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 16 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 17 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsWheel\index.html' fullscreen)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight[v4]: view 17 'SeverActionsWheel' belongs to mod 1 ('SeverActions'), layer 2
+[2026-12-23 20:09:19.551] [I] [19628] Magelight: view 17 cursor tint: none (the host's colours)
+[2026-12-23 20:09:19.551] [I] [19628] Magelight VR: view 17 bound to controller button 7 (modifier 2, hand 0) -> mod callback
+[2026-12-23 20:09:23.249] [I] [19628] Magelight[v4]: mod 4 registered — 'SkyrimNet' (SkyrimNet) v0, session 'SkyrimNet' (events on the game thread)
+[2026-12-23 20:09:23.249] [I] [19628] Magelight[v4]: mod 4 ('SkyrimNet') network policy ANY — its pages may reach the internet (0 view(s))
+[2026-12-23 20:09:23.249] [I] [19628] Magelight[v4]: mod 5 registered — 'SkyrimNetChat' (SkyrimNet Chat) v0, session 'SkyrimNetChat' (events on the game thread)
+[2026-12-23 20:09:23.249] [I] [19628] Magelight[v4]: mod 6 registered — 'SkyrimNetSubtitles' (SkyrimNet Subtitles) v0, session 'SkyrimNetSubtitles' (events on the game thread)
+[2026-12-23 20:09:23.249] [I] [19628] Magelight[v4]: mod 7 registered — 'SkyrimNetWheel' (SkyrimNet Wheel) v0, session 'SkyrimNetWheel' (events on the game thread)
+[2026-12-23 20:09:23.249] [I] [19628] Magelight: view 18 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\PrismaUI\views\SkyrimNet\dashboard\index.html' fullscreen)
+[2026-12-23 20:09:23.249] [I] [19628] Magelight[v4]: view 18 'dashboard' belongs to mod 4 ('SkyrimNet'), layer 1
+[2026-12-23 20:09:23.250] [I] [19628] Magelight: view 19 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\PrismaUI\views\SkyrimNet\chat\index.html' fullscreen)
+[2026-12-23 20:09:23.250] [I] [19628] Magelight[v4]: view 19 'chat' belongs to mod 5 ('SkyrimNetChat'), layer 1
+[2026-12-23 20:09:23.250] [I] [19628] Magelight: view 20 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\PrismaUI\views\SkyrimNet\wheel\index.html' fullscreen)
+[2026-12-23 20:09:23.250] [I] [19628] Magelight[v4]: view 20 'wheel' belongs to mod 7 ('SkyrimNetWheel'), layer 1
+[2026-12-23 20:09:25.260] [I] [19628] Magelight[v4]: mod 8 registered — 'skyrimnet_MiniGame' (SkyrimNet MiniGame) v0, session 'skyrimnet_MiniGame' (events on the game thread)
+[2026-12-23 20:09:25.260] [I] [19628] Magelight: view 21 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\skyrimnet_MiniGame\views\index.html' fullscreen)
+[2026-12-23 20:09:25.260] [I] [19628] Magelight[v4]: view 21 'board' belongs to mod 8 ('skyrimnet_MiniGame'), layer 1
+[2026-12-23 20:09:26.585] [I] [19628] Magelight[v4]: mod 9 registered — 'STFU' (STFU) v10300, session 'STFU' (events on the game thread)
+[2026-12-23 20:09:26.585] [I] [19628] Magelight: view 22 registered ('C:\Games\Steam\steamapps\common\SkyrimVR\Data\PrismaUI\views\STFU\index.html' fullscreen)
+[2026-12-23 20:09:26.585] [I] [19628] Magelight[v4]: view 22 'menu' belongs to mod 9 ('STFU'), layer 1
+[2026-12-23 20:09:26.585] [I] [19628] Magelight[v4]: hotkey 210 -> view 22 (toggle UI mode, paused)
+[2026-12-23 20:09:27.432] [I] [27864] Magelight: menu 'Main Menu' depth 9 flags 0x205C1 [pauses,application]
+[2026-12-23 20:09:27.461] [I] [27864] Magelight: menu 'Console' depth 13 flags 0x847 [pauses,alwaysOpen,usesCursor]
+[2026-12-23 20:09:27.714] [I] [27864] Magelight: pages run on a stack of their own (8 MB, a fiber on the game's main thread)
+[2026-12-23 20:09:27.714] [I] [27864] Magelight: the game's frame leaves 1021 KB of its stack at Present (the lowest this session; 64 KB of it held back by a stack guarantee); pages run on their own
+[2026-12-23 20:09:27.714] [I] [27864] Magelight: present thread now 27864 (was 16748)
+[2026-12-23 20:09:44.774] [I] [27864] Magelight: world ready — Ultralight and the pages start on the next in-game frame, if not already
+[2026-12-23 20:09:44.846] [I] [27864] Magelight: menu 'MessageBoxMenu' depth 11 flags 0x40053 [pauses,alwaysOpen,modal]
+[2026-12-23 20:09:44.848] [I] [27864] Magelight: device from the swapchain
+[2026-12-23 20:09:44.854] [I] [27864] Magelight: font hinting 'normal', gamma from the font profile
+[2026-12-23 20:09:44.854] [I] [27864] Magelight: pages animate and repaint at most 60 times a second (Ultralight edition cap)
+[2026-12-23 20:09:44.854] [I] [27864] Magelight: memory - profile balanced, idle GC after 2.0 s without input, recycler every 0.50 s, resource cache 256 MB, compositor on, 4 painting threads, hidden pages' timers throttled; PurgeMemory only when a memory guard rises
+[2026-12-23 20:09:44.857] [I] [27864] Magelight: fonts: last-resort font 'Arial'
+[2026-12-23 20:09:44.858] [I] [27864] Magelight: MSAA 4x for the page targets Ultralight asks to antialias
+[2026-12-23 20:09:44.864] [I] [27864] [UL] [render] Initializing Ultralight v2.0.0 (WebKit 615.1.18.100.1) with the following configuration
+    cache_path: %USERPROFILE%\Documents\My Games\Skyrim VR\SKSE\Magelight-cache
+    resource_path_prefix: resources/
+    face_winding: CounterClockwise
+    font_hinting: Normal
+    font_profile: Default
+    font_blend_mode: Profile (profile default)
+    font_gamma: 0 (profile default)
+    font_contrast: -1 (profile default)
+    font_stem_darkening: -1 (profile default)
+    font_embolden: -1 (profile default)
+    pixel_font_rendering: Pixelated
+    snap_pixel_font_size: enabled
+    force_repaint: disabled
+    recycle_delay: 500.0 ms
+    memory_cache_size: 256.00 MB
+    page_cache_size: 0 pages
+    memory_profile: Balanced
+    override_ram_size: disabled
+    min_large_heap_size: auto
+    min_small_heap_size: 1.00 MB
+    num_renderer_threads: 4
+    max_update_time: 5.0 ms
+    bitmap_row_alignment: 16
+    effect_quality: Medium
+
+[2026-12-23 20:09:44.883] [I] [27864] [UL] [net] Creating Session with the following configuration:
+    id: 2
+    is_persistent: 1
+    name: default
+    is_default: 1
+    disk_path: %USERPROFILE%\Documents\My Games\Skyrim VR\SKSE\Magelight-cache\default (you can adjust this location in Config::cache_path)
+[2026-12-23 20:09:44.886] [I] [27864] Magelight: renderer created (GPU path)
+[2026-12-23 20:09:44.886] [I] [27864] Magelight: render-thread init complete (owning thread 27864)
+[2026-12-23 20:09:44.886] [I] [27864] Magelight VR: Skyrim VR runtime detected (init on thread 27864; submitViews=true, mirror=true, alpha=straight)
+[2026-12-23 20:09:44.886] [I] [27864] Magelight VR: OpenComposite detected (HmdSystemFactory export) — render-model tip aim skipped (stubbed there); aim uses the fixed pitch
+[2026-12-23 20:09:44.886] [I] [27864] Magelight VR: bound IVRSystem_017 / IVRCompositor_021 / IVROverlay_016 (init token 1); tracking space 1
+[2026-12-23 20:09:44.886] [I] [27864] Magelight VR: probe overlay created (handle 2283472936736) — hidden by design
+[2026-12-23 20:09:44.886] [I] [27864] Magelight VR: 6 tracked devices connected; hmd present=true
+[2026-12-23 20:09:44.886] [I] [27864] Magelight: page files - C: 15.0 GB, at most 192.0 GB (they can still grow by 177.00 GB, counted as free commit)
+[2026-12-23 20:09:44.886] [I] [27864] [UL] [net] Creating Session with the following configuration:
+    id: 3
+    is_persistent: 1
+    name: OStimNet
+    is_default: 0
+    disk_path: %USERPROFILE%\Documents\My Games\Skyrim VR\SKSE\Magelight-cache\OStimNet (you can adjust this location in Config::cache_path)
+[2026-12-23 20:09:44.886] [I] [27864] Magelight: session 'OStimNet' created (persistent, isolated storage)
+[2026-12-23 20:09:44.907] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 3
+    is_accelerated: 1
+[2026-12-23 20:09:44.955] [I] [27864] Magelight: view 1 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\OStimNet\views\OStimNet\index.html)
+[2026-12-23 20:09:44.992] [I] [27864] Magelight: bridge installed on view 1 (2 JS listeners)
+[2026-12-23 20:09:44.993] [I] [27864] Magelight: 2 JS listener shim(s) refreshed on view 1
+[2026-12-23 20:09:44.993] [I] [27864] Magelight: video-memory guard reads DXGI's budget once a second
+[2026-12-23 20:09:44.999] [I] [27864] Magelight: bridge installed on view 1 (2 JS listeners)
+[2026-12-23 20:09:45.005] [I] [27864] Magelight VR: hand 0 controller type 'oculus_touch': the grip is its button or its axis
+[2026-12-23 20:09:45.005] [I] [27864] Magelight VR: hand 1 controller type 'oculus_touch': the grip is its button or its axis
+[2026-12-23 20:09:45.005] [I] [27864] Magelight: WebKit's VM is up (0x256b7000000); the main thread holds its lock whenever it is off the page stack
+[2026-12-23 20:09:45.159] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.160] [I] [27864] Magelight: view 3 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActions\index.html)
+[2026-12-23 20:09:45.193] [I] [27864] Magelight: DOM ready (view 1)
+[2026-12-23 20:09:45.202] [I] [27864] Magelight: 2 JS listener shim(s) refreshed on view 1
+[2026-12-23 20:09:45.207] [I] [27864] Magelight: bridge installed on view 3 (0 JS listeners)
+[2026-12-23 20:09:45.283] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.283] [I] [27864] Magelight: view 4 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsDiary\index.html)
+[2026-12-23 20:09:45.357] [I] [27864] Magelight: bridge installed on view 4 (0 JS listeners)
+[2026-12-23 20:09:45.420] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.421] [I] [27864] Magelight: view 5 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsLetter\index.html)
+[2026-12-23 20:09:45.566] [I] [27864] Magelight: bridge installed on view 5 (0 JS listeners)
+[2026-12-23 20:09:45.634] [I] [27864] Magelight: DOM ready (view 3)
+[2026-12-23 20:09:45.646] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.647] [I] [27864] Magelight: view 6 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsBrawlPrompt\index.html)
+[2026-12-23 20:09:45.649] [I] [27864] Magelight: 6 JS listener shim(s) refreshed on view 3
+[2026-12-23 20:09:45.716] [I] [27864] Magelight: bridge installed on view 6 (0 JS listeners)
+[2026-12-23 20:09:45.716] [I] [27864] Magelight: DOM ready (view 6)
+[2026-12-23 20:09:45.724] [I] [27864] Magelight: 2 JS listener shim(s) refreshed on view 6
+[2026-12-23 20:09:45.739] [I] [27864] Magelight: DOM ready (view 4)
+[2026-12-23 20:09:45.765] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.766] [I] [27864] Magelight: view 7 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-23 20:09:45.766] [I] [27864] Magelight: 3 JS listener shim(s) refreshed on view 4
+[2026-12-23 20:09:45.877] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.877] [I] [27864] Magelight: view 8 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsArrestPrompt\index.html)
+[2026-12-23 20:09:45.897] [I] [27864] Magelight: bridge installed on view 7 (0 JS listeners)
+[2026-12-23 20:09:45.939] [I] [27864] Magelight: DOM ready (view 5)
+[2026-12-23 20:09:45.945] [I] [27864] Magelight: bridge installed on view 8 (0 JS listeners)
+[2026-12-23 20:09:45.946] [I] [27864] Magelight: DOM ready (view 8)
+[2026-12-23 20:09:45.973] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:45.974] [I] [27864] Magelight: view 9 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-23 20:09:45.974] [I] [27864] Magelight: 1 JS listener shim(s) refreshed on view 5
+[2026-12-23 20:09:45.974] [I] [27864] Magelight: 2 JS listener shim(s) refreshed on view 8
+[2026-12-23 20:09:45.978] [I] [27864] Magelight: bridge installed on view 9 (0 JS listeners)
+[2026-12-23 20:09:46.000] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:46.001] [I] [27864] Magelight: view 10 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-23 20:09:46.134] [I] [16748] Magelight: present thread now 16748 (was 27864)
+[2026-12-23 20:09:46.134] [W] [16748] Magelight: frame on foreign thread 16748 (owner 27864) — skipping Ultralight work
+[2026-12-23 20:09:46.535] [I] [16748] Magelight: menu 'HUD Menu' depth 3 flags 0x18942 [alwaysOpen,customRendering,cursorToRenderer]
+[2026-12-23 20:09:56.778] [I] [27864] Magelight: present thread now 27864 (was 16748)
+[2026-12-23 20:09:56.779] [I] [27864] Magelight: page files - C: 20.0 GB, at most 192.0 GB (they can still grow by 171.96 GB, counted as free commit)
+[2026-12-23 20:09:56.779] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:56.780] [I] [27864] Magelight: view 11 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-23 20:09:56.802] [I] [27864] Magelight: bridge installed on view 10 (0 JS listeners)
+[2026-12-23 20:09:56.805] [I] [27864] Magelight: bridge installed on view 11 (0 JS listeners)
+[2026-12-23 20:09:56.806] [I] [27864] Magelight: present cost over 24 frames — ul.update 15.30ms, ul.render 0.05ms, composite(+mirror) 0.00ms, vr.submit 0.45ms, total avg 15.81ms, WORST 55.24ms (uiMode=false, views=0)
+[2026-12-23 20:09:58.498] [W] [24932] Magelight stall: sample 1 — no frame presented for 1720 ms, uiMode=false view=0 (present thread 27864, main thread 27864)
+[2026-12-23 20:09:58.499] [I] [24932] Magelight stall: no frame presented for 1720 ms — present thread 27864 stack (25 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 nvwgf2umx.dll+0x598859
+Magelight stall:   #03 nvwgf2umx.dll+0x598AA1
+Magelight stall:   #04 nvwgf2umx.dll+0x599300
+Magelight stall:   #05 nvwgf2umx.dll+0x599762
+Magelight stall:   #06 nvwgf2umx.dll+0x59BD49
+Magelight stall:   #07 nvwgf2umx.dll+0x5918BF
+Magelight stall:   #08 d3d11.dll+0x181EA7
+Magelight stall:   #09 d3d11.dll+0x181C4A
+Magelight stall:   #10 d3d11.dll+0x172048
+Magelight stall:   #11 CommunityShaders.dll+0x143239
+Magelight stall:   #12 SkyrimVR.exe+0xDC1204
+Magelight stall:   #13 SkyrimVR.exe+0x13562AB
+Magelight stall:   #14 SkyrimVR.exe+0x1322090
+Magelight stall:   #15 SkyrimVR.exe+0x5B9513
+Magelight stall:   #16 SkyrimVR.exe+0x5B92FC
+Magelight stall:   #17 SkyrimVR.exe+0x5B8CA3
+Magelight stall:   #18 SkyrimVR.exe+0x5BB18D
+Magelight stall:   #19 hdtsmp64.dll+0x4395E
+Magelight stall:   #20 SkyrimVR.exe+0x5B6E94
+Magelight stall:   #21 SkyrimVR.exe+0x5B42C5
+Magelight stall:   #22 SkyrimVR.exe+0x138AF0A
+Magelight stall:   #23 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #24 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27896 stack (4 frames):
+Magelight stall:   #00 ntdll.dll+0x16A0C4
+Magelight stall:   #01 ntdll.dll+0x24D0E
+Magelight stall:   #02 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #03 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27900 stack (5 frames):
+Magelight stall:   #00 win32u.dll+0xAF64
+Magelight stall:   #01 gdiplus.dll+0xBA01B
+Magelight stall:   #02 gdiplus.dll+0xE97FE
+Magelight stall:   #03 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #04 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27904 stack (17 frames):
+Magelight stall:   #00 ntdll.dll+0x166F44
+Magelight stall:   #01 KERNELBASE.dll+0x1AB53
+Magelight stall:   #02 CoreMessaging.dll+0x4CAF8
+Magelight stall:   #03 CoreMessaging.dll+0x4C7D3
+Magelight stall:   #04 CoreMessaging.dll+0x4C42E
+Magelight stall:   #05 CoreMessaging.dll+0x4B47C
+Magelight stall:   #06 CoreMessaging.dll+0x4AA07
+Magelight stall:   #07 CoreMessaging.dll+0x1F734
+Magelight stall:   #08 CoreMessaging.dll+0x1F2CD
+Magelight stall:   #09 CoreMessaging.dll+0x1E8D8
+Magelight stall:   #10 CoreMessaging.dll+0x8B2D6
+Magelight stall:   #11 CoreMessaging.dll+0x83CAF
+Magelight stall:   #12 CoreMessaging.dll+0x5D75B
+Magelight stall:   #13 inputhost.dll+0x123E9
+Magelight stall:   #14 inputhost.dll+0x12329
+Magelight stall:   #15 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #16 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27940 stack (6 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 SkyrimVR.exe+0xC80783
+Magelight stall:   #03 SkyrimVR.exe+0xC80976
+Magelight stall:   #04 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #05 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27944 stack (6 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 SkyrimVR.exe+0xC80783
+Magelight stall:   #03 SkyrimVR.exe+0xC80976
+Magelight stall:   #04 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #05 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27948 stack (6 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 SkyrimVR.exe+0xC80783
+Magelight stall:   #03 SkyrimVR.exe+0xC80976
+Magelight stall:   #04 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #05 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27952 stack (6 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 SkyrimVR.exe+0xC80783
+Magelight stall:   #03 SkyrimVR.exe+0xC80976
+Magelight stall:   #04 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #05 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27956 stack (6 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 SkyrimVR.exe+0xC80783
+Magelight stall:   #03 SkyrimVR.exe+0xC80976
+Magelight stall:   #04 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #05 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27960 stack (6 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 SkyrimVR.exe+0xC80783
+Magelight stall:   #03 SkyrimVR.exe+0xC80976
+Magelight stall:   #04 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #05 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27972 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x166A74
+Magelight stall:   #01 ntdll.dll+0xD31A4
+Magelight stall:   #02 KERNELBASE.dll+0x8CCC1
+Magelight stall:   #03 BGSWaterCollisionCrashFix.dll+0x1416E
+Magelight stall:   #04 BGSWaterCollisionCrashFix.dll+0x1DF29
+Magelight stall:   #05 BGSWaterCollisionCrashFix.dll+0x11649
+Magelight stall:   #06 BGSWaterCollisionCrashFix.dll+0x688B
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27976 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x166A74
+Magelight stall:   #01 ntdll.dll+0xD31A4
+Magelight stall:   #02 KERNELBASE.dll+0x8CCC1
+Magelight stall:   #03 CollisionSentinel.dll+0x1484E
+Magelight stall:   #04 CollisionSentinel.dll+0x1E759
+Magelight stall:   #05 CollisionSentinel.dll+0x118B9
+Magelight stall:   #06 CollisionSentinel.dll+0x6B3B
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.531] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27980 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x166A74
+Magelight stall:   #01 ntdll.dll+0xD31A4
+Magelight stall:   #02 KERNELBASE.dll+0x8CCC1
+Magelight stall:   #03 CollisionSentinel.dll+0x1484E
+Magelight stall:   #04 CollisionSentinel.dll+0x31F81
+Magelight stall:   #05 CollisionSentinel.dll+0x2FFC9
+Magelight stall:   #06 CollisionSentinel.dll+0x2FFBB
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28064 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28068 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28072 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28076 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28080 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28084 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28088 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28092 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28096 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28100 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28104 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28108 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28112 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28116 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28120 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28124 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28128 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28132 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28136 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28140 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28144 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28148 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0xDD4F8
+Magelight stall:   #05 CommunityShaders.dll+0xDD1A5
+Magelight stall:   #06 CommunityShaders.dll+0xDD729
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28152 stack (8 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0x1938A2
+Magelight stall:   #05 ucrtbase.dll+0x2CD30
+Magelight stall:   #06 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #07 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.532] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28156 stack (10 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 MSVCP140.dll+0x17FCA
+Magelight stall:   #04 CommunityShaders.dll+0x18B0CC
+Magelight stall:   #05 CommunityShaders.dll+0x60C3FC
+Magelight stall:   #06 CommunityShaders.dll+0x193CFC
+Magelight stall:   #07 ucrtbase.dll+0x2CD30
+Magelight stall:   #08 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #09 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.533] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 23176 stack (8 frames):
+Magelight stall:   #00 ntdll.dll+0x166A74
+Magelight stall:   #01 ntdll.dll+0xD31A4
+Magelight stall:   #02 KERNELBASE.dll+0x8CCC1
+Magelight stall:   #03 CrashLogger.dll+0xEF3DF
+Magelight stall:   #04 CrashLogger.dll+0xF0850
+Magelight stall:   #05 ucrtbase.dll+0x2CD30
+Magelight stall:   #06 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #07 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.533] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27840 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 Phantasm.dll+0x1D7F94
+Magelight stall:   #04 Phantasm.dll+0x78AF
+Magelight stall:   #05 Phantasm.dll+0xFCE1
+Magelight stall:   #06 Phantasm.dll+0x1DF7FF
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.533] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 24372 stack (12 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 PrismaUI.dll+0x136F18
+Magelight stall:   #04 PrismaUI.dll+0x57E83
+Magelight stall:   #05 PrismaUI.dll+0x5D243
+Magelight stall:   #06 PrismaUI.dll+0x64839
+Magelight stall:   #07 PrismaUI.dll+0x5A99D
+Magelight stall:   #08 PrismaUI.dll+0x59B45
+Magelight stall:   #09 PrismaUI.dll+0x143567
+Magelight stall:   #10 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #11 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.533] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28056 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1886CFC
+Magelight stall:   #05 SkyrimNet.dll+0x18853F8
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.533] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28052 stack (8 frames):
+Magelight stall:   #00 ntdll.dll+0x166A74
+Magelight stall:   #01 ntdll.dll+0xD31A4
+Magelight stall:   #02 KERNELBASE.dll+0x8CCC1
+Magelight stall:   #03 SpellBender_VR.dll+0x82AE
+Magelight stall:   #04 SpellBender_VR.dll+0x885B
+Magelight stall:   #05 SpellBender_VR.dll+0x216F7
+Magelight stall:   #06 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #07 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 28044 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SeverActionsNative.dll+0x770468
+Magelight stall:   #04 SeverActionsNative.dll+0x2BF5F
+Magelight stall:   #05 SeverActionsNative.dll+0x17F161
+Magelight stall:   #06 SeverActionsNative.dll+0x77E977
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 11164 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 23156 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 24292 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 5008 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 24052 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 1528 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27932 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27608 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 24236 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 17064 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 6420 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 6400 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 6168 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 13276 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27684 stack (12 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A41CA0
+Magelight stall:   #04 SkyrimNet.dll+0x11A8C5B
+Magelight stall:   #05 SkyrimNet.dll+0x11A9358
+Magelight stall:   #06 SkyrimNet.dll+0x11B2EAF
+Magelight stall:   #07 SkyrimNet.dll+0x1E6F63
+Magelight stall:   #08 SkyrimNet.dll+0x1DA193
+Magelight stall:   #09 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #10 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #11 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 8400 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 8984 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.534] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27784 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.535] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 23180 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.535] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 24460 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.535] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27732 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.535] [I] [24932] Magelight stall: no frame presented for 1720 ms — other thread 27520 stack (9 frames):
+Magelight stall:   #00 ntdll.dll+0x16A064
+Magelight stall:   #01 ntdll.dll+0x618EE
+Magelight stall:   #02 KERNELBASE.dll+0x1AE38
+Magelight stall:   #03 SkyrimNet.dll+0x1A44534
+Magelight stall:   #04 SkyrimNet.dll+0x1E648D
+Magelight stall:   #05 SkyrimNet.dll+0x1DA193
+Magelight stall:   #06 SkyrimNet.dll+0x1A628D3
+Magelight stall:   #07 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #08 ntdll.dll+0xC9C6C
+[2026-12-23 20:09:58.535] [I] [24932] Magelight stall: 64 other thread(s) sampled
+[2026-12-23 20:09:59.044] [I] [27864] [UL] [render] Creating View with the following configuration:
+    width: 1600
+    height: 900
+    device scale: 1
+    session id: 2
+    is_accelerated: 1
+[2026-12-23 20:09:59.045] [I] [27864] Magelight: view 12 loading from disk (C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\SeverActions\views\SeverActionsPrompt\index.html)
+[2026-12-23 20:09:59.063] [I] [27864] Magelight: DOM ready (view 7)
+[2026-12-23 20:09:59.079] [I] [27864] Magelight: DOM ready (view 9)
+[2026-12-23 20:09:59.088] [I] [27864] Magelight: bridge installed on view 12 (0 JS listeners)
+[2026-12-23 20:09:59.089] [I] [27864] Magelight: present cost over 1 frames — ul.update 43.72ms, ul.render 0.25ms, composite(+mirror) 0.02ms, vr.submit 0.51ms, total avg 44.49ms, WORST 44.49ms (uiMode=false, views=0)
+[2026-12-23 20:10:02.853] [W] [27864] Magelight: over the video-memory budget - the game uses 11.41 of the 10.88 GB Windows gives it. Until it is under 85% again hidden views are released and nothing loads or prepaints in the background; pages that are asked for still open
+[2026-12-23 20:10:02.854] [I] [27864] Magelight: over the video-memory budget - hidden views released: 3, 1, 4, 5, 6, 7, 8, 9 (each loads its page again when shown, or once memory has been back a while when it never hibernates)
+[2026-12-23 20:10:02.869] [I] [27864] Magelight: over the video-memory budget - Ultralight's idle memory given back in 15.7 ms
+[2026-12-23 20:10:02.869] [I] [27864] Magelight: staggered load - 11 views over 26 frames in 17983 ms (0 immediate, peak 1 hidden starts/frame, peak 3/3 pending, 7 frames at limit, 5 expired; worst Update 54.5 ms)
+[2026-12-23 20:10:02.869] [I] [27864] Magelight: text focus view 0 null -> keyboard down
+[2026-12-23 20:10:02.904] [I] [27864] Magelight: DOM ready (view 10)
+[2026-12-23 20:10:02.918] [I] [27864] Magelight: DOM ready (view 11)
+[2026-12-23 20:10:02.927] [I] [27864] Magelight: present cost over 1 frames — ul.update 56.70ms, ul.render 0.18ms, composite(+mirror) 0.03ms, vr.submit 0.36ms, total avg 57.27ms, WORST 57.27ms (uiMode=false, views=0)
+[2026-12-23 20:10:04.538] [W] [24932] Magelight stall: sample 2 — no frame presented for 1686 ms, uiMode=false view=0 (present thread 27864, main thread 27864)
+[2026-12-23 20:10:04.539] [I] [24932] Magelight stall: no frame presented for 1686 ms — present thread 27864 stack (25 frames):
+Magelight stall:   #00 ntdll.dll+0x166474
+Magelight stall:   #01 KERNELBASE.dll+0x1427F
+Magelight stall:   #02 nvwgf2umx.dll+0x598859
+Magelight stall:   #03 nvwgf2umx.dll+0x598AA1
+Magelight stall:   #04 nvwgf2umx.dll+0x599300
+Magelight stall:   #05 nvwgf2umx.dll+0x599762
+Magelight stall:   #06 nvwgf2umx.dll+0x59BD49
+Magelight stall:   #07 nvwgf2umx.dll+0x5918BF
+Magelight stall:   #08 d3d11.dll+0x181EA7
+Magelight stall:   #09 d3d11.dll+0x181C4A
+Magelight stall:   #10 d3d11.dll+0x172048
+Magelight stall:   #11 CommunityShaders.dll+0x143239
+Magelight stall:   #12 SkyrimVR.exe+0xDC1204
+Magelight stall:   #13 SkyrimVR.exe+0x13562AB
+Magelight stall:   #14 SkyrimVR.exe+0x1322090
+Magelight stall:   #15 SkyrimVR.exe+0x5B9513
+Magelight stall:   #16 SkyrimVR.exe+0x5B92FC
+Magelight stall:   #17 SkyrimVR.exe+0x5B8CA3
+Magelight stall:   #18 SkyrimVR.exe+0x5BB18D
+Magelight stall:   #19 hdtsmp64.dll+0x4395E
+Magelight stall:   #20 SkyrimVR.exe+0x5B6E94
+Magelight stall:   #21 SkyrimVR.exe+0x5B42C5
+Magelight stall:   #22 SkyrimVR.exe+0x138AF0A
+Magelight stall:   #23 KERNEL32.DLL+0x2DDA7
+Magelight stall:   #24 ntdll.dll+0xC9C6C
+[2026-12-23 20:10:05.942] [I] [27864] Magelight: over the video-memory budget - hidden views released: 10, 11 (each loads its page again when shown, or once memory has been back a while when it never hibernates)
+[2026-12-23 20:10:05.971] [I] [27864] Magelight: DOM ready (view 12)
+[2026-12-23 20:10:05.977] [I] [27864] Magelight: present cost over 1 frames — ul.update 33.48ms, ul.render 0.01ms, composite(+mirror) 0.02ms, vr.submit 0.52ms, total avg 34.03ms, WORST 34.03ms (uiMode=false, views=0)

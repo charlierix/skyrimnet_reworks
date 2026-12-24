@@ -1,0 +1,48 @@
+# Extra Follower Commands - action 10: conjure a second copy of a person.
+# Backing function: PartyFavors_Followers on quest PartyFavors_QST (see
+# Scripts/Source + BUILD.md). The person sibling of SpawnCreature: the word
+# walks the SAME four-rung ladder (SpawnCreature proven) - per-save word
+# cache -> editor-ID candidates through ResolveForm -> one-time PO3
+# load-order scan over NPC_/CREA with tiered folded editor-ID match ->
+# loaded-cell base-name fallback. No separate people logic; only the
+# contract and one script-side guard differ: a resolved base that IS the
+# player's own base is refused, and the loaded-cell rung already skips the
+# player and player teammates. A person word (bandit, guard, villager)
+# resolves through the scan or the loaded cell; the copy is an ordinary
+# stranger, not the original.
+customCategory: pf_spawn
+name: SpawnPerson
+description: "Use when you decide or agree, in this very line, to conjure a second copy of a person beside you - a bandit to spar with, a doubled guard for a prank, any ordinary person's twin walking in then and there. Name the person or their kind with one plain word (bandit, guard, villager) and an ordinary stranger copies them - not the original mind, not the player, never for keeping. SpawnCreature stays for beasts and critters; people come from this one."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: SpawnPerson_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the empowered NPC doing the conjuring
+  - type: dynamic
+    name: personName
+    description: "one plain word naming the person or their kind - bandit, guard, villager - or the base name of a person standing nearby; the copy is an ordinary stranger, never the player"
+enabled: true
+# Primary gate: mirrored from SpawnCreature (same rules gate the critter spawner).
+eligibilityRules:
+- conditions:
+  - decoratorName: is_in_npc_group
+    arguments:
+    - currentActor
+    - PartyFavorsEmpowered
+    comparisonOperator: ==
+    expectedValue: true
+  logicalOperator: AND
+  required: true
+- conditions:
+  - decoratorName: is_in_combat
+    arguments:
+    - currentActor
+    comparisonOperator: ==
+    expectedValue: false
+  logicalOperator: AND
+  required: true
+eventString: "{{ actor.name }} called a copy of {{ personName }}"
+isShortLived: true
+defaultPriority: 5

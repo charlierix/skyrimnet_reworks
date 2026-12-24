@@ -1,0 +1,42 @@
+[20:06:14:464] po3_Tweaks v1.15.1.1
+[20:06:14:464] Game version : 1-4-15-1
+[20:06:14:474] Settings - Loading [Fixes]
+[20:06:14:474] Settings - Loading [Tweaks]
+[20:06:14:474] Settings - Loading [Experimental]
+[20:06:14:474] ******************PRELOAD PATCH*******************
+[20:06:14:474] 	[FIXES]
+[20:06:14:475] VR CrosshairRefEvent: Found patchable sksevr_1_4_15.dll version 33554624 with base 7ffb81620000
+[20:06:14:475] 		Installed VR CrosshairRefEvent fix
+[20:06:19:450] *****************POST LOAD PATCH******************
+[20:06:19:450] 	[FIXES]
+[20:06:19:450] 		Installed distant ref load crash fix
+[20:06:19:450] 		Installed map marker placement fix
+[20:06:19:450] 		Installed 'Can't Be Taken' book flag fix
+[20:06:19:450] 		Installed projectile range fix
+[20:06:19:450] 		Installed combat dialogue fix
+[20:06:19:450] 		Installed IsFurnitureAnimType fix
+[20:06:19:450] 		Installed light attach crash fix
+[20:06:19:450] 		Installed effect shader z buffer fix
+[20:06:19:450] 		Installed toggle collision fix
+[20:06:19:450] 		Installed skinned decal delete fix
+[20:06:19:450] 		Installed jumping bonus fix
+[20:06:19:450] 		Installed toggle global AI fix
+[20:06:19:451] 		Installed use furniture in combat fix
+[20:06:19:451] 		Installed editorID cache
+[20:06:19:451] 		Installed worn restrictions for weapons patch
+[20:06:19:451] 		Installed MagicItemFindKeywordFunctor crash fix
+[20:06:19:451] 		Detected XMPSE/HDT-SMP, installing LeftHandedWeaponEnchantmentNodeFix
+[20:06:19:451] 	[TWEAKS]
+[20:06:19:451] 	[EXPERIMENTAL]
+[20:06:20:499] ************PLUGIN COMPATIBILITY CHECK************
+[20:06:20:499] Scrambled Bugs : AttachHitEffect patch not enabled or found
+[20:06:20:499] ***************POST POST LOAD PATCH***************
+[20:06:20:499] 	[FIXES]
+[20:06:20:499] 		Installed no death dispel spell reapply fix
+[20:07:49:823] ********************FUNCTIONS*********************
+[20:07:49:823] Registered IsTweakInstalled
+[20:09:18:741] ****************DATA LOADED PATCH*****************
+[20:09:18:741] 	[FIXES]
+[20:09:18:741] 		Installed breathing sound fix
+[20:09:18:741] 		[Screenshot Location Fix] No fixes required (ScreenShot)
+[20:09:18:741] 	[TWEAKS]

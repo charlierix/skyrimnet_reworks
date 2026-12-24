@@ -1,0 +1,3054 @@
+SKSEVR runtime: initialize (version = 2.0.12 010400F1 01DD934B5942D627, os = 6.2 (9200))
+imagebase = 00007FF75ABC0000
+reloc mgr imagebase = 00007FF75ABC0000
+config path = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\skse.ini
+plugin directory = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Accuracy.dll
+registering plugin listener for SKSE at 1 of 2
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Accuracy.dll (00000001 Accuracy 01000000) loaded correctly (handle 1)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AccuratePenetration.dll
+registering plugin listener for SKSE at 2 of 3
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AccuratePenetration.dll (00000001 AccuratePenetration 00030060) loaded correctly (handle 2)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\activeragdoll.dll
+registering plugin listener for SKSE at 3 of 4
+plugin 3 allocated 1024 bytes from branch pool
+plugin 3 allocated 1024 bytes from local pool
+Plugin 3 registered for poses with sort 11
+Plugin 3 registered for controller state with sort 11
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\activeragdoll.dll (00000001 PLANCK 00000000) loaded correctly (handle 3)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AgencyEngine.dll
+registering plugin listener for SKSE at 4 of 5
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AgencyEngine.dll (00000001 AgencyEngine 000B0010) loaded correctly (handle 4)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AHZmoreHUDInventory.dll
+registering plugin listener for SKSE at 5 of 6
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AHZmoreHUDInventory.dll (00000001 Ahzaab's moreHUD Inventory Plugin 00002722) loaded correctly (handle 5)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AHZmoreHUDPlugin.dll
+plugin 6 allocated 64 bytes from branch pool
+registering plugin listener for SKSE at 6 of 7
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AHZmoreHUDPlugin.dll (00000001 Ahzaab's moreHUD Plugin 000F6950) loaded correctly (handle 6)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AlphaBloodBlendingBug-Fix-NG.dll
+registering plugin listener for SKSE at 7 of 8
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AlphaBloodBlendingBug-Fix-NG.dll (00000001 AlphaBloodBlendingBug-Fix-NG 01000000) loaded correctly (handle 7)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AnimatedStaticReload.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AnimatedStaticReload.dll (00000001 AnimatedStaticReload 01000010) loaded correctly (handle 8)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AnimationMotionRevolution.dll
+plugin 9 allocated 45 bytes from branch pool
+plugin 9 allocated 45 bytes from branch pool
+plugin 9 allocated 45 bytes from branch pool
+plugin 9 allocated 45 bytes from branch pool
+plugin 9 allocated 45 bytes from branch pool
+plugin 9 allocated 45 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AnimationMotionRevolution.dll (00000001 AnimationMotionRevolution 01050030) loaded correctly (handle 9)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AnimationQueueFix.dll
+plugin 10 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AnimationQueueFix.dll (00000001 AnimationQueueFix 01000010) loaded correctly (handle 10)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AuroraFix.dll
+plugin 11 allocated 14 bytes from branch pool
+plugin 11 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\AuroraFix.dll (00000001 AuroraFix 01000000) loaded correctly (handle 11)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\BehaviorDataInjector.dll
+registering plugin listener for SKSE at 12 of 13
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\BehaviorDataInjector.dll (00000001 BehaviorDataInjector 00010030) loaded correctly (handle 12)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\BGSWaterCollisionCrashFix.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\BGSWaterCollisionCrashFix.dll (00000001 BGSWaterCollisionCrashFix 01000000) loaded correctly (handle 13)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\BladeAndBlunt.dll
+plugin 14 allocated 320 bytes from branch pool
+registering plugin listener for SKSE at 14 of 15
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\BladeAndBlunt.dll (00000001 BladeAndBluntVR 03050000) loaded correctly (handle 14)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\cbp.dll
+registering plugin listener for SKSE at 15 of 16
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\cbp.dll (00000001 CBPC plugin 00010702) loaded correctly (handle 15)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CollisionSentinel.dll
+plugin 16 allocated 1536 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CollisionSentinel.dll (00000001 CollisionSentinel 02010000) loaded correctly (handle 16)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CombatMusicFixNG.dll
+registering plugin listener for SKSE at 17 of 18
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CombatMusicFixNG.dll (00000001 CombatMusicFixNG 01020000) loaded correctly (handle 17)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CommunityShaders.dll
+plugin 18 allocated 4096 bytes from branch pool
+registering plugin listener for SKSE at 18 of 19
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CommunityShaders.dll (00000001 CommunityShaders 03120000) loaded correctly (handle 18)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CompassNavigationOverhaul.dll
+registering plugin listener for SKSE at 19 of 20
+plugin 19 allocated 106 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CompassNavigationOverhaul.dll (00000001 CompassNavigationOverhaul 02090090) loaded correctly (handle 19)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\console_selection_fix.dll
+registering plugin listener for SKSE at 20 of 21
+plugin 20 allocated 32 bytes from branch pool
+plugin 20 allocated 32 bytes from local pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\console_selection_fix.dll (00000001 Console Selection Fix 00000001) loaded correctly (handle 20)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ConsoleUtilSSE.dll
+registering plugin listener for SKSE at 21 of 22
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ConsoleUtilSSE.dll (00000001 ConsoleUtilSSE 01060000) loaded correctly (handle 21)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ControllerFixVR.dll
+registering plugin listener for SKSE at 22 of 23
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ControllerFixVR.dll (00000001 ControllerFixVR 00010001) loaded correctly (handle 22)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CoreImpactFramework.dll
+registering plugin listener for SKSE at 23 of 24
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CoreImpactFramework.dll (00000001 CoreImpactFramework 02010010) loaded correctly (handle 23)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CraftingCategories.dll
+plugin 24 allocated 42 bytes from branch pool
+registering plugin listener for SKSE at 24 of 25
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CraftingCategories.dll (00000001 CraftingCategories 00000001) loaded correctly (handle 24)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CrashLogger.dll
+registering plugin listener for SKSE at 25 of 26
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\CrashLogger.dll (00000001 CrashLogger 01190000) loaded correctly (handle 25)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\crouchtododge.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\crouchtododge.dll (00000001 Crouch To Dodge 00000001) loaded correctly (handle 26)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\cubemap_reflections.dll
+plugin 27 allocated 32 bytes from branch pool
+plugin 27 allocated 32 bytes from local pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\cubemap_reflections.dll (00000001 Cubemap Reflections 00000001) loaded correctly (handle 27)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DbSkseFunctions.dll
+plugin 28 allocated 450 bytes from branch pool
+registering plugin listener for SKSE at 28 of 29
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DbSkseFunctions.dll (00000001 DbSkseFunctions 00000010) loaded correctly (handle 28)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DeathDropOverhaul.dll
+registering plugin listener for SKSE at 29 of 30
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DeathDropOverhaul.dll (00000001 DeathDropOverhaul 01030040) loaded correctly (handle 29)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DeathIdleFix.dll
+registering plugin listener for SKSE at 30 of 31
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DeathIdleFix.dll (00000001 DeathIdleFix 01000010) loaded correctly (handle 30)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DialogueMovementEnabler.dll
+plugin 31 allocated 16 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DialogueMovementEnabler.dll (00000001 DialogueMovementEnabler 00000002) loaded correctly (handle 31)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\diskCacheEnabler.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\diskCacheEnabler.dll (00000001 Skyrim Disk Cache Enabler 00000102) loaded correctly (handle 32)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DismemberingFramework.dll
+registering plugin listener for SKSE at 33 of 34
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DismemberingFramework.dll (00000001 DismemberingFramework 01020020) loaded correctly (handle 33)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DragonbornsCohort.dll
+plugin 34 allocated 64 bytes from branch pool
+registering plugin listener for SKSE at 34 of 35
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DragonbornsCohort.dll (00000001 DragonbornsCohort 010A0000) loaded correctly (handle 34)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DualWieldBlockVR.dll
+registering plugin listener for SKSE at 35 of 36
+Plugin 35 registered for poses with sort 11
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DualWieldBlockVR.dll (00000001 DualWieldBlockVR 00000001) loaded correctly (handle 35)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DurabilityVR.dll
+registering plugin listener for SKSE at 36 of 37
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DurabilityVR.dll (00000001 DurabilityVR 00010104) loaded correctly (handle 36)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DynamicArmorVariants.dll
+registering plugin listener for SKSE at 37 of 38
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DynamicArmorVariants.dll (00000001 DynamicArmorVariants 00000001) loaded correctly (handle 37)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DynDOLOD.DLL
+registering plugin listener for SKSE at 38 of 39
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\DynDOLOD.DLL (00000001 DynDOLOD 030002A0) loaded correctly (handle 38)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\EnchantmentArtExtender.dll
+plugin 39 allocated 14 bytes from branch pool
+registering plugin listener for SKSE at 39 of 40
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\EnchantmentArtExtender.dll (00000001 EnchantmentArtExtender 00000002) loaded correctly (handle 39)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\encounter_zones_unlocked_vr.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\encounter_zones_unlocked_vr.dll (00000001 encounter_zones_unlocked 00000001) loaded correctly (handle 40)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\EngineFixes.dll
+registering plugin listener for SKSE at 41 of 42
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\EngineFixes.dll (00000001 EngineFixes 00000007) loaded correctly (handle 41)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Experience.dll
+registering plugin listener for SKSE at 42 of 43
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Experience.dll (00000001 Experience 03070030) loaded correctly (handle 42)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FaceGenFixes.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FaceGenFixes.dll (00000001 FaceGenFixes 00000001) loaded correctly (handle 43)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FastDecompressSkyrim.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FastDecompressSkyrim.dll (00000001 FastDecompressSkyrim 01030000) loaded correctly (handle 44)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FasterCellLookup.dll
+registering plugin listener for SKSE at 45 of 46
+plugin 45 allocated 1024 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FasterCellLookup.dll (00000001 FasterCellLookup 01070000) loaded correctly (handle 45)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\flayan-Tweaks.dll
+registering plugin listener for SKSE at 46 of 47
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\flayan-Tweaks.dll (00000001 flayan-Tweaks 01000000) loaded correctly (handle 46)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ForgetSpell.dll
+plugin 47 allocated 64 bytes from branch pool
+registering plugin listener for SKSE at 47 of 48
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ForgetSpell.dll (00000001 ForgetSpell 00000001) loaded correctly (handle 47)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FormListManipulator.dll
+registering plugin listener for SKSE at 48 of 49
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\FormListManipulator.dll (00000001 FormListManipulator 01080010) loaded correctly (handle 48)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\GrassSamplerFix.dll
+plugin 49 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\GrassSamplerFix.dll (00000001 GrassSamplerFix 01000010) loaded correctly (handle 49)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\HandPositionalSound.dll
+registering plugin listener for SKSE at 50 of 51
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\HandPositionalSound.dll (00000001 HandPositionalSound 00010000) loaded correctly (handle 50)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\hapticskyrimvr_plugin.dll
+registering plugin listener for SKSE at 51 of 52
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\hapticskyrimvr_plugin.dll (00000001 HapticSkyrimVRPlugin 00010800) loaded correctly (handle 51)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\hdtsmp64.dll
+registering plugin listener for SKSE at 52 of 53
+plugin 52 allocated 14 bytes from branch pool
+plugin 52 allocated 41 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\hdtsmp64.dll (00000001 hdtsmp64 04000010) loaded correctly (handle 52)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\higgs_vr.dll
+registering plugin listener for SKSE at 53 of 54
+Plugin 53 registered for controller state with sort 66
+Plugin 53 registered for poses with sort 66
+plugin 53 allocated 1024 bytes from branch pool
+plugin 53 allocated 1024 bytes from local pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\higgs_vr.dll (00000001 HIGGS 00000001) loaded correctly (handle 53)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveCrossbowReloadVR.dll
+registering plugin listener for SKSE at 54 of 55
+Plugin 54 registered for controller state with sort 6
+Plugin 54 registered for poses with sort 5
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveCrossbowReloadVR.dll (00000001 ImmersiveCrossbowReloadVR 00010004) loaded correctly (handle 54)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveHarvesting.dll
+Plugin 55 registered for controller state with sort 65
+Plugin 55 registered for controller state with sort 75
+registering plugin listener for SKSE at 55 of 56
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveHarvesting.dll (00000001 Immersive Harvesting 01050150) loaded correctly (handle 55)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveReading.dll
+registering plugin listener for SKSE at 56 of 57
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveReading.dll (00000001 ImmersiveReading 00000010) loaded correctly (handle 56)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveWeaponPenetrationVR.dll
+registering plugin listener for SKSE at 57 of 58
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ImmersiveWeaponPenetrationVR.dll (00000001 ImmersiveWeaponPenetrationVR 01060000) loaded correctly (handle 57)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Inertia.dll
+registering plugin listener for SKSE at 58 of 59
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Inertia.dll (00000001 Inertia 01010000) loaded correctly (handle 58)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InfinityUI.dll
+plugin 59 allocated 84 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InfinityUI.dll (00000001 InfinityUI 02000030) loaded correctly (handle 59)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\instant_equip_vr.dll
+registering plugin listener for SKSE at 60 of 61
+plugin 60 allocated 16 bytes from branch pool
+plugin 60 allocated 16 bytes from local pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\instant_equip_vr.dll (00000001 Instant Equip VR 00000001) loaded correctly (handle 60)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InstantlySkipDialogueNG.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InstantlySkipDialogueNG.dll (00000001 InstantlySkipDialogueNG 01010010) loaded correctly (handle 61)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Interactive_Water_VR.dll
+registering plugin listener for SKSE at 62 of 63
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Interactive_Water_VR.dll (00000001 Interactive_Water_VR 00000001) loaded correctly (handle 62)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InteractiveTorchesVR.dll
+registering plugin listener for SKSE at 63 of 64
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InteractiveTorchesVR.dll (00000001 InteractiveTorchesVR 00010000) loaded correctly (handle 63)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InteriorDALCFix.dll
+plugin 64 allocated 112 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InteriorDALCFix.dll (00000001 InteriorDALCFix 00010000) loaded correctly (handle 64)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InventoryInjector.dll
+plugin 65 allocated 8 bytes from branch pool
+registering plugin listener for SKSE at 65 of 66
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\InventoryInjector.dll (00000001 InventoryInjector 00000001) loaded correctly (handle 65)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\JContainersVR.dll
+registering plugin listener for SKSE at 66 of 67
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\JContainersVR.dll (00000001 JContainersVR 00000004) loaded correctly (handle 66)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\KonsumE.dll
+registering plugin listener for SKSE at 67 of 68
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\KonsumE.dll (00000001 KonsumE 00000001) loaded correctly (handle 67)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LeveledListCrashPrevention.dll
+plugin 68 allocated 14 bytes from branch pool
+plugin 68 allocated 14 bytes from branch pool
+plugin 68 allocated 14 bytes from branch pool
+registering plugin listener for SKSE at 68 of 69
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LeveledListCrashPrevention.dll (00000001 LeveledList Crash Fix 00000001) loaded correctly (handle 68)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LoadingScreenTruce.dll
+plugin 69 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LoadingScreenTruce.dll (00000001 LoadingScreenTruce 00000010) loaded correctly (handle 69)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LocalMapUpgrade.dll
+registering plugin listener for SKSE at 70 of 71
+plugin 70 allocated 42 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LocalMapUpgrade.dll (00000001 LocalMapUpgrade 02010000) loaded correctly (handle 70)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LumaUtil.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\LumaUtil.dll (00000001 LumaUtil 01070000) loaded correctly (handle 71)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Magelight.dll
+registering plugin listener for SKSE at 72 of 73
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Magelight.dll (00000001 Magelight 010C0050) loaded correctly (handle 72)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MCMHelper.dll
+registering plugin listener for SKSE at 73 of 74
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MCMHelper.dll (00000001 MCMHelper 00000001) loaded correctly (handle 73)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MergeMapper.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MergeMapper.dll (00000001 MergeMapper 01060000) loaded correctly (handle 74)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\mfgfix.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\mfgfix.dll (00000001 mfgfix 01000090) loaded correctly (handle 75)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\misvr.dll
+registering plugin listener for SKSE at 76 of 77
+plugin 76 allocated 512 bytes from branch pool
+plugin 76 allocated 512 bytes from local pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\misvr.dll (00000001 MISVR 00000001) loaded correctly (handle 76)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MMSF.dll
+registering plugin listener for (null) at 77 of 78
+registering plugin listener for SKSE at 77 of 78
+plugin 77 allocated 14 bytes from branch pool
+plugin 77 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MMSF.dll (00000001 MMSF 01010000) loaded correctly (handle 77)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MoreInformativeConsole.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\MoreInformativeConsole.dll (00000001 More Informative Console 01020020) loaded correctly (handle 78)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\msdia140.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\msdia140.dll does not appear to be an SKSE plugin
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NativeEditorIDFix.dll
+plugin 79 allocated 58 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NativeEditorIDFix.dll (00000001 Native EditorID Fix VR 01010000) loaded correctly (handle 79)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NavigateVR.dll
+registering plugin listener for SKSE at 80 of 81
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NavigateVR.dll (00000001 NavigateVRPlugin 00001000) loaded correctly (handle 80)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NavigateVRMapFramework.dll
+registering plugin listener for SKSE at 81 of 82
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NavigateVRMapFramework.dll (00000001 NavigateVR Map Framework 00040000) loaded correctly (handle 81)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NextGenDecapitations.dll
+registering plugin listener for SKSE at 82 of 83
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NextGenDecapitations.dll (00000001 NextGenDecapitations 01040030) loaded correctly (handle 82)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NoMenuFadeOutVR.dll
+registering plugin listener for SKSE at 83 of 84
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NoMenuFadeOutVR.dll (00000001 NoMenuFadeOutVR 00010002) loaded correctly (handle 83)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NPC Water AI Fix.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NPC Water AI Fix.dll (00000001 NPC AI Water Fix 00000004) loaded correctly (handle 84)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NPCsLearnToAim.dll
+registering plugin listener for SKSE at 85 of 86
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NPCsLearnToAim.dll (00000001 NPCsLearnToAim 00000001) loaded correctly (handle 85)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NPCSpellVariance.dll
+registering plugin listener for SKSE at 86 of 87
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\NPCSpellVariance.dll (00000001 NPCSpellVariance 01000000) loaded correctly (handle 86)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ObjectImpactFramework.dll
+registering plugin listener for SKSE at 87 of 88
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ObjectImpactFramework.dll (00000001 ObjectImpactFramework 01060070) loaded correctly (handle 87)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OBody.dll
+registering plugin listener for SKSE at 88 of 89
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OBody.dll (00000001 OBody 04030001) loaded correctly (handle 88)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OpenAnimationReplacer.dll
+registering plugin listener for SKSE at 89 of 90
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 61 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin 89 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OpenAnimationReplacer.dll (00000001 OpenAnimationReplacer 03020000) loaded correctly (handle 89)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OpenCompositeInput.dll
+registering plugin listener for SKSE at 90 of 91
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OpenCompositeInput.dll (00000001 OpenCompositeInput 01000000) loaded correctly (handle 90)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OStim.dll
+registering plugin listener for SKSE at 91 of 92
+registering plugin listener for (null) at 91 of 92
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OStim.dll (00000001 OStim 07050021) loaded correctly (handle 91)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OStimNet.dll
+registering plugin listener for SKSE at 92 of 93
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\OStimNet.dll (00000001 OStimNet 02090000) loaded correctly (handle 92)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PairedAnimationImprovements.dll
+plugin 93 allocated 14 bytes from branch pool
+plugin 93 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PairedAnimationImprovements.dll (00000001 PairedAnimationImprovements 01000020) loaded correctly (handle 93)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PalmCompassVR.dll
+registering plugin listener for SKSE at 94 of 95
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PalmCompassVR.dll (00000001 Palm Compass VR 01000010) loaded correctly (handle 94)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PapyrusIniManipulator.dll
+registering plugin listener for SKSE at 95 of 96
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PapyrusIniManipulator.dll (00000001 PapyrusIniManipulator 010A0000) loaded correctly (handle 95)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PapyrusTweaks.dll
+registering plugin listener for SKSE at 96 of 97
+plugin 96 allocated 42 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin 96 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PapyrusTweaks.dll (00000001 PapyrusTweaks 00000004) loaded correctly (handle 96)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PapyrusUtil.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PapyrusUtil.dll (00000001 papyrusutil plugin 00000002) loaded correctly (handle 97)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\papyrusutil_eslpatch.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\papyrusutil_eslpatch.dll (00000001 papyrusutil_eslpatch 00000001) loaded correctly (handle 98)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PayloadInterpreter.dll
+registering plugin listener for SKSE at 99 of 100
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PayloadInterpreter.dll (00000001 PayloadInterpreter 00000001) loaded correctly (handle 99)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Phantasm.dll
+registering plugin listener for SKSE at 100 of 101
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Phantasm.dll (00000001 Phantasm 01030040) loaded correctly (handle 100)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PhysicalCollisionVR.dll
+registering plugin listener for SKSE at 101 of 102
+registering plugin listener for (null) at 101 of 102
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PhysicalCollisionVR.dll (00000001 PhysicalCollisionVR 04010000) loaded correctly (handle 101)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_AlchemyXPFix.dll
+registering plugin listener for SKSE at 102 of 103
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_AlchemyXPFix.dll (00000001 AlchemyXPFix 00000001) loaded correctly (handle 102)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_BaseObjectSwapper.dll
+registering plugin listener for SKSE at 103 of 104
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_BaseObjectSwapper.dll (00000001 Base Object Swapper 00000003) loaded correctly (handle 103)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_DualCastingFix.dll
+registering plugin listener for SKSE at 104 of 105
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_DualCastingFix.dll (00000001 DualCastingFix 00000001) loaded correctly (handle 104)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_DynamicLocationPopups.dll
+plugin 105 allocated 42 bytes from branch pool
+registering plugin listener for SKSE at 105 of 106
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_DynamicLocationPopups.dll (00000001 DynamicLocationPopups 00000001) loaded correctly (handle 105)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_EnhancedInvisibility.dll
+registering plugin listener for SKSE at 106 of 107
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_EnhancedInvisibility.dll (00000001 Enhanced Invisibility 00000001) loaded correctly (handle 106)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_EnhancedReanimation.dll
+registering plugin listener for SKSE at 107 of 108
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_EnhancedReanimation.dll (00000001 Enhanced Reanimation 00000001) loaded correctly (handle 107)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_EssentialFavorites.dll
+plugin 108 allocated 28 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_EssentialFavorites.dll (00000001 Favorite Misc Items 00000002) loaded correctly (handle 108)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_FEC.dll
+registering plugin listener for SKSE at 109 of 110
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_FEC.dll (00000001 FEC Helper plugin 00000006) loaded correctly (handle 109)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_KeywordItemDistributor.dll
+registering plugin listener for SKSE at 110 of 111
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_KeywordItemDistributor.dll (00000001 Keyword Item Distributor 00000004) loaded correctly (handle 110)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_LightPlacer.dll
+plugin 111 allocated 512 bytes from branch pool
+registering plugin listener for SKSE at 111 of 112
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_LightPlacer.dll (00000001 LightPlacer 00000004) loaded correctly (handle 111)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_LockVariations.dll
+registering plugin listener for SKSE at 112 of 113
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_LockVariations.dll (00000001 Lock Variations 00000004) loaded correctly (handle 112)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_MagicSneakAttacks.dll
+registering plugin listener for SKSE at 113 of 114
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_MagicSneakAttacks.dll (00000001 Magic Sneak Attacks 00000001) loaded correctly (handle 113)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_MoonMod.dll
+registering plugin listener for SKSE at 114 of 115
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_MoonMod.dll (00000001 Sensible Orbiting Satellites 00000002) loaded correctly (handle 114)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_PapyrusExtender.dll
+plugin 115 allocated 236 bytes from branch pool
+registering plugin listener for SKSE at 115 of 116
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_PapyrusExtender.dll (00000001 powerofthree's Papyrus Extender 00000006) loaded correctly (handle 115)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SaveUnbaker.dll
+registering plugin listener for SKSE at 116 of 117
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SaveUnbaker.dll (00000001 Save Unbaker 00000001) loaded correctly (handle 116)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SeasonsOfSkyrim.dll
+plugin 117 allocated 84 bytes from branch pool
+registering plugin listener for SKSE at 117 of 118
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SeasonsOfSkyrim.dll (00000001 Seasons Of Skyrim 00000001) loaded correctly (handle 117)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SimpleOffenceSuppression.dll
+plugin 118 allocated 14 bytes from branch pool
+registering plugin listener for SKSE at 118 of 119
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SimpleOffenceSuppression.dll (00000001 Simple Offence Suppression 00000002) loaded correctly (handle 118)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SpellPerkItemDistributor.dll
+plugin 119 allocated 196 bytes from branch pool
+registering plugin listener for SKSE at 119 of 120
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_SpellPerkItemDistributor.dll (00000001 po3_SpellPerkItemDistributor 00000007) loaded correctly (handle 119)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_Tweaks.dll
+plugin 120 allocated 450 bytes from branch pool
+registering plugin listener for SKSE at 120 of 121
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_Tweaks.dll (00000001 po3_Tweaks 00000001) loaded correctly (handle 120)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_WashThatBloodOff.dll
+registering plugin listener for SKSE at 121 of 122
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\po3_WashThatBloodOff.dll (00000001 Wash That Blood Off 2 00000002) loaded correctly (handle 121)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PoachedBugsVR.dll
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin 122 allocated 16 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PoachedBugsVR.dll (00000001 PoachedBugsVR 00000000) loaded correctly (handle 122)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PPB.dll
+registering plugin listener for SKSE at 123 of 124
+registering plugin listener for (null) at 123 of 124
+registering plugin listener for hdtsmp64 at 123 of 124
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PPB.dll (00000001 PPB 02010010) loaded correctly (handle 123)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PriorityMod.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PriorityMod.dll (00000001 FallrimPriority 00000003) loaded correctly (handle 124)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PrismaUI.dll
+plugin 125 allocated 1024 bytes from branch pool
+registering plugin listener for SKSE at 125 of 126
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PrismaUI.dll (00000001 PrismaUI 01050000) loaded correctly (handle 125)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PullArrowsVR.dll
+registering plugin listener for SKSE at 126 of 127
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\PullArrowsVR.dll (00000001 PullArrowsVR 000000BE) loaded correctly (handle 126)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\RecursionFPSFix.dll
+plugin 127 allocated 14 bytes from branch pool
+plugin 127 allocated 14 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\RecursionFPSFix.dll (00000001 RecursionFPSFix 00000001) loaded correctly (handle 127)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\RicochetFramework.dll
+registering plugin listener for SKSE at 128 of 129
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\RicochetFramework.dll (00000001 RicochetFramework 01010020) loaded correctly (handle 128)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SanguineSymphony.dll
+registering plugin listener for SKSE at 129 of 130
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SanguineSymphony.dll (00000001 SanguineSymphony 01030030) loaded correctly (handle 129)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ScaleformTranslationPP.dll
+plugin 130 allocated 16 bytes from branch pool
+registering plugin listener for SKSE at 130 of 131
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ScaleformTranslationPP.dll (00000001 ScaleformTranslationPP 00000001) loaded correctly (handle 130)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SchlongPhysicsSwapper.dll
+registering plugin listener for SKSE at 131 of 132
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SchlongPhysicsSwapper.dll (00000001 SchlongPhysicsSwapper 01080020) loaded correctly (handle 131)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SeamlessArrowNocking.dll
+registering plugin listener for SKSE at 132 of 133
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SeamlessArrowNocking.dll (00000001 SeamlessArrowNocking 01000010) loaded correctly (handle 132)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SeverActionsNative.dll
+registering plugin listener for SKSE at 133 of 134
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SeverActionsNative.dll (00000001 SeverActionsNative 04090040) loaded correctly (handle 133)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SeversHearthNative.dll
+registering plugin listener for SKSE at 134 of 135
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SeversHearthNative.dll (00000001 SeversHearthNative 00010000) loaded correctly (handle 134)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SexlabArousedNG.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SexlabArousedNG.dll (00000001 SexlabArousedNG 03030020) loaded correctly (handle 135)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ShowRaceMenu-NG.dll
+registering plugin listener for SKSE at 136 of 137
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ShowRaceMenu-NG.dll (00000001 ShowRaceMenu-NG 01000040) loaded correctly (handle 136)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skee64.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skee64.dll does not appear to be an SKSE plugin
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skeevr.dll
+registering plugin listener for SKSE at 137 of 138
+registering plugin listener for (null) at 137 of 138
+plugin 137 allocated 512 bytes from branch pool
+plugin 137 allocated 512 bytes from local pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skeevr.dll (00000001 skee 00000001) loaded correctly (handle 137)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyPatcher.dll
+registering plugin listener for SKSE at 138 of 139
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyPatcher.dll (00000001 SkyPatcher 00000007) loaded correctly (handle 138)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrim-freeze-fix.dll
+registering plugin listener for SKSE at 139 of 140
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrim-freeze-fix.dll (00000001 skyrim-freeze-fix 00000040) loaded correctly (handle 139)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyrimNet.dll
+registering plugin listener for SKSE at 140 of 141
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyrimNet.dll (00000001 SkyrimNet 01040020) loaded correctly (handle 140)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrimnet_MiniGame.dll
+registering plugin listener for SKSE at 141 of 142
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrimnet_MiniGame.dll (00000001 skyrimnet_MiniGame 00060000) loaded correctly (handle 141)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyrimScripting.MessageBox.dll
+registering plugin listener for SKSE at 142 of 143
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyrimScripting.MessageBox.dll (00000001 SkyrimScripting.MessageBox 00000010) loaded correctly (handle 142)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrimvresl.dll
+registering plugin listener for SKSE at 143 of 144
+plugin 143 allocated 1024 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrimvresl.dll (00000001 skyrimvresl 00000001) loaded correctly (handle 143)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrimvrtools.dll
+registering plugin listener for SKSE at 144 of 145
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\skyrimvrtools.dll (00000001 SkyrimVRTools 00000023) loaded correctly (handle 144)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyUI-VR.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyUI-VR.dll (00000001 SkyUI 00000001) loaded correctly (handle 145)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyVRaanWeatherPatcher.dll
+registering plugin listener for SKSE at 146 of 147
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SkyVRaanWeatherPatcher.dll (00000001 SkyVRaanWeatherPatcher 00010000) loaded correctly (handle 146)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SmartTalk.dll
+registering plugin listener for SKSE at 147 of 148
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SmartTalk.dll (00000001 SmartTalk 01000050) loaded correctly (handle 147)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SmoothCarriageRide.dll
+plugin 148 allocated 15 bytes from branch pool
+registering plugin listener for SKSE at 148 of 149
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SmoothCarriageRide.dll (00000001 SmoothCarriageRide 00050000) loaded correctly (handle 148)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SoundRecordDistributor.dll
+registering plugin listener for SKSE at 149 of 150
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SoundRecordDistributor.dll (00000001 SoundRecordDistributor 01050030) loaded correctly (handle 149)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SpellAutoAimVR.dll
+registering plugin listener for SKSE at 150 of 151
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SpellAutoAimVR.dll (00000001 SpellAutoAimVR 00010001) loaded correctly (handle 150)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SpellBender_VR.dll
+registering plugin listener for SKSE at 151 of 152
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SpellBender_VR.dll (00000001 SpellBenderVR 00010000) loaded correctly (handle 151)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SpellWheelVR.dll
+registering plugin listener for SKSE at 152 of 153
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SpellWheelVR.dll (00000001 SpellWheelVR 00010511) loaded correctly (handle 152)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SprintJumpVR.dll
+registering plugin listener for SKSE at 153 of 154
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SprintJumpVR.dll (00000001 SprintJumpVRPlugin 00002002) loaded correctly (handle 153)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SteedsOfUltimaVR.dll
+registering plugin listener for SKSE at 154 of 155
+Plugin 154 registered for controller state with sort 66
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SteedsOfUltimaVR.dll (00000001 SteedsOfUltimaVR 00010102) loaded correctly (handle 154)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\STFU.dll
+registering plugin listener for SKSE at 155 of 156
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\STFU.dll (00000001 STFU 01030000) loaded correctly (handle 155)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\StormLightningVR.dll
+registering plugin listener for SKSE at 156 of 157
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\StormLightningVR.dll (00000001 StormLightningVRPlugin 00010422) loaded correctly (handle 156)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\stuf_vr.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\stuf_vr.dll (00000001 STUF VR 00000001) loaded correctly (handle 157)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Subtitles.dll
+registering plugin listener for SKSE at 158 of 159
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Subtitles.dll (00000001 Subtitles 00060020) loaded correctly (handle 158)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SwapDropAndHoldRedux.dll
+registering plugin listener for SKSE at 159 of 160
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\SwapDropAndHoldRedux.dll (00000001 SwapDropAndHoldRedux 00010000) loaded correctly (handle 159)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\tesfankeepup.dll
+registering plugin listener for SKSE at 160 of 161
+plugin 160 allocated 128 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\tesfankeepup.dll (00000001 KeepUp 04020000) loaded correctly (handle 160)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\TheNewGentleman.dll
+registering plugin listener for SKSE at 161 of 162
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\TheNewGentleman.dll (00000001 TheNewGentleman 00000004) loaded correctly (handle 161)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ThrowingStuffVR.dll
+registering plugin listener for SKSE at 162 of 163
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\ThrowingStuffVR.dll (00000001 ThrowingStuffVR 02000040) loaded correctly (handle 162)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\TMS_ONPCFurnitureGuard.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\TMS_ONPCFurnitureGuard.dll (00000001 TMS_ONPCFurnitureGuard 01000000) loaded correctly (handle 163)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\to_your_face.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\to_your_face.dll (00000001 to_your_face_sse 00000001) loaded correctly (handle 164)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Underwear.dll
+registering plugin listener for SKSE at 165 of 166
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\Underwear.dll (00000001 Underwear 01020020) loaded correctly (handle 165)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRClimbing.dll
+plugin 166 allocated 16 bytes from branch pool
+registering plugin listener for SKSE at 166 of 167
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRClimbing.dll (00000001 VRClimbing 00000010) loaded correctly (handle 166)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRIK.dll
+registering plugin listener for SKSE at 167 of 168
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRIK.dll (00000001 VRIK 00000860) loaded correctly (handle 167)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\vrmapmarkers.dll
+registering plugin listener for SKSE at 168 of 169
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\vrmapmarkers.dll (00000001 vrmapmarkers 01010040) loaded correctly (handle 168)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRPegasus.dll
+registering plugin listener for SKSE at 169 of 170
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRPegasus.dll (00000001 VRPegasus 01020010) loaded correctly (handle 169)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRPerkExtender.dll
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRPerkExtender.dll (00000001 SkyrimVRPerkExtender 00000001) loaded correctly (handle 170)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRReins.dll
+registering plugin listener for SKSE at 171 of 172
+registering plugin listener for (null) at 171 of 172
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRReins.dll (00000001 VRReins 01010010) loaded correctly (handle 171)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRTouchEvents.dll
+registering plugin listener for SKSE at 172 of 173
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\VRTouchEvents.dll (00000001 VRTouchEvents 01000000) loaded correctly (handle 172)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\WeaponThrowVR.dll
+registering plugin listener for SKSE at 173 of 174
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\WeaponThrowVR.dll (00000001 WeaponThrowVR 00010400) loaded correctly (handle 173)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\WhoseQuestIsItAnyway.dll
+plugin 174 allocated 56 bytes from branch pool
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\WhoseQuestIsItAnyway.dll (00000001 WhoseQuestIsItAnyway 00000001) loaded correctly (handle 174)
+checking plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\XEMIUtil.dll
+registering plugin listener for SKSE at 175 of 176
+plugin C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\\XEMIUtil.dll (00000001 XEMIUtil 01050000) loaded correctly (handle 175)
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 1
+sending message type 0 to plugin 2
+sending message type 0 to plugin 3
+registering plugin listener for (null) at 3 of 176
+sending message type 0 to plugin 4
+sending message type 0 to plugin 5
+sending message type 0 to plugin 6
+sending message type 0 to plugin 7
+sending message type 0 to plugin 12
+plugin 12 allocated 16 bytes from branch pool
+sending message type 0 to plugin 14
+sending message type 0 to plugin 15
+sending message type 0 to plugin 17
+sending message type 0 to plugin 18
+registering plugin listener for (null) at 18 of 176
+sending message type 0 to plugin 19
+registering plugin listener for InfinityUI at 19 of 176
+sending message type 0 to plugin 20
+sending message type 0 to plugin 21
+sending message type 0 to plugin 22
+registering plugin listener for (null) at 22 of 176
+sending message type 0 to plugin 23
+sending message type 0 to plugin 24
+sending message type 0 to plugin 25
+sending message type 0 to plugin 28
+registering plugin listener for MapMarkerFramework at 28 of 176
+sending message type 0 to plugin 29
+sending message type 0 to plugin 30
+sending message type 0 to plugin 33
+registering plugin listener for (null) at 33 of 176
+sending message type 0 to plugin 34
+sending message type 0 to plugin 35
+sending message type 0 to plugin 36
+registering plugin listener for (null) at 36 of 176
+sending message type 0 to plugin 37
+sending message type 0 to plugin 38
+sending message type 0 to plugin 39
+sending message type 0 to plugin 41
+sending message type 0 to plugin 42
+sending message type 0 to plugin 45
+sending message type 0 to plugin 46
+sending message type 0 to plugin 47
+sending message type 0 to plugin 48
+sending message type 0 to plugin 50
+sending message type 0 to plugin 51
+registering plugin listener for SkyrimVRTools at 51 of 176
+registering plugin listener for (null) at 51 of 176
+sending message type 0 to plugin 52
+sending message type 0 to plugin 53
+registering plugin listener for (null) at 53 of 176
+sending message type 0 to plugin 54
+sending message type 0 to plugin 55
+sending message type 0 to plugin 56
+dispatch message (-114845097) to plugin listeners
+sending message type 0 to plugin 57
+dispatch message (-114845097) to plugin listeners
+sending message type 0 to plugin 58
+registering plugin listener for (null) at 58 of 176
+sending message type 0 to plugin 60
+sending message type 0 to plugin 62
+sending message type 0 to plugin 63
+sending message type 0 to plugin 65
+sending message type 0 to plugin 66
+sending message type 0 to plugin 67
+sending message type 0 to plugin 68
+sending message type 0 to plugin 70
+registering plugin listener for InfinityUI at 70 of 176
+sending message type 0 to plugin 72
+sending message type 0 to plugin 73
+sending message type 0 to plugin 76
+sending message type 0 to plugin 77
+sending message type 0 to plugin 80
+sending message type 0 to plugin 81
+sending message type 0 to plugin 82
+registering plugin listener for (null) at 82 of 176
+sending message type 0 to plugin 83
+sending message type 0 to plugin 85
+plugin 85 allocated 14 bytes from branch pool
+plugin 85 allocated 14 bytes from branch pool
+plugin 85 allocated 14 bytes from branch pool
+plugin 85 allocated 14 bytes from branch pool
+plugin 85 allocated 14 bytes from branch pool
+sending message type 0 to plugin 86
+sending message type 0 to plugin 87
+sending message type 0 to plugin 88
+sending message type 0 to plugin 89
+sending message type 0 to plugin 90
+sending message type 0 to plugin 91
+registering plugin listener for (null) at 91 of 176
+registering plugin listener for SpellWheelVR at 91 of 176
+sending message type 0 to plugin 92
+sending message type 0 to plugin 94
+dispatch message (-114845097) to plugin listeners
+sending message type 0 to plugin 95
+sending message type 0 to plugin 96
+sending message type 0 to plugin 99
+sending message type 0 to plugin 100
+sending message type 0 to plugin 101
+dispatch message (-114845097) to plugin listeners
+dispatch message (1346590210) to plugin listeners
+sending message type 1346590210 to plugin 123
+sending message type 1346590210 to plugin 137
+sending message type 1346590210 to plugin 171
+sending message type 1346590210 to plugin 3
+sending message type 1346590210 to plugin 18
+sending message type 1346590210 to plugin 22
+sending message type 1346590210 to plugin 33
+sending message type 1346590210 to plugin 36
+sending message type 1346590210 to plugin 51
+sending message type 1346590210 to plugin 53
+sending message type 1346590210 to plugin 58
+sending message type 1346590210 to plugin 82
+sending message type 1346590210 to plugin 91
+dispatched message.
+sending message type 0 to plugin 102
+plugin 102 allocated 14 bytes from branch pool
+sending message type 0 to plugin 103
+sending message type 0 to plugin 104
+sending message type 0 to plugin 105
+sending message type 0 to plugin 106
+plugin 106 allocated 14 bytes from branch pool
+plugin 106 allocated 14 bytes from branch pool
+plugin 106 allocated 14 bytes from branch pool
+sending message type 0 to plugin 107
+plugin 107 allocated 14 bytes from branch pool
+plugin 107 allocated 14 bytes from branch pool
+plugin 107 allocated 14 bytes from branch pool
+sending message type 0 to plugin 109
+sending message type 0 to plugin 110
+sending message type 0 to plugin 111
+sending message type 0 to plugin 112
+plugin 112 allocated 14 bytes from branch pool
+plugin 112 allocated 14 bytes from branch pool
+plugin 112 allocated 14 bytes from branch pool
+plugin 112 allocated 14 bytes from branch pool
+plugin 112 allocated 14 bytes from branch pool
+plugin 112 allocated 14 bytes from branch pool
+plugin 112 allocated 14 bytes from branch pool
+sending message type 0 to plugin 113
+plugin 113 allocated 14 bytes from branch pool
+plugin 113 allocated 14 bytes from branch pool
+sending message type 0 to plugin 114
+plugin 114 allocated 56 bytes from branch pool
+plugin 114 allocated 14 bytes from branch pool
+plugin 114 allocated 14 bytes from branch pool
+sending message type 0 to plugin 115
+sending message type 0 to plugin 116
+plugin 116 allocated 14 bytes from branch pool
+plugin 116 allocated 14 bytes from branch pool
+plugin 116 allocated 14 bytes from branch pool
+sending message type 0 to plugin 117
+sending message type 0 to plugin 118
+sending message type 0 to plugin 119
+sending message type 0 to plugin 120
+sending message type 0 to plugin 121
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+plugin 121 allocated 14 bytes from branch pool
+sending message type 0 to plugin 123
+registering plugin listener for (null) at 123 of 176
+sending message type 0 to plugin 125
+sending message type 0 to plugin 126
+dispatch message (-114845097) to plugin listeners
+sending message type 0 to plugin 128
+sending message type 0 to plugin 129
+sending message type 0 to plugin 130
+sending message type 0 to plugin 131
+sending message type 0 to plugin 132
+registering plugin listener for SkyrimVRTools at 132 of 176
+sending message type 0 to plugin 133
+sending message type 0 to plugin 134
+sending message type 0 to plugin 136
+sending message type 0 to plugin 137
+sending message type 0 to plugin 138
+sending message type 0 to plugin 139
+sending message type 0 to plugin 140
+sending message type 0 to plugin 141
+sending message type 0 to plugin 142
+sending message type 0 to plugin 143
+registering plugin listener for (null) at 143 of 176
+sending message type 0 to plugin 144
+sending message type 0 to plugin 146
+sending message type 0 to plugin 147
+sending message type 0 to plugin 148
+sending message type 0 to plugin 149
+sending message type 0 to plugin 150
+sending message type 0 to plugin 151
+sending message type 0 to plugin 152
+registering plugin listener for (null) at 152 of 176
+registering plugin listener for SkyrimVRTools at 152 of 176
+registering plugin listener for OStim at 152 of 176
+dispatch message (871005093) to plugin listeners
+sending message type 0 to plugin 153
+sending message type 0 to plugin 154
+sending message type 0 to plugin 155
+sending message type 0 to plugin 156
+sending message type 0 to plugin 158
+sending message type 0 to plugin 159
+sending message type 0 to plugin 160
+sending message type 0 to plugin 161
+sending message type 0 to plugin 162
+sending message type 0 to plugin 165
+sending message type 0 to plugin 166
+sending message type 0 to plugin 167
+registering plugin listener for (null) at 167 of 176
+sending message type 0 to plugin 168
+sending message type 0 to plugin 169
+sending message type 0 to plugin 171
+sending message type 0 to plugin 172
+sending message type 0 to plugin 173
+registering plugin listener for SkyrimVRTools at 173 of 176
+registering plugin listener for (null) at 173 of 176
+sending message type 0 to plugin 175
+dispatched message.
+dispatch message (1) to plugin listeners
+sending message type 1 to plugin 1
+sending message type 1 to plugin 2
+sending message type 1 to plugin 3
+dispatch message (-114845097) to plugin listeners
+sending message type 1 to plugin 4
+sending message type 1 to plugin 5
+sending message type 1 to plugin 6
+sending message type 1 to plugin 7
+sending message type 1 to plugin 12
+sending message type 1 to plugin 14
+sending message type 1 to plugin 15
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 17
+sending message type 1 to plugin 18
+sending message type 1 to plugin 19
+sending message type 1 to plugin 20
+sending message type 1 to plugin 21
+sending message type 1 to plugin 22
+dispatch message (-223367450) to plugin listeners
+sending message type 1 to plugin 23
+sending message type 1 to plugin 24
+sending message type 1 to plugin 25
+sending message type 1 to plugin 28
+sending message type 1 to plugin 29
+sending message type 1 to plugin 30
+sending message type 1 to plugin 33
+sending message type 1 to plugin 34
+sending message type 1 to plugin 35
+sending message type 1 to plugin 36
+dispatch message (-1829533883) to plugin listeners
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 37
+sending message type 1 to plugin 38
+sending message type 1 to plugin 39
+sending message type 1 to plugin 41
+sending message type 1 to plugin 42
+sending message type 1 to plugin 45
+sending message type 1 to plugin 46
+sending message type 1 to plugin 47
+sending message type 1 to plugin 48
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 50
+sending message type 1 to plugin 51
+dispatch message (-223367450) to plugin listeners
+sending message type 1 to plugin 52
+plugin 52 allocated 14 bytes from branch pool
+plugin 52 allocated 14 bytes from branch pool
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 77
+sending message type 0 to plugin 91
+sending message type 0 to plugin 101
+sending message type 0 to plugin 123
+sending message type 0 to plugin 137
+sending message type 0 to plugin 171
+sending message type 0 to plugin 3
+sending message type 0 to plugin 18
+sending message type 0 to plugin 22
+sending message type 0 to plugin 33
+sending message type 0 to plugin 36
+sending message type 0 to plugin 51
+sending message type 0 to plugin 53
+sending message type 0 to plugin 58
+sending message type 0 to plugin 82
+sending message type 0 to plugin 143
+sending message type 0 to plugin 152
+sending message type 0 to plugin 167
+sending message type 0 to plugin 173
+dispatched message.
+sending message type 1 to plugin 53
+dispatch message (-223367450) to plugin listeners
+sending message type 1 to plugin 54
+dispatch message (-114845097) to plugin listeners
+dispatch message (-223367450) to plugin listeners
+dispatch message (-355783697) to plugin listeners
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 55
+dispatch message (-114845097) to plugin listeners
+sending message type 1 to plugin 56
+sending message type 1 to plugin 57
+dispatch message (-1829533883) to plugin listeners
+sending message type 1 to plugin 58
+sending message type 1 to plugin 60
+sending message type 1 to plugin 62
+registering plugin listener for (null) at 62 of 176
+dispatch message (-114845097) to plugin listeners
+sending message type 1 to plugin 63
+dispatch message (-114845097) to plugin listeners
+dispatch message (-223367450) to plugin listeners
+dispatch message (-355783697) to plugin listeners
+dispatch message (1565149201) to plugin listeners
+dispatched message.
+dispatch message (1230460498) to plugin listeners
+sending message type 1 to plugin 65
+sending message type 1 to plugin 66
+dispatch message (1) to plugin listeners
+sending message type 1 to plugin 77
+sending message type 1 to plugin 91
+sending message type 1 to plugin 101
+sending message type 1 to plugin 123
+sending message type 1 to plugin 137
+sending message type 1 to plugin 171
+sending message type 1 to plugin 3
+sending message type 1 to plugin 18
+sending message type 1 to plugin 22
+sending message type 1 to plugin 33
+sending message type 1 to plugin 36
+sending message type 1 to plugin 51
+sending message type 1 to plugin 53
+sending message type 1 to plugin 58
+sending message type 1 to plugin 82
+sending message type 1 to plugin 143
+sending message type 1 to plugin 152
+sending message type 1 to plugin 167
+sending message type 1 to plugin 173
+sending message type 1 to plugin 62
+dispatched message.
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 67
+sending message type 1 to plugin 68
+sending message type 1 to plugin 70
+sending message type 1 to plugin 72
+sending message type 1 to plugin 73
+sending message type 1 to plugin 76
+sending message type 1 to plugin 77
+sending message type 1 to plugin 80
+sending message type 1 to plugin 81
+sending message type 1 to plugin 82
+sending message type 1 to plugin 83
+sending message type 1 to plugin 85
+sending message type 1 to plugin 86
+sending message type 1 to plugin 87
+sending message type 1 to plugin 88
+dispatch message (-1640531527) to plugin listeners
+sending message type 1 to plugin 89
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 90
+sending message type 1 to plugin 91
+dispatch message (-223367450) to plugin listeners
+dispatch message (-1829533883) to plugin listeners
+dispatch message (-114845097) to plugin listeners
+dispatch message (-98057891) to plugin listeners
+dispatch message (-99106466) to plugin listeners
+plugin 91 allocated 14 bytes from branch pool
+sending message type 1 to plugin 92
+sending message type 1 to plugin 94
+sending message type 1 to plugin 95
+sending message type 1 to plugin 96
+sending message type 1 to plugin 99
+sending message type 1 to plugin 100
+sending message type 1 to plugin 101
+dispatch message (-1829533883) to plugin listeners
+dispatch message (1346590210) to plugin listeners
+sending message type 1346590210 to plugin 123
+sending message type 1346590210 to plugin 137
+sending message type 1346590210 to plugin 171
+sending message type 1346590210 to plugin 3
+sending message type 1346590210 to plugin 18
+sending message type 1346590210 to plugin 22
+sending message type 1346590210 to plugin 33
+sending message type 1346590210 to plugin 36
+sending message type 1346590210 to plugin 51
+sending message type 1346590210 to plugin 53
+sending message type 1346590210 to plugin 58
+sending message type 1346590210 to plugin 82
+sending message type 1346590210 to plugin 91
+sending message type 1346590210 to plugin 143
+sending message type 1346590210 to plugin 152
+sending message type 1346590210 to plugin 167
+sending message type 1346590210 to plugin 173
+sending message type 1346590210 to plugin 62
+dispatched message.
+sending message type 1 to plugin 102
+sending message type 1 to plugin 103
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 104
+sending message type 1 to plugin 105
+sending message type 1 to plugin 106
+sending message type 1 to plugin 107
+sending message type 1 to plugin 109
+sending message type 1 to plugin 110
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 111
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 112
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 113
+sending message type 1 to plugin 114
+sending message type 1 to plugin 115
+dispatch message (-69227266) to plugin listeners
+sending message type 1 to plugin 116
+sending message type 1 to plugin 117
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 118
+sending message type 1 to plugin 119
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 120
+sending message type 1 to plugin 121
+sending message type 1 to plugin 123
+dispatch message (-114845097) to plugin listeners
+dispatch message (-1640531527) to plugin listeners
+dispatch message (-223367450) to plugin listeners
+dispatch message (-1829533883) to plugin listeners
+sending message type 1 to plugin 125
+sending message type 1 to plugin 126
+dispatch message (-100163235) to plugin listeners
+sending message type 1 to plugin 128
+sending message type 1 to plugin 129
+sending message type 1 to plugin 130
+sending message type 1 to plugin 131
+sending message type 1 to plugin 132
+sending message type 1 to plugin 133
+sending message type 1 to plugin 134
+sending message type 1 to plugin 136
+sending message type 1 to plugin 137
+sending message type 1 to plugin 138
+sending message type 1 to plugin 139
+sending message type 1 to plugin 140
+sending message type 1 to plugin 141
+sending message type 1 to plugin 142
+sending message type 1 to plugin 143
+sending message type 1 to plugin 144
+dispatch message (40008) to plugin listeners
+sending message type 40008 to plugin 171
+sending message type 40008 to plugin 3
+sending message type 40008 to plugin 18
+sending message type 40008 to plugin 22
+sending message type 40008 to plugin 33
+sending message type 40008 to plugin 36
+sending message type 40008 to plugin 51
+sending message type 40008 to plugin 53
+sending message type 40008 to plugin 58
+sending message type 40008 to plugin 82
+sending message type 40008 to plugin 91
+sending message type 40008 to plugin 123
+sending message type 40008 to plugin 132
+sending message type 40008 to plugin 143
+sending message type 40008 to plugin 152
+sending message type 40008 to plugin 167
+sending message type 40008 to plugin 173
+sending message type 40008 to plugin 62
+dispatched message.
+sending message type 1 to plugin 146
+sending message type 1 to plugin 147
+sending message type 1 to plugin 148
+sending message type 1 to plugin 149
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 1 to plugin 150
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 151
+sending message type 1 to plugin 152
+dispatch message (-114845097) to plugin listeners
+dispatch message (-223367450) to plugin listeners
+dispatch message (-99106466) to plugin listeners
+dispatch message (-190676273) to plugin listeners
+dispatch message (-355783697) to plugin listeners
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+dispatch message (1894215871) to plugin listeners
+sending message type 1 to plugin 153
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 154
+dispatch message (-1829533883) to plugin listeners
+dispatch message (-223367450) to plugin listeners
+sending message type 1 to plugin 155
+sending message type 1 to plugin 156
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 158
+sending message type 1 to plugin 159
+registering plugin listener for (null) at 159 of 176
+dispatch message (-1317123983) to plugin listeners
+dispatch message (-114845097) to plugin listeners
+dispatch message (-98057891) to plugin listeners
+dispatch message (-223367450) to plugin listeners
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 160
+sending message type 1 to plugin 161
+sending message type 1 to plugin 162
+sending message type 1 to plugin 165
+sending message type 1 to plugin 166
+dispatch message (-114845097) to plugin listeners
+sending message type 1 to plugin 167
+dispatch message (-114845097) to plugin listeners
+dispatch message (-1829533883) to plugin listeners
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+dispatch message (-355783697) to plugin listeners
+dispatch message (-98057891) to plugin listeners
+dispatch message (-99106466) to plugin listeners
+sending message type 1 to plugin 168
+sending message type 1 to plugin 169
+sending message type 1 to plugin 171
+sending message type 1 to plugin 172
+sending message type 1 to plugin 173
+dispatch message (-99106466) to plugin listeners
+dispatch message (-190676273) to plugin listeners
+dispatch message (-1829533883) to plugin listeners
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+dispatch message (-355783697) to plugin listeners
+sending message type 1 to plugin 175
+dispatched message.
+init complete
+hooked dinput
+dispatch message (6) to plugin listeners
+sending message type 6 to plugin 1
+sending message type 6 to plugin 2
+sending message type 6 to plugin 3
+sending message type 6 to plugin 4
+sending message type 6 to plugin 5
+sending message type 6 to plugin 6
+sending message type 6 to plugin 7
+sending message type 6 to plugin 12
+sending message type 6 to plugin 14
+sending message type 6 to plugin 15
+sending message type 6 to plugin 17
+sending message type 6 to plugin 18
+sending message type 6 to plugin 19
+sending message type 6 to plugin 20
+sending message type 6 to plugin 21
+sending message type 6 to plugin 22
+sending message type 6 to plugin 23
+sending message type 6 to plugin 24
+sending message type 6 to plugin 25
+sending message type 6 to plugin 28
+sending message type 6 to plugin 29
+sending message type 6 to plugin 30
+sending message type 6 to plugin 33
+sending message type 6 to plugin 34
+sending message type 6 to plugin 35
+sending message type 6 to plugin 36
+sending message type 6 to plugin 37
+sending message type 6 to plugin 38
+sending message type 6 to plugin 39
+sending message type 6 to plugin 41
+sending message type 6 to plugin 42
+sending message type 6 to plugin 45
+sending message type 6 to plugin 46
+sending message type 6 to plugin 47
+sending message type 6 to plugin 48
+sending message type 6 to plugin 50
+sending message type 6 to plugin 51
+sending message type 6 to plugin 52
+sending message type 6 to plugin 53
+sending message type 6 to plugin 54
+sending message type 6 to plugin 55
+sending message type 6 to plugin 56
+sending message type 6 to plugin 57
+sending message type 6 to plugin 58
+sending message type 6 to plugin 60
+sending message type 6 to plugin 62
+sending message type 6 to plugin 63
+sending message type 6 to plugin 65
+sending message type 6 to plugin 66
+sending message type 6 to plugin 67
+sending message type 6 to plugin 68
+sending message type 6 to plugin 70
+sending message type 6 to plugin 72
+sending message type 6 to plugin 73
+sending message type 6 to plugin 76
+sending message type 6 to plugin 77
+sending message type 6 to plugin 80
+sending message type 6 to plugin 81
+sending message type 6 to plugin 82
+sending message type 6 to plugin 83
+sending message type 6 to plugin 85
+sending message type 6 to plugin 86
+sending message type 6 to plugin 87
+sending message type 6 to plugin 88
+sending message type 6 to plugin 89
+sending message type 6 to plugin 90
+sending message type 6 to plugin 91
+sending message type 6 to plugin 92
+sending message type 6 to plugin 94
+sending message type 6 to plugin 95
+sending message type 6 to plugin 96
+sending message type 6 to plugin 99
+sending message type 6 to plugin 100
+sending message type 6 to plugin 101
+sending message type 6 to plugin 102
+sending message type 6 to plugin 103
+sending message type 6 to plugin 104
+sending message type 6 to plugin 105
+sending message type 6 to plugin 106
+sending message type 6 to plugin 107
+sending message type 6 to plugin 109
+sending message type 6 to plugin 110
+sending message type 6 to plugin 111
+sending message type 6 to plugin 112
+sending message type 6 to plugin 113
+sending message type 6 to plugin 114
+sending message type 6 to plugin 115
+sending message type 6 to plugin 116
+sending message type 6 to plugin 117
+sending message type 6 to plugin 118
+sending message type 6 to plugin 119
+sending message type 6 to plugin 120
+sending message type 6 to plugin 121
+sending message type 6 to plugin 123
+sending message type 6 to plugin 125
+sending message type 6 to plugin 126
+sending message type 6 to plugin 128
+sending message type 6 to plugin 129
+sending message type 6 to plugin 130
+sending message type 6 to plugin 131
+sending message type 6 to plugin 132
+sending message type 6 to plugin 133
+sending message type 6 to plugin 134
+sending message type 6 to plugin 136
+sending message type 6 to plugin 137
+sending message type 6 to plugin 138
+sending message type 6 to plugin 139
+sending message type 6 to plugin 140
+sending message type 6 to plugin 141
+sending message type 6 to plugin 142
+sending message type 6 to plugin 143
+sending message type 6 to plugin 144
+sending message type 6 to plugin 146
+sending message type 6 to plugin 147
+sending message type 6 to plugin 148
+sending message type 6 to plugin 149
+sending message type 6 to plugin 150
+sending message type 6 to plugin 151
+sending message type 6 to plugin 152
+sending message type 6 to plugin 153
+sending message type 6 to plugin 154
+sending message type 6 to plugin 155
+sending message type 6 to plugin 156
+sending message type 6 to plugin 158
+sending message type 6 to plugin 159
+sending message type 6 to plugin 160
+sending message type 6 to plugin 161
+sending message type 6 to plugin 162
+sending message type 6 to plugin 165
+sending message type 6 to plugin 166
+sending message type 6 to plugin 167
+sending message type 6 to plugin 168
+sending message type 6 to plugin 169
+sending message type 6 to plugin 171
+sending message type 6 to plugin 172
+sending message type 6 to plugin 173
+sending message type 6 to plugin 175
+dispatched message.
+Reading translations from Interface\Translations\LegacyoftheDragonborn_ENGLISH.txt...
+Reading translations from Interface\Translations\Vigilant_ENGLISH.txt...
+Reading translations from Interface\Translations\Wyrmstooth_ENGLISH.txt...
+Reading translations from Interface\Translations\TheNewGentleman_ENGLISH.txt...
+Reading translations from Interface\Translations\SexLabAroused_ENGLISH.txt...
+Reading translations from Interface\Translations\Campfire_ENGLISH.txt...
+Reading translations from Interface\Translations\Dismembering Framework_ENGLISH.txt...
+Reading translations from Interface\Translations\I4IconAddon_ENGLISH.txt...
+Reading translations from Interface\Translations\RaceMenu_ENGLISH.txt...
+Reading translations from Interface\Translations\RaceMenuPlugin_ENGLISH.txt...
+Reading translations from Interface\Translations\RaceMenu Undress_ENGLISH.txt...
+Reading translations from Interface\Translations\RaceMenuHH_ENGLISH.txt...
+Reading translations from Interface\Translations\SkyUI_SE_ENGLISH.txt...
+Reading translations from Interface\Translations\MCMHelper_ENGLISH.txt...
+Reading translations from Interface\Translations\AHZmoreHUD_ENGLISH.txt...
+Reading translations from Interface\Translations\Smart Talk - MCM_ENGLISH.txt...
+Reading translations from Interface\Translations\UIExtensions_ENGLISH.txt...
+Reading translations from Interface\Translations\Spell Organizer_ENGLISH.txt...
+Reading translations from Interface\Translations\Azurite Weathers - MCM_ENGLISH.txt...
+Reading translations from Interface\Translations\Audio Overhaul Skyrim_ENGLISH.txt...
+Reading translations from Interface\Translations\Regional Sounds Expansion_ENGLISH.txt...
+Reading translations from Interface\Translations\DragonsUseThuum_ENGLISH.txt...
+Reading translations from Interface\Translations\3BBB_ENGLISH.txt...
+Reading translations from Interface\Translations\OBody_ENGLISH.txt...
+Reading translations from Interface\Translations\XPMSE_ENGLISH.txt...
+Reading translations from Interface\Translations\Sentinel_ENGLISH.txt...
+Reading translations from Interface\Translations\OStim_ENGLISH.txt...
+Reading translations from Interface\Translations\OCum_ENGLISH.txt...
+Reading translations from Interface\Translations\OStimNPCs_ENGLISH.txt...
+Reading translations from Interface\Translations\trade & barter_ENGLISH.txt...
+Reading translations from Interface\Translations\FEC_ENGLISH.txt...
+Reading translations from Interface\Translations\Sanguine Symphony_ENGLISH.txt...
+Reading translations from Interface\Translations\Sanguine Symphony - Sound Patch_ENGLISH.txt...
+Reading translations from Interface\Translations\Accuracy - MCM_ENGLISH.txt...
+Reading translations from Interface\Translations\Ricochet Framework - MCM_ENGLISH.txt...
+Reading translations from Interface\Translations\SunHelmSurvival_ENGLISH.txt...
+Reading translations from Interface\Translations\nwsFollowerFramework_ENGLISH.txt...
+Reading translations from Interface\Translations\AlternatePerspective_ENGLISH.txt...
+Reading translations from Interface\Translations\atlas map markers_ENGLISH.txt...
+Reading translations from Interface\Translations\SeverActions_ENGLISH.txt...
+Reading translations from Interface\Translations\UnreadBooksGlow_ENGLISH.txt...
+Reading translations from Interface\Translations\Save Console Commands_ENGLISH.txt...
+Reading translations from Interface\Translations\skyrimnet_MiniGame_ENGLISH.txt...
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+dispatched message.
+dispatch message (8) to plugin listeners
+sending message type 8 to plugin 1
+sending message type 8 to plugin 2
+sending message type 8 to plugin 3
+sending message type 8 to plugin 4
+sending message type 8 to plugin 5
+sending message type 8 to plugin 6
+sending message type 8 to plugin 7
+sending message type 8 to plugin 12
+sending message type 8 to plugin 14
+sending message type 8 to plugin 15
+sending message type 8 to plugin 17
+sending message type 8 to plugin 18
+sending message type 8 to plugin 19
+sending message type 8 to plugin 20
+sending message type 8 to plugin 21
+sending message type 8 to plugin 22
+plugin 22 allocated 1024 bytes from branch pool
+plugin 22 allocated 1024 bytes from local pool
+sending message type 8 to plugin 23
+plugin 23 allocated 256 bytes from branch pool
+registering plugin listener for (null) at 23 of 176
+sending message type 8 to plugin 24
+sending message type 8 to plugin 25
+sending message type 8 to plugin 28
+sending message type 8 to plugin 29
+registering plugin listener for (null) at 29 of 176
+sending message type 8 to plugin 30
+sending message type 8 to plugin 33
+plugin 33 allocated 16 bytes from branch pool
+sending message type 8 to plugin 34
+sending message type 8 to plugin 35
+sending message type 8 to plugin 36
+plugin 36 allocated 1024 bytes from branch pool
+plugin 36 allocated 1024 bytes from local pool
+sending message type 8 to plugin 37
+sending message type 8 to plugin 38
+sending message type 8 to plugin 39
+sending message type 8 to plugin 41
+sending message type 8 to plugin 42
+sending message type 8 to plugin 45
+sending message type 8 to plugin 46
+sending message type 8 to plugin 47
+sending message type 8 to plugin 48
+sending message type 8 to plugin 50
+sending message type 8 to plugin 51
+sending message type 8 to plugin 52
+sending message type 8 to plugin 53
+sending message type 8 to plugin 54
+sending message type 8 to plugin 55
+sending message type 8 to plugin 56
+sending message type 8 to plugin 57
+sending message type 8 to plugin 58
+sending message type 8 to plugin 60
+sending message type 8 to plugin 62
+sending message type 8 to plugin 63
+dispatch message (1565149201) to plugin listeners
+sending message type 8 to plugin 65
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 8 to plugin 66
+sending message type 8 to plugin 67
+sending message type 8 to plugin 68
+sending message type 8 to plugin 70
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 77
+sending message type 0 to plugin 91
+sending message type 0 to plugin 101
+sending message type 0 to plugin 123
+sending message type 0 to plugin 137
+sending message type 0 to plugin 171
+sending message type 0 to plugin 3
+sending message type 0 to plugin 18
+sending message type 0 to plugin 22
+sending message type 0 to plugin 33
+sending message type 0 to plugin 36
+sending message type 0 to plugin 51
+sending message type 0 to plugin 53
+sending message type 0 to plugin 58
+sending message type 0 to plugin 82
+sending message type 0 to plugin 143
+sending message type 0 to plugin 152
+sending message type 0 to plugin 167
+sending message type 0 to plugin 173
+sending message type 0 to plugin 62
+sending message type 0 to plugin 159
+sending message type 0 to plugin 23
+sending message type 0 to plugin 29
+dispatched message.
+dispatch message (1) to plugin listeners
+sending message type 1 to plugin 77
+sending message type 1 to plugin 91
+sending message type 1 to plugin 101
+sending message type 1 to plugin 123
+sending message type 1 to plugin 137
+sending message type 1 to plugin 171
+sending message type 1 to plugin 3
+sending message type 1 to plugin 18
+sending message type 1 to plugin 22
+sending message type 1 to plugin 33
+sending message type 1 to plugin 36
+sending message type 1 to plugin 51
+sending message type 1 to plugin 53
+sending message type 1 to plugin 58
+sending message type 1 to plugin 82
+sending message type 1 to plugin 143
+sending message type 1 to plugin 152
+sending message type 1 to plugin 167
+sending message type 1 to plugin 173
+sending message type 1 to plugin 62
+sending message type 1 to plugin 159
+sending message type 1 to plugin 23
+sending message type 1 to plugin 29
+dispatched message.
+sending message type 8 to plugin 72
+sending message type 8 to plugin 73
+sending message type 8 to plugin 76
+sending message type 8 to plugin 77
+sending message type 8 to plugin 80
+sending message type 8 to plugin 81
+sending message type 8 to plugin 82
+sending message type 8 to plugin 83
+sending message type 8 to plugin 85
+sending message type 8 to plugin 86
+sending message type 8 to plugin 87
+plugin 87 allocated 14 bytes from branch pool
+sending message type 8 to plugin 88
+sending message type 8 to plugin 89
+sending message type 8 to plugin 90
+sending message type 8 to plugin 91
+sending message type 8 to plugin 92
+sending message type 8 to plugin 94
+sending message type 8 to plugin 95
+sending message type 8 to plugin 96
+sending message type 8 to plugin 99
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 101
+sending message type 0 to plugin 123
+sending message type 0 to plugin 137
+sending message type 0 to plugin 171
+sending message type 0 to plugin 3
+sending message type 0 to plugin 18
+sending message type 0 to plugin 22
+sending message type 0 to plugin 33
+sending message type 0 to plugin 36
+sending message type 0 to plugin 51
+sending message type 0 to plugin 53
+sending message type 0 to plugin 58
+sending message type 0 to plugin 82
+sending message type 0 to plugin 91
+sending message type 0 to plugin 143
+sending message type 0 to plugin 152
+sending message type 0 to plugin 167
+sending message type 0 to plugin 173
+sending message type 0 to plugin 62
+sending message type 0 to plugin 159
+sending message type 0 to plugin 23
+sending message type 0 to plugin 29
+dispatched message.
+sending message type 8 to plugin 100
+sending message type 8 to plugin 101
+plugin 101 allocated 256 bytes from branch pool
+sending message type 8 to plugin 102
+sending message type 8 to plugin 103
+sending message type 8 to plugin 104
+sending message type 8 to plugin 105
+sending message type 8 to plugin 106
+sending message type 8 to plugin 107
+sending message type 8 to plugin 109
+plugin 109 allocated 128 bytes from branch pool
+sending message type 8 to plugin 110
+sending message type 8 to plugin 111
+sending message type 8 to plugin 112
+sending message type 8 to plugin 113
+sending message type 8 to plugin 114
+sending message type 8 to plugin 115
+sending message type 8 to plugin 116
+sending message type 8 to plugin 117
+sending message type 8 to plugin 118
+sending message type 8 to plugin 119
+sending message type 8 to plugin 120
+sending message type 8 to plugin 121
+sending message type 8 to plugin 123
+plugin 123 allocated 14 bytes from branch pool
+plugin 123 allocated 14 bytes from branch pool
+plugin 123 allocated 14 bytes from branch pool
+plugin 123 allocated 14 bytes from branch pool
+dispatch message (1145523712) to plugin listeners
+sending message type 1145523712 to plugin 137
+sending message type 1145523712 to plugin 171
+sending message type 1145523712 to plugin 3
+sending message type 1145523712 to plugin 18
+sending message type 1145523712 to plugin 22
+sending message type 1145523712 to plugin 33
+sending message type 1145523712 to plugin 36
+sending message type 1145523712 to plugin 51
+sending message type 1145523712 to plugin 53
+sending message type 1145523712 to plugin 58
+sending message type 1145523712 to plugin 82
+sending message type 1145523712 to plugin 91
+sending message type 1145523712 to plugin 123
+sending message type 1145523712 to plugin 143
+sending message type 1145523712 to plugin 152
+sending message type 1145523712 to plugin 167
+sending message type 1145523712 to plugin 173
+sending message type 1145523712 to plugin 62
+sending message type 1145523712 to plugin 159
+sending message type 1145523712 to plugin 23
+sending message type 1145523712 to plugin 29
+dispatched message.
+dispatch message (1178861568) to plugin listeners
+sending message type 1178861568 to plugin 137
+sending message type 1178861568 to plugin 171
+sending message type 1178861568 to plugin 3
+sending message type 1178861568 to plugin 18
+sending message type 1178861568 to plugin 22
+sending message type 1178861568 to plugin 33
+sending message type 1178861568 to plugin 36
+sending message type 1178861568 to plugin 51
+sending message type 1178861568 to plugin 53
+sending message type 1178861568 to plugin 58
+sending message type 1178861568 to plugin 82
+sending message type 1178861568 to plugin 91
+sending message type 1178861568 to plugin 123
+sending message type 1178861568 to plugin 143
+sending message type 1178861568 to plugin 152
+sending message type 1178861568 to plugin 167
+sending message type 1178861568 to plugin 173
+sending message type 1178861568 to plugin 62
+sending message type 1178861568 to plugin 159
+sending message type 1178861568 to plugin 23
+sending message type 1178861568 to plugin 29
+dispatched message.
+sending message type 8 to plugin 125
+sending message type 8 to plugin 126
+sending message type 8 to plugin 128
+sending message type 8 to plugin 129
+sending message type 8 to plugin 130
+sending message type 8 to plugin 131
+sending message type 8 to plugin 132
+sending message type 8 to plugin 133
+sending message type 8 to plugin 134
+sending message type 8 to plugin 136
+sending message type 8 to plugin 137
+dispatch message (-355783697) to plugin listeners
+sending message type 8 to plugin 138
+sending message type 8 to plugin 139
+sending message type 8 to plugin 140
+sending message type 8 to plugin 141
+sending message type 8 to plugin 142
+sending message type 8 to plugin 143
+sending message type 8 to plugin 144
+sending message type 8 to plugin 146
+sending message type 8 to plugin 147
+plugin 147 allocated 16 bytes from branch pool
+sending message type 8 to plugin 148
+sending message type 8 to plugin 149
+sending message type 8 to plugin 150
+sending message type 8 to plugin 151
+sending message type 8 to plugin 152
+plugin 152 allocated 256 bytes from branch pool
+plugin 152 allocated 256 bytes from local pool
+sending message type 8 to plugin 153
+plugin 153 allocated 256 bytes from branch pool
+plugin 153 allocated 256 bytes from local pool
+sending message type 8 to plugin 154
+sending message type 8 to plugin 155
+plugin 155 allocated 256 bytes from branch pool
+sending message type 8 to plugin 156
+sending message type 8 to plugin 158
+sending message type 8 to plugin 159
+sending message type 8 to plugin 160
+sending message type 8 to plugin 161
+sending message type 8 to plugin 162
+sending message type 8 to plugin 165
+sending message type 8 to plugin 166
+sending message type 8 to plugin 167
+plugin 167 allocated 1024 bytes from branch pool
+sending message type 8 to plugin 168
+sending message type 8 to plugin 169
+dispatch message (-114845097) to plugin listeners
+dispatch message (1448235593) to plugin listeners
+sending message type 8 to plugin 171
+dispatch message (-114845097) to plugin listeners
+sending message type 8 to plugin 172
+dispatch message (1347437140) to plugin listeners
+sending message type 8 to plugin 173
+dispatch message (1178861568) to plugin listeners
+sending message type 1178861568 to plugin 3
+sending message type 1178861568 to plugin 18
+sending message type 1178861568 to plugin 22
+sending message type 1178861568 to plugin 33
+sending message type 1178861568 to plugin 36
+sending message type 1178861568 to plugin 51
+sending message type 1178861568 to plugin 53
+sending message type 1178861568 to plugin 58
+sending message type 1178861568 to plugin 82
+sending message type 1178861568 to plugin 91
+sending message type 1178861568 to plugin 123
+sending message type 1178861568 to plugin 143
+sending message type 1178861568 to plugin 152
+sending message type 1178861568 to plugin 167
+sending message type 1178861568 to plugin 173
+sending message type 1178861568 to plugin 62
+sending message type 1178861568 to plugin 159
+sending message type 1178861568 to plugin 23
+sending message type 1178861568 to plugin 29
+dispatched message.
+sending message type 8 to plugin 175
+dispatched message.
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 77
+sending message type 0 to plugin 91
+sending message type 0 to plugin 101
+sending message type 0 to plugin 123
+sending message type 0 to plugin 137
+sending message type 0 to plugin 171
+sending message type 0 to plugin 3
+sending message type 0 to plugin 18
+sending message type 0 to plugin 19
+sending message type 0 to plugin 22
+sending message type 0 to plugin 33
+sending message type 0 to plugin 36
+sending message type 0 to plugin 51
+sending message type 0 to plugin 53
+sending message type 0 to plugin 58
+sending message type 0 to plugin 70
+sending message type 0 to plugin 82
+sending message type 0 to plugin 143
+sending message type 0 to plugin 152
+sending message type 0 to plugin 167
+sending message type 0 to plugin 173
+sending message type 0 to plugin 62
+sending message type 0 to plugin 159
+sending message type 0 to plugin 23
+sending message type 0 to plugin 29
+dispatched message.
+dispatch message (1) to plugin listeners
+sending message type 1 to plugin 77
+sending message type 1 to plugin 91
+sending message type 1 to plugin 101
+sending message type 1 to plugin 123
+sending message type 1 to plugin 137
+sending message type 1 to plugin 171
+sending message type 1 to plugin 3
+sending message type 1 to plugin 18
+sending message type 1 to plugin 19
+sending message type 1 to plugin 22
+sending message type 1 to plugin 33
+sending message type 1 to plugin 36
+sending message type 1 to plugin 51
+sending message type 1 to plugin 53
+sending message type 1 to plugin 58
+sending message type 1 to plugin 70
+sending message type 1 to plugin 82
+sending message type 1 to plugin 143
+sending message type 1 to plugin 152
+sending message type 1 to plugin 167
+sending message type 1 to plugin 173
+sending message type 1 to plugin 62
+sending message type 1 to plugin 159
+sending message type 1 to plugin 23
+sending message type 1 to plugin 29
+dispatched message.
+dispatch message (2) to plugin listeners
+sending message type 2 to plugin 77
+sending message type 2 to plugin 91
+sending message type 2 to plugin 101
+sending message type 2 to plugin 123
+sending message type 2 to plugin 137
+sending message type 2 to plugin 171
+sending message type 2 to plugin 3
+sending message type 2 to plugin 18
+sending message type 2 to plugin 19
+sending message type 2 to plugin 22
+sending message type 2 to plugin 33
+sending message type 2 to plugin 36
+sending message type 2 to plugin 51
+sending message type 2 to plugin 53
+sending message type 2 to plugin 58
+sending message type 2 to plugin 70
+sending message type 2 to plugin 82
+sending message type 2 to plugin 143
+sending message type 2 to plugin 152
+sending message type 2 to plugin 167
+sending message type 2 to plugin 173
+sending message type 2 to plugin 62
+sending message type 2 to plugin 159
+sending message type 2 to plugin 23
+sending message type 2 to plugin 29
+dispatched message.
+dispatch message (4) to plugin listeners
+sending message type 4 to plugin 77
+sending message type 4 to plugin 91
+sending message type 4 to plugin 101
+sending message type 4 to plugin 123
+sending message type 4 to plugin 137
+sending message type 4 to plugin 171
+sending message type 4 to plugin 3
+sending message type 4 to plugin 18
+sending message type 4 to plugin 19
+sending message type 4 to plugin 22
+sending message type 4 to plugin 33
+sending message type 4 to plugin 36
+sending message type 4 to plugin 51
+sending message type 4 to plugin 53
+sending message type 4 to plugin 58
+sending message type 4 to plugin 70
+sending message type 4 to plugin 82
+sending message type 4 to plugin 143
+sending message type 4 to plugin 152
+sending message type 4 to plugin 167
+sending message type 4 to plugin 173
+sending message type 4 to plugin 62
+sending message type 4 to plugin 159
+sending message type 4 to plugin 23
+sending message type 4 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 77
+sending message type 0 to plugin 91
+sending message type 0 to plugin 101
+sending message type 0 to plugin 123
+sending message type 0 to plugin 137
+sending message type 0 to plugin 171
+sending message type 0 to plugin 3
+sending message type 0 to plugin 18
+sending message type 0 to plugin 19
+sending message type 0 to plugin 22
+sending message type 0 to plugin 33
+sending message type 0 to plugin 36
+sending message type 0 to plugin 51
+sending message type 0 to plugin 53
+sending message type 0 to plugin 58
+sending message type 0 to plugin 70
+sending message type 0 to plugin 82
+sending message type 0 to plugin 143
+sending message type 0 to plugin 152
+sending message type 0 to plugin 167
+sending message type 0 to plugin 173
+sending message type 0 to plugin 62
+sending message type 0 to plugin 159
+sending message type 0 to plugin 23
+sending message type 0 to plugin 29
+dispatched message.
+dispatch message (2) to plugin listeners
+sending message type 2 to plugin 77
+sending message type 2 to plugin 91
+sending message type 2 to plugin 101
+sending message type 2 to plugin 123
+sending message type 2 to plugin 137
+sending message type 2 to plugin 171
+sending message type 2 to plugin 3
+sending message type 2 to plugin 18
+sending message type 2 to plugin 19
+sending message type 2 to plugin 22
+sending message type 2 to plugin 33
+sending message type 2 to plugin 36
+sending message type 2 to plugin 51
+sending message type 2 to plugin 53
+sending message type 2 to plugin 58
+sending message type 2 to plugin 70
+sending message type 2 to plugin 82
+sending message type 2 to plugin 143
+sending message type 2 to plugin 152
+sending message type 2 to plugin 167
+sending message type 2 to plugin 173
+sending message type 2 to plugin 62
+sending message type 2 to plugin 159
+sending message type 2 to plugin 23
+sending message type 2 to plugin 29
+dispatched message.
+dispatch message (4) to plugin listeners
+sending message type 4 to plugin 77
+sending message type 4 to plugin 91
+sending message type 4 to plugin 101
+sending message type 4 to plugin 123
+sending message type 4 to plugin 137
+sending message type 4 to plugin 171
+sending message type 4 to plugin 3
+sending message type 4 to plugin 18
+sending message type 4 to plugin 19
+sending message type 4 to plugin 22
+sending message type 4 to plugin 33
+sending message type 4 to plugin 36
+sending message type 4 to plugin 51
+sending message type 4 to plugin 53
+sending message type 4 to plugin 58
+sending message type 4 to plugin 70
+sending message type 4 to plugin 82
+sending message type 4 to plugin 143
+sending message type 4 to plugin 152
+sending message type 4 to plugin 167
+sending message type 4 to plugin 173
+sending message type 4 to plugin 62
+sending message type 4 to plugin 159
+sending message type 4 to plugin 23
+sending message type 4 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+dispatch message (5) to plugin listeners
+sending message type 5 to plugin 77
+sending message type 5 to plugin 91
+sending message type 5 to plugin 101
+sending message type 5 to plugin 123
+sending message type 5 to plugin 137
+sending message type 5 to plugin 171
+sending message type 5 to plugin 3
+sending message type 5 to plugin 18
+sending message type 5 to plugin 19
+sending message type 5 to plugin 22
+sending message type 5 to plugin 33
+sending message type 5 to plugin 36
+sending message type 5 to plugin 51
+sending message type 5 to plugin 53
+sending message type 5 to plugin 58
+sending message type 5 to plugin 70
+sending message type 5 to plugin 82
+sending message type 5 to plugin 143
+sending message type 5 to plugin 152
+sending message type 5 to plugin 167
+sending message type 5 to plugin 173
+sending message type 5 to plugin 62
+sending message type 5 to plugin 159
+sending message type 5 to plugin 23
+sending message type 5 to plugin 29
+dispatched message.
+save name is Save28_CE0E90A2_0_4D6F6E61_APHelgenInn_000136_20261216014112_1_1
+full save path: C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\__MO_Saves\\Save28_CE0E90A2_0_4D6F6E61_APHelgenInn_000136_20261216014112_1_1.skse
+dispatch message (2) to plugin listeners
+sending message type 2 to plugin 1
+sending message type 2 to plugin 2
+sending message type 2 to plugin 3
+sending message type 2 to plugin 4
+sending message type 2 to plugin 5
+sending message type 2 to plugin 6
+sending message type 2 to plugin 7
+sending message type 2 to plugin 12
+sending message type 2 to plugin 14
+sending message type 2 to plugin 15
+sending message type 2 to plugin 17
+sending message type 2 to plugin 18
+sending message type 2 to plugin 19
+sending message type 2 to plugin 20
+sending message type 2 to plugin 21
+sending message type 2 to plugin 22
+sending message type 2 to plugin 23
+sending message type 2 to plugin 24
+sending message type 2 to plugin 25
+sending message type 2 to plugin 28
+sending message type 2 to plugin 29
+sending message type 2 to plugin 30
+sending message type 2 to plugin 33
+sending message type 2 to plugin 34
+sending message type 2 to plugin 35
+sending message type 2 to plugin 36
+sending message type 2 to plugin 37
+sending message type 2 to plugin 38
+sending message type 2 to plugin 39
+sending message type 2 to plugin 41
+sending message type 2 to plugin 42
+sending message type 2 to plugin 45
+sending message type 2 to plugin 46
+sending message type 2 to plugin 47
+sending message type 2 to plugin 48
+sending message type 2 to plugin 50
+sending message type 2 to plugin 51
+sending message type 2 to plugin 52
+sending message type 2 to plugin 53
+sending message type 2 to plugin 54
+sending message type 2 to plugin 55
+sending message type 2 to plugin 56
+sending message type 2 to plugin 57
+sending message type 2 to plugin 58
+sending message type 2 to plugin 60
+sending message type 2 to plugin 62
+sending message type 2 to plugin 63
+sending message type 2 to plugin 65
+sending message type 2 to plugin 66
+sending message type 2 to plugin 67
+sending message type 2 to plugin 68
+sending message type 2 to plugin 70
+sending message type 2 to plugin 72
+sending message type 2 to plugin 73
+sending message type 2 to plugin 76
+sending message type 2 to plugin 77
+sending message type 2 to plugin 80
+sending message type 2 to plugin 81
+sending message type 2 to plugin 82
+sending message type 2 to plugin 83
+sending message type 2 to plugin 85
+sending message type 2 to plugin 86
+sending message type 2 to plugin 87
+sending message type 2 to plugin 88
+sending message type 2 to plugin 89
+sending message type 2 to plugin 90
+sending message type 2 to plugin 91
+sending message type 2 to plugin 92
+sending message type 2 to plugin 94
+sending message type 2 to plugin 95
+sending message type 2 to plugin 96
+sending message type 2 to plugin 99
+sending message type 2 to plugin 100
+sending message type 2 to plugin 101
+sending message type 2 to plugin 102
+sending message type 2 to plugin 103
+sending message type 2 to plugin 104
+sending message type 2 to plugin 105
+sending message type 2 to plugin 106
+sending message type 2 to plugin 107
+sending message type 2 to plugin 109
+sending message type 2 to plugin 110
+sending message type 2 to plugin 111
+sending message type 2 to plugin 112
+sending message type 2 to plugin 113
+sending message type 2 to plugin 114
+sending message type 2 to plugin 115
+sending message type 2 to plugin 116
+sending message type 2 to plugin 117
+sending message type 2 to plugin 118
+sending message type 2 to plugin 119
+sending message type 2 to plugin 120
+sending message type 2 to plugin 121
+sending message type 2 to plugin 123
+sending message type 2 to plugin 125
+sending message type 2 to plugin 126
+sending message type 2 to plugin 128
+sending message type 2 to plugin 129
+sending message type 2 to plugin 130
+sending message type 2 to plugin 131
+sending message type 2 to plugin 132
+sending message type 2 to plugin 133
+sending message type 2 to plugin 134
+sending message type 2 to plugin 136
+sending message type 2 to plugin 137
+sending message type 2 to plugin 138
+sending message type 2 to plugin 139
+sending message type 2 to plugin 140
+sending message type 2 to plugin 141
+sending message type 2 to plugin 142
+sending message type 2 to plugin 143
+sending message type 2 to plugin 144
+sending message type 2 to plugin 146
+sending message type 2 to plugin 147
+sending message type 2 to plugin 148
+sending message type 2 to plugin 149
+sending message type 2 to plugin 150
+sending message type 2 to plugin 151
+sending message type 2 to plugin 152
+sending message type 2 to plugin 153
+sending message type 2 to plugin 154
+sending message type 2 to plugin 155
+sending message type 2 to plugin 156
+sending message type 2 to plugin 158
+sending message type 2 to plugin 159
+sending message type 2 to plugin 160
+sending message type 2 to plugin 161
+sending message type 2 to plugin 162
+sending message type 2 to plugin 165
+sending message type 2 to plugin 166
+sending message type 2 to plugin 167
+sending message type 2 to plugin 168
+sending message type 2 to plugin 169
+sending message type 2 to plugin 171
+sending message type 2 to plugin 172
+sending message type 2 to plugin 173
+sending message type 2 to plugin 175
+dispatched message.
+dispatch message (3) to plugin listeners
+sending message type 3 to plugin 1
+sending message type 3 to plugin 2
+sending message type 3 to plugin 3
+sending message type 3 to plugin 4
+sending message type 3 to plugin 5
+sending message type 3 to plugin 6
+sending message type 3 to plugin 7
+sending message type 3 to plugin 12
+sending message type 3 to plugin 14
+sending message type 3 to plugin 15
+sending message type 3 to plugin 17
+sending message type 3 to plugin 18
+sending message type 3 to plugin 19
+sending message type 3 to plugin 20
+sending message type 3 to plugin 21
+sending message type 3 to plugin 22
+sending message type 3 to plugin 23
+dispatch message (1178861568) to plugin listeners
+sending message type 1178861568 to plugin 77
+sending message type 1178861568 to plugin 91
+sending message type 1178861568 to plugin 101
+sending message type 1178861568 to plugin 123
+sending message type 1178861568 to plugin 137
+sending message type 1178861568 to plugin 171
+sending message type 1178861568 to plugin 3
+sending message type 1178861568 to plugin 18
+sending message type 1178861568 to plugin 22
+sending message type 1178861568 to plugin 33
+sending message type 1178861568 to plugin 36
+sending message type 1178861568 to plugin 51
+sending message type 1178861568 to plugin 53
+sending message type 1178861568 to plugin 58
+sending message type 1178861568 to plugin 82
+sending message type 1178861568 to plugin 143
+sending message type 1178861568 to plugin 152
+sending message type 1178861568 to plugin 167
+sending message type 1178861568 to plugin 173
+sending message type 1178861568 to plugin 62
+sending message type 1178861568 to plugin 159
+sending message type 1178861568 to plugin 29
+dispatched message.
+sending message type 3 to plugin 24
+sending message type 3 to plugin 25
+sending message type 3 to plugin 28
+sending message type 3 to plugin 29
+dispatch message (1380273737) to plugin listeners
+sending message type 1380273737 to plugin 77
+sending message type 1380273737 to plugin 91
+sending message type 1380273737 to plugin 101
+sending message type 1380273737 to plugin 123
+sending message type 1380273737 to plugin 137
+sending message type 1380273737 to plugin 171
+sending message type 1380273737 to plugin 3
+sending message type 1380273737 to plugin 18
+sending message type 1380273737 to plugin 22
+sending message type 1380273737 to plugin 33
+sending message type 1380273737 to plugin 36
+sending message type 1380273737 to plugin 51
+sending message type 1380273737 to plugin 53
+sending message type 1380273737 to plugin 58
+sending message type 1380273737 to plugin 82
+sending message type 1380273737 to plugin 143
+sending message type 1380273737 to plugin 152
+sending message type 1380273737 to plugin 167
+sending message type 1380273737 to plugin 173
+sending message type 1380273737 to plugin 62
+sending message type 1380273737 to plugin 159
+sending message type 1380273737 to plugin 23
+dispatched message.
+sending message type 3 to plugin 30
+sending message type 3 to plugin 33
+dispatch message (1145523712) to plugin listeners
+sending message type 1145523712 to plugin 77
+sending message type 1145523712 to plugin 91
+sending message type 1145523712 to plugin 101
+sending message type 1145523712 to plugin 123
+sending message type 1145523712 to plugin 137
+sending message type 1145523712 to plugin 171
+sending message type 1145523712 to plugin 3
+sending message type 1145523712 to plugin 18
+sending message type 1145523712 to plugin 22
+sending message type 1145523712 to plugin 36
+sending message type 1145523712 to plugin 51
+sending message type 1145523712 to plugin 53
+sending message type 1145523712 to plugin 58
+sending message type 1145523712 to plugin 82
+sending message type 1145523712 to plugin 143
+sending message type 1145523712 to plugin 152
+sending message type 1145523712 to plugin 167
+sending message type 1145523712 to plugin 173
+sending message type 1145523712 to plugin 62
+sending message type 1145523712 to plugin 159
+sending message type 1145523712 to plugin 23
+sending message type 1145523712 to plugin 29
+dispatched message.
+dispatch message (1179206400) to plugin listeners
+sending message type 1179206400 to plugin 77
+sending message type 1179206400 to plugin 91
+sending message type 1179206400 to plugin 101
+sending message type 1179206400 to plugin 123
+sending message type 1179206400 to plugin 137
+sending message type 1179206400 to plugin 171
+sending message type 1179206400 to plugin 3
+sending message type 1179206400 to plugin 18
+sending message type 1179206400 to plugin 22
+sending message type 1179206400 to plugin 36
+sending message type 1179206400 to plugin 51
+sending message type 1179206400 to plugin 53
+sending message type 1179206400 to plugin 58
+sending message type 1179206400 to plugin 82
+sending message type 1179206400 to plugin 143
+sending message type 1179206400 to plugin 152
+sending message type 1179206400 to plugin 167
+sending message type 1179206400 to plugin 173
+sending message type 1179206400 to plugin 62
+sending message type 1179206400 to plugin 159
+sending message type 1179206400 to plugin 23
+sending message type 1179206400 to plugin 29
+dispatched message.
+sending message type 3 to plugin 34
+sending message type 3 to plugin 35
+sending message type 3 to plugin 36
+sending message type 3 to plugin 37
+sending message type 3 to plugin 38
+sending message type 3 to plugin 39
+sending message type 3 to plugin 41
+sending message type 3 to plugin 42
+sending message type 3 to plugin 45
+sending message type 3 to plugin 46
+sending message type 3 to plugin 47
+sending message type 3 to plugin 48
+sending message type 3 to plugin 50
+sending message type 3 to plugin 51
+sending message type 3 to plugin 52
+sending message type 3 to plugin 53
+sending message type 3 to plugin 54
+sending message type 3 to plugin 55
+sending message type 3 to plugin 56
+sending message type 3 to plugin 57
+sending message type 3 to plugin 58
+sending message type 3 to plugin 60
+sending message type 3 to plugin 62
+sending message type 3 to plugin 63
+sending message type 3 to plugin 65
+sending message type 3 to plugin 66
+sending message type 3 to plugin 67
+sending message type 3 to plugin 68
+sending message type 3 to plugin 70
+sending message type 3 to plugin 72
+sending message type 3 to plugin 73
+dispatch message (-422868135) to plugin listeners
+dispatched message.
+sending message type 3 to plugin 76
+sending message type 3 to plugin 77
+sending message type 3 to plugin 80
+sending message type 3 to plugin 81
+sending message type 3 to plugin 82
+dispatch message (1178861568) to plugin listeners
+sending message type 1178861568 to plugin 91
+sending message type 1178861568 to plugin 101
+sending message type 1178861568 to plugin 123
+sending message type 1178861568 to plugin 137
+sending message type 1178861568 to plugin 171
+sending message type 1178861568 to plugin 3
+sending message type 1178861568 to plugin 18
+sending message type 1178861568 to plugin 22
+sending message type 1178861568 to plugin 33
+sending message type 1178861568 to plugin 36
+sending message type 1178861568 to plugin 51
+sending message type 1178861568 to plugin 53
+sending message type 1178861568 to plugin 58
+sending message type 1178861568 to plugin 143
+sending message type 1178861568 to plugin 152
+sending message type 1178861568 to plugin 167
+sending message type 1178861568 to plugin 173
+sending message type 1178861568 to plugin 62
+sending message type 1178861568 to plugin 159
+sending message type 1178861568 to plugin 23
+sending message type 1178861568 to plugin 29
+dispatched message.
+dispatch message (1329873920) to plugin listeners
+sending message type 1329873920 to plugin 91
+sending message type 1329873920 to plugin 101
+sending message type 1329873920 to plugin 123
+sending message type 1329873920 to plugin 137
+sending message type 1329873920 to plugin 171
+sending message type 1329873920 to plugin 3
+sending message type 1329873920 to plugin 18
+sending message type 1329873920 to plugin 22
+sending message type 1329873920 to plugin 33
+sending message type 1329873920 to plugin 36
+sending message type 1329873920 to plugin 51
+sending message type 1329873920 to plugin 53
+sending message type 1329873920 to plugin 58
+sending message type 1329873920 to plugin 143
+sending message type 1329873920 to plugin 152
+sending message type 1329873920 to plugin 167
+sending message type 1329873920 to plugin 173
+sending message type 1329873920 to plugin 62
+sending message type 1329873920 to plugin 159
+sending message type 1329873920 to plugin 23
+sending message type 1329873920 to plugin 29
+dispatched message.
+sending message type 3 to plugin 83
+sending message type 3 to plugin 85
+sending message type 3 to plugin 86
+sending message type 3 to plugin 87
+sending message type 3 to plugin 88
+sending message type 3 to plugin 89
+sending message type 3 to plugin 90
+sending message type 3 to plugin 91
+sending message type 3 to plugin 92
+sending message type 3 to plugin 94
+sending message type 3 to plugin 95
+sending message type 3 to plugin 96
+sending message type 3 to plugin 99
+sending message type 3 to plugin 100
+sending message type 3 to plugin 101
+sending message type 3 to plugin 102
+sending message type 3 to plugin 103
+sending message type 3 to plugin 104
+sending message type 3 to plugin 105
+sending message type 3 to plugin 106
+sending message type 3 to plugin 107
+sending message type 3 to plugin 109
+sending message type 3 to plugin 110
+sending message type 3 to plugin 111
+sending message type 3 to plugin 112
+sending message type 3 to plugin 113
+sending message type 3 to plugin 114
+sending message type 3 to plugin 115
+dispatch message (1178861568) to plugin listeners
+sending message type 1178861568 to plugin 123
+sending message type 1178861568 to plugin 137
+sending message type 1178861568 to plugin 171
+sending message type 1178861568 to plugin 3
+sending message type 1178861568 to plugin 18
+sending message type 1178861568 to plugin 22
+sending message type 1178861568 to plugin 33
+sending message type 1178861568 to plugin 36
+sending message type 1178861568 to plugin 51
+sending message type 1178861568 to plugin 53
+sending message type 1178861568 to plugin 58
+sending message type 1178861568 to plugin 82
+sending message type 1178861568 to plugin 91
+sending message type 1178861568 to plugin 143
+sending message type 1178861568 to plugin 152
+sending message type 1178861568 to plugin 167
+sending message type 1178861568 to plugin 173
+sending message type 1178861568 to plugin 62
+sending message type 1178861568 to plugin 159
+sending message type 1178861568 to plugin 23
+sending message type 1178861568 to plugin 29
+dispatched message.
+dispatch message (1145523712) to plugin listeners
+sending message type 1145523712 to plugin 123
+sending message type 1145523712 to plugin 137
+sending message type 1145523712 to plugin 171
+sending message type 1145523712 to plugin 3
+sending message type 1145523712 to plugin 18
+sending message type 1145523712 to plugin 22
+sending message type 1145523712 to plugin 33
+sending message type 1145523712 to plugin 36
+sending message type 1145523712 to plugin 51
+sending message type 1145523712 to plugin 53
+sending message type 1145523712 to plugin 58
+sending message type 1145523712 to plugin 82
+sending message type 1145523712 to plugin 91
+sending message type 1145523712 to plugin 143
+sending message type 1145523712 to plugin 152
+sending message type 1145523712 to plugin 167
+sending message type 1145523712 to plugin 173
+sending message type 1145523712 to plugin 62
+sending message type 1145523712 to plugin 159
+sending message type 1145523712 to plugin 23
+sending message type 1145523712 to plugin 29
+dispatched message.
+sending message type 3 to plugin 116
+sending message type 3 to plugin 117
+sending message type 3 to plugin 118
+sending message type 3 to plugin 119
+sending message type 3 to plugin 120
+sending message type 3 to plugin 121
+sending message type 3 to plugin 123
+sending message type 3 to plugin 125
+sending message type 3 to plugin 126
+sending message type 3 to plugin 128
+plugin 128 allocated 256 bytes from branch pool
+sending message type 3 to plugin 129
+dispatch message (1145523712) to plugin listeners
+sending message type 1145523712 to plugin 137
+sending message type 1145523712 to plugin 171
+sending message type 1145523712 to plugin 3
+sending message type 1145523712 to plugin 18
+sending message type 1145523712 to plugin 22
+sending message type 1145523712 to plugin 33
+sending message type 1145523712 to plugin 36
+sending message type 1145523712 to plugin 51
+sending message type 1145523712 to plugin 53
+sending message type 1145523712 to plugin 58
+sending message type 1145523712 to plugin 82
+sending message type 1145523712 to plugin 91
+sending message type 1145523712 to plugin 123
+sending message type 1145523712 to plugin 143
+sending message type 1145523712 to plugin 152
+sending message type 1145523712 to plugin 167
+sending message type 1145523712 to plugin 173
+sending message type 1145523712 to plugin 62
+sending message type 1145523712 to plugin 159
+sending message type 1145523712 to plugin 23
+sending message type 1145523712 to plugin 29
+dispatched message.
+sending message type 3 to plugin 130
+sending message type 3 to plugin 131
+sending message type 3 to plugin 132
+sending message type 3 to plugin 133
+sending message type 3 to plugin 134
+sending message type 3 to plugin 136
+sending message type 3 to plugin 137
+sending message type 3 to plugin 138
+sending message type 3 to plugin 139
+sending message type 3 to plugin 140
+sending message type 3 to plugin 141
+sending message type 3 to plugin 142
+sending message type 3 to plugin 143
+sending message type 3 to plugin 144
+sending message type 3 to plugin 146
+sending message type 3 to plugin 147
+sending message type 3 to plugin 148
+sending message type 3 to plugin 149
+sending message type 3 to plugin 150
+sending message type 3 to plugin 151
+sending message type 3 to plugin 152
+sending message type 3 to plugin 153
+sending message type 3 to plugin 154
+sending message type 3 to plugin 155
+sending message type 3 to plugin 156
+sending message type 3 to plugin 158
+sending message type 3 to plugin 159
+sending message type 3 to plugin 160
+sending message type 3 to plugin 161
+sending message type 3 to plugin 162
+sending message type 3 to plugin 165
+sending message type 3 to plugin 166
+sending message type 3 to plugin 167
+sending message type 3 to plugin 168
+sending message type 3 to plugin 169
+sending message type 3 to plugin 171
+sending message type 3 to plugin 172
+sending message type 3 to plugin 173
+sending message type 3 to plugin 175
+dispatched message.
+cleared save path
+save name is Save28_CE0E90A2_0_4D6F6E61_APHelgenInn_000136_20261216014112_1_1
+full save path: C:\Users\PerfNormBeast\Documents\My Games\Skyrim VR\__MO_Saves\\Save28_CE0E90A2_0_4D6F6E61_APHelgenInn_000136_20261216014112_1_1.skse
+dispatch message (2) to plugin listeners
+sending message type 2 to plugin 1
+sending message type 2 to plugin 2
+sending message type 2 to plugin 3
+sending message type 2 to plugin 4
+sending message type 2 to plugin 5
+sending message type 2 to plugin 6
+sending message type 2 to plugin 7
+sending message type 2 to plugin 12
+sending message type 2 to plugin 14
+sending message type 2 to plugin 15
+sending message type 2 to plugin 17
+sending message type 2 to plugin 18
+sending message type 2 to plugin 19
+sending message type 2 to plugin 20
+sending message type 2 to plugin 21
+sending message type 2 to plugin 22
+sending message type 2 to plugin 23
+sending message type 2 to plugin 24
+sending message type 2 to plugin 25
+sending message type 2 to plugin 28
+sending message type 2 to plugin 29
+sending message type 2 to plugin 30
+sending message type 2 to plugin 33
+sending message type 2 to plugin 34
+sending message type 2 to plugin 35
+sending message type 2 to plugin 36
+sending message type 2 to plugin 37
+sending message type 2 to plugin 38
+sending message type 2 to plugin 39
+sending message type 2 to plugin 41
+sending message type 2 to plugin 42
+sending message type 2 to plugin 45
+sending message type 2 to plugin 46
+sending message type 2 to plugin 47
+sending message type 2 to plugin 48
+sending message type 2 to plugin 50
+sending message type 2 to plugin 51
+sending message type 2 to plugin 52
+sending message type 2 to plugin 53
+sending message type 2 to plugin 54
+sending message type 2 to plugin 55
+sending message type 2 to plugin 56
+sending message type 2 to plugin 57
+sending message type 2 to plugin 58
+sending message type 2 to plugin 60
+sending message type 2 to plugin 62
+sending message type 2 to plugin 63
+sending message type 2 to plugin 65
+sending message type 2 to plugin 66
+sending message type 2 to plugin 67
+sending message type 2 to plugin 68
+sending message type 2 to plugin 70
+sending message type 2 to plugin 72
+sending message type 2 to plugin 73
+sending message type 2 to plugin 76
+sending message type 2 to plugin 77
+sending message type 2 to plugin 80
+sending message type 2 to plugin 81
+sending message type 2 to plugin 82
+sending message type 2 to plugin 83
+sending message type 2 to plugin 85
+sending message type 2 to plugin 86
+sending message type 2 to plugin 87
+sending message type 2 to plugin 88
+sending message type 2 to plugin 89
+sending message type 2 to plugin 90
+sending message type 2 to plugin 91
+sending message type 2 to plugin 92
+sending message type 2 to plugin 94
+sending message type 2 to plugin 95
+sending message type 2 to plugin 96
+sending message type 2 to plugin 99
+sending message type 2 to plugin 100
+sending message type 2 to plugin 101
+sending message type 2 to plugin 102
+sending message type 2 to plugin 103
+sending message type 2 to plugin 104
+sending message type 2 to plugin 105
+sending message type 2 to plugin 106
+sending message type 2 to plugin 107
+sending message type 2 to plugin 109
+sending message type 2 to plugin 110
+sending message type 2 to plugin 111
+sending message type 2 to plugin 112
+sending message type 2 to plugin 113
+sending message type 2 to plugin 114
+sending message type 2 to plugin 115
+sending message type 2 to plugin 116
+sending message type 2 to plugin 117
+sending message type 2 to plugin 118
+sending message type 2 to plugin 119
+sending message type 2 to plugin 120
+sending message type 2 to plugin 121
+sending message type 2 to plugin 123
+sending message type 2 to plugin 125
+sending message type 2 to plugin 126
+sending message type 2 to plugin 128
+sending message type 2 to plugin 129
+sending message type 2 to plugin 130
+sending message type 2 to plugin 131
+sending message type 2 to plugin 132
+sending message type 2 to plugin 133
+sending message type 2 to plugin 134
+sending message type 2 to plugin 136
+sending message type 2 to plugin 137
+sending message type 2 to plugin 138
+sending message type 2 to plugin 139
+sending message type 2 to plugin 140
+sending message type 2 to plugin 141
+sending message type 2 to plugin 142
+sending message type 2 to plugin 143
+sending message type 2 to plugin 144
+sending message type 2 to plugin 146
+sending message type 2 to plugin 147
+sending message type 2 to plugin 148
+sending message type 2 to plugin 149
+sending message type 2 to plugin 150
+sending message type 2 to plugin 151
+sending message type 2 to plugin 152
+sending message type 2 to plugin 153
+sending message type 2 to plugin 154
+sending message type 2 to plugin 155
+sending message type 2 to plugin 156
+sending message type 2 to plugin 158
+sending message type 2 to plugin 159
+sending message type 2 to plugin 160
+sending message type 2 to plugin 161
+sending message type 2 to plugin 162
+sending message type 2 to plugin 165
+sending message type 2 to plugin 166
+sending message type 2 to plugin 167
+sending message type 2 to plugin 168
+sending message type 2 to plugin 169
+sending message type 2 to plugin 171
+sending message type 2 to plugin 172
+sending message type 2 to plugin 173
+sending message type 2 to plugin 175
+dispatched message.
+Loading menu open/close event registrations...
+Loading key input event registrations...
+Loading control input event registrations...
+Loading mod callback event registrations...
+Loading crosshair ref event registrations...
+Loading camera event registrations...
+Loading actor action event registrations...
+Loading NiNode update event registrations...
+Loading SKSEPersistentObjectStorage data...
+Loading SKSEDelayFunctorManager data...
+dispatch message (3) to plugin listeners
+sending message type 3 to plugin 1
+sending message type 3 to plugin 2
+sending message type 3 to plugin 3
+sending message type 3 to plugin 4
+sending message type 3 to plugin 5
+sending message type 3 to plugin 6
+sending message type 3 to plugin 7
+sending message type 3 to plugin 12
+sending message type 3 to plugin 14
+sending message type 3 to plugin 15
+sending message type 3 to plugin 17
+sending message type 3 to plugin 18
+sending message type 3 to plugin 19
+sending message type 3 to plugin 20
+sending message type 3 to plugin 21
+sending message type 3 to plugin 22
+sending message type 3 to plugin 23
+sending message type 3 to plugin 24
+sending message type 3 to plugin 25
+sending message type 3 to plugin 28
+sending message type 3 to plugin 29
+sending message type 3 to plugin 30
+sending message type 3 to plugin 33
+sending message type 3 to plugin 34
+sending message type 3 to plugin 35
+sending message type 3 to plugin 36
+sending message type 3 to plugin 37
+sending message type 3 to plugin 38
+sending message type 3 to plugin 39
+sending message type 3 to plugin 41
+sending message type 3 to plugin 42
+sending message type 3 to plugin 45
+sending message type 3 to plugin 46
+sending message type 3 to plugin 47
+sending message type 3 to plugin 48
+sending message type 3 to plugin 50
+sending message type 3 to plugin 51
+sending message type 3 to plugin 52
+sending message type 3 to plugin 53
+sending message type 3 to plugin 54
+sending message type 3 to plugin 55
+sending message type 3 to plugin 56
+sending message type 3 to plugin 57
+sending message type 3 to plugin 58
+sending message type 3 to plugin 60
+sending message type 3 to plugin 62
+sending message type 3 to plugin 63
+sending message type 3 to plugin 65
+sending message type 3 to plugin 66
+sending message type 3 to plugin 67
+sending message type 3 to plugin 68
+sending message type 3 to plugin 70
+sending message type 3 to plugin 72
+sending message type 3 to plugin 73
+sending message type 3 to plugin 76
+sending message type 3 to plugin 77
+sending message type 3 to plugin 80
+sending message type 3 to plugin 81
+sending message type 3 to plugin 82
+sending message type 3 to plugin 83
+sending message type 3 to plugin 85
+sending message type 3 to plugin 86
+sending message type 3 to plugin 87
+sending message type 3 to plugin 88
+sending message type 3 to plugin 89
+sending message type 3 to plugin 90
+sending message type 3 to plugin 91
+sending message type 3 to plugin 92
+sending message type 3 to plugin 94
+sending message type 3 to plugin 95
+sending message type 3 to plugin 96
+sending message type 3 to plugin 99
+sending message type 3 to plugin 100
+sending message type 3 to plugin 101
+sending message type 3 to plugin 102
+sending message type 3 to plugin 103
+sending message type 3 to plugin 104
+sending message type 3 to plugin 105
+sending message type 3 to plugin 106
+sending message type 3 to plugin 107
+sending message type 3 to plugin 109
+sending message type 3 to plugin 110
+sending message type 3 to plugin 111
+sending message type 3 to plugin 112
+sending message type 3 to plugin 113
+sending message type 3 to plugin 114
+sending message type 3 to plugin 115
+sending message type 3 to plugin 116
+sending message type 3 to plugin 117
+sending message type 3 to plugin 118
+sending message type 3 to plugin 119
+sending message type 3 to plugin 120
+sending message type 3 to plugin 121
+sending message type 3 to plugin 123
+sending message type 3 to plugin 125
+sending message type 3 to plugin 126
+sending message type 3 to plugin 128
+sending message type 3 to plugin 129
+sending message type 3 to plugin 130
+sending message type 3 to plugin 131
+sending message type 3 to plugin 132
+sending message type 3 to plugin 133
+sending message type 3 to plugin 134
+sending message type 3 to plugin 136
+sending message type 3 to plugin 137
+sending message type 3 to plugin 138
+sending message type 3 to plugin 139
+sending message type 3 to plugin 140
+sending message type 3 to plugin 141
+sending message type 3 to plugin 142
+sending message type 3 to plugin 143
+sending message type 3 to plugin 144
+sending message type 3 to plugin 146
+sending message type 3 to plugin 147
+sending message type 3 to plugin 148
+sending message type 3 to plugin 149
+sending message type 3 to plugin 150
+sending message type 3 to plugin 151
+sending message type 3 to plugin 152
+sending message type 3 to plugin 153
+sending message type 3 to plugin 154
+sending message type 3 to plugin 155
+sending message type 3 to plugin 156
+sending message type 3 to plugin 158
+sending message type 3 to plugin 159
+sending message type 3 to plugin 160
+sending message type 3 to plugin 161
+sending message type 3 to plugin 162
+sending message type 3 to plugin 165
+sending message type 3 to plugin 166
+sending message type 3 to plugin 167
+sending message type 3 to plugin 168
+sending message type 3 to plugin 169
+sending message type 3 to plugin 171
+sending message type 3 to plugin 172
+sending message type 3 to plugin 173
+sending message type 3 to plugin 175
+dispatched message.
+cleared save path

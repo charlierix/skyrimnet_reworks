@@ -1,0 +1,89 @@
+Immersive Crossbow Reload VR: 1.0.4
+SKSE Version: 17039601
+ImmersiveCrossbowReloadVRPluginScript loaded
+Higgs dispatch message returned true...
+Got HIGGS interface. Buildnumber: 1101000
+Got VRIK interface. Buildnumber: 80400
+Got SkyrimVRESL interface
+Did not get MergeMapper interface
+Building Event Sinks...
+Config file is loaded successfully.
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB6FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+trampoline alloc 00007FF75AB5FF00x0000000000000100 failed (000001E7)
+Using legacy SKSE trampoline creation.
+Modinfo fe - 48 - CrossbowReloadVR.esp
+Projectile1 found. formid: fe048802
+Modinfo fe - 48 - CrossbowReloadVR.esp
+ProjectileBolt found. formid: fe048803
+Modinfo fe - 48 - CrossbowReloadVR.esp
+Ammo1 found. formid: fe048804
+Modinfo fe - 48 - CrossbowReloadVR.esp
+AmmoBolt found. formid: fe048805
+Modinfo fe - 48 - CrossbowReloadVR.esp
+ProjectileBow found. formid: fe048800
+Modinfo fe - 48 - CrossbowReloadVR.esp
+CasterActivator found. formid: fe048809
+Modinfo fe - 48 - CrossbowReloadVR.esp
+crossbowPullLeverDwarvenSound found. formid: fe04880a
+Modinfo fe - 48 - CrossbowReloadVR.esp
+crossbowPullLeverRegularSound found. formid: fe04880b
+Hooking function Projectile: 000000000075CC00
+Added HIGGS StopTwoHandingCallback

@@ -1,0 +1,15 @@
+Durability VR: 1.1.4
+SKSE Version: 17039601
+Registering skse interface...
+Got PLANCK interface
+Did not get MergeMapper interface
+Got SkyrimVRESL interface
+...Provided DurabilityVR plugin interface to SpellWheelVR
+...Provided DurabilityVR plugin interface to WeaponThrowVR
+Building Event Sinks...
+SPID is installed.
+Will use alternative remove item function.
+Using new SKSEVR trampoline interface memory pool alloc for codegen buffers.
+Locational Damage VR or Tactsuit VR is not installed.
+Code hooked successfully!
+Load game message received.

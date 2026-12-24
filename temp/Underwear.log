@@ -1,0 +1,14 @@
+[20:06:16.365] [27864] [I] Underwear v1-2-2-0
+[20:06:16.365] [27864] [I] Underwear has finished loading.
+[20:06:16.365] [27864] [I] 
+[20:09:26.621] [19628] [I] Loading settings
+[20:09:26.625] [19628] [I] Loaded settings
+[20:09:26.625] [19628] [I] 
+[20:09:26.626] [19628] [I] Cached Underwear (0xfe6ff813) from Underwear.esp
+[20:09:26.626] [19628] [I] Cached Underwear (0xfe6ff812) from Underwear.esp
+[20:09:26.626] [19628] [I] Cached Underwear (0xfe6ff80b) from Underwear.esp
+[20:09:26.626] [19628] [I] Cached Underwear (0xfe6ff801) from Underwear.esp
+[20:09:26.626] [19628] [E] ERROR: 0xd67 not found in EMCompViljaSkyrim.esp
+[20:09:26.626] [19628] [E] ERROR: 0x12c4 not found in SofiaFollower.esp
+[20:09:26.626] [19628] [I] Installed Character::RemoveItem hook
+[20:09:26.626] [19628] [I] Installed Character::Load3D hook

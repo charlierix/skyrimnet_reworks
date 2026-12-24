@@ -1,0 +1,12 @@
+DynDOLOD NG plugin version: 3.0.42.0 | SKSE version: 2.0.12.0 | Game version: 1-4-15-1
+Trampoline initialized.
+DynDOLOD Patch installed.
+DynDOLOD save/load handler installed.
+DynDOLOD Papyrus functions installed.
+Reading file Data/SKSE/Plugins/DynDOLOD_Data/DynDOLOD_NG_Worlds.txt
+DynDOLOD Player Pos Events installed.
+DynDOLOD Cell Events installed.
+DynDOLOD Player Cell Events installed.
+DynDOLOD Player Death Events installed.
+DynDOLOD Menu Events installed.
+DynDOLOD Player Pos Events uninstalled.

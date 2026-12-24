@@ -1,0 +1,9 @@
+main.cpp(32): [info] WhoseQuestIsItAnyway v1.3.0.1
+main.cpp(60): [info] loaded
+Trampoline.cpp(114): [info] Default Trampoline => 0B / 56B (00.00%)
+Trampoline.cpp(114): [info] Default Trampoline => 28B / 56B (50.00%)
+Trampoline.cpp(114): [info] Default Trampoline => 42B / 56B (75.00%)
+Hooks.cpp(112): [info] Installed drop hook at 7FF75B47BAA5 for 7FFAAC9B5DF0
+Trampoline.cpp(114): [info] Default Trampoline => 56B / 56B (100.00%)
+Hooks.cpp(154): [info] Installed store hook at 7FF75B449ECF for 7FFAAC9B5DF0
+Hooks.cpp(165): [info] Hooks installed

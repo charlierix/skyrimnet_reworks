@@ -1,0 +1,754 @@
+[20:06:14:101] po3_BaseObjectSwapper v3.4.1.1
+[20:06:14:101] Game version : 1-4-15-1
+[20:06:18:023] ************HOOKS*************
+[20:06:18:023] Installed class RE::TESObjectREFR form swap
+[20:06:18:023] Installed class RE::Hazard form swap
+[20:06:18:023] Installed class RE::ArrowProjectile form swap
+[20:06:20:498] ************MERGES************
+[20:06:20:499] Failed to dispatch message to MergeMapper
+[20:06:20:499] MergeMapper not detected
+[20:08:16:917] *************INI**************
+[20:08:17:122] 83 matching inis found...
+[20:08:17:123] INI : Data\AnimatedShips CWE BOS_SWAP.ini
+[20:08:17:123] 	reading [Transforms]
+[20:08:17:123] 			5 ref property overrides found
+[20:08:17:123] INI : Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini
+[20:08:17:124] 	reading [Transforms]
+[20:08:17:124] 			21 ref property overrides found
+[20:08:17:124] INI : Data\AnimatedShips TGCoS BOS_SWAP.ini
+[20:08:17:124] 	reading [Transforms]
+[20:08:17:124] 			21 ref property overrides found
+[20:08:17:124] 				fail : [0x005191~The Great City of Solitude.esp|0x3B~Skyrim.esm|posA(-57784.906250,98839.109375,-30000.0),rotA(0.0000,0.0000,233.9505),scale(1.330000)] (BASE formID not found)
+[20:08:17:124] INI : Data\BlendedShrooms_SWAP.ini
+[20:08:17:124] 	reading [Forms] : 67 conditions
+[20:08:17:125] 		Filter [DLC1RedwaterDen] INFO - unable to find form, treating filter as FF keyword or cell editorID
+[20:08:17:125] 		Filter [01] INFO - unable to find form, treating filter as FF keyword or cell editorID
+[20:08:17:125] 			12 form swaps found
+[20:08:17:125] 	reading [Forms] : 209 conditions
+[20:08:17:125] 			12 form swaps found
+[20:08:17:125] INI : Data\Capital Whiterun Expansion Lite_SWAP.ini
+[20:08:17:125] 	reading [Transforms]
+[20:08:17:125] 			230 ref property overrides found
+[20:08:17:127] INI : Data\Capital Windhelm Expansion Lite_SWAP.ini
+[20:08:17:127] 	reading [References]
+[20:08:17:127] 			163 swaps found
+[20:08:17:128] INI : Data\Catch of the Day_SWAP.ini
+[20:08:17:128] 	reading [Forms]
+[20:08:17:128] 			1 swaps found
+[20:08:17:128] INI : Data\Diverse Birds Nests_SWAP.ini
+[20:08:17:128] 	reading [Forms]
+[20:08:17:128] 			23 swaps found
+[20:08:17:128] 				fail : [BirdsNest|BirdsNest|NONE|chanceR(9)] (BASE formID == SWAP formID)
+[20:08:17:128] 				fail : [BirdsNest02|BirdsNest02|NONE|chanceR(8.3)] (BASE formID == SWAP formID)
+[20:08:17:128] INI : Data\Diverse Campfires_SWAP.ini
+[20:08:17:128] 	reading [Forms]
+[20:08:17:128] 			61 swaps found
+[20:08:17:128] 				fail : [campfire01burning|campfire01burning|NONE|chanceR(5.00)] (BASE formID == SWAP formID)
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			20 form swaps found
+[20:08:17:129] 				fail : [campfire01burning|campfire01burning|NONE|chanceR(5.263)] (BASE formID == SWAP formID)
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			20 form swaps found
+[20:08:17:129] 				fail : [campfire01burning|campfire01burning|NONE|chanceR(5.266)] (BASE formID == SWAP formID)
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			20 form swaps found
+[20:08:17:129] 				fail : [campfire01burning|campfire01burning|NONE|chanceR(5.266)] (BASE formID == SWAP formID)
+[20:08:17:129] INI : Data\Diverse Downed Logs BOS_SWAP.ini
+[20:08:17:129] 	reading [Forms]
+[20:08:17:129] 			3 swaps found
+[20:08:17:129] INI : Data\Diverse Farmhouse Chimneys_SWAP.ini
+[20:08:17:129] 	reading [Forms]
+[20:08:17:129] 			4 swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] 	reading [Forms] : 1 conditions
+[20:08:17:129] 			2 form swaps found
+[20:08:17:129] INI : Data\Diverse Fences_SWAP.ini
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 				fail : [Fencewoven01|Fencewoven01] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [Fencewoven02|Fencewoven02] (BASE formID == SWAP formID)
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			2 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			4 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			4 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			4 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			4 form swaps found
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			4 form swaps found
+[20:08:17:130] INI : Data\Diverse Firewood Piles_SWAP.ini
+[20:08:17:130] 	reading [Forms]
+[20:08:17:130] 			79 swaps found
+[20:08:17:130] 				fail : [FirewoodPileSmall01|FirewoodPileSmall01|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [FirewoodPileMedium01|FirewoodPileMedium01|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [FirewoodPileLarge01|FirewoodPileLarge01|NONE|chanceR(7.5)] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [FirewoodPileHuge1|FirewoodPileHuge1|NONE|chanceR(7.5)] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [FirewoodPileSmall01_LightSN|FirewoodPileSmall01_LightSN|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [FirewoodPileMedium01_LightSN|FirewoodPileMedium01_LightSN|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:130] 				fail : [FirewoodPileLarge01_LightSN|FirewoodPileLarge01_LightSN|NONE|chanceR(9)] (BASE formID == SWAP formID)
+[20:08:17:130] 	reading [Forms] : 1 conditions
+[20:08:17:130] 			48 form swaps found
+[20:08:17:131] 	reading [Forms] : 1 conditions
+[20:08:17:131] 			48 form swaps found
+[20:08:17:131] 	reading [Forms] : 1 conditions
+[20:08:17:131] 			48 form swaps found
+[20:08:17:131] INI : Data\Diverse Glowing Mushroom by Mari_SWAP.ini
+[20:08:17:131] 	reading [Forms]
+[20:08:17:131] 			2 swaps found
+[20:08:17:131] INI : Data\Diverse Henges_SWAP.ini
+[20:08:17:131] 	reading [Forms]
+[20:08:17:131] 			3 swaps found
+[20:08:17:131] 				fail : [norextwallbghenge01|norextwallbghenge01|NONE|chanceS(33.0)] (BASE formID == SWAP formID)
+[20:08:17:131] 	reading [References]
+[20:08:17:131] 			2 swaps found
+[20:08:17:131] INI : Data\Diverse Missives Boards_SWAP.ini
+[20:08:17:131] 	reading [Forms] : 1 conditions
+[20:08:17:131] 			8 form swaps found
+[20:08:17:131] 	reading [Forms] : 1 conditions
+[20:08:17:131] 	reading [Forms] : 1 conditions
+[20:08:17:131] 			7 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			17 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			6 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] INI : Data\Diverse Windmill Sails_SWAP.ini
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] 				fail : [FarmhouseWindmillFan|FarmhouseWindmillFan] (BASE formID == SWAP formID)
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			1 form swaps found
+[20:08:17:132] INI : Data\Diverse WoodChoppingBlocks_SWAP.ini
+[20:08:17:132] 	reading [Forms]
+[20:08:17:132] 			22 swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			12 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			12 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			12 form swaps found
+[20:08:17:132] 	reading [Forms] : 1 conditions
+[20:08:17:132] 			12 form swaps found
+[20:08:17:132] 	reading [References]
+[20:08:17:132] 			32 swaps found
+[20:08:17:132] INI : Data\DiverseShrubs_DeadShrubs_SWAP.ini
+[20:08:17:132] 	reading [Forms]
+[20:08:17:132] 			2 swaps found
+[20:08:17:132] INI : Data\DiverseShrubs_ReachBush01_SWAP.ini
+[20:08:17:133] 	reading [Forms]
+[20:08:17:133] 			1 swaps found
+[20:08:17:133] INI : Data\DiverseShrubs_ReachBush02_SWAP.ini
+[20:08:17:133] 	reading [Forms]
+[20:08:17:133] 			1 swaps found
+[20:08:17:133] INI : Data\DiverseShrubs_ReachShrub01_SWAP.ini
+[20:08:17:133] 	reading [Forms]
+[20:08:17:133] 			1 swaps found
+[20:08:17:133] INI : Data\DiverseShrubs_ReachShrub02_SWAP.ini
+[20:08:17:133] 	reading [Forms]
+[20:08:17:133] 			1 swaps found
+[20:08:17:133] INI : Data\DiverseShrubs_Thickets_SWAP.ini
+[20:08:17:133] 	reading [Forms]
+[20:08:17:133] 			2 swaps found
+[20:08:17:133] INI : Data\DiverseShrubs_TundraShrub01_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub02_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub03_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub04_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub05_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub06_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub07_SWAP.ini
+[20:08:17:134] 	reading [Forms]
+[20:08:17:134] 			1 swaps found
+[20:08:17:134] INI : Data\DiverseShrubs_TundraShrub08_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			1 swaps found
+[20:08:17:135] INI : Data\DiverseShrubs_TundraShrub09_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			1 swaps found
+[20:08:17:135] INI : Data\DiverseShrubs_TundraShrub10_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			1 swaps found
+[20:08:17:135] INI : Data\DiverseShrubs_YellowShrub01_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			1 swaps found
+[20:08:17:135] INI : Data\DiverseShrubs_YellowShrub02_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			1 swaps found
+[20:08:17:135] INI : Data\DiverseShrubs_YellowShrub03_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			1 swaps found
+[20:08:17:135] INI : Data\Diverse_Candles_BOS_SWAP.ini
+[20:08:17:135] 	reading [Forms]
+[20:08:17:135] 			97 swaps found
+[20:08:17:135] 				fail : [GlazedCandlesStatic02|GlazedCandlesStatic02|NONE|chanceR(8.0)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [GlazedCandlesStatic|GlazedCandlesStatic|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [ImpCandle01|ImpCandle01|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [SilverCandleStick01|SilverCandleStick01|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [SilverCandleStick03|SilverCandleStick03|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [SilverCandleStick02|SilverCandleStick02|NONE|chanceR(10)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [ImpWallSconceCandle01|ImpWallSconceCandle01|NONE|chanceR(7.6)] (BASE formID == SWAP formID)
+[20:08:17:135] 				fail : [ImpWallSconce02CandleOn01|ImpWallSconce02CandleOn01|NONE|chanceR(9)] (BASE formID == SWAP formID)
+[20:08:17:135] INI : Data\Embers XD - Solitude Braziers_SWAP.ini
+[20:08:17:135] 	reading [References]
+[20:08:17:135] 			13 swaps found
+[20:08:17:136] INI : Data\HQ Ivy for Riverwood Gate_SWAP.ini
+[20:08:17:136] 	reading [References]
+[20:08:17:136] 			3 swaps found
+[20:08:17:136] INI : Data\ICRFixes_SWAP.ini
+[20:08:17:136] 	reading [References]
+[20:08:17:136] 			172 swaps found
+[20:08:17:138] 	reading [Forms] : 1 conditions
+[20:08:17:138] 			135 form swaps found
+[20:08:17:139] 	reading [Forms] : 1 conditions
+[20:08:17:139] 			45 form swaps found
+[20:08:17:139] 	reading [Forms] : 1 conditions
+[20:08:17:139] 			68 form swaps found
+[20:08:17:139] 	reading [Forms] : 1 conditions
+[20:08:17:139] 			96 form swaps found
+[20:08:17:139] 				fail : [CaveILRoomCorner03_nosnow|SP1_CaveILRoomCorner03] (BASE formID not found)
+[20:08:17:140] 	reading [Forms] : 1 conditions
+[20:08:17:140] 			45 form swaps found
+[20:08:17:140] 				fail : [caveicliffs01|SP3_CaveICliffs01] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveicliffs03|SP3_CaveICliffs03] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveicliffs03ns|SP3_CaveICliffs03NS] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveicliffsisland01ns|SP3_CaveICliffsIsland01NS] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveiicicle01|SP3_CaveIIcicle01] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveidirtmound02|SP3_CaveIDirtMound02] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveirhall1way128u01|SP3_CaveIRHall1Way128U01] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveirhall1way64u01|SP3_CaveIRHall1Way64U01] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveilroomicorner02|SP3_CaveILRoomICorner02] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveilroomicorner03|SP3_CaveILRoomICorner03] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveilroomicorner04|SP3_CaveILRoomICorner04] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveilroomwall03|SP3_CaveILRoomWall03] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveirpillar01|SP3_CaveIRPillar01] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveirpillar04|SP3_CaveIRPillar04] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveirpillar05|SP3_CaveIRPillar05] (SWAP formID not found)
+[20:08:17:140] 				fail : [caveiboulders01|SP3_CaveIBoulderS01] (SWAP formID not found)
+[20:08:17:140] 	reading [Forms] : 1 conditions
+[20:08:17:140] 			49 form swaps found
+[20:08:17:140] 				fail : [snowdriftsm02int|SP3_SnowDriftSM02Int] (BASE formID not found)
+[20:08:17:140] 	reading [Forms] : 1 conditions
+[20:08:17:140] 			43 form swaps found
+[20:08:17:140] 				fail : [snowdriftm02int|ALF_SnowDriftM02Int] (BASE formID not found)
+[20:08:17:140] 	reading [Forms] : 1 conditions
+[20:08:17:140] 			5 form swaps found
+[20:08:17:140] 	reading [Forms] : 1 conditions
+[20:08:17:140] 			159 form swaps found
+[20:08:17:141] 				fail : [caveidirtmound05|SB_CaveIDirtMound05ty] (SWAP formID not found)
+[20:08:17:141] 	reading [Forms] : 1 conditions
+[20:08:17:141] 			74 form swaps found
+[20:08:17:141] 	reading [Forms] : 1 conditions
+[20:08:17:141] 		Filter [ccEEJSSE005Interior01] INFO - unable to find form, treating filter as FF keyword or cell editorID
+[20:08:17:141] 			3 form swaps found
+[20:08:17:141] 				fail : [CCeejsse005_Pillar02|BCC_CaveIRPillar02] (BASE formID not found)
+[20:08:17:141] 				fail : [ccEEJSSE005_Pillar05|BCC_CaveIRPillar05] (BASE formID not found)
+[20:08:17:141] 				fail : [ccEEJSSE005_Cliffs1|BCC_CaveICliffs01] (BASE formID not found)
+[20:08:17:141] 	reading [Forms] : 1 conditions
+[20:08:17:141] 			51 form swaps found
+[20:08:17:141] 				fail : [caveirockl01|FC01_CaveIRockL01] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockl02|FC01_CaveIRockL02] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockl03|FC01_CaveIRockL03] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockl04|FC01_CaveIRockL04] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockl05|FC01_CaveIRockL05] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockm01|FC01_CaveIRockM01] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockm02|FC01_CaveIRockM02] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockm03|FC01_CaveIRockM03] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirockm04|FC01_CaveIRockM04] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirocks02|FC01_CaveIRockS02] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirpillar01|FC01_CaveIRPillar01] (SWAP formID not found)
+[20:08:17:141] 				fail : [caveirpillar05|FC01_CaveIRPillar05] (SWAP formID not found)
+[20:08:17:141] 	reading [Forms] : 1 conditions
+[20:08:17:141] 			33 form swaps found
+[20:08:17:141] 	reading [Forms] : 1 conditions
+[20:08:17:141] 			42 form swaps found
+[20:08:17:142] 	reading [Forms] : 2 conditions
+[20:08:17:142] 			93 form swaps found
+[20:08:17:142] 	reading [Forms] : 1 conditions
+[20:08:17:142] 			8 form swaps found
+[20:08:17:142] 	reading [Forms] : 1 conditions
+[20:08:17:142] 			122 form swaps found
+[20:08:17:142] 	reading [Forms] : 2 conditions
+[20:08:17:142] 			196 form swaps found
+[20:08:17:143] 				fail : [caveilroomicorner02_NoSnow|FFL_CaveILRoomICorner02] (BASE formID not found)
+[20:08:17:143] 				fail : [caveilroomicorner04_NoSnow|FFL_CaveILRoomICorner04] (BASE formID not found)
+[20:08:17:143] 				fail : [caveilroomwall03_NoSnow|FFL_CaveILRoomWall03] (BASE formID not found)
+[20:08:17:143] 	reading [Forms] : 1 conditions
+[20:08:17:143] 			82 form swaps found
+[20:08:17:143] 	reading [Forms] : 1 conditions
+[20:08:17:143] 			41 form swaps found
+[20:08:17:143] 	reading [Forms] : 1 conditions
+[20:08:17:143] 			165 form swaps found
+[20:08:17:143] 				fail : [caveirhall1way128r01ice|YV01_CaveIRHall1Way128R01] (BASE formID not found)
+[20:08:17:143] 				fail : [caveirhall1way128short01ice|YV01_CaveIRHall1Way128Short01] (BASE formID not found)
+[20:08:17:143] 				fail : [caveirhall1way128u01ice|YV01_CaveIRHall1Way128U01] (BASE formID not found)
+[20:08:17:143] 				fail : [caveirhall1way64d01ice|YV01_CaveIRHall1Way64D01] (BASE formID not found)
+[20:08:17:143] 				fail : [caveirhall2way01ice|YV01_CaveIRHall2Way01] (BASE formID not found)
+[20:08:17:143] 				fail : [caveirhall3way01ice|YV01_CaveIRHall3Way01] (BASE formID not found)
+[20:08:17:144] INI : Data\IcyFixes_SWAP.ini
+[20:08:17:144] 	reading [Forms] : 1 conditions
+[20:08:17:144] 			10 form swaps found
+[20:08:17:144] INI : Data\Ivy Replacer BOS_SWAP.ini
+[20:08:17:144] 	reading [Forms]
+[20:08:17:144] 			26 swaps found
+[20:08:17:144] 				fail : [LuxVia_Ivy01|LuxVia_Ivy01Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy02|LuxVia_Ivy02Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy03|LuxVia_Ivy03Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy04|LuxVia_Ivy04Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy05|LuxVia_Ivy05Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy06|LuxVia_Ivy06Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy07|LuxVia_Ivy07Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy08|LuxVia_Ivy08Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy09|LuxVia_Ivy09Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy10|LuxVia_Ivy10Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_Ivy11|LuxVia_Ivy11Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_IvyCorner01|LuxVia_IvyCorner01Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] 				fail : [LuxVia_IvyCorner02|LuxVia_IvyCorner02Anim|NONE|chanceR(100)] (BASE formID not found)
+[20:08:17:144] INI : Data\Khajiit Has Tents-Animated_SWAP.ini
+[20:08:17:144] 	reading [Forms]
+[20:08:17:144] 			2 swaps found
+[20:08:17:144] INI : Data\Lightened_JK's_Markarth_Outskirt_SWAP.ini
+[20:08:17:145] 	reading [References]
+[20:08:17:145] 			389 swaps found
+[20:08:17:146] 	reading [Transforms]
+[20:08:17:146] 			389 ref property overrides found
+[20:08:17:148] INI : Data\Lightened_JKs_ Dragonsreach_SWAP.ini
+[20:08:17:148] 	reading [References]
+[20:08:17:148] 			235 swaps found
+[20:08:17:149] 	reading [Transforms]
+[20:08:17:149] 			240 ref property overrides found
+[20:08:17:151] INI : Data\Lightened_JKs_ The_Bannered_Mare_SWAP.ini
+[20:08:17:151] 	reading [References]
+[20:08:17:151] 			256 swaps found
+[20:08:17:152] 	reading [Transforms]
+[20:08:17:152] 			256 ref property overrides found
+[20:08:17:154] INI : Data\Lightened_Skyrim_SWAP.ini
+[20:08:17:154] 	reading [References]
+[20:08:17:154] 			573 swaps found
+[20:08:17:155] 	reading [Transforms]
+[20:08:17:155] 			719 ref property overrides found
+[20:08:17:157] INI : Data\QRR - MihailCrowRaven Patch BOS_SWAP.ini
+[20:08:17:157] 	reading [References]
+[20:08:17:157] 			5 swaps found
+[20:08:17:157] INI : Data\RopeBridgesRemastered_BOS_SWAP.ini
+[20:08:17:157] 	reading [Forms]
+[20:08:17:157] 			6 swaps found
+[20:08:17:157] INI : Data\Seasonal Variations - Ryn's_SWAP.ini
+[20:08:17:157] 	reading [Forms] : 1 conditions
+[20:08:17:157] 			1 form swaps found
+[20:08:17:157] INI : Data\Skykings Unique Signs_SWAP.ini
+[20:08:17:157] 	reading [References]
+[20:08:17:157] 			14 swaps found
+[20:08:17:157] INI : Data\SmallerCathedral3DPlants_SWAP.ini
+[20:08:17:157] 	reading [Transforms]
+[20:08:17:157] 			65 ref property overrides found
+[20:08:17:157] 				fail : [SnowyTreeFloraMountainFlower01Purple|scale(0.75)] (BASE formID not found)
+[20:08:17:157] 				fail : [SnowyTreeFloraMountainFlower01Red|scale(0.75)] (BASE formID not found)
+[20:08:17:158] 				fail : [SnowyTreeFloraMountainFlower01Blue|scale(0.75)] (BASE formID not found)
+[20:08:17:158] 				fail : [SnowyTreeFloraMountainFlower02Red|scale(0.75)] (BASE formID not found)
+[20:08:17:158] 				fail : [SnowyTreeFloraMountainFlower02Blue|scale(0.75)] (BASE formID not found)
+[20:08:17:158] 				fail : [SnowyTreeFloraMountainFlower02Purple|scale(0.75)] (BASE formID not found)
+[20:08:17:158] 				fail : [SnowyDLC1TreeFloraMountainFlower01Yellow|scale(0.75)] (BASE formID not found)
+[20:08:17:158] 				fail : [SnowyDLC1TreeFloraMountainFlower02Yellow|scale(0.75)] (BASE formID not found)
+[20:08:17:158] INI : Data\SmallerGobletsCupsJugs_SWAP.ini
+[20:08:17:158] 	reading [Transforms]
+[20:08:17:158] 			19 ref property overrides found
+[20:08:17:158] INI : Data\Snazzy Common Cupboards Dressers and End Tables_SWAP.ini
+[20:08:17:158] 	reading [Forms]
+[20:08:17:158] 			4 swaps found
+[20:08:17:158] 				fail : [EndTable01_NoRespawn_WACCF|GM_EndTable01_NoRespawn_WACCF_BOS_B] (BASE formID not found)
+[20:08:17:158] 	reading [References]
+[20:08:17:158] 			34 swaps found
+[20:08:17:158] INI : Data\Snazzy Common Wardrobes_SWAP.ini
+[20:08:17:158] 	reading [Forms]
+[20:08:17:158] 			1 swaps found
+[20:08:17:158] INI : Data\Snazzy Noble Cupboards_SWAP.ini
+[20:08:17:158] 	reading [Forms]
+[20:08:17:158] 			12 swaps found
+[20:08:17:158] 			failed to process NobleCupboard01BOS_C (SWAP formID not found)
+[20:08:17:158] 				fail : [NobleChestDrawers01_NoRespawn_WACCF|GM_NobleChestDrawers01_NoRespawn_WACCF_BOS_A,GM_NobleChestDrawers01_NoRespawn_WACCF_BOS_B,GM_NobleChestDrawers01_NoRespawn_WACCF_BOS_C] (BASE formID not found)
+[20:08:17:158] 				fail : [NobleChestDrawers02_NoRespawn_WACCF|GM_NobleChestDrawers02_NoRespawn_WACCF_BOS_A,GM_NobleChestDrawers02_NoRespawn_WACCF_BOS_B,GM_NobleChestDrawers02_NoRespawn_WACCF_BOS_C] (BASE formID not found)
+[20:08:17:158] 	reading [References]
+[20:08:17:158] 			52 swaps found
+[20:08:17:159] 				fail : [0x000AB5~JK's Raidiant Raiment.esp|NobleChestDrawers02] (BASE formID not found)
+[20:08:17:159] 				fail : [0x000A3A~JK's Raidiant Raiment.esp|NobleChestDrawers02] (BASE formID not found)
+[20:08:17:159] 				fail : [0x000B40~JK's Bards College.esp|NobleCupboard01] (BASE formID not found)
+[20:08:17:159] 				fail : [0x000BBB~Snazzy Interiors - Riften Black Briar Manor.esp|NobleNightTable01] (BASE formID not found)
+[20:08:17:159] 				fail : [0x000BBA~Snazzy Interiors - Riften Black Briar Manor.esp|NobleNightTable01] (BASE formID not found)
+[20:08:17:159] INI : Data\Snazzy Noble Wardrobes_SWAP.ini
+[20:08:17:159] 	reading []
+[20:08:17:159] 			1 swaps found
+[20:08:17:159] 				fail : [*********** BASIC SWAPS ***********] (BASE formID not found)
+[20:08:17:159] 	reading [Forms]
+[20:08:17:159] 			10 swaps found
+[20:08:17:159] 				fail : [NobleWardrobe01_NoRespawn_WACCF|GM_NobleWardrobe01_NoRespawn_WACCF_BOS_A,GM_NobleWardrobe01_NoRespawn_WACCF_BOS_B,GM_NobleWardrobe01_NoRespawn_WACCF_BOS_C] (BASE formID not found)
+[20:08:17:159] 				fail : [*********** BASIC EXCEPTIONS ***********] (BASE formID not found)
+[20:08:17:159] 				fail : [*********** MOD EXCEPTIONS ***********] (BASE formID not found)
+[20:08:17:159] INI : Data\Snazzy Orc Dressers and End Tables_SWAP.ini
+[20:08:17:159] 	reading [Forms]
+[20:08:17:159] 			2 swaps found
+[20:08:17:159] INI : Data\Snazzy Upper Cupboards Dressers and End Tables_SWAP.ini
+[20:08:17:159] 	reading [Forms]
+[20:08:17:159] 			12 swaps found
+[20:08:17:160] 				fail : [UpperCupboard01_NoRespawn_WACCF|GM_UpperCupboard01_NoRespawn_WACCF_BOS_C] (BASE formID not found)
+[20:08:17:160] 				fail : [UpperDresser01_NoRespawn_WACCF|GM_UpperDresser01_NoRespawn_WACCF_BOS_B] (BASE formID not found)
+[20:08:17:160] 				fail : [UpperEndTable01_NoRespawn_WACCF|GM_UpperEndTable01_NoRespawn_WACCF_BOS_A,GM_UpperEndTable01_NoRespawn_WACCF_BOS_B,GM_UpperEndTable01_NoRespawn_WACCF_BOS_C] (BASE formID not found)
+[20:08:17:160] 				fail : [UpperEndTable02_NoRespawn_WACCF|GM_UpperEndTable02_NoRespawn_WACCF_BOS_C] (BASE formID not found)
+[20:08:17:160] 	reading [References]
+[20:08:17:160] 			2 swaps found
+[20:08:17:160] INI : Data\Snazzy Upper Wardrobes_SWAP.ini
+[20:08:17:160] 	reading [Forms]
+[20:08:17:160] 			3 swaps found
+[20:08:17:160] 				fail : [UpperWardrobe01_NoRespawn_WACCF|GM_UpperWardrobe01_NoRespawn_WACCF_BOS_B] (BASE formID not found)
+[20:08:17:160] INI : Data\Solitude Braziers_SWAP.ini
+[20:08:17:160] 	reading [References]
+[20:08:17:160] 			44 swaps found
+[20:08:17:160] INI : Data\SolitudeThroneFix_BOS_SWAP.ini
+[20:08:17:160] 	reading [Forms]
+[20:08:17:160] 			1 swaps found
+[20:08:17:160] INI : Data\Stones of Solitude - Blue Palace Terrace_SWAP.ini
+[20:08:17:160] 	reading [References]
+[20:08:17:160] 			5 swaps found
+[20:08:17:160] 				fail : [0x13AA~BluePalaceTerrace.esp|0x800~Stones of Solitude.esp] (SWAP formID not found)
+[20:08:17:160] 				fail : [0x8A4~BluePalaceTerrace-OCS-patch.esp|0x800~Stones of Solitude.esp] (BASE formID not found)
+[20:08:17:160] 				fail : [0x8A9~BluePalaceTerrace-OCS-patch.esp|0x800~Stones of Solitude.esp] (BASE formID not found)
+[20:08:17:161] 				fail : [0x8AA~BluePalaceTerrace-OCS-patch.esp|0x800~Stones of Solitude.esp] (BASE formID not found)
+[20:08:17:161] 				fail : [0x8AB~BluePalaceTerrace-OCS-patch.esp|0x800~Stones of Solitude.esp] (BASE formID not found)
+[20:08:17:161] INI : Data\Sword Fern 06 Remover - Base Object Swapper_SWAP.ini
+[20:08:17:161] 	reading [Forms]
+[20:08:17:161] 			2 swaps found
+[20:08:17:161] INI : Data\ThronesExpanded_SWAP.ini
+[20:08:17:161] 	reading [Forms] : 1 conditions
+[20:08:17:161] 			1 form swaps found
+[20:08:17:162] 	reading [Transforms] : 1 conditions
+[20:08:17:162] 			1 ref property overrides found
+[20:08:17:162] 	reading [Forms]
+[20:08:17:162] 			6 swaps found
+[20:08:17:162] INI : Data\Turn of the Seasons_SWAP.ini
+[20:08:17:162] 	reading [References]
+[20:08:17:162] 			201 swaps found
+[20:08:17:163] INI : Data\Unique NVFH - Non Snowy Regions - Eastmarch_SWAP.ini
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:163] 			1 form swaps found
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:163] 			1 form swaps found
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:163] 			3 form swaps found
+[20:08:17:163] INI : Data\Unique NVFH - Non Snowy Regions - Falkreath_SWAP.ini
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:163] 			7 form swaps found
+[20:08:17:163] INI : Data\Unique NVFH - Non Snowy Regions - Rift_SWAP.ini
+[20:08:17:163] 	reading [Forms] : 4 conditions
+[20:08:17:163] 			8 form swaps found
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:163] 			3 form swaps found
+[20:08:17:163] INI : Data\Unique NVFH - Non Snowy Regions - Whiterun_SWAP.ini
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:163] 			5 form swaps found
+[20:08:17:163] 	reading [Forms] : 2 conditions
+[20:08:17:163] 			2 form swaps found
+[20:08:17:163] 	reading [Forms] : 1 conditions
+[20:08:17:164] 			8 form swaps found
+[20:08:17:164] 	reading [Forms] : 1 conditions
+[20:08:17:164] 			3 form swaps found
+[20:08:17:164] INI : Data\Unique NVFH - Snowy Regions - Hjaalmarch_SWAP.ini
+[20:08:17:164] 	reading [Forms] : 2 conditions
+[20:08:17:164] 			10 form swaps found
+[20:08:17:164] INI : Data\Unique NVFH - Snowy Regions - Pale_SWAP.ini
+[20:08:17:164] 	reading [Forms] : 2 conditions
+[20:08:17:164] 			8 form swaps found
+[20:08:17:164] INI : Data\Unique NVFH - Snowy Regions - Winterhold_SWAP.ini
+[20:08:17:164] 	reading [Forms] : 2 conditions
+[20:08:17:164] 			9 form swaps found
+[20:08:17:164] INI : Data\Unmarked Locations Pack AIO - Custom Ruins in Soul Cairn Patch BOS_SWAP.ini
+[20:08:17:164] 	reading [References]
+[20:08:17:164] 			2 swaps found
+[20:08:17:164] INI : Data\Unmarked Locations Pack AIO - JK's Sinderion Lab Patch BOS_SWAP.ini
+[20:08:17:165] 	reading [References]
+[20:08:17:165] 			1 swaps found
+[20:08:17:165] INI : Data\Unmarked Locations Pack AIO - NOTWL3 Patch BOS_SWAP.ini
+[20:08:17:165] 	reading [References]
+[20:08:17:165] 			15 swaps found
+[20:08:17:165] INI : Data\Unmarked Locations Pack AIO - Oakwood Patch BOS_SWAP.ini
+[20:08:17:165] 	reading [References]
+[20:08:17:165] 			7 swaps found
+[20:08:17:165] INI : Data\WHBridgeRevived_BOS_SWAP.ini
+[20:08:17:165] 	reading [Forms]
+[20:08:17:165] 			4 swaps found
+[20:08:17:165] INI : Data\Z AnimatedShips LessShips BOS_SWAP.ini
+[20:08:17:165] 	reading [Transforms]
+[20:08:17:165] 			26 ref property overrides found
+[20:08:17:165] INI : Data\better lotd gate_SWAP.ini
+[20:08:17:165] 	reading [References]
+[20:08:17:165] 			10 swaps found
+[20:08:17:165] INI : Data\flower mod_SWAP.ini
+[20:08:17:166] 	reading [Forms] : 649 conditions
+[20:08:17:166] 		Filter [0x2000CE6] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2007BA3] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000CDF] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2007BAC] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000CD5] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2007BB7] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000D15] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000C9B] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2007CC5] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2001DC7] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000D10] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000CF7] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000D0D] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000D0A] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2000D09] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x2007BB9] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE12] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDF1] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDD0] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE11] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDAE] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE10] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDEF] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE51] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE30] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE0F] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDCD] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDAC] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED8B] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE50] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE0E] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDED] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE2E] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE0D] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE0C] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA9] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE2C] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE0B] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED66] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDC8] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA7] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE2A] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE09] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA6] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED64] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED43] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE4A] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE29] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE08] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDE7] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDC6] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA5] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED84] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED42] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE28] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE07] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA4] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED83] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE27] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE06] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDE5] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA3] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED82] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EE05] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDE4] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDC3] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA2] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED81] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED60] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400ED3F] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 		Filter [0x400EDA0] INFO - unable to find form, treating filter as cell formID
+[20:08:17:166] 			6 form swaps found
+[20:08:17:166] 				fail : [TreeFloraMountainFlower02Red|TreeFloraMountainFlower03Red_winter] (SWAP formID not found)
+[20:08:17:166] INI : Data\slightly Better Kettles - Camping Kettles_SWAP.ini
+[20:08:17:166] 	reading [Forms]
+[20:08:17:166] 			1 swaps found
+[20:08:17:166] ************RESULT************
+[20:08:17:166] 116 form-form swaps
+[20:08:17:166] 500 conditional form swaps
+[20:08:17:166] 2179 ref-form swaps
+[20:08:17:166] 1963 ref property overrides
+[20:08:17:166] 1 conditional ref property overrides
+[20:08:17:166] **********CONFLICTS***********
+[20:08:17:166] [Forms]
+[20:08:17:166] 	No conflicts found
+[20:08:17:166] [References]
+[20:08:17:166] 	0xC34D7~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD0E4D~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD0E50~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xC34C8~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(-4.0,13.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xB735C~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(-20.0,0.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD0E5C~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(0.0,-4.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD0E55~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD0E58~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(-10.0,-12.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD0E51~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD8762~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(7.0,-7.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD8763~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(7.0,-7.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:166] 	0xD9B2C~Skyrim.esm
+[20:08:17:166] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:166] 		1 conflicts
+[20:08:17:166] 			0x19f741~Embers XD.esp|posR(-14.0,-14.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:167] 	0xD9B2E~Skyrim.esm
+[20:08:17:167] 		winning swap : 0x800~Solitude Braziers.esp (Data\Solitude Braziers_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			0x19f741~Embers XD.esp|posR(16.0,-10.0,0.0) (Data\Embers XD - Solitude Braziers_SWAP.ini)
+[20:08:17:167] [Properties]
+[20:08:17:167] 	0x000988~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-55093.406250,102321.882812,-13944.152344),rotA(0.0000,0.0000,342.8113) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x00097F~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\Z AnimatedShips LessShips BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54492.902344,99623.468750,-14000.000000),rotA(0.0000,0.0000,268.3270) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x00097E~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-61901.394531,95224.656250,-13981.916992),rotA(0.0000,0.0000,0.0000) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54390.574219,99905.218750,-13981.916992),rotA(0.0000,0.0000,268.3271) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x000987~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-52600.492187,104585.679687,-14000.000000),rotA(0.0000,0.0000,342.8113) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x000989~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-64950.746094,98615.210938,-14000.000000),rotA(0.0000,0.0000,0.0000) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-57690.691406,96758.195312,-14000.000000),rotA(0.0000,0.0000,268.3271) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x00098A~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\Z AnimatedShips LessShips BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-57838.765625,96426.320312,-14000.000000),rotA(0.0000,0.0000,268.3270) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x000906~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54517.343750,101257.046875,-13917.584961),rotA(0.0000,0.0000,228.2200) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008C2~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-58379.347656,98519.109375,-13926.752930),rotA(0.0000,0.0000,245.4087) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54417.410156,101345.281250,-13926.752930),rotA(0.0000,0.0000,228.2200) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008F1~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-63468.234375,96925.015625,-14000.000000),rotA(0.0000,0.0000,137.5103),scale(0.660000) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-56044.480469,98289.406250,-14000.000000),rotA(0.0000,0.0000,45.8375),scale(0.660000) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008E3~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54960.597656,101108.671875,-13724.076172),rotA(0.0000,0.0000,211.0314) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x00091B~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-62771.945312,97139.695312,-13940.600586),rotA(0.0000,0.0000,143.2394) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-56279.390625,98979.125000,-13940.600586),rotA(0.0000,0.0000,51.5666) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008B0~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-63472.511719,97567.937500,-13908.222656),rotA(0.0000,0.0000,0.0000) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-56687.000000,98266.351562,-13908.222656),rotA(0.0000,0.0000,268.3271) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008A5~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\Z AnimatedShips LessShips BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-55921.195312,97333.320312,-13940.123047),rotA(0.0000,0.0000,239.6792) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008E6~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54279.343750,101301.578125,-13927.388672),rotA(0.0000,0.0000,228.2200) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008EF~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\Z AnimatedShips LessShips BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-56137.550781,97959.078125,-14000.000000),rotA(0.0000,0.0000,228.2202),scale(0.660000) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008E4~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54374.855469,101216.367188,-13921.163086),rotA(0.0000,0.0000,228.2200) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008F0~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\Z AnimatedShips LessShips BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-55353.328125,97766.796875,-13934.524414),rotA(0.0000,0.0000,268.3270) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x000A81~AnimatedShips.esl
+[20:08:17:167] 		winning swap : posA(-63191.726562,97624.765625,-13939.300781),rotA(0.0000,0.0000,0.0000) (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-56751.992187,98545.375000,-13939.300781),rotA(0.0000,0.0000,268.3272) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] 	0x0008B9~AnimatedShips.esl
+[20:08:17:167] 		winning swap : 0x3B~Skyrim.esm (Data\AnimatedShips TGCoS BOS_SWAP.ini)
+[20:08:17:167] 		1 conflicts
+[20:08:17:167] 			posA(-54860.828125,102337.390625,-14017.395508),rotA(0.0000,0.0000,223.4536) (Data\AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini)
+[20:08:17:167] *************END**************

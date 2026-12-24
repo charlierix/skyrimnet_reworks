@@ -1,0 +1,4 @@
+[20:06:13.160] [27864] [I] InteriorDALCFix v0-1-0-0
+[20:06:13.160] [27864] [I] InteriorDALCFix 0.1.0
+[20:06:13.164] [27864] [I] Config: enabled=true removeDirectional=true fold=true intensity=1.00 backFloor=0.25 disableAmbientSpecular=true diagnostics=false
+[20:06:13.174] [27864] [I] Hooked 8 call site(s) of Sky::SetDirectionalAmbientColors (0x7ff75be8ec20)

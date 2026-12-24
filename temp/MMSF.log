@@ -1,0 +1,7 @@
+[20:06:13.738] [27864] [I] MMSF v1-1-0-0
+[20:06:13.738] [27864] [I] Game version : 1-4-15-1
+[20:06:13.738] [27864] [I] Function address: 0x7FF75AE7F0B0
+[20:06:13.738] [27864] [I] Installed hook at TESWeather::Load
+[20:06:13.738] [27864] [I] Function address: 0x7FF75ADCE600
+[20:06:13.738] [27864] [I] Installed hook at TESRegion::Load
+[20:08:55.826] [19628] [I] Load order hash: 4975D7B238180815

@@ -1,0 +1,12 @@
+[2026-12-23 20:06:14.893] [global] [info] [plugin.cpp:2531] Schlong Physics Swapper 1.8.2 loaded
+[2026-12-23 20:09:18.771] [global] [error] [plugin.cpp:650] SKSE Menu Framework not found
+[2026-12-23 20:09:18.772] [global] [info] [plugin.cpp:651] PPA V1 listener connected; live scene hand-off enabled
+[2026-12-23 20:09:18.907] [global] [info] [plugin.cpp:651] Compatibility health check completed
+[2026-12-23 20:09:44.817] [global] [info] [plugin.cpp:651] Player SMP reset scheduled in 10.0 seconds
+[2026-12-23 20:09:45.049] [global] [info] [plugin.cpp:1067] SLO Aroused NG arousal: 0.0
+[2026-12-23 20:09:45.117] [global] [info] [plugin.cpp:651] Compatibility health check completed
+[2026-12-23 20:09:56.082] [global] [info] [plugin.cpp:651] Player SMP reset scheduled in 10.0 seconds
+[2026-12-23 20:09:56.807] [global] [info] [plugin.cpp:1067] SLO Aroused NG arousal: 13.0
+[2026-12-23 20:09:57.132] [global] [info] [plugin.cpp:651] Compatibility health check completed
+[2026-12-23 20:10:02.865] [global] [info] [plugin.cpp:651] Physics switched to SMP (soft)
+[2026-12-23 20:10:05.904] [global] [info] [plugin.cpp:651] Soft state confirmed after physics handoff

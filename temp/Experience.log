@@ -1,0 +1,19 @@
+[20:06:12][info] Experience 3.7.3.0 is loading...
+[20:07:49][info] Papyrus functions registered
+[20:08:48][info] Initializing skills at level 1
+[20:08:48][info] Updating skillcap data...
+[20:08:48][info] Applying racials for NordRace
+[20:08:48][info] Two-handed: 10
+[20:08:48][info] Light Armor: 5
+[20:08:48][info] Block: 5
+[20:08:48][info] Smithing: 5
+[20:08:48][info] Speech: 5
+[20:08:48][info] Heavy Armor: 5
+[20:08:48][info] None: 0
+[20:08:52][info] Parsing file: Default.ini
+[20:08:52][info] Directory 'Data/SKSE/Plugins/Experience/Actors' parsed in 9 ms
+[20:08:52][info] Parsing file: Default.ini
+[20:08:52][info] Directory 'Data/SKSE/Plugins/Experience/Races' parsed in 5 ms
+[20:08:52][info] Experience sources initialized
+[20:09:46][info] Finished reverting data
+[20:09:55][info] Finished loading data

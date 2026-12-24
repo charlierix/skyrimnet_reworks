@@ -1,0 +1,12 @@
+[03:51:26.642] [26612] [I] LeashFramework v1-1-6-0
+[03:51:26.642] [26612] [I] LeashFramework loading
+[03:51:26.644] [26612] [I] Registered leash serialization
+[03:51:26.644] [26612] [I] LeashFramework loaded
+[03:52:44.229] [28328] [I] Registered LeashFramework Papyrus API
+[03:53:43.843] [19844] [I] Installed AI-controlled camera freedom hook
+[03:53:43.843] [19844] [I] Installed greeting suppression hook
+[03:53:43.843] [19844] [I] Installed player controller and NPC movement constraints
+[03:53:43.843] [19844] [C] Unexpected knockdown-update calls; forced ragdoll recovery is disabled
+[03:53:43.843] [19844] [I] Installed frame hooks
+[03:53:43.844] [19844] [I] SKSE Menu Framework is not installed; mod menu disabled
+[03:54:36.618] [26612] [I] Loaded 0 persistent leash(es)

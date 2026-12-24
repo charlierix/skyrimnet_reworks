@@ -1,0 +1,9 @@
+SprintJumpVR: 2.0.2
+SKSE Version: 17039601
+SprintJumpVRPluginScript loaded
+Got SkyrimVRESL interface
+Using new SKSEVR trampoline interface memory pool alloc for codegen buffers.
+Config file read complete.
+Perks config file read complete.
+Jump handler is patched. You can jump while sprinting now.
+Jump height is patched. You jump 3x in the air now

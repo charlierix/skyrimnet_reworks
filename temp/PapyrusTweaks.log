@@ -1,0 +1,32 @@
+[20:06:14:001] PapyrusTweaks v4.1.1
+[20:06:14:001] loaded plugin
+[20:06:14:009] PapyrusOpsPerFrameHook hooked at address 7ff75be71818
+[20:06:14:009] PapyrusOpsPerFrameHook hooked at offset 12b1818
+[20:06:14:009] FixToggleScriptsSaveHook for saves hooked at address 7ff75b525dc1
+[20:06:14:009] FixToggleScriptsSaveHook hooked at offset 965dc1
+[20:06:14:009] FixToggleScriptsDumpHook for stack dumps hooked at address 7ff75b5260ac
+[20:06:14:009] FixToggleScriptsDumpHook hooked at offset 9660ac
+[20:06:14:009] FixScriptPageAllocation set!
+[20:06:14:009] FixIsHostileToActorCrash hooked at address 7ff75b54ad34
+[20:06:14:009] FixIsHostileToActorCrash hooked at offset 98ad34
+[20:06:14:009] StackDumpTimeoutModifier hooked at address 7ff75b52547e
+[20:06:14:009] StackDumpTimeoutModifier hooked at offset 96547e
+[20:06:14:009] FixDelayedTypeCast hooked at address 7ff75be7ab78
+[20:06:14:009] FixDelayedTypeCast hooked at offset 12bab78
+[20:06:14:009] FixDelayedTypeCast hooked at address 7ff75be7b860
+[20:06:14:009] FixDelayedTypeCast hooked at offset 12bb860
+[20:06:14:009] FixDelayedTypeCastVFunc hook set!
+[20:06:14:009] EnableLoadDocStrings hooked at address 7ff75b51b1a4
+[20:06:14:009] EnableLoadDocStrings hooked at offset 95b1a4
+[20:06:14:009] EnableLoadDebugInformation hooked at address 7ff75b51b1a4
+[20:06:14:009] EnableLoadDebugInformation hooked at offset 95b1a4
+[20:06:14:009] ValidationSignaturesHook hooked at address 7ff75be41dcd
+[20:06:14:009] ValidationSignaturesHook at offset 1281dcd
+[20:06:14:009] BaseTypeMismatch hooked at address 7ff75b501b12
+[20:06:14:009] BaseTypeMismatch at offset 941b12
+[20:06:14:010] SummarizeStackDumpHook placed!
+[20:07:49:784] Binding functions...
+[20:07:49:784] Registered GetPapyrusTweaksVersion
+[20:07:49:784] Registed IsMainThreadTweakActive
+[20:07:49:784] Registed DisableFastMode
+[20:07:49:784] Registed EnableFastMode

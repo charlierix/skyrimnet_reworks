@@ -1,0 +1,8 @@
+[20:06:13.792] [27864] [I] NavigateVR Map Framework v0-4-0-0
+[20:06:13.792] [27864] [I] NavigateVR Map Framework 0.4.0 loading.
+[20:08:55.835] [19628] [I] Loaded NavigateVR controller settings from Data\SKSE\Plugins\NavigateVRMapFramework.json: plugin=Navigate VR - Equipable Dynamic Compass and Maps.esp, editorID=TRC_WorldMap, formID=0x037482
+[20:08:55.854] [19628] [E] Invalid map entry in Data\SKSE\Plugins\NavigateVRMaps\skyrim-override.json
+[20:08:55.857] [19628] [E] Invalid map entry in Data\SKSE\Plugins\NavigateVRMaps\solstheim-override.json
+[20:08:55.857] [19628] [I] Loaded 10 resolved NavigateVR map definitions from Data\SKSE\Plugins\NavigateVRMaps
+[20:08:55.857] [19628] [I] Resolved NavigateVR controller by EditorID TRC_WorldMap from Navigate VR - Equipable Dynamic Compass and Maps.esp (C7037482).
+[20:08:55.857] [19628] [I] Registered NavigateVR equip observer for TRC_WorldMap (C7037482).

@@ -1,0 +1,47 @@
+[20:06:13] NPCsLearnToAim v1.0.3.1
+[20:06:13] Game version : 1-4-15-1
+[20:06:16] *****************HOOKS******************
+[20:06:16] Installed Aiming logic
+[20:06:16] Installed Player 3rd person projectiles deviation logic
+[20:06:16] Disabled default arrow deviation logic
+[20:06:16] Installed modded arrow deviation logic
+[20:06:16] Installed spells deviation logic
+[20:06:16] ****************OPTIONS*****************
+[20:06:16] NPC:
+[20:06:16] 	Archers will learn to aim
+[20:06:16] 	Crossbowmen will learn to aim
+[20:06:16] 	Mages will learn to aim with spells
+[20:06:16] 	Mages will learn to aim with staves
+[20:06:16] 
+[20:06:16] 	Aiming with Bows is at standard difficuly for NPCs
+[20:06:16] 	Aiming with Crossbows is 15.00% harder for NPCs
+[20:06:16] 	Aiming with Spells is 15.00% easier for NPCs
+[20:06:16] 	Aiming with Staves is 15.00% harder for NPCs
+[20:06:16] 	Blind NPCs have 80.00% harder aiming
+[20:06:16] 
+[20:06:16] 	Release with Bows is at standard difficuly for NPCs
+[20:06:16] 	Release with Crossbows is 600.00% easier for NPCs
+[20:06:16] 	Release with Spells is 15.00% harder for NPCs
+[20:06:16] 	Release with Staves is 15.00% easier for NPCs
+[20:06:16] 	Blind NPCs have 50.00% easier release
+[20:06:16] 
+[20:06:16] 	NPCs's accuracy with staves is based on NPCs's skill in spell's magic school
+[20:06:16] 	NPCs's accuracy with spells is based on NPCs's skill in spell's magic school
+[20:06:16] 	NPCs must aim continuously to maintain concentration spells
+[20:06:16] 
+[20:06:16] 	Only NPCs that have at least one of these keywords: [ActorTypeNPC] will learn to aim
+[20:06:16] 
+[20:06:16] Player:
+[20:06:16] 	Has perfect aim with bows
+[20:06:16] 	Has perfect aim with crossbows
+[20:06:16] 	Has perfect aim with spells
+[20:06:16] 	Has perfect aim with staves
+[20:06:16] 
+[20:06:16] 	Release with Bows is 40.00% easier for Player
+[20:06:16] 	Release with Crossbows is 600.00% easier for Player
+[20:06:16] 	Release with Spells is 25.00% easier for Player
+[20:06:16] 	Release with Staves is 55.00% easier for Player
+[20:06:16] 
+[20:06:16] 	Player's accuracy with staves is based on Player's skill in spell's magic school
+[20:06:16] 	Player's accuracy with spells is based on Player's skill in spell's magic school
+[20:06:16] ****************************************

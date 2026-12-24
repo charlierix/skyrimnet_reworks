@@ -1,0 +1,77 @@
+HIGGS VR v1.10.10.0
+HIGGS loaded
+config path = C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\higgs_vr.ini
+Successfully read config parameters
+Registering for SKSE messages
+Successfully registered papyrus functions
+ShaderReferenceEffect ctor hook complete
+Pick linear cast hook complete
+Shader SetEffectShaderData hook complete
+Shader check flags hook complete
+Shader SetEffectShaderDataInit hook complete
+GetActivateText hook complete
+RefreshActivateButtonArt hook complete
+Post Wand Update hook complete
+PlayerCharacter::Update pre-vrik hook complete
+PlayerCharacter::UpdateVRMeleeData bhkRigidBody_ctor hook complete
+Update Physics Times hook complete
+bhkCollisionFilter::CompareFilterInfo hook complete
+PlayerCharacter::Update post-vrik hook complete
+Pre-physics-step hook complete
+NOP'd out SpellOrigin hide
+ret'd out PlayerCharacter::StartGrabObject
+GetRefFromCollidable GetNodeFromCollidable hook complete
+TriggerEntry::RegisterOverLap Actor::IsInRagdollState hook complete
+Patched allocation for melee rigidbody to allocate 0x60 bytes instead of 0x40
+ArrowProjectile::AddImpact bhkCollisionObject::GetRigidBody hook complete
+Actor::Jump bhkCharacterController::SetJumping hook complete
+PlayerCharacter::VRUpdate PlayerCharacter::UpdateHands hook complete
+Actor::ApplyMovementDelta hook complete
+bhkLinearCaster::linearCast hkpWorld::linearCast hook complete
+PlayerCharacter::UpdateHands UpdateClavicleToTransformHand LeftHand hook complete
+PlayerCharacter::UpdateHands UpdateClavicleToTransformHand RightHand hook complete
+Provided HIGGS plugin interface to "ImmersiveReading"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "ImmersiveWeaponPenetrationVR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "Palm Compass VR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "PhysicalCollisionVR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "PullArrowsVR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "PLANCK"
+Interface revision 1 requested
+Successfully got VRIK api
+Provided HIGGS plugin interface to "ImmersiveCrossbowReloadVR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "Immersive Harvesting"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "Interactive_Water_VR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "InteractiveTorchesVR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "OStim"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "PPB"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "SpellWheelVR"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "SwapDropAndHoldRedux"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "VRClimbing"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "VRIK"
+Interface revision 1 requested
+Controller type detected as 1
+Activate key detected as 2
+Activate key is assigned to grip. The activate icon will be replaced with a grip icon
+Disabling rollover rumble
+Setting bAlwaysShowHands to true
+Successfully loaded all forms
+Provided HIGGS plugin interface to "VRPegasus"
+Interface revision 1 requested
+Provided HIGGS plugin interface to "VRReins"
+Interface revision 1 requested
+2476: Player Character Proxy changed
+Adding listeners and collision to new havok world

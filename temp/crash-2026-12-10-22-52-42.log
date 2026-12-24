@@ -1,0 +1,1132 @@
+CRASH TIME: 2026-12-10 22:52:42
+Skyrim VR v1.4.15
+CrashLoggerSSE v1-25-0-0 Aug 21 2026 09:19:20
+
+Unhandled exception "EXCEPTION_BREAKPOINT" at 0x7FFAE2263712 KERNELBASE.dll+0113712	int3
+Exception Flags: 0x00000000 (Continuable)
+Number of Parameters: 1
+Exception Thread ID: 23956
+Exception Information Parameters:
+	Parameter[0]: 0x000000000000 (size_t) [0]
+
+POSSIBLE RELEVANT OBJECTS:
+	RSP+8A8: (TemporaryD3D11*)
+	RSP+958: (XrBackend*)
+	RSP+9D0: (LoaderInstance*)
+	RSP+AD0: (BSResource::LooseFileLocation*)
+
+PROCESS INFO:
+	Process ID: 5680
+	Crash Thread ID: 23956
+	Process Uptime: 00:01:09 (69129ms)
+	Working Directory: C:\Games\Steam\steamapps\common\SkyrimVR
+	Command Line: "C:\Games\Steam\steamapps\common\SkyrimVR\\SkyrimVR.exe"
+	Executable MD5: 6cc5baea600d6a688a5fa5aa67a54248
+	Executable Size: 35530960 bytes
+	Executable Modified: 2026-09-24 00:24:41
+	Elevated: No
+
+THREAD CONTEXT (HEURISTIC):
+	Thread Priority: 2
+	Likely Role: Unknown (main or worker thread)
+
+SYSTEM SPECS:
+	OS: Microsoft Windows 11 Home v10.0.26300
+	CPU: AuthenticAMD AMD Ryzen 9 7900X 12-Core Processor            
+	CPU Cores: 24 logical, 12 physical, 1 packages
+	GPU #1: Nvidia AD102 [GeForce RTX 4090]
+	GPU #2: AMD Raphael
+	GPU #3: Microsoft Basic Render Driver
+	PHYSICAL MEMORY: 12.39 GB/63.21 GB
+	VIRTUAL MEMORY: 6.53 GB/131072.00 GB
+	PROCESS MEMORY: Working Set: 1046.01 MB, Private: 848.18 MB, Peak: 1046.01 MB
+	PAGE FAULTS: 569270 (Peak: 1096822784)
+	GPU MEMORY: 0.00/22.82 GB
+	Detected Virtual Machine: Microsoft Hyper-V (100%)
+
+VR SPECS:
+	print_vrinfo:	SEH Exception occurred
+
+CALL STACK ([P]robable / [S]tack scan):
+	[ 0][P] 0x7FFAE2263712          KERNELBASE.dll+0113712
+	[ 1][P] 0x7FF9FD7AAB46          openvr_api.dll+007AB46
+	[ 2][P] 0x7FF9FD7AAA5D          openvr_api.dll+007AA5D
+	[ 3][P] 0x7FF9FD9D85FE          openvr_api.dll+02A85FE
+	[ 4][P] 0x7FF9FD9BAC75          openvr_api.dll+028AC75
+	[ 5][P] 0x7FF9FD9B43BA          openvr_api.dll+02843BA
+	[ 6][P] 0x7FF9FD7A6220          openvr_api.dll+0076220
+	[ 7][P] 0x7FF6CAB7375A            SkyrimVR.exe+0C5375A -> 67376+0x2CA	mov ecx, [rsp+0x150]
+	[ 8][P] 0x7FF6CA4D6166            SkyrimVR.exe+05B6166 -> 35548+0x8E6	cmp byte ptr [0x00007FF6CBDCBE10], 0x00
+	[ 9][P] 0x7FF6CA4D42A7            SkyrimVR.exe+05B42A7 -> 35545+0x17	test al, al
+	[10][P] 0x7FF6CB2AAF0A            SkyrimVR.exe+138AF0A -> 101985+0xBBDA	mov ebx, eax
+	[11][P] 0x7FFAE3B7DDA7            KERNEL32.DLL+002DDA7
+	[12][P] 0x7FFAE4ED9C6C               ntdll.dll+00C9C6C
+	[13][S] 0x7FFAE2159FD2          KERNELBASE.dll+0009FD2
+	[14][S] 0x7FFAE221DB75          KERNELBASE.dll+00CDB75
+	[15][S] 0x7FFADF11FDEB                dxgi.dll+000FDEB
+	[16][S] 0x7FFADDA38C45               d3d11.dll+0008C45
+	[17][S] 0x7FFAE224B960          KERNELBASE.dll+00FB960
+	[18][S] 0x7FFADF11FD80                dxgi.dll+000FD80
+	[19][S] 0x7FFADDAD6239               d3d11.dll+00A6239
+	[20][S] 0x7FFADDA70502               d3d11.dll+0040502
+	[21][S] 0x7FFADDACEE10               d3d11.dll+009EE10
+	[22][S] 0x7FFADDAAA6A0               d3d11.dll+007A6A0
+	[23][S] 0x7FFAE4E37475               ntdll.dll+0027475
+	[24][S] 0x7FFADDAD3F0E               d3d11.dll+00A3F0E
+	[25][S] 0x7FFADDAAA193               d3d11.dll+007A193
+	[26][S] 0x7FFAE216B24D          KERNELBASE.dll+001B24D
+	[27][S] 0x7FFAE21B87E6          KERNELBASE.dll+00687E6
+	[28][S] 0x7FFADDAB1A2F               d3d11.dll+0081A2F
+	[29][S] 0x7FFADDAB19BE               d3d11.dll+00819BE
+	[30][S] 0x7FFADDAB3297               d3d11.dll+0083297
+	[31][S] 0x7FFADDAB190C               d3d11.dll+008190C
+	[32][S] 0x7FFADDAB3226               d3d11.dll+0083226
+	[33][S] 0x7FFAE29550D9            ucrtbase.dll+00050D9
+	[34][S] 0x7FF9FDA991E9          openvr_api.dll+03691E9
+	[35][S] 0x7FF9FDA9827F          openvr_api.dll+036827F
+	[36][S] 0x7FF9FD736983          openvr_api.dll+0006983
+	[37][S] 0x7FF9FD9FD0D4          openvr_api.dll+02CD0D4
+	[38][S] 0x7FFAB5C62F1F           usvfs_x64.dll+00B2F1F
+	[39][S] 0x7FFAE4F765C0               ntdll.dll+01665C0
+	[40][S] 0x7FF6CABAB52A            SkyrimVR.exe+0C8B52A -> 68480+0x1A7A	jmp 0x00007FF6CABAB531
+	[41][S] 0x7FF6CABB2C8A            SkyrimVR.exe+0C92C8A -> 68688+0x187A	nop
+	[42][S] 0x7FF6CABA9DF5            SkyrimVR.exe+0C89DF5 -> 68480+0x345	mov ebx, eax
+	[43][S] 0x7FF6CAB6DF19            SkyrimVR.exe+0C4DF19 -> 67240+0x199	lea r11, [rsp+0x270]
+	[44][S] 0x7FF6CABDCBE0            SkyrimVR.exe+0CBCBE0 -> 69643+0x230	push rbx
+	[45][S] 0x7FF6CABDCC50            SkyrimVR.exe+0CBCC50 -> 69643+0x2A0	push rbx
+	[46][S] 0x7FF6CAB5FE66            SkyrimVR.exe+0C3FE66 -> 66895+0x1136	mov rbx, [rsp+0x30]
+	[47][S] 0x7FF6CAB7056E            SkyrimVR.exe+0C5056E -> 67255+0x182E	mov rbp, [rsp+0x68]
+	[48][S] 0x7FF6CAB7063B            SkyrimVR.exe+0C5063B -> 67255+0x18FB	mov eax, [rsi+0x10]
+	[49][S] 0x7FF6CAB8EDE8            SkyrimVR.exe+0C6EDE8 -> 67847+0x38	mov r12, rax
+	[50][S] 0x7FF6CAB7103E            SkyrimVR.exe+0C5103E -> 67255+0x22FE	mov rax, rbx
+	[51][S] 0x7FF6CAB6ED1D            SkyrimVR.exe+0C4ED1D -> 67254+0x2CD	cmp rsi, [rax]
+	[52][S] 0x7FF6CAB6D828            SkyrimVR.exe+0C4D828 -> 67234+0x118	
+	[53][S] 0x7FF6CA2CDA0F            SkyrimVR.exe+03ADA0F -> 25262+0x310F	mov byte ptr [0x00007FF6CBDE8730], 0x00
+	[54][S] 0x7FF6CA4E0C60            SkyrimVR.exe+05C0C60 -> 35620+0x1E20	mov [rsp+0x08], rbx
+	[55][S] 0x7FF6CA4E08A0            SkyrimVR.exe+05C08A0 -> 35620+0x1A60	mov [rsp+0x08], rbx
+	[56][S] 0x7FFA255A157C sksevr_steam_loader.dll+000157C
+	[57][S] 0x7FF6CB2AB802            SkyrimVR.exe+138B802 -> 101985+0xC4D2	mov edx, [rsp+0x5C]
+	[58][S] 0x7FFAE225F8D0          KERNELBASE.dll+010F8D0
+	[59][S] 0x7FFAE4ED9C40               ntdll.dll+00C9C40
+
+REGISTERS:
+	RAX 0x1                (size_t) [1]
+	RCX 0x1E5AF460000      (void*)
+	RDX 0x0                (size_t) [0]
+	RBX 0x3B3E18EEB8       (void*)
+	RSP 0x3B3E18E5E8       (void*)
+	RBP 0x35               (size_t) [53]
+	RSI 0x7FF9FDB52FE8     (char*) "DrvOpenXR\tmp_gfx\TemporaryD3D11.cpp"
+	RDI 0x7FF9FDB53040     (char*) "OOVR_FAILED_DX_ABORT failed on: createDeviceRes"
+	R8  0x1E5AF57F980      (void*)
+	R9  0x0                (size_t) [0]
+	R10 0x1E5AF560000      (void*)
+	R11 0x3B3E18E420       (void*)
+	R12 0x1                (size_t) [1]
+	R13 0x7FF9FDB4C3C0     (char*) "DrvOpenXR\DrvOpenXR.cpp"
+	R14 0x7FF9FDB53018     (char*) "TemporaryD3D11::TemporaryD3D11"
+	R15 0x7FF9FDB3B7A0     (char*) "OpenComposite DirectX error - see log for details"
+
+STACK:
+	[RSP+0   ] 0x7FF9FD7AAB46     (void* -> openvr_api.dll+007AB46	call [0x00007FF9FDC3A460])
+	[RSP+8   ] 0x3B3E18EEB8       (void*)
+	[RSP+10  ] 0x1                (size_t) [1]
+	[RSP+18  ] 0x7FF9FDB52FE8     (char*) "DrvOpenXR\tmp_gfx\TemporaryD3D11.cpp"
+	[RSP+20  ] 0x35               (size_t) [53]
+	[RSP+28  ] 0x0                (size_t) [0]
+	[RSP+30  ] 0x3B3E18EEB8       (void*)
+	[RSP+38  ] 0x4941465F52564F4F (size_t) [5278577613472157519]
+	[RSP+40  ] 0x415F58445F44454C (size_t) [4710580785932158284]
+	[RSP+48  ] 0x6961662054524F42 (size_t) [7593462735763033922]
+	[RSP+50  ] 0x203A6E6F2064656C (size_t) [2322289981426787692]
+	[RSP+58  ] 0x6544657461657263 (size_t) [7297068846771696227]
+	[RSP+60  ] 0x73655265636976   (size_t) [32481026884462966]
+	[RSP+68  ] 0x206C6C6143205844 (size_t) [2336361471692265540]
+	[RSP+70  ] 0x772064656C696166 (size_t) [8583971276541485414]
+	[RSP+78  ] 0x387830203A687469 (size_t) [4069055178306253929]
+	[RSP+80  ] 0x37353030373030   (size_t) [15539604802711600]
+	[RSP+88  ] 0x3B3E18E720       (void*)
+	[RSP+90  ] 0x3B3E18E8E0       (void*)
+	[RSP+98  ] 0x7FFADDC2C0C0     (char*) "UseD3D12"
+	[RSP+A0  ] 0x7FFAE2159FD2     (void* -> KERNELBASE.dll+0009FD2	nop [rax+rax*1], eax)
+	[RSP+A8  ] 0x0                (size_t) [0]
+	[RSP+B0  ] 0x3B3E18E790       (void*)
+	[RSP+B8  ] 0x7FFADF110000     (void*)
+	[RSP+C0  ] 0x7FFAE221DB75     (void* -> KERNELBASE.dll+00CDB75	nop [rax+rax*1], eax)
+	[RSP+C8  ] 0x0                (size_t) [0]
+	[RSP+D0  ] 0x6024EEA46F4B     (size_t) [105711738842955]
+	[RSP+D8  ] 0xC000B            (size_t) [786443]
+	[RSP+E0  ] 0x0                (size_t) [0]
+	[RSP+E8  ] 0x3B3E18E810       (void*)
+	[RSP+F0  ] 0x7FFADDC2C0C0     (char*) "UseD3D12"
+	[RSP+F8  ] 0x7FFADDC2C0C0     (char*) "UseD3D12"
+	[RSP+100 ] 0x7FFADF11FDEB     (void* -> dxgi.dll+000FDEB	mov rbx, [rsp+0xD0])
+	[RSP+108 ] 0x0                (size_t) [0]
+	[RSP+110 ] 0x7FFADDA38C45     (void* -> d3d11.dll+0008C45	nop [rax+rax*1], eax)
+	[RSP+118 ] 0x7FFAE224B960     (void* -> KERNELBASE.dll+00FB960	mov rax, [rdx])
+	[RSP+120 ] 0x7FFADF11FD80     (void* -> dxgi.dll+000FD80	mov [rsp+0x18], rbx)
+	[RSP+128 ] 0x64               (size_t) [100]
+	[RSP+130 ] 0x7FFADDAD6239     (void* -> d3d11.dll+00A6239	test eax, eax)
+	[RSP+138 ] 0x0                (size_t) [0]
+	[RSP+140 ] 0x0                (size_t) [0]
+	[RSP+148 ] 0x0                (size_t) [0]
+	[RSP+150 ] 0x0                (size_t) [0]
+	[RSP+158 ] 0x0                (size_t) [0]
+	[RSP+160 ] 0x0                (size_t) [0]
+	[RSP+168 ] 0x0                (size_t) [0]
+	[RSP+170 ] 0x0                (size_t) [0]
+	[RSP+178 ] 0x0                (size_t) [0]
+	[RSP+180 ] 0x0                (size_t) [0]
+	[RSP+188 ] 0x0                (size_t) [0]
+	[RSP+190 ] 0x0                (size_t) [0]
+	[RSP+198 ] 0x7FFA00000000     (size_t) [140711718551552]
+	[RSP+1A0 ] 0x3B3E18E810       (void*)
+	[RSP+1A8 ] 0x6024EEA46FCB     (size_t) [105711738843083]
+	[RSP+1B0 ] 0x0                (size_t) [0]
+	[RSP+1B8 ] 0x3B3E18E810       (void*)
+	[RSP+1C0 ] 0x7FFADDA70502     (void* -> d3d11.dll+0040502	mov rbx, [rsp+0x30])
+	[RSP+1C8 ] 0xC000002200000003 (size_t) [uint: 13835058201311051779 int: -4611685872398499837]
+	[RSP+1D0 ] 0x0                (size_t) [0]
+	[RSP+1D8 ] 0x7FFADDC61CF0     (void* -> d3d11.dll+0231CF0	shl byte ptr [rbx], 0x01)
+	[RSP+1E0 ] 0x1580             (size_t) [5504]
+	[RSP+1E8 ] 0x0                (size_t) [0]
+	[RSP+1F0 ] 0x7FFADDACEE10     (void* -> d3d11.dll+009EE10	lea r11, [rsp+0x2C0])
+	[RSP+1F8 ] 0x0                (size_t) [0]
+	[RSP+200 ] 0x0                (size_t) [0]
+	[RSP+208 ] 0x3B3E18E840       (void*)
+	[RSP+210 ] 0x40047            (size_t) [262215]
+	[RSP+218 ] 0x0                (size_t) [0]
+	[RSP+220 ] 0x0                (size_t) [0]
+	[RSP+228 ] 0x0                (size_t) [0]
+	[RSP+230 ] 0x0                (size_t) [0]
+	[RSP+238 ] 0x3B3E18E828       (void*)
+	[RSP+240 ] 0x20000000C        (size_t) [8589934604]
+	[RSP+248 ] 0x1                (size_t) [1]
+	[RSP+250 ] 0x0                (size_t) [0]
+	[RSP+258 ] 0x100EC0002        (size_t) [4310433794]
+	[RSP+260 ] 0x100180000        (size_t) [4296540160]
+	[RSP+268 ] 0x500000000000201  (size_t) [360287970189640193]
+	[RSP+270 ] 0x5A               (size_t) [90]
+	[RSP+278 ] 0x0                (size_t) [0]
+	[RSP+280 ] 0x7FFADDAAA6A0     (void* -> d3d11.dll+007A6A0	add rsp, 0x248)
+	[RSP+288 ] 0x0                (size_t) [0]
+	[RSP+290 ] 0x0                (size_t) [0]
+	[RSP+298 ] 0x0                (size_t) [0]
+	[RSP+2A0 ] 0x0                (size_t) [0]
+	[RSP+2A8 ] 0x0                (size_t) [0]
+	[RSP+2B0 ] 0x0                (size_t) [0]
+	[RSP+2B8 ] 0x0                (size_t) [0]
+	[RSP+2C0 ] 0x0                (size_t) [0]
+	[RSP+2C8 ] 0x0                (size_t) [0]
+	[RSP+2D0 ] 0x0                (size_t) [0]
+	[RSP+2D8 ] 0x0                (size_t) [0]
+	[RSP+2E0 ] 0x0                (size_t) [0]
+	[RSP+2E8 ] 0x0                (size_t) [0]
+	[RSP+2F0 ] 0x0                (size_t) [0]
+	[RSP+2F8 ] 0x0                (size_t) [0]
+	[RSP+300 ] 0x0                (size_t) [0]
+	[RSP+308 ] 0x0                (size_t) [0]
+	[RSP+310 ] 0x0                (size_t) [0]
+	[RSP+318 ] 0x0                (size_t) [0]
+	[RSP+320 ] 0x7FFAE4E37475     (void* -> ntdll.dll+0027475	test eax, eax)
+	[RSP+328 ] 0x0                (size_t) [0]
+	[RSP+330 ] 0x0                (size_t) [0]
+	[RSP+338 ] 0x0                (size_t) [0]
+	[RSP+340 ] 0x35003300000000   (size_t) [14918392808996864]
+	[RSP+348 ] 0x0                (size_t) [0]
+	[RSP+350 ] 0x0                (size_t) [0]
+	[RSP+358 ] 0x0                (size_t) [0]
+	[RSP+360 ] 0x0                (size_t) [0]
+	[RSP+368 ] 0x0                (size_t) [0]
+	[RSP+370 ] 0x0                (size_t) [0]
+	[RSP+378 ] 0x0                (size_t) [0]
+	[RSP+380 ] 0x0                (size_t) [0]
+	[RSP+388 ] 0x0                (size_t) [0]
+	[RSP+390 ] 0x0                (size_t) [0]
+	[RSP+398 ] 0x0                (size_t) [0]
+	[RSP+3A0 ] 0x0                (size_t) [0]
+	[RSP+3A8 ] 0x0                (size_t) [0]
+	[RSP+3B0 ] 0x0                (size_t) [0]
+	[RSP+3B8 ] 0x0                (size_t) [0]
+	[RSP+3C0 ] 0x0                (size_t) [0]
+	[RSP+3C8 ] 0x0                (size_t) [0]
+	[RSP+3D0 ] 0x0                (size_t) [0]
+	[RSP+3D8 ] 0x0                (size_t) [0]
+	[RSP+3E0 ] 0x0                (size_t) [0]
+	[RSP+3E8 ] 0x0                (size_t) [0]
+	[RSP+3F0 ] 0x0                (size_t) [0]
+	[RSP+3F8 ] 0x0                (size_t) [0]
+	[RSP+400 ] 0x0                (size_t) [0]
+	[RSP+408 ] 0x0                (size_t) [0]
+	[RSP+410 ] 0x0                (size_t) [0]
+	[RSP+418 ] 0x0                (size_t) [0]
+	[RSP+420 ] 0x0                (size_t) [0]
+	[RSP+428 ] 0x0                (size_t) [0]
+	[RSP+430 ] 0x0                (size_t) [0]
+	[RSP+438 ] 0x0                (size_t) [0]
+	[RSP+440 ] 0x0                (size_t) [0]
+	[RSP+448 ] 0x0                (size_t) [0]
+	[RSP+450 ] 0x0                (size_t) [0]
+	[RSP+458 ] 0x0                (size_t) [0]
+	[RSP+460 ] 0x0                (size_t) [0]
+	[RSP+468 ] 0x0                (size_t) [0]
+	[RSP+470 ] 0x0                (size_t) [0]
+	[RSP+478 ] 0x0                (size_t) [0]
+	[RSP+480 ] 0x0                (size_t) [0]
+	[RSP+488 ] 0x0                (size_t) [0]
+	[RSP+490 ] 0x0                (size_t) [0]
+	[RSP+498 ] 0x0                (size_t) [0]
+	[RSP+4A0 ] 0x0                (size_t) [0]
+	[RSP+4A8 ] 0xBD17CC07D4C2     (size_t) [207909904962754]
+	[RSP+4B0 ] 0x3B3E18EAA0       (void*)
+	[RSP+4B8 ] 0x7FFADDAD3F0E     (void* -> d3d11.dll+00A3F0E	sub rsp, rax)
+	[RSP+4C0 ] 0x1                (size_t) [1]
+	[RSP+4C8 ] 0x0                (size_t) [0]
+	[RSP+4D0 ] 0x7FFADDAAA193     (void* -> d3d11.dll+007A193	add rsp, 0x228)
+	[RSP+4D8 ] 0x0                (size_t) [0]
+	[RSP+4E0 ] 0x0                (size_t) [0]
+	[RSP+4E8 ] 0x7FFADDC2C630     (char*) "D3D11CreateDevice: When creating a device without an adapter (i.e. pAdapter is NULL), the DriverType designates the type of adapter to use; and must not be D3D_DRIVER_TYPE_UNKNOWN."
+	[RSP+4F0 ] 0xB000             (size_t) [45056]
+	[RSP+4F8 ] 0x0                (size_t) [0]
+	[RSP+500 ] 0x0                (size_t) [0]
+	[RSP+508 ] 0x0                (size_t) [0]
+	[RSP+510 ] 0x0                (size_t) [0]
+	[RSP+518 ] 0x0                (size_t) [0]
+	[RSP+520 ] 0x0                (size_t) [0]
+	[RSP+528 ] 0x0                (size_t) [0]
+	[RSP+530 ] 0x0                (size_t) [0]
+	[RSP+538 ] 0x0                (size_t) [0]
+	[RSP+540 ] 0x0                (size_t) [0]
+	[RSP+548 ] 0x7BCAF459FCD      (size_t) [8506975821773]
+	[RSP+550 ] 0x0                (size_t) [0]
+	[RSP+558 ] 0x0                (size_t) [0]
+	[RSP+560 ] 0x0                (size_t) [0]
+	[RSP+568 ] 0x0                (size_t) [0]
+	[RSP+570 ] 0x3E18ECC0         (size_t) [1041820864]
+	[RSP+578 ] 0x0                (size_t) [0]
+	[RSP+580 ] 0x0                (size_t) [0]
+	[RSP+588 ] 0x0                (size_t) [0]
+	[RSP+590 ] 0x0                (size_t) [0]
+	[RSP+598 ] 0x7FFAE4F8E5E0     (char*) "minkernel\ldr\ldrapi.c"
+	[RSP+5A0 ] 0x93C              (size_t) [2364]
+	[RSP+5A8 ] 0x0                (size_t) [0]
+	[RSP+5B0 ] 0x3B3E18EC90       (void*)
+	[RSP+5B8 ] 0x7FFAE4F8E5DC     (char*) "%x
+"
+	[RSP+5C0 ] 0x3BC0000135       (size_t) [256624296245]
+	[RSP+5C8 ] 0x0                (size_t) [0]
+	[RSP+5D0 ] 0x0                (size_t) [0]
+	[RSP+5D8 ] 0x0                (size_t) [0]
+	[RSP+5E0 ] 0x0                (size_t) [0]
+	[RSP+5E8 ] 0x0                (size_t) [0]
+	[RSP+5F0 ] 0x0                (size_t) [0]
+	[RSP+5F8 ] 0x7FFADDC2A690     (char*) "D"
+	[RSP+600 ] 0x0                (size_t) [0]
+	[RSP+608 ] 0x0                (size_t) [0]
+	[RSP+610 ] 0x0                (size_t) [0]
+	[RSP+618 ] 0x0                (size_t) [0]
+	[RSP+620 ] 0x7FFAE216B24D     (void* -> KERNELBASE.dll+001B24D	nop [rax+rax*1], eax)
+	[RSP+628 ] 0xC0000034         (size_t) [3221225524]
+	[RSP+630 ] 0xC0000034         (size_t) [3221225524]
+	[RSP+638 ] 0x0                (size_t) [0]
+	[RSP+640 ] 0x3B3E18ED08       (void*)
+	[RSP+648 ] 0x0                (size_t) [0]
+	[RSP+650 ] 0x7FFAE21B87E6     (void* -> KERNELBASE.dll+00687E6	xor eax, eax)
+	[RSP+658 ] 0x7BCC0000135      (size_t) [8507256471861]
+	[RSP+660 ] 0x3BC0000135       (size_t) [256624296245]
+	[RSP+668 ] 0x3B3E18ED48       (void*)
+	[RSP+670 ] 0x0                (size_t) [0]
+	[RSP+678 ] 0x20001E           (size_t) [2097182]
+	[RSP+680 ] 0x7FFADDC2A5B8     (char*) "D"
+	[RSP+688 ] 0x30               (size_t) [48]
+	[RSP+690 ] 0x70               (size_t) [112]
+	[RSP+698 ] 0x3B3E18EC60       (void*)
+	[RSP+6A0 ] 0x0                (size_t) [0]
+	[RSP+6A8 ] 0x0                (size_t) [0]
+	[RSP+6B0 ] 0x0                (size_t) [0]
+	[RSP+6B8 ] 0x0                (size_t) [0]
+	[RSP+6C0 ] 0x7FFADDAB1A2F     (void* -> d3d11.dll+0081A2F	nop [rax+rax*1], eax)
+	[RSP+6C8 ] 0x0                (size_t) [0]
+	[RSP+6D0 ] 0x3B3E18ED08       (void*)
+	[RSP+6D8 ] 0x70               (size_t) [112]
+	[RSP+6E0 ] 0x0                (size_t) [0]
+	[RSP+6E8 ] 0xBD17CC07E442     (size_t) [207909904966722]
+	[RSP+6F0 ] 0x0                (size_t) [0]
+	[RSP+6F8 ] 0x0                (size_t) [0]
+	[RSP+700 ] 0x0                (size_t) [0]
+	[RSP+708 ] 0x0                (size_t) [0]
+	[RSP+710 ] 0x7FF9FDB4C3C0     (char*) "DrvOpenXR\DrvOpenXR.cpp"
+	[RSP+718 ] 0x1                (size_t) [1]
+	[RSP+720 ] 0x0                (size_t) [0]
+	[RSP+728 ] 0x0                (size_t) [0]
+	[RSP+730 ] 0x0                (size_t) [0]
+	[RSP+738 ] 0x0                (size_t) [0]
+	[RSP+740 ] 0x7FFADDAB19BE     (void* -> d3d11.dll+00819BE	lea r11, [rsp+0x70])
+	[RSP+748 ] 0x0                (size_t) [0]
+	[RSP+750 ] 0x0                (size_t) [0]
+	[RSP+758 ] 0x0                (size_t) [0]
+	[RSP+760 ] 0x0                (size_t) [0]
+	[RSP+768 ] 0x3B3E18EEE0       (void*)
+	[RSP+770 ] 0x7FFA00000001     (size_t) [140711718551553]
+	[RSP+778 ] 0x7                (size_t) [7]
+	[RSP+780 ] 0x0                (size_t) [0]
+	[RSP+788 ] 0x0                (size_t) [0]
+	[RSP+790 ] 0x1E5D972BB98      (void*)
+	[RSP+798 ] 0x0                (size_t) [0]
+	[RSP+7A0 ] 0x0                (size_t) [0]
+	[RSP+7A8 ] 0x0                (size_t) [0]
+	[RSP+7B0 ] 0x7FFADDAB3297     (void* -> d3d11.dll+0083297	nop [rax+rax*1], eax)
+	[RSP+7B8 ] 0x0                (size_t) [0]
+	[RSP+7C0 ] 0x7FFADDAB190C     (void* -> d3d11.dll+008190C	add rsp, 0x68)
+	[RSP+7C8 ] 0x0                (size_t) [0]
+	[RSP+7D0 ] 0x0                (size_t) [0]
+	[RSP+7D8 ] 0x0                (size_t) [0]
+	[RSP+7E0 ] 0x0                (size_t) [0]
+	[RSP+7E8 ] 0x3B3E18EEE0       (void*)
+	[RSP+7F0 ] 0x1                (size_t) [1]
+	[RSP+7F8 ] 0x7                (size_t) [7]
+	[RSP+800 ] 0x0                (size_t) [0]
+	[RSP+808 ] 0x0                (size_t) [0]
+	[RSP+810 ] 0x1E5D972BB98      (void*)
+	[RSP+818 ] 0x0                (size_t) [0]
+	[RSP+820 ] 0x0                (size_t) [0]
+	[RSP+828 ] 0x0                (size_t) [0]
+	[RSP+830 ] 0x7FFADDAB3226     (void* -> d3d11.dll+0083226	lea r11, [rsp+0x60])
+	[RSP+838 ] 0x0                (size_t) [0]
+	[RSP+840 ] 0x0                (size_t) [0]
+	[RSP+848 ] 0x0                (size_t) [0]
+	[RSP+850 ] 0x1E5D972BB98      (void*)
+	[RSP+858 ] 0x0                (size_t) [0]
+	[RSP+860 ] 0x7FF9FD7AAA5D     (void* -> openvr_api.dll+007AA5D	int3)
+	[RSP+868 ] 0x7FF9FDB52FE8     (char*) "DrvOpenXR\tmp_gfx\TemporaryD3D11.cpp"
+	[RSP+870 ] 0x1E5D972BB98      (void*)
+	[RSP+878 ] 0x0                (size_t) [0]
+	[RSP+880 ] 0x0                (size_t) [0]
+	[RSP+888 ] 0x7FF9FDB3B7A0     (char*) "OpenComposite DirectX error - see log for details"
+	[RSP+890 ] 0x3B3E18EEB8       (void*)
+	[RSP+898 ] 0x7FF9FDB52FE8     (char*) "DrvOpenXR\tmp_gfx\TemporaryD3D11.cpp"
+	[RSP+8A0 ] 0x7FF9FD9D85FE     (void* -> openvr_api.dll+02A85FE	int3)
+	[RSP+8A8 ] 0x1E5D972BB90      (TemporaryD3D11*) See RSP+8A8
+	[RSP+8B0 ] 0x0                (size_t) [0]
+	[RSP+8B8 ] 0x1E5D972BB98      (void*)
+	[RSP+8C0 ] 0x7FF9FDB3B750     (char*) "DX Call failed with: 0x%08x"
+	[RSP+8C8 ] 0x7FF9FDB3B7A0     (char*) "OpenComposite DirectX error - see log for details"
+	[RSP+8D0 ] 0x1                (size_t) [1]
+	[RSP+8D8 ] 0x7                (size_t) [7]
+	[RSP+8E0 ] 0x1E5D972BB98      (void*)
+	[RSP+8E8 ] 0x0                (size_t) [0]
+	[RSP+8F0 ] 0x0                (size_t) [0]
+	[RSP+8F8 ] 0xB000             (size_t) [45056]
+	[RSP+900 ] 0x3B9B337A         (size_t) [1000027002]
+	[RSP+908 ] 0x0                (size_t) [0]
+	[RSP+910 ] 0x0                (size_t) [0]
+	[RSP+918 ] 0xB000             (size_t) [45056]
+	[RSP+920 ] 0x1                (size_t) [1]
+	[RSP+928 ] 0x28               (size_t) [40]
+	[RSP+930 ] 0x7FFAE29550D9     (void* -> ucrtbase.dll+00050D9	test rax, rax)
+	[RSP+938 ] 0x1                (size_t) [1]
+	[RSP+940 ] 0x7FF9FDA991E9     (void* -> openvr_api.dll+03691E9	add rdi, rsi)
+	[RSP+948 ] 0x3B00000002       (size_t) [253403070466]
+	[RSP+950 ] 0x3B3E18F0D8       (void*)
+	[RSP+958 ] 0x1E5C7BE6570      (XrBackend*) See RSP+958
+	[RSP+960 ] 0x7FF9FDA9827F     (void* -> openvr_api.dll+036827F	test rax, rax)
+	[RSP+968 ] 0x28               (size_t) [40]
+	[RSP+970 ] 0x2                (size_t) [2]
+	[RSP+978 ] 0x4D18F0D33558     (size_t) [84769514927448]
+	[RSP+980 ] 0x0                (size_t) [0]
+	[RSP+988 ] 0x1                (size_t) [1]
+	[RSP+990 ] 0x7FF9FD9BAC75     (void* -> openvr_api.dll+028AC75	jmp 0x00007FF9FD9BAC7A)
+	[RSP+998 ] 0x1E5C7BE65F8      (void*)
+	[RSP+9A0 ] 0x1E5C7BE6570      (XrBackend*) See RSP+958
+	[RSP+9A8 ] 0x0                (size_t) [0]
+	[RSP+9B0 ] 0x0                (size_t) [0]
+	[RSP+9B8 ] 0x7FF9FD736983     (void* -> openvr_api.dll+0006983	jmp 0x00007FF9FD7C3620)
+	[RSP+9C0 ] 0x7FF9FD9FD0D4     (void* -> openvr_api.dll+02CD0D4	mov rbx, [rsp+0xD0])
+	[RSP+9C8 ] 0x1                (size_t) [1]
+	[RSP+9D0 ] 0x1E5F0EA7C30      (LoaderInstance*) See RSP+9D0
+	[RSP+9D8 ] 0x1                (size_t) [1]
+	[RSP+9E0 ] 0xF                (size_t) [15]
+	[RSP+9E8 ] 0x1E5D972BB90      (TemporaryD3D11*) See RSP+8A8
+	[RSP+9F0 ] 0x1E5C7BE6570      (XrBackend*) See RSP+958
+	[RSP+9F8 ] 0x7FF9FDB4C3C0     (char*) "DrvOpenXR\DrvOpenXR.cpp"
+	[RSP+A00 ] 0x17               (size_t) [23]
+	[RSP+A08 ] 0x7FFAE2A898B0     (void* -> ucrtbase.dll+01398B0	add [rax], al)
+	[RSP+A10 ] 0x1E5D5ED0D40      (char*) "a"
+	[RSP+A18 ] 0x268              (size_t) [616]
+	[RSP+A20 ] 0x7FFAE29550D9     (void* -> ucrtbase.dll+00050D9	test rax, rax)
+	[RSP+A28 ] 0x4D18F0D33448     (size_t) [84769514927176]
+	[RSP+A30 ] 0x17               (size_t) [23]
+	[RSP+A38 ] 0x30               (size_t) [48]
+	[RSP+A40 ] 0x4D18F0D334B8     (size_t) [84769514927288]
+	[RSP+A48 ] 0x1E5D5ED0CF0      (char*) ")"
+	[RSP+A50 ] 0x7FF9FDA9827F     (void* -> openvr_api.dll+036827F	test rax, rax)
+	[RSP+A58 ] 0x4D18F0D33448     (size_t) [84769514927176]
+	[RSP+A60 ] 0x17               (size_t) [23]
+	[RSP+A68 ] 0x0                (size_t) [0]
+	[RSP+A70 ] 0x1E5D5ED0CF0      (char*) ")"
+	[RSP+A78 ] 0x1E5D5ED0D40      (char*) "a"
+	[RSP+A80 ] 0x7FF9FD9B43BA     (void* -> openvr_api.dll+02843BA	jmp 0x00007FF9FD9B43BF)
+	[RSP+A88 ] 0x1E5D972B4A0      (char*) "V"
+	[RSP+A90 ] 0x0                (size_t) [0]
+	[RSP+A98 ] 0x3B3E18F170       (void*)
+	[RSP+AA0 ] 0x7FF9FDB4C9F8     (char*) "OpenXR runtime: %s %u.%u.%u"
+	[RSP+AA8 ] 0x3B3E18F0D8       (void*)
+	[RSP+AB0 ] 0x1E5D5ED0CF0      (char*) ")"
+	[RSP+AB8 ] 0x1                (size_t) [1]
+	[RSP+AC0 ] 0x3B00000000       (size_t) [253403070464]
+	[RSP+AC8 ] 0x3B3E18F800       (void*)
+	[RSP+AD0 ] 0x1E5C3E25B00      (BSResource::LooseFileLocation*) See RSP+AD0
+	[RSP+AD8 ] 0x1E5C7BE6570      (XrBackend*) See RSP+958
+	[RSP+AE0 ] 0x1E5DC9097F0      (void*)
+	[RSP+AE8 ] 0x11               (size_t) [17]
+	[RSP+AF0 ] 0x2                (size_t) [2]
+	[RSP+AF8 ] 0x1E5DC909C00      (void*)
+	[RSP+B00 ] 0x1E5DC909C48      (void*)
+	[RSP+B08 ] 0x1E5DC909C48      (void*)
+	[RSP+B10 ] 0x7FFA00000011     (size_t) [140711718551569]
+	[RSP+B18 ] 0x1E5DC909840      (void*)
+	[RSP+B20 ] 0x0                (size_t) [0]
+	[RSP+B28 ] 0x1E5D5ED0CF0      (char*) ")"
+	[RSP+B30 ] 0x1E5D5ED0D40      (char*) "a"
+	[RSP+B38 ] 0x1E5DC909570      (void*)
+	[RSP+B40 ] 0x7FFA00000000     (size_t) [140711718551552]
+	[RSP+B48 ] 0x0                (size_t) [0]
+	[RSP+B50 ] 0x0                (size_t) [0]
+	[RSP+B58 ] 0x0                (size_t) [0]
+	[RSP+B60 ] 0x1E5DC94C7D0      (void*)
+	[RSP+B68 ] 0x1E5DC94D1E8      (void*)
+	[RSP+B70 ] 0x1E5DC94D1E8      (void*)
+	[RSP+B78 ] 0x0                (size_t) [0]
+	[RSP+B80 ] 0x7FFAB5C62F1F     (void* -> usvfs_x64.dll+00B2F1F	mov rax, rbx)
+	[RSP+B88 ] 0x0                (size_t) [0]
+	[RSP+B90 ] 0x7FFAE4F765C0     (void* -> ntdll.dll+01665C0	jmp 0x00007FFAC0020008)
+	[RSP+B98 ] 0x7FFAE4F765C0     (void* -> ntdll.dll+01665C0	jmp 0x00007FFAC0020008)
+	[RSP+BA0 ] 0x1E500000000      (size_t) [2083059138560]
+	[RSP+BA8 ] 0x1E500000001      (size_t) [2083059138561]
+	[RSP+BB0 ] 0x0                (size_t) [0]
+	[RSP+BB8 ] 0x0                (size_t) [0]
+	[RSP+BC0 ] 0x0                (size_t) [0]
+	[RSP+BC8 ] 0x0                (size_t) [0]
+	[RSP+BD0 ] 0x0                (size_t) [0]
+	[RSP+BD8 ] 0x0                (size_t) [0]
+	[RSP+BE0 ] 0x0                (size_t) [0]
+	[RSP+BE8 ] 0x0                (size_t) [0]
+	[RSP+BF0 ] 0x0                (size_t) [0]
+	[RSP+BF8 ] 0x0                (size_t) [0]
+	[RSP+C00 ] 0x0                (size_t) [0]
+	[RSP+C08 ] 0x0                (size_t) [0]
+	[RSP+C10 ] 0x0                (size_t) [0]
+	[RSP+C18 ] 0x0                (size_t) [0]
+	[RSP+C20 ] 0x0                (size_t) [0]
+	[RSP+C28 ] 0x0                (size_t) [0]
+	[RSP+C30 ] 0x0                (size_t) [0]
+	[RSP+C38 ] 0x0                (size_t) [0]
+	[RSP+C40 ] 0x0                (size_t) [0]
+	[RSP+C48 ] 0x0                (size_t) [0]
+	[RSP+C50 ] 0x0                (size_t) [0]
+	[RSP+C58 ] 0x0                (size_t) [0]
+	[RSP+C60 ] 0x0                (size_t) [0]
+	[RSP+C68 ] 0x0                (size_t) [0]
+	[RSP+C70 ] 0x0                (size_t) [0]
+	[RSP+C78 ] 0x0                (size_t) [0]
+	[RSP+C80 ] 0x0                (size_t) [0]
+	[RSP+C88 ] 0x0                (size_t) [0]
+	[RSP+C90 ] 0x0                (size_t) [0]
+	[RSP+C98 ] 0x0                (size_t) [0]
+	[RSP+CA0 ] 0x0                (size_t) [0]
+	[RSP+CA8 ] 0x0                (size_t) [0]
+	[RSP+CB0 ] 0x0                (size_t) [0]
+	[RSP+CB8 ] 0x0                (size_t) [0]
+	[RSP+CC0 ] 0x0                (size_t) [0]
+	[RSP+CC8 ] 0x0                (size_t) [0]
+	[RSP+CD0 ] 0x0                (size_t) [0]
+	[RSP+CD8 ] 0x0                (size_t) [0]
+	[RSP+CE0 ] 0x0                (size_t) [0]
+	[RSP+CE8 ] 0x0                (size_t) [0]
+	[RSP+CF0 ] 0x0                (size_t) [0]
+	[RSP+CF8 ] 0x0                (size_t) [0]
+	[RSP+D00 ] 0x0                (size_t) [0]
+	[RSP+D08 ] 0x0                (size_t) [0]
+	[RSP+D10 ] 0x0                (size_t) [0]
+	[RSP+D18 ] 0x0                (size_t) [0]
+	[RSP+D20 ] 0x0                (size_t) [0]
+	[RSP+D28 ] 0x0                (size_t) [0]
+	[RSP+D30 ] 0x0                (size_t) [0]
+	[RSP+D38 ] 0x0                (size_t) [0]
+	[RSP+D40 ] 0x0                (size_t) [0]
+	[RSP+D48 ] 0x0                (size_t) [0]
+	[RSP+D50 ] 0x0                (size_t) [0]
+	[RSP+D58 ] 0x0                (size_t) [0]
+	[RSP+D60 ] 0x0                (size_t) [0]
+	[RSP+D68 ] 0x0                (size_t) [0]
+	[RSP+D70 ] 0x0                (size_t) [0]
+	[RSP+D78 ] 0x0                (size_t) [0]
+	[RSP+D80 ] 0x0                (size_t) [0]
+	[RSP+D88 ] 0x0                (size_t) [0]
+	[RSP+D90 ] 0x0                (size_t) [0]
+	[RSP+D98 ] 0x0                (size_t) [0]
+	[RSP+DA0 ] 0x0                (size_t) [0]
+	[RSP+DA8 ] 0x0                (size_t) [0]
+	[RSP+DB0 ] 0x0                (size_t) [0]
+	[RSP+DB8 ] 0x0                (size_t) [0]
+	[RSP+DC0 ] 0x0                (size_t) [0]
+	[RSP+DC8 ] 0x3                (size_t) [3]
+	[RSP+DD0 ] 0x0                (size_t) [0]
+	[RSP+DD8 ] 0x0                (size_t) [0]
+	[RSP+DE0 ] 0x706D6F436E65704F (size_t) [8101253640115023951]
+	[RSP+DE8 ] 0x6B535F657469736F (size_t) [7733629874474677103]
+	[RSP+DF0 ] 0x52566D697279     (size_t) [90531156292217]
+	[RSP+DF8 ] 0x0                (size_t) [0]
+	[RSP+E00 ] 0x0                (size_t) [0]
+	[RSP+E08 ] 0x0                (size_t) [0]
+	[RSP+E10 ] 0x0                (size_t) [0]
+	[RSP+E18 ] 0x0                (size_t) [0]
+	[RSP+E20 ] 0x0                (size_t) [0]
+	[RSP+E28 ] 0x0                (size_t) [0]
+	[RSP+E30 ] 0x0                (size_t) [0]
+	[RSP+E38 ] 0x0                (size_t) [0]
+	[RSP+E40 ] 0x0                (size_t) [0]
+	[RSP+E48 ] 0x0                (size_t) [0]
+	[RSP+E50 ] 0x0                (size_t) [0]
+	[RSP+E58 ] 0x0                (size_t) [0]
+	[RSP+E60 ] 0x1                (size_t) [1]
+	[RSP+E68 ] 0x0                (size_t) [0]
+	[RSP+E70 ] 0x0                (size_t) [0]
+	[RSP+E78 ] 0x0                (size_t) [0]
+	[RSP+E80 ] 0x0                (size_t) [0]
+	[RSP+E88 ] 0x0                (size_t) [0]
+	[RSP+E90 ] 0x0                (size_t) [0]
+	[RSP+E98 ] 0x0                (size_t) [0]
+	[RSP+EA0 ] 0x0                (size_t) [0]
+	[RSP+EA8 ] 0x0                (size_t) [0]
+	[RSP+EB0 ] 0x0                (size_t) [0]
+	[RSP+EB8 ] 0x0                (size_t) [0]
+	[RSP+EC0 ] 0x0                (size_t) [0]
+	[RSP+EC8 ] 0x0                (size_t) [0]
+	[RSP+ED0 ] 0x0                (size_t) [0]
+	[RSP+ED8 ] 0x0                (size_t) [0]
+	[RSP+EE0 ] 0x0                (size_t) [0]
+	[RSP+EE8 ] 0x100000000000C    (size_t) [281474976710668]
+	[RSP+EF0 ] 0x0                (size_t) [0]
+	[RSP+EF8 ] 0x3B3E18F170       (void*)
+	[RSP+F00 ] 0x9                (size_t) [9]
+	[RSP+F08 ] 0x1E5DC909C00      (void*)
+	[RSP+F10 ] 0x7FF6CABAB52A     (void* -> SkyrimVR.exe+0C8B52A	jmp 0x00007FF6CABAB531)
+	[RSP+F18 ] 0x7200000800000020 (size_t) [8214565754683523104]
+	[RSP+F20 ] 0x0                (size_t) [0]
+	[RSP+F28 ] 0x100000000        (size_t) [4294967296]
+	[RSP+F30 ] 0x704F2078616D6950 (size_t) [8092722756810795344]
+	[RSP+F38 ] 0x52586E65         (size_t) [1381527141]
+	[RSP+F40 ] 0x0                (size_t) [0]
+	[RSP+F48 ] 0x0                (size_t) [0]
+	[RSP+F50 ] 0x0                (size_t) [0]
+	[RSP+F58 ] 0x0                (size_t) [0]
+	[RSP+F60 ] 0x0                (size_t) [0]
+	[RSP+F68 ] 0x0                (size_t) [0]
+	[RSP+F70 ] 0x0                (size_t) [0]
+	[RSP+F78 ] 0x0                (size_t) [0]
+	[RSP+F80 ] 0x0                (size_t) [0]
+	[RSP+F88 ] 0x0                (size_t) [0]
+	[RSP+F90 ] 0x0                (size_t) [0]
+	[RSP+F98 ] 0x0                (size_t) [0]
+	[RSP+FA0 ] 0x0                (size_t) [0]
+	[RSP+FA8 ] 0x0                (size_t) [0]
+	[RSP+FB0 ] 0x7FF6CABB2C8A     (void* -> SkyrimVR.exe+0C92C8A	nop)
+	[RSP+FB8 ] 0x706D6F436E65704F (size_t) [8101253640115023951]
+	[RSP+FC0 ] 0x6B535F657469736F (size_t) [7733629874474677103]
+	[RSP+FC8 ] 0x52566D697279     (size_t) [90531156292217]
+	[RSP+FD0 ] 0x0                (size_t) [0]
+	[RSP+FD8 ] 0x0                (size_t) [0]
+	[RSP+FE0 ] 0x0                (size_t) [0]
+	[RSP+FE8 ] 0x0                (size_t) [0]
+	[RSP+FF0 ] 0x0                (size_t) [0]
+	[RSP+FF8 ] 0x0                (size_t) [0]
+
+MODULES:
+	XINPUT1_3.dll                                    0x000000400000
+	x3daudio1_7.dll                                  0x00006BB00000
+	steam_api64.dll                                  0x00006BB10000
+	binkw64.dll                                      0x000180000000
+	activeragdoll.dll                                0x01E5C4C00000
+	papyrusutil_eslpatch.dll                         0x01E5C81E0000
+	SkyrimVR.exe                                     0x7FF6C9F20000
+	avfilter-11.dll                                  0x7FF9DCB00000
+	avformat-62.dll                                  0x7FF9DCED0000
+	avcodec-62.dll                                   0x7FF9DD140000
+	swresample-6.dll                                 0x7FF9DE4E0000
+	avutil-60.dll                                    0x7FF9DE510000
+	gameoverlayrenderer64.dll                        0x7FF9DE700000
+	XEMIUtil.dll                                     0x7FF9DE8E0000
+	WhoseQuestIsItAnyway.dll                         0x7FF9DE9C0000
+	WeaponThrowVR.dll                                0x7FF9DEA70000
+	VRTouchEvents.dll                                0x7FF9DEBA0000
+	VRPerkExtender.dll                               0x7FF9DEC60000
+	vrmapmarkers.dll                                 0x7FF9DECA0000
+	VRIK.dll                                         0x7FF9DEDA0000
+	VRClimbing.dll                                   0x7FF9DEEC0000
+	Underwear.dll                                    0x7FF9DEF90000
+	to_your_face.dll                                 0x7FF9DF030000
+	TMS_ONPCFurnitureGuard.dll                       0x7FF9DF070000
+	ThrowingStuffVR.dll                              0x7FF9DF0E0000
+	TheNewGentleman.dll                              0x7FF9DF350000
+	tesfankeepup.dll                                 0x7FF9DF490000
+	SwapDropAndHoldRedux.dll                         0x7FF9DF540000
+	Subtitles.dll                                    0x7FF9DF5B0000
+	StormLightningVR.dll                             0x7FF9DF650000
+	STFU.dll                                         0x7FF9DF6A0000
+	SteedsOfUltimaVR.dll                             0x7FF9DF950000
+	SprintJumpVR.dll                                 0x7FF9DF9F0000
+	SpellWheelVR.dll                                 0x7FF9DFA50000
+	SpellBender_VR.dll                               0x7FF9DFBE0000
+	SpellAutoAimVR.dll                               0x7FF9DFC40000
+	SoundRecordDistributor.dll                       0x7FF9DFCA0000
+	SmoothCarriageRide.dll                           0x7FF9DFD90000
+	SmartTalk.dll                                    0x7FF9DFE80000
+	SkyVRaanWeatherPatcher.dll                       0x7FF9E00D0000
+	SkyUI-VR.dll                                     0x7FF9E0130000
+	skyrimvrtools.dll                                0x7FF9E01E0000
+	skyrimvresl.dll                                  0x7FF9E0270000
+	SkyrimScripting.MessageBox.dll                   0x7FF9E0380000
+	skyrimnet_MiniGame.dll                           0x7FF9E0420000
+	SkyrimNet.dll                                    0x7FF9E0510000
+	skyrim-freeze-fix.dll                            0x7FF9E4CB0000
+	SkyPatcher.dll                                   0x7FF9E4D40000
+	skeevr.dll                                       0x7FF9E4F80000
+	ShowRaceMenu-NG.dll                              0x7FF9E5170000
+	SexlabArousedNG.dll                              0x7FF9E5360000
+	SeversHearthNative.dll                           0x7FF9E5420000
+	SeverActionsNative.dll                           0x7FF9E5550000
+	SeamlessArrowNocking.dll                         0x7FF9E6090000
+	SchlongPhysicsSwapper.dll                        0x7FF9E6190000
+	ScaleformTranslationPP.dll                       0x7FF9E6260000
+	SanguineSymphony.dll                             0x7FF9E6350000
+	RicochetFramework.dll                            0x7FF9E6590000
+	RecursionFPSFix.dll                              0x7FF9E6860000
+	PullArrowsVR.dll                                 0x7FF9E6940000
+	AppCore.dll                                      0x7FF9E6A10000
+	Ultralight.dll                                   0x7FF9E6AB0000
+	WebCore.dll                                      0x7FF9E6B40000
+	UltralightCore.dll                               0x7FF9E9630000
+	PrismaUI.dll                                     0x7FF9E9900000
+	PPB.dll                                          0x7FF9E9B40000
+	PoachedBugsVR.dll                                0x7FF9E9ED0000
+	po3_WashThatBloodOff.dll                         0x7FF9E9FB0000
+	po3_Tweaks.dll                                   0x7FF9EA060000
+	po3_SpellPerkItemDistributor.dll                 0x7FF9EA180000
+	po3_SeasonsOfSkyrim.dll                          0x7FF9EA360000
+	po3_SaveUnbaker.dll                              0x7FF9EA490000
+	po3_PapyrusExtender.dll                          0x7FF9EA540000
+	po3_MoonMod.dll                                  0x7FF9EA850000
+	po3_MagicSneakAttacks.dll                        0x7FF9EA910000
+	po3_LockVariations.dll                           0x7FF9EA9F0000
+	po3_LightPlacer.dll                              0x7FF9EAB30000
+	po3_KeywordItemDistributor.dll                   0x7FF9EAD00000
+	po3_FEC.dll                                      0x7FF9EAEF0000
+	po3_EssentialFavorites.dll                       0x7FF9EB050000
+	po3_EnhancedReanimation.dll                      0x7FF9EB100000
+	po3_EnhancedInvisibility.dll                     0x7FF9EB1B0000
+	po3_DynamicLocationPopups.dll                    0x7FF9EB270000
+	po3_DualCastingFix.dll                           0x7FF9EB350000
+	po3_BaseObjectSwapper.dll                        0x7FF9EB3F0000
+	po3_AlchemyXPFix.dll                             0x7FF9EB540000
+	PhysicalCollisionVR.dll                          0x7FF9EB610000
+	Phantasm.dll                                     0x7FF9EB700000
+	PayloadInterpreter.dll                           0x7FF9EB9E0000
+	PapyrusUtil.dll                                  0x7FF9EBB30000
+	PapyrusTweaks.dll                                0x7FF9EBCA0000
+	PapyrusIniManipulator.dll                        0x7FF9EBDA0000
+	PalmCompassVR.dll                                0x7FF9EBE60000
+	OStimNet.dll                                     0x7FF9EBF00000
+	OStim.dll                                        0x7FF9EC1C0000
+	OpenCompositeInput.dll                           0x7FF9EC540000
+	OpenAnimationReplacer.dll                        0x7FF9EC660000
+	OBody.dll                                        0x7FF9ECA20000
+	ObjectImpactFramework.dll                        0x7FF9ECB00000
+	NPCSpellVariance.dll                             0x7FF9ECD10000
+	NPCsLearnToAim.dll                               0x7FF9ECDE0000
+	NoMenuFadeOutVR.dll                              0x7FF9ECED0000
+	NextGenDecapitations.dll                         0x7FF9ECF60000
+	NavigateVRMapFramework.dll                       0x7FF9ED190000
+	NativeEditorIDFix.dll                            0x7FF9ED240000
+	MoreInformativeConsole.dll                       0x7FF9ED2E0000
+	MgWCore.dll                                      0x7FF9ED410000
+	Magelight1Core.dll                               0x7FF9F0450000
+	Magelight.dll                                    0x7FF9F07E0000
+	InstantlySkipDialogueNG.dll                      0x7FF9F0AF0000
+	instant_equip_vr.dll                             0x7FF9F0BA0000
+	InfinityUI.dll                                   0x7FF9F0BE0000
+	Inertia.dll                                      0x7FF9F0D40000
+	ImmersiveWeaponPenetrationVR.dll                 0x7FF9F0F20000
+	VCOMP140.DLL                                     0x7FF9F0FD0000
+	ImmersiveReading.dll                             0x7FF9F1010000
+	ImmersiveHarvesting.dll                          0x7FF9F1150000
+	ImmersiveCrossbowReloadVR.dll                    0x7FF9F1200000
+	hdtsmp64.dll                                     0x7FF9F12E0000
+	stuf_vr.dll                                      0x7FF9F1700000
+	higgs_vr.dll                                     0x7FF9F1730000
+	hapticskyrimvr_plugin.dll                        0x7FF9F1820000
+	HandPositionalSound.dll                          0x7FF9F1990000
+	GrassSamplerFix.dll                              0x7FF9F2760000
+	PairedAnimationImprovements.dll                  0x7FF9F7A80000
+	MMSF.dll                                         0x7FF9F7AF0000
+	FormListManipulator.dll                          0x7FF9F7BC0000
+	NavigateVR.dll                                   0x7FF9F7CC0000
+	MergeMapper.dll                                  0x7FF9F7D20000
+	MCMHelper.dll                                    0x7FF9F7E10000
+	ForgetSpell.dll                                  0x7FF9F7F30000
+	PriorityMod.dll                                  0x7FF9F7FC0000
+	Magelight1.dll                                   0x7FF9F7FF0000
+	flayan-Tweaks.dll                                0x7FF9F81B0000
+	mfgfix.dll                                       0x7FF9F8340000
+	MagelightGPU.dll                                 0x7FF9F8400000
+	LumaUtil.dll                                     0x7FF9F84B0000
+	LocalMapUpgrade.dll                              0x7FF9F85B0000
+	LoadingScreenTruce.dll                           0x7FF9F8770000
+	JContainersVR.dll                                0x7FF9F8810000
+	FasterCellLookup.dll                             0x7FF9F8AF0000
+	NPC Water AI Fix.dll                             0x7FF9F8BB0000
+	misvr.dll                                        0x7FF9F8BE0000
+	LeveledListCrashPrevention.dll                   0x7FF9F8C30000
+	KonsumE.dll                                      0x7FF9F8D10000
+	InventoryInjector.dll                            0x7FF9F8E00000
+	InteriorDALCFix.dll                              0x7FF9F8EA0000
+	InteractiveTorchesVR.dll                         0x7FF9F8F40000
+	Interactive_Water_VR.dll                         0x7FF9F8FB0000
+	FastDecompressSkyrim.dll                         0x7FF9F9060000
+	FaceGenFixes.dll                                 0x7FF9F90F0000
+	Experience.dll                                   0x7FF9F9150000
+	EnchantmentArtExtender.dll                       0x7FF9F9510000
+	DynDOLOD.DLL                                     0x7FF9F9610000
+	DynamicArmorVariants.dll                         0x7FF9F9700000
+	DurabilityVR.dll                                 0x7FF9F97E0000
+	DragonbornsCohort.dll                            0x7FF9F9890000
+	DismemberingFramework.dll                        0x7FF9F9930000
+	DialogueMovementEnabler.dll                      0x7FF9F9BD0000
+	DeathIdleFix.dll                                 0x7FF9F9CC0000
+	DeathDropOverhaul.dll                            0x7FF9F9EB0000
+	DbSkseFunctions.dll                              0x7FF9FA100000
+	CrashLogger.dll                                  0x7FF9FAE60000
+	CraftingCategories.dll                           0x7FF9FB1B0000
+	CoreImpactFramework.dll                          0x7FF9FB230000
+	ControllerFixVR.dll                              0x7FF9FB590000
+	ConsoleUtilSSE.dll                               0x7FF9FB5F0000
+	CompassNavigationOverhaul.dll                    0x7FF9FB8B0000
+	CommunityShaders.dll                             0x7FF9FBAC0000
+	CombatMusicFixNG.dll                             0x7FF9FCFB0000
+	CollisionSentinel.dll                            0x7FF9FD050000
+	cbp.dll                                          0x7FF9FD100000
+	BladeAndBlunt.dll                                0x7FF9FD230000
+	BGSWaterCollisionCrashFix.dll                    0x7FF9FD2F0000
+	BehaviorDataInjector.dll                         0x7FF9FD390000
+	AuroraFix.dll                                    0x7FF9FD4F0000
+	AnimationQueueFix.dll                            0x7FF9FD550000
+	AnimationMotionRevolution.dll                    0x7FF9FD5C0000
+	openvr_api.dll                                   0x7FF9FD730000
+	encounter_zones_unlocked_vr.dll                  0x7FF9FE290000
+	AlphaBloodBlendingBug-Fix-NG.dll                 0x7FF9FE2D0000
+	AHZmoreHUDPlugin.dll                             0x7FF9FE450000
+	AgencyEngine.dll                                 0x7FF9FE4E0000
+	AccuratePenetration.dll                          0x7FF9FE630000
+	Accuracy.dll                                     0x7FF9FE870000
+	CKPE.dll                                         0x7FFA19BD0000
+	X3DAudio1_7.dll                                  0x7FFA1A0B0000
+	DualWieldBlockVR.dll                             0x7FFA1A660000
+	WINHTTP.dll                                      0x7FFA1A6A0000
+	AcGenral.DLL                                     0x7FFA1A710000
+	AnimatedStaticReload.dll                         0x7FFA1ADA0000
+	AHZmoreHUDInventory.dll                          0x7FFA1AE00000
+	EngineFixes.dll                                  0x7FFA1AE90000
+	cubemap_reflections.dll                          0x7FFA1BCB0000
+	diskCacheEnabler.dll                             0x7FFA1C220000
+	sksevr_1_4_15.dll                                0x7FFA1C320000
+	console_selection_fix.dll                        0x7FFA24B40000
+	crouchtododge.dll                                0x7FFA25330000
+	sksevr_steam_loader.dll                          0x7FFA255A0000
+	FPSFixPlugin.dll                                 0x7FFA274C0000
+	PiOpenXR_64.dll                                  0x7FFA28180000
+	!!!!!!!##$Save&LoadAcceleratorForSKSECosaves.dll 0x7FFA28FC0000
+	d3dx9_42.dll                                     0x7FFA2A210000
+	steamclient64.dll                                0x7FFA2F420000
+	tier0_s64.dll                                    0x7FFA4D890000
+	vulkan-1.dll                                     0x7FFA52E70000
+	vstdlib_s64.dll                                  0x7FFA53BA0000
+	DINPUT8.dll                                      0x7FFA63C60000
+	MSVCP140_ATOMIC_WAIT.dll                         0x7FFA72CE0000
+	d3d12.dll                                        0x7FFA9BEB0000
+	WSOCK32.dll                                      0x7FFAA6A70000
+	TextShaping.dll                                  0x7FFAAEFC0000
+	ondemandconnroutehelper.dll                      0x7FFAAF4B0000
+	MSVCP140_2.dll                                   0x7FFAB5B60000
+	usvfs_x64.dll                                    0x7FFAB5BB0000
+	inputhost.dll                                    0x7FFAB60B0000
+	dbgcore.DLL                                      0x7FFABA2D0000
+	textinputframework.dll                           0x7FFABFE50000
+	GLU32.dll                                        0x7FFAC1520000
+	OPENGL32.dll                                     0x7FFAC1560000
+	libPVRClient64.dll                               0x7FFAC1690000
+	MPR.dll                                          0x7FFAC2580000
+	WININET.dll                                      0x7FFAC33E0000
+	VCRUNTIME140_1.dll                               0x7FFAC3E70000
+	MSVCP140.dll                                     0x7FFAC41F0000
+	VCRUNTIME140.dll                                 0x7FFAC4290000
+	iertutil.dll                                     0x7FFAC4F30000
+	COMCTL32.dll                                     0x7FFAC5200000
+	gdiplus.dll                                      0x7FFAC5B80000
+	srvcli.dll                                       0x7FFAC6EB0000
+	MSIMG32.dll                                      0x7FFAC7180000
+	NETAPI32.dll                                     0x7FFAC7690000
+	nvapi64_impl.dll                                 0x7FFAC97D0000
+	nvapi64.dll                                      0x7FFACAD30000
+	WINMM.dll                                        0x7FFAD1A90000
+	rasadhlp.dll                                     0x7FFAD2530000
+	dbghelp.dll                                      0x7FFAD33F0000
+	fwpuclnt.dll                                     0x7FFAD4080000
+	dhcpcsvc.DLL                                     0x7FFADA640000
+	WINHTTP.DLL                                      0x7FFADA7D0000
+	wevtapi.dll                                      0x7FFADADE0000
+	drvstore.dll                                     0x7FFADAEE0000
+	cryptnet.dll                                     0x7FFADB110000
+	VERSION.dll                                      0x7FFADB5E0000
+	wintypes.dll                                     0x7FFADBFB0000
+	CoreUIComponents.dll                             0x7FFADC220000
+	directxdatabasehelper.dll                        0x7FFADC940000
+	D3DCOMPILER_47.dll                               0x7FFADD0D0000
+	DWrite.dll                                       0x7FFADD7B0000
+	d3d11.dll                                        0x7FFADDA30000
+	d2d1.dll                                         0x7FFADDCA0000
+	CoreMessaging.dll                                0x7FFADE9F0000
+	Secur32.dll                                      0x7FFADEE80000
+	apphelp.dll                                      0x7FFADEEA0000
+	uxtheme.dll                                      0x7FFADEFD0000
+	dxcore.dll                                       0x7FFADF0C0000
+	dxgi.dll                                         0x7FFADF110000
+	windows.storage.dll                              0x7FFADF980000
+	HID.DLL                                          0x7FFAE0250000
+	SAMCLI.DLL                                       0x7FFAE0510000
+	NETUTILS.DLL                                     0x7FFAE0570000
+	IPHLPAPI.DLL                                     0x7FFAE0590000
+	DNSAPI.dll                                       0x7FFAE0630000
+	rsaenh.dll                                       0x7FFAE0B50000
+	kernel.appcore.dll                               0x7FFAE0C00000
+	ntmarta.dll                                      0x7FFAE0D50000
+	SspiCli.dll                                      0x7FFAE0EF0000
+	DSPARSE.dll                                      0x7FFAE0FF0000
+	MSWSOCK.dll                                      0x7FFAE11F0000
+	USERENV.dll                                      0x7FFAE1290000
+	cryptsp.dll                                      0x7FFAE14E0000
+	CRYPTBASE.DLL                                    0x7FFAE1500000
+	wldp.dll                                         0x7FFAE1630000
+	MSASN1.dll                                       0x7FFAE16B0000
+	NTASN1.dll                                       0x7FFAE1750000
+	ncrypt.dll                                       0x7FFAE17C0000
+	UMPDC.dll                                        0x7FFAE1800000
+	powrprof.dll                                     0x7FFAE1920000
+	CFGMGR32.dll                                     0x7FFAE1BC0000
+	DEVOBJ.dll                                       0x7FFAE1C20000
+	bcrypt.dll                                       0x7FFAE1E70000
+	profapi.dll                                      0x7FFAE1EA0000
+	CRYPT32.dll                                      0x7FFAE1F90000
+	win32u.dll                                       0x7FFAE2120000
+	KERNELBASE.dll                                   0x7FFAE2150000
+	bcryptPrimitives.dll                             0x7FFAE2560000
+	msvcp_win.dll                                    0x7FFAE2620000
+	WINTRUST.dll                                     0x7FFAE26D0000
+	gdi32full.dll                                    0x7FFAE2820000
+	ucrtbase.dll                                     0x7FFAE2950000
+	NSI.dll                                          0x7FFAE2AB0000
+	combase.dll                                      0x7FFAE2BB0000
+	GDI32.dll                                        0x7FFAE2F60000
+	SHELL32.dll                                      0x7FFAE2F90000
+	RPCRT4.dll                                       0x7FFAE3960000
+	advapi32.dll                                     0x7FFAE3A80000
+	KERNEL32.DLL                                     0x7FFAE3B50000
+	SETUPAPI.dll                                     0x7FFAE3C20000
+	USER32.dll                                       0x7FFAE40B0000
+	shcore.dll                                       0x7FFAE4460000
+	msvcrt.dll                                       0x7FFAE45B0000
+	MSCTF.dll                                        0x7FFAE4660000
+	OLEAUT32.dll                                     0x7FFAE47D0000
+	PSAPI.DLL                                        0x7FFAE48B0000
+	WS2_32.dll                                       0x7FFAE4A00000
+	ole32.dll                                        0x7FFAE4AA0000
+	imagehlp.dll                                     0x7FFAE4C40000
+	IMM32.DLL                                        0x7FFAE4C70000
+	SHLWAPI.dll                                      0x7FFAE4CB0000
+	sechost.dll                                      0x7FFAE4D20000
+	ntdll.dll                                        0x7FFAE4E10000
+
+SKSE PLUGINS:
+	Accuracy.dll v1
+	AccuratePenetration.dll
+	activeragdoll.dll
+	AgencyEngine.dll
+	AHZmoreHUDInventory.dll v0.1.0.18
+	AHZmoreHUDPlugin.dll v1.1
+	AlphaBloodBlendingBug-Fix-NG.dll v1
+	AnimatedStaticReload.dll v1.0.1
+	AnimationMotionRevolution.dll
+	AnimationQueueFix.dll v1.0.1
+	AuroraFix.dll v1
+	BehaviorDataInjector.dll v0.1.3
+	BGSWaterCollisionCrashFix.dll
+	BladeAndBlunt.dll v3.5
+	cbp.dll
+	CollisionSentinel.dll
+	CombatMusicFixNG.dll v1.2
+	CommunityShaders.dll v3.18.0.0 
+	CompassNavigationOverhaul.dll
+	console_selection_fix.dll
+	ConsoleUtilSSE.dll v1.6
+	ControllerFixVR.dll
+	CoreImpactFramework.dll v2.0.4
+	CraftingCategories.dll v1.1.1
+	CrashLogger.dll v1.25
+	crouchtododge.dll v1.0.2
+	cubemap_reflections.dll
+	DbSkseFunctions.dll v0.0.1
+	DeathDropOverhaul.dll v1.3.4
+	DeathIdleFix.dll v1.0.1
+	DialogueMovementEnabler.dll v2.3.0.1
+	diskCacheEnabler.dll
+	DismemberingFramework.dll v1.2.2
+	DragonbornsCohort.dll
+	DualWieldBlockVR.dll
+	DurabilityVR.dll
+	DynamicArmorVariants.dll v1.0.5
+	DynDOLOD.DLL v3.0.42
+	EnchantmentArtExtender.dll v2.0.4
+	encounter_zones_unlocked_vr.dll
+	EngineFixes.dll v7.7.1
+	Experience.dll v3.7.3
+	FaceGenFixes.dll v1.0.3
+	FastDecompressSkyrim.dll
+	FasterCellLookup.dll
+	flayan-Tweaks.dll v1
+	ForgetSpell.dll v1.2.6
+	FormListManipulator.dll v1.8.1
+	GrassSamplerFix.dll v1.0.1
+	HandPositionalSound.dll
+	hapticskyrimvr_plugin.dll
+	hdtsmp64.dll v4.0.1
+	higgs_vr.dll
+	ImmersiveCrossbowReloadVR.dll
+	ImmersiveHarvesting.dll v1.5.21
+	ImmersiveReading.dll
+	ImmersiveWeaponPenetrationVR.dll
+	Inertia.dll v1.1
+	InfinityUI.dll v2.0.3
+	instant_equip_vr.dll
+	InstantlySkipDialogueNG.dll v1.1.1
+	Interactive_Water_VR.dll
+	InteractiveTorchesVR.dll
+	InteriorDALCFix.dll
+	InventoryInjector.dll v1.1
+	JContainersVR.dll v4.2.11
+	KonsumE.dll v1.3
+	LeveledListCrashPrevention.dll v1.1
+	LoadingScreenTruce.dll v0.0.1
+	LocalMapUpgrade.dll v2.1
+	LumaUtil.dll
+	Magelight.dll v1.11
+	MCMHelper.dll v1.6.2
+	MergeMapper.dll v1.6
+	mfgfix.dll v1.0.9
+	misvr.dll
+	MMSF.dll
+	MoreInformativeConsole.dll v1.2.2
+	NativeEditorIDFix.dll v1.1
+	NavigateVR.dll
+	NavigateVRMapFramework.dll v0.4
+	NextGenDecapitations.dll v1.4.3
+	NoMenuFadeOutVR.dll
+	NPC Water AI Fix.dll
+	NPCsLearnToAim.dll v1.0.3.1
+	NPCSpellVariance.dll v1
+	ObjectImpactFramework.dll v1.6.7
+	OBody.dll v4.3.0.1
+	OpenAnimationReplacer.dll v3.2
+	OpenCompositeInput.dll
+	OStim.dll v7.5.2.1
+	OStimNet.dll v2.9
+	PairedAnimationImprovements.dll v1.0.2
+	PalmCompassVR.dll v1.0.1
+	PapyrusIniManipulator.dll v1.10
+	PapyrusTweaks.dll v4.1.1
+	PapyrusUtil.dll
+	papyrusutil_eslpatch.dll v1
+	PayloadInterpreter.dll v1
+	Phantasm.dll v1.3
+	PhysicalCollisionVR.dll
+	po3_AlchemyXPFix.dll v1.0.0.1
+	po3_BaseObjectSwapper.dll v3.4.1.1
+	po3_DualCastingFix.dll v1.0.0.1
+	po3_DynamicLocationPopups.dll v1.0.1.1
+	po3_EnhancedInvisibility.dll v1.3.0.1
+	po3_EnhancedReanimation.dll v1.5.1.1
+	po3_EssentialFavorites.dll v2.2.0.1
+	po3_FEC.dll v6.1.1.2
+	po3_KeywordItemDistributor.dll v4.0.6.1
+	po3_LightPlacer.dll v4.2.0.1
+	po3_LockVariations.dll v4.0.0.1
+	po3_MagicSneakAttacks.dll v1.3.0.1
+	po3_MoonMod.dll v2.0.0.1
+	po3_PapyrusExtender.dll v6.4
+	po3_SaveUnbaker.dll v1.0.4.1
+	po3_SeasonsOfSkyrim.dll v1.8.6.1
+	po3_SpellPerkItemDistributor.dll v7.3.0.1415
+	po3_Tweaks.dll v1.15.1.1
+	po3_WashThatBloodOff.dll v2.0.0.1
+	PoachedBugsVR.dll v0.6
+	PPB.dll
+	PriorityMod.dll
+	PrismaUI.dll
+	PullArrowsVR.dll
+	RecursionFPSFix.dll v1.1
+	RicochetFramework.dll v1.1.2
+	SanguineSymphony.dll v1.3.3
+	ScaleformTranslationPP.dll v1.4.1.1
+	SchlongPhysicsSwapper.dll
+	SeamlessArrowNocking.dll
+	SeverActionsNative.dll v4.9.3
+	SeversHearthNative.dll v0.1.1
+	SexlabArousedNG.dll v3.3.2
+	ShowRaceMenu-NG.dll v1.0.4
+	skeevr.dll
+	SkyPatcher.dll v7
+	skyrim-freeze-fix.dll v0.0.4
+	SkyrimNet.dll
+	skyrimnet_MiniGame.dll v0.5.2
+	SkyrimScripting.MessageBox.dll
+	skyrimvresl.dll v1.3.2
+	skyrimvrtools.dll
+	SkyUI-VR.dll
+	SkyVRaanWeatherPatcher.dll
+	SmartTalk.dll v1.0.5
+	SmoothCarriageRide.dll v0.5
+	SoundRecordDistributor.dll v1.5.3
+	SpellAutoAimVR.dll
+	SpellBender_VR.dll
+	SpellWheelVR.dll
+	SprintJumpVR.dll
+	SteedsOfUltimaVR.dll
+	STFU.dll
+	StormLightningVR.dll
+	stuf_vr.dll
+	Subtitles.dll v0.6.2
+	SwapDropAndHoldRedux.dll
+	tesfankeepup.dll
+	TheNewGentleman.dll v4.2.4
+	ThrowingStuffVR.dll
+	TMS_ONPCFurnitureGuard.dll
+	to_your_face.dll
+	Underwear.dll v1.2.2
+	VRClimbing.dll
+	VRIK.dll
+	vrmapmarkers.dll
+	VRPerkExtender.dll v1.0.1
+	VRTouchEvents.dll
+	WeaponThrowVR.dll
+	WhoseQuestIsItAnyway.dll v1.3.0.1
+	XEMIUtil.dll
+
+PLUGINS:

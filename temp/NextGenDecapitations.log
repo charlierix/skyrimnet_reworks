@@ -1,0 +1,11 @@
+[2026-12-23 20:06:13] [info] NextGenDecapitations v1.4.3.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:13] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:06:13] [info] Successfully registered Papyrus functions.
+[2026-12-23 20:06:16] [info] Successfully registered API message listener.
+[2026-12-23 20:08:55] [info] Loading Plugins Froms Data...
+[2026-12-23 20:08:55] [info] Loading Plugins Froms Data: DONE
+[2026-12-23 20:08:55] [info] DecapitateHandler hooked at virtual table index 0x1. Address: 0x7FF75B30C2B0
+[2026-12-23 20:08:55] [info] ResurrectHandler hooked at virtual table index 0x1. Address: 0x7FFAC2621140
+[2026-12-23 20:08:55] [info] ReanimateHandler hooked at address: 0x7FFAC262BE83
+[2026-12-23 20:09:44] [info] Successfully registered Dismembering Framework API.
+[2026-12-23 20:09:44] [info] Successfully registered Death Drop Overhaul API.

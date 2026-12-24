@@ -1,0 +1,20 @@
+ControllerFix VR: 1.0.1
+SKSE Version: 17039601
+Registering skse interface...
+VRIK dispatch message returned true...
+Got VRIK interface. Version 80400
+...Provided ControllerFixVR plugin interface to OStim
+...Provided ControllerFixVR plugin interface to VRIK
+Building Event Sinks...
+Using new SKSEVR trampoline interface memory pool alloc for codegen buffers.
+----Here's a list of nodes under wand node.
+--0 - visible:1 - BowAimNode - 0000020F698D0D00
+--2 - visible:0 - LEFT_oculus_quest2_controller_left - 00000211388F7D00
+--3 - visible:1 - LeftWandShakeNode - 0000020F69879180
+--For reference, controller node addresses: left:00000211388F7D00 right:00000211388F7A00
+----Here's a list of nodes under wand node.
+--0 - visible:1 - ArrowHoldNode - 0000020F698D0580
+--2 - visible:0 - RIGHT_oculus_quest2_controller_right - 00000211388F7A00
+--3 - visible:1 - RightWandShakeNode - 0000020F6987A200
+--4 - visible:0 - WSActivateRollover - 00000211388AD780
+--For reference, controller node addresses: left:00000211388F7D00 right:00000211388F7A00

@@ -1,0 +1,6 @@
+[2026-12-23 20:06:13.517] [Global] [info] [27864] [Main.cpp:196] MergeMapper 1-6-0-0 is loading...
+[2026-12-23 20:06:13.517] [Global] [info] [27864] [Main.cpp:197] Running on Skyrim VR 1-4-15-0
+[2026-12-23 20:06:13.519] [Global] [info] [27864] [MergeMapper.cpp:135] Searching Data\ for zMerge merges...
+[2026-12-23 20:06:13.708] [Global] [info] [27864] [MergeMapper.cpp:217] 	No zMerge merges found in Data\. MergeMapper has nothing to do and will stay inactive; this is expected unless you use zMerge and is not an error.
+[2026-12-23 20:06:13.708] [Global] [info] [27864] [Main.cpp:207] MergeMapper found no zMerge merges to track; staying inactive. This is expected unless you use zMerge and is not an error.
+[2026-12-23 20:06:13.708] [Global] [info] [27864] [Main.cpp:214] MergeMapper has finished loading.

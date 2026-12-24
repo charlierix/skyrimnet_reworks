@@ -1,0 +1,259 @@
+Loaded plugin
+kDataLoaded – registering event sinks, installing hooks, and loading rules
+Mod 'ccBGSSSE001-Fish.esm' not found in load order
+Invalid formID 'ccBGSSSE001-Fish.esm:0000089B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Form 0x0206E7 not found in mod 'Skyrim.esm'
+Invalid formID 'Skyrim.esm:040206E7' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x806' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80C' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80D' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80E' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80F' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x810' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x811' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x812' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x813' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x814' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x815' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x816' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x817' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x818' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x819' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81A' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81C' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81D' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81E' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Keyword not found: 'onehandsword' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'twohandsword' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'onehandaxe' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'twohandaxe' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'dagger' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Invalid weapon identifier 'Explosion' in weapons filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Containers.json
+Keyword not found: '_SOL_BreakThis' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Throwables.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Throwables.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Total rules loaded: 474
+Game loaded – re‑loading rules
+Mod 'ccBGSSSE001-Fish.esm' not found in load order
+Invalid formID 'ccBGSSSE001-Fish.esm:0000089B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Form 0x0206E7 not found in mod 'Skyrim.esm'
+Invalid formID 'Skyrim.esm:040206E7' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x806' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80C' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80D' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80E' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80F' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x810' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x811' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x812' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x813' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x814' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x815' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x816' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x817' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x818' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x819' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81A' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81C' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81D' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81E' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Keyword not found: 'onehandsword' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'twohandsword' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'onehandaxe' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'twohandaxe' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'dagger' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Invalid weapon identifier 'Explosion' in weapons filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Containers.json
+Keyword not found: '_SOL_BreakThis' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Throwables.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Throwables.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Total rules loaded: 474
+Game loaded – re‑loading rules
+Mod 'ccBGSSSE001-Fish.esm' not found in load order
+Invalid formID 'ccBGSSSE001-Fish.esm:0000089B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Form 0x0206E7 not found in mod 'Skyrim.esm'
+Invalid formID 'Skyrim.esm:040206E7' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Cooking with Fire.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x806' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80C' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80D' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80E' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x80F' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x810' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x811' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x812' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x813' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x814' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x815' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x816' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x817' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x818' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x819' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81A' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81B' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81C' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81D' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Mod 'Dynamic Things Alternative.esp' not found in load order
+Invalid formID 'Dynamic Things Alternative.esp:0x81E' in formids filter of Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\Emergency Firewood DTA Patch-OIF.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Keyword not found: 'onehandsword' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'twohandsword' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'onehandaxe' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'twohandaxe' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Keyword not found: 'dagger' in weaponskeywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Books.json
+Invalid weapon identifier 'Explosion' in weapons filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Containers.json
+Keyword not found: '_SOL_BreakThis' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Keyword not found: '_SOL_DebrisItem_Ash' in keywords filter of Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Core.json
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Throwables.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Skipping rule in Data/SKSE/Plugins/ObjectImpactFramework\SIMP_Throwables.json: no valid object identifiers (formTypes, formIDs, editorIDs, formLists, or keywords)
+Total rules loaded: 474

@@ -1,0 +1,46 @@
+[2026-12-23 20:06:14] [info] Ricochet Framework v1.1.2.0 by Seb263 : Loaded - Game version : 1.4.15.0
+[2026-12-23 20:06:14] [info] Successfully registered MessageHandler listener.
+[2026-12-23 20:06:14] [info] Successfully registered Papyrus functions.
+[2026-12-23 20:09:18] [info] Loading Plugins Forms Data...
+[2026-12-23 20:09:18] [info] Loading Plugins Forms Data: DONE
+[2026-12-23 20:09:18] [info] Scaning Arrow Recovery Perks...
+[2026-12-23 20:09:18] [info] Scaning Arrow Recovery Perks: DONE
+[2026-12-23 20:09:27] [info] Loading JSON files (synchronous)...
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\DaedricArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\DragonboneArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\DraugrArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\DwarvenArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\DwarvenBolt.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\EbonyArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\ElvenArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\FalmerArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\ForswornArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\GlassArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\IronArrow.json"
+[2026-12-23 20:09:27] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\NordHeroArrow.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\NordicArrow.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\OrcishArrow.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\RieklingSpear.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\StalhrimArrow.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\SteelArrow.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Arrows\SteelBolt.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\Base.json"
+[2026-12-23 20:09:28] [info] Parsing JSON Data In "Data\SKSE\RicochetFramework\BrokenFeathers\FractureExclusion.json"
+[2026-12-23 20:09:28] [info] Processing Ammo Mapping...
+[2026-12-23 20:09:28] [info] Processing Ammo Mapping: DONE (found 18 entries)
+[2026-12-23 20:09:28] [info] Processing Fracture Mapping...
+[2026-12-23 20:09:28] [info] Processing Fracture Mapping: DONE (found 22 entries)
+[2026-12-23 20:09:28] [info] Loading JSON files (synchronous): DONE after 0.0850461 seconds
+[2026-12-23 20:09:44] [info] ProcessProjectileHit hooked at address: 0x7FF75B33D940
+[2026-12-23 20:09:44] [info] Initialize Process Runtime Forms...
+[2026-12-23 20:09:44] [info] Initialize Process Runtime Forms: DONE
+[2026-12-23 20:09:45] [info] Applying Game Settings...
+[2026-12-23 20:09:45] [info] Applying Game Settings: DONE
+[2026-12-23 20:09:45] [info] Collecting Generated Projectiles...
+[2026-12-23 20:09:45] [info] Collecting Generated Projectiles: DONE
+[2026-12-23 20:09:45] [info] Processing trimmed log-mean arrow speed...
+[2026-12-23 20:09:45] [info] Processing trimmed log-mean arrow speed: DONE (5686.2114 from 18 projectiles)
+[2026-12-23 20:09:45] [info] Applying benchKeyword changes...
+[2026-12-23 20:09:45] [info] Applying benchKeyword changes: DONE
+[2026-12-23 20:09:45] [info] Adding low-velocity bounce & fracture mapping...
+[2026-12-23 20:09:45] [info] Adding low-velocity bounce & fracture mapping: DONE

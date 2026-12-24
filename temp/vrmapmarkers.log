@@ -1,0 +1,45 @@
+[2026-12-23 20:09:26.628] [log] [debug] [Trampoline.cpp:114] Default Trampoline => 0B / 128B (00.00%)
+[2026-12-23 20:09:26.629] [log] [debug] [Trampoline.cpp:114] Default Trampoline => 97B / 128B (75.78%)
+[2026-12-23 20:09:26.629] [log] [debug] [Trampoline.cpp:114] Default Trampoline => 111B / 128B (86.72%)
+[2026-12-23 20:09:26.629] [log] [trace] [hooks.cpp:75] Quest Update hook complete
+[2026-12-23 20:09:26.630] [log] [trace] [main_plugin.cpp:38] NavigateVR ESP index: c7
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] bDebugLog : 1
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] iBorderStyle : 0
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] iPlayerStyle : 0
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] iCustomStyle : 0
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] iShowSymbol : 1
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] iShowPlayer : 0
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] iShowCustom : 1
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] fBorderScale : 1.5
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] fSymbolScale : 1.5
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] fRegionalScale : 1.5
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] fPlayerScale : 1.5
+[2026-12-23 20:09:26.630] [log] [trace] [settings.cpp:58] fBrightness : 0
+[2026-12-23 20:09:26.630] [log] [trace] [art_addon.cpp:171] base art object Effects\TrailerFX\TFX01.nif
+[2026-12-23 20:09:26.630] [log] [trace] [mapmarker.cpp:313] No map equipped
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] bDebugLog : 1
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] iBorderStyle : 0
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] iPlayerStyle : 0
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] iCustomStyle : 0
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] iShowSymbol : 1
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] iShowPlayer : 0
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] iShowCustom : 1
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] fBorderScale : 1.5
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] fSymbolScale : 1.5
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] fRegionalScale : 1.5
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] fPlayerScale : 1.5
+[2026-12-23 20:09:44.842] [log] [trace] [settings.cpp:58] fBrightness : 0
+[2026-12-23 20:09:44.842] [log] [trace] [mapmarker.cpp:313] No map equipped
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] bDebugLog : 1
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] iBorderStyle : 1
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] iPlayerStyle : 1
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] iCustomStyle : 3
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] iShowSymbol : 2
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] iShowPlayer : 0
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] iShowCustom : 1
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] fBorderScale : 1.7
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] fSymbolScale : 1.5
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] fRegionalScale : 1.3000001
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] fPlayerScale : 1
+[2026-12-23 20:09:56.110] [log] [trace] [settings.cpp:58] fBrightness : 0
+[2026-12-23 20:09:56.110] [log] [trace] [mapmarker.cpp:313] No map equipped

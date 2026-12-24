@@ -1,0 +1,9 @@
+[20:06:13.245] [27864] [I] LumaUtil v1-7-0-0
+[20:06:13.245] [27864] [I] Game version : 1-4-15-1
+[20:06:13.245] [27864] [I] Installed InitCell Hook
+[20:06:13.245] [27864] [I] Installed InitImagespace Hook
+[20:06:13.245] [27864] [I] Installed InitREFR Hook
+[20:06:13.245] [27864] [I] Installed InitTempl Hook
+[20:06:13.245] [27864] [I] Installed InitLGHT Hook
+[20:06:13.245] [27864] [I] Installed InitWorldspace Hook
+[20:06:13.245] [27864] [I] Installed CellChange Hook

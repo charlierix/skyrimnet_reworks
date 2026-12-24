@@ -1,0 +1,6 @@
+[20:06:14:759] RecursionFPSFix v1.1.0
+[20:06:14:762] StackFrameOverFlow hooked at address 7ff75be4180f
+[20:06:14:762] StackFrameOverFlow hooked at offset 128180f
+[20:06:14:762] StackFrameOverFlowLog hooked at address 7ff75be420f3
+[20:06:14:762] StackFrameOverFlowLog hooked at offset 12820f3
+[20:06:14:762] Loaded Plugin

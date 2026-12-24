@@ -1,0 +1,11 @@
+[2026-12-23 20:06:13.052] [info] Configuration loaded: enabled=true, grip harvest=false, mode=0, harvest haptics=true, grab-area haptics=true, live-insect pull-apart=true, harvest haptic strength=0.75, grab-area haptic strength=0.18, pull-harvest distance=18, short-pull distance=9, live-insect second-hand reach=18, live-insect pull distance=20, object grab padding=10, hide harvest prompt=false, moreHUD wrist info=false, grip decision=2 frames, grab-area poll=4 frames, award capture=30 frames, grab retry=180 frames
+[2026-12-23 20:06:13.052] [info] Raw physical grip callbacks registered ahead of HIGGS with a post-HIGGS Skyrim combat-input filter
+[2026-12-23 20:06:13.052] [info] Immersive Harvesting 1.5.21 loaded
+[2026-12-23 20:06:20.492] [info] Connected to HIGGS build 1101000
+[2026-12-23 20:06:20.492] [info] Registered the throttled HIGGS grab-area haptic callback
+[2026-12-23 20:06:20.495] [error] VR Climbing compatibility found 0 supported grip call sites in VRClimbing.dll (timestamp 69654C49); expected exactly one. The patch was not applied
+[2026-12-23 20:07:49.765] [info] Registered Immersive Harvesting MCM Papyrus functions
+[2026-12-23 20:08:54.107] [info] Resolved 19 built-in and 0 custom scripted harvest mappings (0 overridden, 0 rejected)
+[2026-12-23 20:08:54.107] [info] Prepared cached harvest classifications and frequently used fish forms
+[2026-12-23 20:08:54.107] [info] Player harvest-award interception installed
+[2026-12-23 20:08:54.107] [info] Runtime harvest-prompt control installed for flora, trees, and supported scripted activators

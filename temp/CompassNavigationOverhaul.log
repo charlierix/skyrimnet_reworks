@@ -1,0 +1,9 @@
+[20:06:12.479] [27864] [I] CompassNavigationOverhaul v2-9-9-0
+[20:06:12.479] [27864] [I] Successfully loaded!
+[20:06:16.643] [27864] [I] Successfully registered for Infinity UI messages!
+[20:06:16.644] [27864] [I] Loaded Data\MCM\Config\Compass Navigation Overhaul VR\settings.ini
+[20:06:16.649] [27864] [I] Loaded Data\SKSE\Plugins\CompassNavigationOverhaul.ini
+[20:06:16.650] [27864] [W] Failed to obtain NND API
+[20:08:49.986] [19628] [I] INI hot-reload enabled: edit Data\SKSE\Plugins\CompassNavigationOverhaul.ini then open and close any menu to apply
+[20:09:26.844] [27864] [I] Started loading HUD patches
+[20:09:26.866] [27864] [I] Finished loading HUD patches

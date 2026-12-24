@@ -1,0 +1,4 @@
+[18:46:25.303] [2944 ] [I] MediaKeysFix v1-0-2-0
+[18:46:25.303] [2944 ] [I] Config: DisableWindowsKey='true'; BackgroundAccess='false'; DisableDeadKeys='false';
+[18:46:25.303] [2944 ] [C] Failed to find the id within the address library: 67471
+This means this script extender plugin is incompatible with the address library for this version of the game, and thus does not support it.

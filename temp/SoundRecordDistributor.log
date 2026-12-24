@@ -1,0 +1,3016 @@
+SoundRecordDistributor v1.5.3.0
+Game version : 1-4-15-1
+************MERGES************
+Failed to dispatch message to MergeMapper
+MergeMapper not detected
+
+Scanning Data\ for configs ending with _SRD.json/.jsonc/.yaml...
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Magic_ImmersiveSounds_SRD.yaml
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Regions_Base_SRD.yaml
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Regions_Extra_Interiors_SRD.yaml
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+Found plugin-specific config: Data\Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+Found plugin-specific config: Data\Regional Sounds Expansion.esp_SRD.yaml
+Found plugin-specific config: Data\Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+Found plugin-specific config: Data\Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+Found plugin-specific config: Data\Reverb Interior Sounds Expansion.esp_SRD.yaml
+Found plugin-specific config: Data\Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+Found general config: Data\TrisHeels_SRD.yaml
+Scanned configs in 197 ms
+
+Matching plugin-specific configs to loaded plugins...
+Adding config Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Audio Overhaul Skyrim.esp_Magic_ImmersiveSounds_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Audio Overhaul Skyrim.esp_Regions_Base_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Audio Overhaul Skyrim.esp_Regions_Extra_Interiors_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml for plugin Audio Overhaul Skyrim.esp
+Adding config Regional Sounds Expansion.esp_SRD.yaml for plugin Regional Sounds Expansion.esp
+Adding config Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml for plugin Reverb Interior Sounds Expansion.esp
+Adding config Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml for plugin Reverb Interior Sounds Expansion.esp
+Adding config Reverb Interior Sounds Expansion.esp_SRD.yaml for plugin Reverb Interior Sounds Expansion.esp
+Adding config Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml for plugin Reverb Interior Sounds Expansion.esp
+Plugin YAN_Mikayla_DISTR.ini is not loaded, skipping configs
+Plugin PIP_Mirae_DISTR.ini is not loaded, skipping configs
+Plugin LRZ_FrejaEyjolfsdottir_DISTR.ini is not loaded, skipping configs
+Plugin Glowing Ore Veins 300.txt is not loaded, skipping configs
+Plugin readme-improvedcombatsounds V2.2.txt is not loaded, skipping configs
+Plugin README - Unread Books Glow 2.2.0.txt is not loaded, skipping configs
+Plugin manny Status - Readme.txt is not loaded, skipping configs
+Plugin spinmewrong.txt is not loaded, skipping configs
+Plugin Unofficial Skyrim Special Edition Patch.ini is not loaded, skipping configs
+Plugin Better Tel Mithryn - readme.txt is not loaded, skipping configs
+Plugin IOR_Readme.txt is not loaded, skipping configs
+Plugin IMAGINATOR SSE - Visual Control for Skyrim.bsa is not loaded, skipping configs
+Plugin IMAGINATOR SSE - Visual Control for Skyrim - Textures.bsa is not loaded, skipping configs
+Plugin Book Covers Skyrim - Lost Library - Textures.bsa is not loaded, skipping configs
+Plugin Inigo.bsl is not loaded, skipping configs
+Plugin Weather of World.ini is not loaded, skipping configs
+Plugin RSChildren - Textures.bsa is not loaded, skipping configs
+Plugin Book Covers Skyrim - Textures.bsa is not loaded, skipping configs
+Plugin File Collisions.txt is not loaded, skipping configs
+Plugin UIExtensions.bsa is not loaded, skipping configs
+Plugin SkyrimFalloutVRConfigurationTool.exe is not loaded, skipping configs
+Plugin UHDAP - MusicHQ.bsa is not loaded, skipping configs
+Plugin UHDAP - en1.bsa is not loaded, skipping configs
+Plugin UHDAP - en4.bsa is not loaded, skipping configs
+Plugin UHDAP - en3.bsa is not loaded, skipping configs
+Plugin UHDAP - en2.bsa is not loaded, skipping configs
+Plugin UHDAP - en0.bsa is not loaded, skipping configs
+Plugin Unofficial Skyrim Special Edition Patch.modgroups is not loaded, skipping configs
+Plugin GKBWavesReborn - Textures.bsa is not loaded, skipping configs
+Plugin UnreadBooksGlow.bsa is not loaded, skipping configs
+Plugin Morning Fogs SSE.bsa is not loaded, skipping configs
+Plugin Readme - PapyrusUtilSE.txt is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.ini is not loaded, skipping configs
+Plugin manny_Status.bsa is not loaded, skipping configs
+Plugin trade & barter.bsa is not loaded, skipping configs
+Plugin SkyrimSewers - Textures.bsa is not loaded, skipping configs
+Plugin Kireina SSE.bsa is not loaded, skipping configs
+Plugin DBM_RSChildren_Patch.bsa is not loaded, skipping configs
+Plugin LegacyoftheDragonborn.modgroups is not loaded, skipping configs
+Plugin GuidingLight.modgroups is not loaded, skipping configs
+Plugin AOS_ISC_Integration.modgroups is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.modgroups is not loaded, skipping configs
+Plugin SkyrimSE.code-workspace is not loaded, skipping configs
+Plugin BluePalaceTerrace - Textures.bsa is not loaded, skipping configs
+Plugin skyrimse.ppj is not loaded, skipping configs
+Plugin High Poly Head.bsa is not loaded, skipping configs
+Plugin Credits.txt is not loaded, skipping configs
+Plugin GuidingLight.bsa is not loaded, skipping configs
+Plugin WhiterunDefenses - Textures.bsa is not loaded, skipping configs
+Plugin Footprints.txt is not loaded, skipping configs
+Plugin Footprints.bsa is not loaded, skipping configs
+Plugin WindhelmSSE - Textures.bsa is not loaded, skipping configs
+Plugin SurWR - Textures.bsa is not loaded, skipping configs
+Plugin about.txt is not loaded, skipping configs
+Plugin Stendarr Rising - Textures.bsa is not loaded, skipping configs
+Plugin NVICO - Townies - Textures.bsa is not loaded, skipping configs
+Plugin NVICO - Bandits - Textures.bsa is not loaded, skipping configs
+Plugin Unofficial Skyrim Special Edition Patch - Textures.bsa is not loaded, skipping configs
+Plugin NVICO - Townies.bsa is not loaded, skipping configs
+Plugin NVICO - Bandits.bsa is not loaded, skipping configs
+Plugin New Guard Recruits.bsa is not loaded, skipping configs
+Plugin RiftenExtension - Textures.bsa is not loaded, skipping configs
+Plugin Eli_Skaal Village Overhaul - Textures.bsa is not loaded, skipping configs
+Plugin DirtandBlood__DISTR.ini is not loaded, skipping configs
+Plugin RaceMenu Undress.bsa is not loaded, skipping configs
+Plugin Reich Corigate.bsa is not loaded, skipping configs
+Plugin JK's New Gnisis Cornerclub - Textures.bsa is not loaded, skipping configs
+Plugin Dunpar Wall.bsa is not loaded, skipping configs
+Plugin Lainalten.bsa is not loaded, skipping configs
+Plugin SurWR.modgroups is not loaded, skipping configs
+Plugin Paintings for Cities.bsa is not loaded, skipping configs
+Plugin Paintings for Cities - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for the Temple of Mara.bsa is not loaded, skipping configs
+Plugin Paintings for the Temple of Mara - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for the College of Winterhold.bsa is not loaded, skipping configs
+Plugin Paintings for the College of Winterhold - Textures.bsa is not loaded, skipping configs
+Plugin JK's Haelga's Bunkhouse.bsa is not loaded, skipping configs
+Plugin GG's Thieves Guild Headquarters - Textures.bsa is not loaded, skipping configs
+Plugin seasons.txt is not loaded, skipping configs
+Plugin Paintings for the Dawnstar Sanctuary.bsa is not loaded, skipping configs
+Plugin Paintings for the Dawnstar Sanctuary - Textures.bsa is not loaded, skipping configs
+Plugin The Great City of Morthal.modgroups is not loaded, skipping configs
+Plugin BlendedShrooms_SWAP.ini is not loaded, skipping configs
+Plugin AHZmoreHUD.bsa is not loaded, skipping configs
+Plugin The Great City of Dragon Bridge.modgroups is not loaded, skipping configs
+Plugin AHZmoreHUDInventory.bsa is not loaded, skipping configs
+Plugin The Great City of Rorikstead.modgroups is not loaded, skipping configs
+Plugin atlas map markers - textures.bsa is not loaded, skipping configs
+Plugin skyhavenexteriorwalkway01.nif is not loaded, skipping configs
+Plugin The Great Town of Shor's Stone.modgroups is not loaded, skipping configs
+Plugin The Great Village of Old Hroldan.modgroups is not loaded, skipping configs
+Plugin Astral.bsa is not loaded, skipping configs
+Plugin JK's The Bards College - Textures.bsa is not loaded, skipping configs
+Plugin GKBWavesReborn.bsa is not loaded, skipping configs
+Plugin ksa_viridianknight_KID.ini is not loaded, skipping configs
+Plugin Relationship Dialogue Overhaul.bsa is not loaded, skipping configs
+Plugin CovenPlagueSpells_DISTR.ini is not loaded, skipping configs
+Plugin Vibrant weapons EAE - Textures.bsa is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.txt is not loaded, skipping configs
+Plugin 3DNPC.bsa is not loaded, skipping configs
+Plugin 3DNPC1.bsa is not loaded, skipping configs
+Plugin 3DNPC - Textures.bsa is not loaded, skipping configs
+Plugin DynamicAnimalVariantsPlus.bsl is not loaded, skipping configs
+Plugin DynamicAnimalVariantsPlus.bsa is not loaded, skipping configs
+Plugin DBM_Wyrmstooth_Patch.bsa is not loaded, skipping configs
+Plugin AnotherOakwood.bsa is not loaded, skipping configs
+Plugin Use Those Blankets_DISTR.ini is not loaded, skipping configs
+Plugin Conduit.bsa is not loaded, skipping configs
+Plugin Conduit - Textures.bsa is not loaded, skipping configs
+Plugin Stonehills.bsa is not loaded, skipping configs
+Plugin better lotd gate_SWAP.ini is not loaded, skipping configs
+Plugin NPCs_Wear_Amulets_Of_Mara_DISTR.ini is not loaded, skipping configs
+Plugin Missives - The Witcher Board HD - Readme.txt is not loaded, skipping configs
+Plugin Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml is not loaded, skipping configs
+Plugin Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Regions_Extra_Interiors_SRD.yaml is not loaded, skipping configs
+Plugin Solitude Docks.modgroups is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Magic_ImmersiveSounds_SRD.yaml is not loaded, skipping configs
+Plugin Reverb Interior Sounds Expansion.esp_SRD.yaml is not loaded, skipping configs
+Plugin Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml is not loaded, skipping configs
+Plugin LegacyoftheDragonborn - Textures.bsa is not loaded, skipping configs
+Plugin BloodmoonNPC_DISTR.ini is not loaded, skipping configs
+Plugin SunAffectsNPCVampires_DISTR.ini is not loaded, skipping configs
+Plugin LunarisNPC_DISTR.ini is not loaded, skipping configs
+Plugin LunarisForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin ForcefulTongue.bsa is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.esp_Regions_Base_SRD.yaml is not loaded, skipping configs
+Plugin StellarisNPC_DISTR.ini is not loaded, skipping configs
+Plugin VulcanoNPC_DISTR.ini is not loaded, skipping configs
+Plugin Patch Notes.txt is not loaded, skipping configs
+Plugin StormCalling.bsa is not loaded, skipping configs
+Plugin ArclightNPC_DISTR.ini is not loaded, skipping configs
+Plugin Hvislharan.bsa is not loaded, skipping configs
+Plugin New Weynon.bsa is not loaded, skipping configs
+Plugin Greymoor.bsa is not loaded, skipping configs
+Plugin Granite Hill.bsa is not loaded, skipping configs
+Plugin Sunthgat.bsa is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.bsl is not loaded, skipping configs
+Plugin Audio Overhaul Skyrim.bsa is not loaded, skipping configs
+Plugin Mundus.bsa is not loaded, skipping configs
+Plugin JK's College of Winterhold - Textures.bsa is not loaded, skipping configs
+Plugin AdamantBard_DISTR.ini is not loaded, skipping configs
+Plugin Neugrad.bsa is not loaded, skipping configs
+Plugin DragonsUseThuum.ini is not loaded, skipping configs
+Plugin Ghostlight.ini is not loaded, skipping configs
+Plugin Unique NVFH - Non Snowy Regions - Falkreath_SWAP.ini is not loaded, skipping configs
+Plugin Unique NVFH - Non Snowy Regions - Whiterun_SWAP.ini is not loaded, skipping configs
+Plugin Unique NVFH - Non Snowy Regions - Eastmarch_SWAP.ini is not loaded, skipping configs
+Plugin Unique NVFH - Non Snowy Regions - Rift_SWAP.ini is not loaded, skipping configs
+Plugin Unique NVFH - Falkreath - Walkways_WIN.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_WTHR_FLM.ini is not loaded, skipping configs
+Plugin Adamant.bsa is not loaded, skipping configs
+Plugin SmallerGobletsCupsJugs_SWAP.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_LCTN_KID.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_CELL_FLM.ini is not loaded, skipping configs
+Plugin Diverse_Candles_BOS_SWAP.ini is not loaded, skipping configs
+Plugin Amol Village.bsa is not loaded, skipping configs
+Plugin Unique NVFH - Snowy Regions - Hjaalmarch_SWAP.ini is not loaded, skipping configs
+Plugin Unique NVFH - Snowy Regions - Winterhold_SWAP.ini is not loaded, skipping configs
+Plugin Unique NVFH - Snowy Regions - Pale_SWAP.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_AMMO_FLM.ini is not loaded, skipping configs
+Plugin Footprints_KID.ini is not loaded, skipping configs
+Plugin AAB_KW-OCF_Inventory-SkyrimsGotTalent_KID.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_DOOR_FLM.ini is not loaded, skipping configs
+Plugin Diverse Glowing Mushroom by Mari_SWAP.ini is not loaded, skipping configs
+Plugin NUDE for DLL_DISTR.ini is not loaded, skipping configs
+Plugin Diverse Birds Nests_SWAP.ini is not loaded, skipping configs
+Plugin NaturaLoot_DISTR.ini is not loaded, skipping configs
+Plugin LunarisLoot_DISTR.ini is not loaded, skipping configs
+Plugin BloodmoonLoot_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_hjaalmarch_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_haafingar_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_falkreath_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_winterhold_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_whiterun_DISTR.ini is not loaded, skipping configs
+Plugin Apothecary_DISTR.ini is not loaded, skipping configs
+Plugin Thaumaturgy_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_volkihar_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_the_rift_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_dawnguard_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_dragonborn_DISTR.ini is not loaded, skipping configs
+Plugin StellarisLoot_DISTR.ini is not loaded, skipping configs
+Plugin BloodmoonSerana_DISTR.ini is not loaded, skipping configs
+Plugin BloodmoonForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin NaturaNPC_DISTR.ini is not loaded, skipping configs
+Plugin VulcanoForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin VulcanoLoot_DISTR.ini is not loaded, skipping configs
+Plugin ArclightForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin ArclightLoot_DISTR.ini is not loaded, skipping configs
+Plugin DesecrationLoot_DISTR.ini is not loaded, skipping configs
+Plugin DesecrationForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin NaturaForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin StellarisForNPCs_DISTR.ini is not loaded, skipping configs
+Plugin LICENSE.SKSE64.txt is not loaded, skipping configs
+Plugin LICENSE.detours.txt is not loaded, skipping configs
+Plugin rmb_kw_9_region_beyond_skyrim_DISTR.ini is not loaded, skipping configs
+Plugin Arclight - Textures.bsa is not loaded, skipping configs
+Plugin Natura - Textures.bsa is not loaded, skipping configs
+Plugin Stellaris.bsa is not loaded, skipping configs
+Plugin Stellaris - Textures.bsa is not loaded, skipping configs
+Plugin Vulcano - Textures.bsa is not loaded, skipping configs
+Plugin DesecrationNPC_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_eastmarch_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_eastmarch_capitalwindhelm_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_solitude_enhanced_docks_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_solitude_enhanced_DISTR.ini is not loaded, skipping configs
+Plugin Diverse Firewood Piles_SWAP.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_pale_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_8_region_reach_DISTR.ini is not loaded, skipping configs
+Plugin Fencing navigation 1.2.png is not loaded, skipping configs
+Plugin rmb_kw_9_region_cities_of_the_north_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_the_great_cities_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_3_forsworn_classes_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_2_combat_styles_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_3_classes_DISTR.ini is not loaded, skipping configs
+Plugin Lunaris.bsa is not loaded, skipping configs
+Plugin Adamant_T&B_Patch Notes.txt is not loaded, skipping configs
+Plugin ModernShoesPack_CID.ini is not loaded, skipping configs
+Plugin Catch of the Day_SWAP.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_MSTT_FLM.ini is not loaded, skipping configs
+Plugin Desecration.bsa is not loaded, skipping configs
+Plugin Stones of Solitude - Blue Palace Terrace_SWAP.ini is not loaded, skipping configs
+Plugin SGT_DESC.ini is not loaded, skipping configs
+Plugin Thaumaturgy.bsa is not loaded, skipping configs
+Plugin BAC_FL-OCF_EXPL_FLM.ini is not loaded, skipping configs
+Plugin Extended Guard Dialogue.csv is not loaded, skipping configs
+Plugin AdamantBard.bsa is not loaded, skipping configs
+Plugin Pilgrim_DISTR.ini is not loaded, skipping configs
+Plugin Paraphernalia - VR Dragon Ride.ini is not loaded, skipping configs
+Plugin TheGiftOfSaturalia_DESC.ini is not loaded, skipping configs
+Plugin IOSS_DISTR.ini is not loaded, skipping configs
+Plugin IOSSExcluded_DISTR.ini is not loaded, skipping configs
+Plugin Sword Fern 06 Remover - Base Object Swapper_SWAP.ini is not loaded, skipping configs
+Plugin Ghostlight.bsa is not loaded, skipping configs
+Plugin IceBloomNightmare.bsa is not loaded, skipping configs
+Plugin Bloodmoon.bsa is not loaded, skipping configs
+Plugin rmb_z_forsworn_variety_pack_DISTR.ini is not loaded, skipping configs
+Plugin Turn of the Seasons_SWAP.ini is not loaded, skipping configs
+Plugin rmb_kw_1_jobs_DISTR.ini is not loaded, skipping configs
+Plugin Vibrant weapons EAE_KID.ini is not loaded, skipping configs
+Plugin Vibrant weapons EAE.bsa is not loaded, skipping configs
+Plugin Violets navigation 1.5.png is not loaded, skipping configs
+Plugin AnimatedShips SolitudeDocksUpdated BOS_SWAP.ini is not loaded, skipping configs
+Plugin AnimatedShips CWE BOS_SWAP.ini is not loaded, skipping configs
+Plugin Diverse Fences_SWAP.ini is not loaded, skipping configs
+Plugin Extended Bandit Dialogue.csv is not loaded, skipping configs
+Plugin Diverse Missives Boards_SWAP.ini is not loaded, skipping configs
+Plugin AnimatedShips TGCoS BOS_SWAP.ini is not loaded, skipping configs
+Plugin Z AnimatedShips LessShips BOS_SWAP.ini is not loaded, skipping configs
+Plugin Extended Guard Dialogue.bsa is not loaded, skipping configs
+Plugin Capital Windhelm Expansion Lite_SWAP.ini is not loaded, skipping configs
+Plugin SmallerCathedral3DPlants_SWAP.ini is not loaded, skipping configs
+Plugin Ivy Replacer BOS_SWAP.ini is not loaded, skipping configs
+Plugin Unmarked Locations Pack AIO - Oakwood Patch BOS_SWAP.ini is not loaded, skipping configs
+Plugin Unmarked Locations Pack AIO - Custom Ruins in Soul Cairn Patch BOS_SWAP.ini is not loaded, skipping configs
+Plugin Lux - Resources - Textures.bsa is not loaded, skipping configs
+Plugin Unaggressive Dragon Priests Fix_DISTR.ini is not loaded, skipping configs
+Plugin evgnnsmp_carriages_DISTR.ini is not loaded, skipping configs
+Plugin evgnnsmp_CWpacks_DISTR.ini is not loaded, skipping configs
+Plugin evgnnsmp_packswlight_DISTR.ini is not loaded, skipping configs
+Plugin evgnnsmp_satchels_DISTR.ini is not loaded, skipping configs
+Plugin sole purpose 1.2 navigation.png is not loaded, skipping configs
+Plugin Solitude Braziers_SNOW.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_WRLD_FLM.ini is not loaded, skipping configs
+Plugin Vanilla hair remake SMP NPCs.bsa is not loaded, skipping configs
+Plugin Khajiit Has Tents-Animated_SWAP.ini is not loaded, skipping configs
+Plugin evgnnsmp_radiantthieves_DISTR.ini is not loaded, skipping configs
+Plugin Wyrmstooth - Textures.bsa is not loaded, skipping configs
+Plugin SolitudeThroneFix_BOS_SWAP.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_AMMO_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_FLOR_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_FURN_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_INGR_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_KEYM_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_MISC_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_Material_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_SCRL_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_SLGM_KID.ini is not loaded, skipping configs
+Plugin BAB_FL-OCF_Collections_FLM.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_CONT_FLM.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_HAZD_FLM.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_LIGH_FLM.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_STAT_FLM.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_TREE_FLM.ini is not loaded, skipping configs
+Plugin vrmapmarkers.bsa is not loaded, skipping configs
+Plugin Paintings for Jorrvaskr.bsa is not loaded, skipping configs
+Plugin Paintings for Jorrvaskr - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for the Temple of Dibella - Textures.bsa is not loaded, skipping configs
+Plugin Nightgate Inn Revived - Textures.bsa is not loaded, skipping configs
+Plugin opencv_videoio_ffmpeg4100_64.dll is not loaded, skipping configs
+Plugin Paintings for the Thieves Guild.bsa is not loaded, skipping configs
+Plugin Paintings for the Thieves Guild - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for Dragonsreach.bsa is not loaded, skipping configs
+Plugin Paintings for Dragonsreach - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for Mistveil Keep.bsa is not loaded, skipping configs
+Plugin Paintings for Mistveil Keep - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for the Palace of Kings.bsa is not loaded, skipping configs
+Plugin Paintings for the Palace of Kings - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for Player Homes - Textures.bsa is not loaded, skipping configs
+Plugin BluePalaceTerrace.modgroups is not loaded, skipping configs
+Plugin Aetherius_DISTR.ini is not loaded, skipping configs
+Plugin Aetherius.bsa is not loaded, skipping configs
+Plugin BladeAndBlunt.bsa is not loaded, skipping configs
+Plugin QRR - MihailCrowRaven Patch BOS_SWAP.ini is not loaded, skipping configs
+Plugin Paintings for the Bards College.bsa is not loaded, skipping configs
+Plugin Paintings for the Bards College - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for the Blue Palace - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for shops and misc.bsa is not loaded, skipping configs
+Plugin Paintings for shops and misc - Textures.bsa is not loaded, skipping configs
+Plugin Paintings for npc houses.bsa is not loaded, skipping configs
+Plugin Paintings for npc houses - Textures.bsa is not loaded, skipping configs
+Plugin WizardingTraversal.bsa is not loaded, skipping configs
+Plugin ThrowStuff_KID.ini is not loaded, skipping configs
+Plugin WAVY Waterfalls Effect.ini is not loaded, skipping configs
+Plugin Seasonal Variations - Ryn's_SWAP.ini is not loaded, skipping configs
+Plugin JK's Sky Haven Temple.bsa is not loaded, skipping configs
+Plugin Sonders_Keyword_Distribution_SPID_DISTR.ini is not loaded, skipping configs
+Plugin Turn of the Seasons - Textures.bsa is not loaded, skipping configs
+Plugin LockVariations_LID.ini is not loaded, skipping configs
+Plugin Paintings for inns - Textures.bsa is not loaded, skipping configs
+Plugin [ELLE] Elven Assasin - Textures.bsa is not loaded, skipping configs
+Plugin Solitude Braziers_SWAP.ini is not loaded, skipping configs
+Plugin Unmarked Locations Pack AIO - JK's Sinderion Lab Patch BOS_SWAP.ini is not loaded, skipping configs
+Plugin Monk and Priest Robes Variations - Textures.bsa is not loaded, skipping configs
+Plugin Fortified Morthal - Textures.bsa is not loaded, skipping configs
+Plugin RiftenExtensionNorth - Textures.bsa is not loaded, skipping configs
+Plugin Package.txt is not loaded, skipping configs
+Plugin OA3PP LICENSE.TXT is not loaded, skipping configs
+Plugin LotD-3DNPC_FLM.ini is not loaded, skipping configs
+Plugin [ELLE] Roca - Textures.bsa is not loaded, skipping configs
+Plugin Unmarked Locations Pack AIO - NOTWL3 Patch BOS_SWAP.ini is not loaded, skipping configs
+Plugin Capital Whiterun Expansion Lite_SWAP.ini is not loaded, skipping configs
+Plugin HQ Ivy for Riverwood Gate_SWAP.ini is not loaded, skipping configs
+Plugin BIRDS.bsa is not loaded, skipping configs
+Plugin RSChildrenImmersiveClothing_DISTR.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_ACTI_KID.ini is not loaded, skipping configs
+Plugin AAA_KW-OCF_Data_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_RACE_KID.ini is not loaded, skipping configs
+Plugin ABB_KW-OCF_Inventory_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_SPEL_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_MGEF_KID.ini is not loaded, skipping configs
+Plugin BAA_FL-OCF_Filters_FLM.ini is not loaded, skipping configs
+Plugin ABB_KW-OCF_NPC_DISTR.ini is not loaded, skipping configs
+Plugin BAC_FL-OCF_PROJ_FLM.ini is not loaded, skipping configs
+Plugin Diverse Downed Logs BOS_SWAP.ini is not loaded, skipping configs
+Plugin Fortified ramp to the Castle Dour - Textures.bsa is not loaded, skipping configs
+Plugin Skyfalls BP Courtyard - Textures.bsa is not loaded, skipping configs
+Plugin Ryn's Alchemists Shack.modgroups is not loaded, skipping configs
+Plugin Ryn's Ustengrav.modgroups is not loaded, skipping configs
+Plugin NPC Spell Variance - Plague - Poison Spells_KID.ini is not loaded, skipping configs
+Plugin Extended Guard Dialogue Readme.txt is not loaded, skipping configs
+Plugin NSV - Abyssal Tides_KID.ini is not loaded, skipping configs
+Plugin NSV - Dark Hierophant_KID.ini is not loaded, skipping configs
+Plugin NSV - Wizarding Traversal_KID.ini is not loaded, skipping configs
+Plugin NSV - Holy Templar_KID.ini is not loaded, skipping configs
+Plugin NSV - Astral 2_KID.ini is not loaded, skipping configs
+Plugin OpenCvSharpExtern.dll is not loaded, skipping configs
+Plugin NSV - Storm Calling 2_KID.ini is not loaded, skipping configs
+Plugin NSV - Frostbitten Dreams_KID.ini is not loaded, skipping configs
+Plugin evgnnsmp_BLANK_DISTR.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - BloodMoon_KID.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - Lunaris_KID.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - Natura_KID.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - Stellaris_KID.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - Vulcano_KID.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - Arclight_KID.ini is not loaded, skipping configs
+Plugin NPC Spell Variance - Desecration_KID.ini is not loaded, skipping configs
+Plugin ReadmeChangelog.txt is not loaded, skipping configs
+Plugin EnchantmentArtExtender.bsa is not loaded, skipping configs
+Plugin Diverse Farmhouse Chimneys_SWAP.ini is not loaded, skipping configs
+Plugin 1daemien_divintegrationRS.bsa is not loaded, skipping configs
+Plugin 1daemien_divintegrationRS - Textures.bsa is not loaded, skipping configs
+Plugin Diverse Henges_SWAP.ini is not loaded, skipping configs
+Plugin Iggath.bsa is not loaded, skipping configs
+Plugin flower mod_SWAP.ini is not loaded, skipping configs
+Plugin DnB_DESC.ini is not loaded, skipping configs
+Plugin Resources - The Great Cities - Textures.bsa is not loaded, skipping configs
+Plugin rmb_kw_9_region_temperatures_DISTR.ini is not loaded, skipping configs
+Plugin Azurite III - HDR.ini is not loaded, skipping configs
+Plugin atlas map markers.bsa is not loaded, skipping configs
+Plugin rmb_kw_1_core_skip_followers_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_0_core_DISTR.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_ARMO_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_WEAP_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_ALCH_KID.ini is not loaded, skipping configs
+Plugin ABA_KW-OCF_BOOK_KID.ini is not loaded, skipping configs
+Plugin Gates of Riverwood.bsa is not loaded, skipping configs
+Plugin Shouts of Stallholders_DISTR.ini is not loaded, skipping configs
+Plugin info.xml is not loaded, skipping configs
+Plugin Snazzy Noble Cupboards_SWAP.ini is not loaded, skipping configs
+Plugin ThronesExpanded_SWAP.ini is not loaded, skipping configs
+Plugin Snazzy Orc Dressers and End Tables_SWAP.ini is not loaded, skipping configs
+Plugin Snazzy Common Cupboards Dressers and End Tables_SWAP.ini is not loaded, skipping configs
+Plugin Snazzy Upper Cupboards Dressers and End Tables_SWAP.ini is not loaded, skipping configs
+Plugin [ELLE] Sena - Textures.bsa is not loaded, skipping configs
+Plugin Riverwood Addon_DISTR.ini is not loaded, skipping configs
+Plugin Snazzy Upper Wardrobes_SWAP.ini is not loaded, skipping configs
+Plugin Snazzy Common Wardrobes_SWAP.ini is not loaded, skipping configs
+Plugin Snazzy Noble Wardrobes_SWAP.ini is not loaded, skipping configs
+Plugin CWE Taluri fix.bsa is not loaded, skipping configs
+Plugin TextureSetList.txt is not loaded, skipping configs
+Plugin rmb_kw_9_region_arthmoors_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_1_factions_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_9_region_rural_urban_DISTR.ini is not loaded, skipping configs
+Plugin Diverse Windmill Sails_SWAP.ini is not loaded, skipping configs
+Plugin Barkeeper Clothing Variations - Textures.bsa is not loaded, skipping configs
+Plugin Fine Clothes Variations - Textures.bsa is not loaded, skipping configs
+Plugin Snazzy Interiors - Riften Show-Shod Manor_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_2_types_DISTR.ini is not loaded, skipping configs
+Plugin Miner Clothes Variations - Textures.bsa is not loaded, skipping configs
+Plugin Merchant Clothes Variations - Textures.bsa is not loaded, skipping configs
+Plugin Extended Bandit Dialogue Readme.txt is not loaded, skipping configs
+Plugin Extended Bandit Dialogue.bsa is not loaded, skipping configs
+Plugin TrisHeels_KID.ini is not loaded, skipping configs
+Plugin TrisHeels_SRD.yaml is not loaded, skipping configs
+Plugin TrisHeels.bsa is not loaded, skipping configs
+Plugin TrisHeels - Textures.bsa is not loaded, skipping configs
+Plugin Ryn's Broken Tower Redoubt.modgroups is not loaded, skipping configs
+Plugin Ryn's Anise's Cabin.modgroups is not loaded, skipping configs
+Plugin Ryn's Western Watchtower.modgroups is not loaded, skipping configs
+Plugin Ryn's Lund's Hut.modgroups is not loaded, skipping configs
+Plugin Ryn's Lost Valley Redoubt.modgroups is not loaded, skipping configs
+Plugin SeasonalWildlifeDistribution.bsa is not loaded, skipping configs
+Plugin [ELLE] Mageali - Textures.bsa is not loaded, skipping configs
+Plugin Court Wizard Robes Variations.bsa is not loaded, skipping configs
+Plugin Diverse WoodChoppingBlocks_SWAP.ini is not loaded, skipping configs
+Plugin CutWheat_KID.ini is not loaded, skipping configs
+Plugin Emergency Firewood_KID.ini is not loaded, skipping configs
+Plugin Diverse Campfires_SWAP.ini is not loaded, skipping configs
+Plugin RopeBridgesRemastered_BOS_SWAP.ini is not loaded, skipping configs
+Plugin rmb_kw_5_bandit_new_DISTR.ini is not loaded, skipping configs
+Plugin Regional Sounds Expansion.esp_SRD.yaml is not loaded, skipping configs
+Plugin flammableAlcohol_KID.ini is not loaded, skipping configs
+Plugin Lightened_JKs_ Dragonsreach_SWAP.ini is not loaded, skipping configs
+Plugin rmb_kw_1_skill_levels_DISTR.ini is not loaded, skipping configs
+Plugin zzDirtCliffs_BOS.ini is not loaded, skipping configs
+Plugin Lightened_JKs_ The_Bannered_Mare_SWAP.ini is not loaded, skipping configs
+Plugin FF7 Remake - Aeriths Red Dress.bsa is not loaded, skipping configs
+Plugin SIMP_KID.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub10_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub08_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub09_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub07_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub06_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub05_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub04_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub03_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_YellowShrub03_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_YellowShrub02_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_DeadShrubs_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_Thickets_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub01_SWAP.ini is not loaded, skipping configs
+Plugin Ryn's Lumber Mills.modgroups is not loaded, skipping configs
+Plugin DiverseShrubs_TundraShrub02_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_ReachShrub01_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_ReachBush01_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_ReachBush02_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_YellowShrub01_SWAP.ini is not loaded, skipping configs
+Plugin DiverseShrubs_ReachShrub02_SWAP.ini is not loaded, skipping configs
+Plugin JK's Septimus Signus's Outpost.bsa is not loaded, skipping configs
+Plugin MTI_KID.ini is not loaded, skipping configs
+Plugin Ryn's Mistwatch Folly.modgroups is not loaded, skipping configs
+Plugin Alchemist's Arsenal_KID.ini is not loaded, skipping configs
+Plugin CwF_Cook Breath_FLM.ini is not loaded, skipping configs
+Plugin CwF_Survival_FLM.ini is not loaded, skipping configs
+Plugin Cooking with Fire_KID.ini is not loaded, skipping configs
+Plugin BladeAndBlunt_DISTR.ini is not loaded, skipping configs
+Plugin Burnthosebooks_KID.ini is not loaded, skipping configs
+Plugin FiresHurtOIFEmberXD_FLM.ini is not loaded, skipping configs
+Plugin FiresHurtOIF_FLM.ini is not loaded, skipping configs
+Plugin Dismembering Framework.bsa is not loaded, skipping configs
+Plugin IcyFixes_SWAP.ini is not loaded, skipping configs
+Plugin WyrmstoothReadme.txt is not loaded, skipping configs
+Plugin Vanilla hair remake_Unlocked.bsa is not loaded, skipping configs
+Plugin desktop.ini is not loaded, skipping configs
+Plugin XPMSE.ini is not loaded, skipping configs
+Plugin ImmersiveWoodChoppingandMining.bsa is not loaded, skipping configs
+Plugin [ELLE] Dilirogue - Textures.bsa is not loaded, skipping configs
+Plugin Smart Talk - MCM.bsa is not loaded, skipping configs
+Plugin Next-Gen Decapitations.bsa is not loaded, skipping configs
+Plugin [ELLE] Lastriem - Textures.bsa is not loaded, skipping configs
+Plugin Lightpower.bsa is not loaded, skipping configs
+Plugin Dremora_DISTR.ini is not loaded, skipping configs
+Plugin slightly Better Kettles - Camping Kettles_SWAP.ini is not loaded, skipping configs
+Plugin Lightened_Skyrim_SWAP.ini is not loaded, skipping configs
+Plugin Markarthwindows.json is not loaded, skipping configs
+Plugin Lightened_JK's_Markarth_Outskirt_SWAP.ini is not loaded, skipping configs
+Plugin Sonders_Keyword_Distribution_KID.ini is not loaded, skipping configs
+Plugin Arboreum - Markarth.bsa is not loaded, skipping configs
+Plugin Solitude Braziers_FLM.ini is not loaded, skipping configs
+Plugin Astral_DISTR.ini is not loaded, skipping configs
+Plugin StormCalling_DISTR.ini is not loaded, skipping configs
+Plugin Extended Encounters.bsa is not loaded, skipping configs
+Plugin Extended Encounters - Textures.bsa is not loaded, skipping configs
+Plugin ChattyNPCs_DISTR.ini is not loaded, skipping configs
+Plugin NPCSpellVarience - Mysticism_KID.ini is not loaded, skipping configs
+Plugin WHBridgeRevived_BOS_SWAP.ini is not loaded, skipping configs
+Plugin RaceMenuVRPositionTweaks.ini is not loaded, skipping configs
+Plugin Shadows over Ilinalta.bsa is not loaded, skipping configs
+Plugin Lovemaking navigation 1.29.png is not loaded, skipping configs
+Plugin Azurite Weathers III.ini is not loaded, skipping configs
+Plugin Skyrim Revoiced_FLM.ini is not loaded, skipping configs
+Plugin Children of the Hist.bsa is not loaded, skipping configs
+Plugin Children of the Hist - Textures.bsa is not loaded, skipping configs
+Plugin RaceMenu.bsa is not loaded, skipping configs
+Plugin NPCs Take Cover__DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_4_outfits_bandits_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_4_outfits_requiem_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_4_outfits_modded_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_99_skip_unique_DISTR.ini is not loaded, skipping configs
+Plugin rmb_kw_4_outfits_DISTR.ini is not loaded, skipping configs
+Plugin Ryn's Karthspire.modgroups is not loaded, skipping configs
+Plugin AI Overhaul_DISTR.ini is not loaded, skipping configs
+Plugin [ELLE] Demon - Textures.bsa is not loaded, skipping configs
+Plugin Extended Encounters Readme.txt is not loaded, skipping configs
+Plugin sincerity21_Forked-AI-Overhaul-Patcher.synth is not loaded, skipping configs
+Plugin DynamicHDTOriginalWorkLicense.txt is not loaded, skipping configs
+Plugin Helios.ini is not loaded, skipping configs
+Plugin Pilgrim - Textures.bsa is not loaded, skipping configs
+Plugin ReadmeEN.txt is not loaded, skipping configs
+Plugin NPCSpellVarience - CommandedActorSpells_KID.ini is not loaded, skipping configs
+Plugin PG_YOU_CAN_DELETE_THIS_FILE.ini is not loaded, skipping configs
+Plugin NPCSpellVariance_DISTR.ini is not loaded, skipping configs
+Plugin Sanguine Symphony - Textures.bsa is not loaded, skipping configs
+Plugin Sanguine Symphony.bsa is not loaded, skipping configs
+Plugin PATCH_README.txt is not loaded, skipping configs
+Plugin build-info.txt is not loaded, skipping configs
+Plugin Ricochet Framework - MCM.bsa is not loaded, skipping configs
+Plugin LICENSE.txt is not loaded, skipping configs
+Plugin Accuracy - MCM.bsa is not loaded, skipping configs
+Plugin Pandora Behaviour Engine+.exe is not loaded, skipping configs
+Plugin LICENSE-GPL-3.0.txt is not loaded, skipping configs
+Plugin SHA256SUMS.txt is not loaded, skipping configs
+Plugin THIRD_PARTY.md is not loaded, skipping configs
+Plugin Embers XD.ini is not loaded, skipping configs
+Plugin Embers XD - Solitude Braziers_SWAP.ini is not loaded, skipping configs
+Plugin libmediapipe.dll is not loaded, skipping configs
+Plugin opencv_world3410.dll is not loaded, skipping configs
+Plugin ICRFixes_SWAP.ini is not loaded, skipping configs
+Plugin DragonsUseThuum_DISTR.ini is not loaded, skipping configs
+Plugin Storm Lightning Credits.txt is not loaded, skipping configs
+Plugin README.md is not loaded, skipping configs
+Plugin LICENSE is not loaded, skipping configs
+Plugin OC Unleashed Configurator for Skyrim VR.exe is not loaded, skipping configs
+Plugin DF - Official Creature Pack.bsa is not loaded, skipping configs
+Plugin JK's Dark Brotherhood Sanctuary.bsa is not loaded, skipping configs
+Plugin Gourmet.bsa is not loaded, skipping configs
+Plugin Ivy - Riverwood Windmill Garden.bsa is not loaded, skipping configs
+Plugin Fortified Morthal.bsa is not loaded, skipping configs
+Plugin Ivarstead Well Addon.bsa is not loaded, skipping configs
+Plugin JK's New Gnisis Cornerclub.bsa is not loaded, skipping configs
+Plugin Book Covers Skyrim - Lost Library.bsa is not loaded, skipping configs
+Plugin Unique Border Gates - Fixes.bsa is not loaded, skipping configs
+Plugin IcebloomNightmare_DISTR.ini is not loaded, skipping configs
+Plugin Lightpower_DISTR.ini is not loaded, skipping configs
+Plugin Miner Clothes Variations.bsa is not loaded, skipping configs
+Plugin Skyfalls BP Courtyard.bsa is not loaded, skipping configs
+Plugin Faendal Home Overhaul.bsa is not loaded, skipping configs
+Plugin WizardingTraversal_DISTR.ini is not loaded, skipping configs
+Plugin Riverwood Bridge Replacer.bsa is not loaded, skipping configs
+Plugin JK's Understone Keep.bsa is not loaded, skipping configs
+Plugin Ghostlight_DISTR.ini is not loaded, skipping configs
+Plugin JK's Castle Dour.bsa is not loaded, skipping configs
+Plugin DBM_RelicNotifications.bsa is not loaded, skipping configs
+Plugin Tel Mithryn.bsa is not loaded, skipping configs
+Plugin Freak's Floral Veil.ini is not loaded, skipping configs
+Plugin JK's Palace of the Kings.bsa is not loaded, skipping configs
+Plugin Artificer.bsa is not loaded, skipping configs
+Plugin Vulcano.bsa is not loaded, skipping configs
+Plugin Lucien.bsa is not loaded, skipping configs
+Plugin JK's The Winking Skeever.bsa is not loaded, skipping configs
+Plugin JK's High Hrothgar.bsa is not loaded, skipping configs
+Plugin JK's Castle Volkihar.bsa is not loaded, skipping configs
+Plugin Markarth Windows.bsa is not loaded, skipping configs
+Plugin Natura.bsa is not loaded, skipping configs
+Plugin DBM_RelicHunter.bsa is not loaded, skipping configs
+Plugin Inigo.bsa is not loaded, skipping configs
+Plugin Amber Guard.bsa is not loaded, skipping configs
+Plugin Sorcerer.bsa is not loaded, skipping configs
+Plugin DynamicAnimalVariantsPlus_DISTR.ini is not loaded, skipping configs
+Plugin Freak's Floral Solstheim.ini is not loaded, skipping configs
+Plugin JK's Sinderion's Field Laboratory.bsa is not loaded, skipping configs
+Plugin Arclight.bsa is not loaded, skipping configs
+Plugin SkyrimSewers.bsa is not loaded, skipping configs
+Plugin Eli_Skaal Village Overhaul.bsa is not loaded, skipping configs
+Plugin DF - Official Humanoid Pack.bsa is not loaded, skipping configs
+Plugin Addons_LID.ini is not loaded, skipping configs
+Plugin Beards of Power.bsa is not loaded, skipping configs
+Plugin ArtificerXav.bsa is not loaded, skipping configs
+Plugin RSChildren.bsa is not loaded, skipping configs
+Plugin JK's Sleeping Giant Inn.bsa is not loaded, skipping configs
+Plugin Ivy - Whiterun - Well Overhaul.bsa is not loaded, skipping configs
+Plugin RegionalLocks_LID.ini is not loaded, skipping configs
+Plugin Broken Feathers.bsa is not loaded, skipping configs
+Plugin Turn of the Seasons.bsa is not loaded, skipping configs
+Plugin JK's College of Winterhold.bsa is not loaded, skipping configs
+Plugin SurWR.bsa is not loaded, skipping configs
+Plugin MysticismMagic.bsa is not loaded, skipping configs
+Plugin Apothecary.bsa is not loaded, skipping configs
+Plugin Nightgate Inn Revived.bsa is not loaded, skipping configs
+Plugin BluePalaceTerrace.bsa is not loaded, skipping configs
+Plugin Lux - Resources.bsa is not loaded, skipping configs
+Plugin WhiterunDefenses.bsa is not loaded, skipping configs
+Plugin Resources - The Great Cities.bsa is not loaded, skipping configs
+Plugin JKs The Drunken Huntsman.bsa is not loaded, skipping configs
+Plugin JK's Markarth Outskirts.bsa is not loaded, skipping configs
+Plugin Freak's Floral Fields.ini is not loaded, skipping configs
+Plugin JK's Fort Dawnguard.bsa is not loaded, skipping configs
+Plugin Windhelm Bridge Revived.bsa is not loaded, skipping configs
+Plugin Pilgrim.bsa is not loaded, skipping configs
+Plugin man_DaedricShrines.bsa is not loaded, skipping configs
+Plugin JK's The Bards College.bsa is not loaded, skipping configs
+Plugin Fortified ramp to the Castle Dour.bsa is not loaded, skipping configs
+Plugin RiftenExtensionNorth.bsa is not loaded, skipping configs
+Plugin WindhelmSSE.bsa is not loaded, skipping configs
+Plugin JK's Dragonsreach.bsa is not loaded, skipping configs
+Plugin Laintar Dale.bsa is not loaded, skipping configs
+Plugin Aqua.bsa is not loaded, skipping configs
+Plugin JK's Radiant Raiment.bsa is not loaded, skipping configs
+Plugin Campfire.bsa is not loaded, skipping configs
+Plugin Book Covers Skyrim.bsa is not loaded, skipping configs
+Plugin Headhunter - Bounties Redone.bsa is not loaded, skipping configs
+Plugin RiftenExtension.bsa is not loaded, skipping configs
+Plugin LegacyoftheDragonborn.bsa is not loaded, skipping configs
+Plugin Aqua_DISTR.ini is not loaded, skipping configs
+Plugin Footprints_DISTR.ini is not loaded, skipping configs
+Plugin 3DNPC0.bsa is not loaded, skipping configs
+Plugin SunHelmSurvival.bsa is not loaded, skipping configs
+Plugin GG's Thieves Guild Headquarters.bsa is not loaded, skipping configs
+Plugin Stendarr Rising.bsa is not loaded, skipping configs
+Plugin Unofficial Skyrim Special Edition Patch.bsa is not loaded, skipping configs
+Plugin Wyrmstooth.bsa is not loaded, skipping configs
+Plugin DBM_Vigilant_Patch.bsa is not loaded, skipping configs
+Plugin Vigilant.bsa is not loaded, skipping configs
+Plugin Paintings for inns.bsa is not loaded, skipping configs
+Plugin Paintings for the Temple of Dibella.bsa is not loaded, skipping configs
+Plugin Paintings for Player Homes.bsa is not loaded, skipping configs
+Plugin ParallaxGen_Diff.json is not loaded, skipping configs
+Plugin Skykings Unique Signs_SWAP.ini is not loaded, skipping configs
+Plugin Skyrim - Patch.bsa is not loaded, skipping configs
+Plugin Skyrim - Interface.bsa is not loaded, skipping configs
+Plugin Skyrim - Animations.bsa is not loaded, skipping configs
+Plugin Skyrim - Shaders.bsa is not loaded, skipping configs
+Plugin Skyrim - Misc.bsa is not loaded, skipping configs
+Plugin Skyrim - Meshes1.bsa is not loaded, skipping configs
+Plugin Skyrim - Meshes0.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures3.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures2.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures1.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures0.bsa is not loaded, skipping configs
+Plugin Skyrim - Sounds.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures7.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures6.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures5.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures4.bsa is not loaded, skipping configs
+Plugin Skyrim - Voices_en0.bsa is not loaded, skipping configs
+Plugin Skyrim - Textures8.bsa is not loaded, skipping configs
+Plugin Skyrim_VR - Main.bsa is not loaded, skipping configs
+Plugin README.txt is not loaded, skipping configs
+Plugin VRTouchEvent ReadMe.txt is not loaded, skipping configs
+Plugin COPYING.txt is not loaded, skipping configs
+Plugin Settings.json is not loaded, skipping configs
+Plugin README - Feminine Footwear.md is not loaded, skipping configs
+Plugin FeminineFootwear_DISTR.ini is not loaded, skipping configs
+Plugin [ELLE] Elf - Textures.bsa is not loaded, skipping configs
+Plugin THIRD_PARTY_NOTICES.txt is not loaded, skipping configs
+Plugin Scripts.zip is not loaded, skipping configs
+Plugin meta.ini is not loaded, skipping configs
+Plugin WFIllusionDisguise_DISTR.ini is not loaded, skipping configs
+Plugin SeverActions_CustomAI_DISTR.ini is not loaded, skipping configs
+
+Parsing configs...
+Parsing 7 configs for plugin Audio Overhaul Skyrim.esp
+Parsing Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml to JSON object
+	Form ccbgssse014-spellpack01.esl|874 of class RE::BGSProjectile does not exist in Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml, skipping entry
+	Form ccbgssse014-spellpack01.esl|87A of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml, skipping entry
+	Form ccbgssse014-spellpack01.esl|87B of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml, skipping entry
+	Form ccbgssse014-spellpack01.esl|87C of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml, skipping entry
+	Form ccbgssse014-spellpack01.esl|87E of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml, skipping entry
+Parsing Audio Overhaul Skyrim.esp_Magic_ImmersiveSounds_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Magic_ImmersiveSounds_SRD.yaml to JSON object
+	Missing requirement NOT Immersive Sounds - Compendium.esp
+Parsing Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml to JSON object
+	Form DragonWar.esp|09D76D of class RE::EffectSetting does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|0D52AE of class RE::BGSProjectile does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|35D36C of class RE::BGSProjectile does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|42CD1A of class RE::BGSProjectile does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|4BA97D of class RE::BGSProjectile does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form Skyrim Extended Cut - Saints and Seducers.esp|4C410E of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|0D52AC of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|35D368 of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|35D369 of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|35D36B of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+	Form DragonWar.esp|4BA97C of class RE::BGSExplosion does not exist in Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml, skipping entry
+Parsing Audio Overhaul Skyrim.esp_Regions_Base_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Regions_Base_SRD.yaml to JSON object
+	Missing requirement NOT Regional Sounds Expansion.esp
+Parsing Audio Overhaul Skyrim.esp_Regions_Extra_Interiors_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Regions_Extra_Interiors_SRD.yaml to JSON object
+	Missing requirement NOT Reverb Interior Sounds Expansion.esp
+Parsing Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml to JSON object
+	Form BSHeartland.esm|083A4B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BSHeartland.esm|300065 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BSHeartland.esm|08749C of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BSHeartland.esm|300056 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BSHeartland.esm|30005D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BSMBonemoldSet.esp|000D70 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BeyondSkyrimMerchant.esp|001889 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BeyondSkyrimMerchant.esp|0131ED of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form BeyondSkyrimMerchant.esp|0131EE of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE025-AdvDSGS.esm|00080E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE025-AdvDSGS.esm|000821 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE025-AdvDSGS.esm|000996 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE025-AdvDSGS.esm|000A08 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE025-AdvDSGS.esm|000BE6 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE025-AdvDSGS.esm|000BDD of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE001-Fish.esm|08A1ED of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE001-Fish.esm|08A1E4 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE001-Fish.esm|000E44 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE001-Fish.esm|000ED3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccVSVSSE003_WPN_HauntingSpiritDagger of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccKRTSSE001_DLC2NordicDagger of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccBGSSSE019_ForkofHorripilation of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+	Form ccMTYSSE002_ElvenDaggerBloody of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml, skipping entry
+Parsing Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+Converting Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml to JSON object
+	Form Skyrim Extended Cut - Saints and Seducers.esp|2F68AF of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form PrvtIRoyalArmory.esp|801 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form PrvtIRoyalArmory.esp|816 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form PrvtIRoyalArmory.esp|819 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form PrvtIRoyalArmory.esp|84B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form PrvtIRoyalArmory.esp|89F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|000922 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|000923 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|000928 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|001DBF of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|00435D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|007A65 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|008863 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|00F8C0 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|010E69 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|033D65 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0478CA of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0478CE of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0478CF of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|060D70 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0747D3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0747D5 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0747D6 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|0747D7 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|080D65 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|320D63 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Immersive Weapons.esp|48E559 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|006956 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|00798B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|00798C of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|00798D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|00798E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|00798F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|007990 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|007991 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|007992 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|01B481 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|01B482 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|0D925A of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Hunterborn.esp|1FEF18 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|02F2CF of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|0629AC of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F5F2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F5F9 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F601 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F609 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F611 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F619 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F621 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F629 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|07F62E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|082945 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|085E6D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|085E6E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|085E6F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|085E70 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|085E71 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form ESOimports.esp|085E72 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|001DB1 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|005928 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084BB of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084BC of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084BD of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084BE of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084BF of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084C0 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084C1 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084C2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0084C3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A2A of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A2B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A2C of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A2D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A2E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A2F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A30 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A31 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A32 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A33 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A34 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A35 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A36 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A37 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|008A38 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00953A of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|009A9E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|009A9F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|009AA0 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|009AA1 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|009AA2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|009AA3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B042 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B043 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B04C of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B04D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B04E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B04F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B050 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00B051 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F69B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F69E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F69F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F6A0 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F6A1 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F6A2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00F6A3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00FC06 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00FC07 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00FC08 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00FC09 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00FC0A of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|00FC0B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|013205 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|013769 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|01376A of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|01376B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0147A5 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0147A6 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|0147A7 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|01526D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|015D32 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|015D33 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|015D34 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|016297 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|016298 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Lore Weapon Expansion.esp|016299 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|002DB3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|00387B of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|008BD2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|017974 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA85 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA86 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA87 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA88 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA8F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA90 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA91 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA92 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA94 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA97 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA99 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|01CA9C of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|021B9F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|021BA0 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|021BAC of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CB9 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CBA of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CBB of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CBC of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CC2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CDE of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CDF of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE0 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE1 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE2 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE3 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE4 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE5 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE6 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|026CE7 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|030F25 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|030F26 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|03B12F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|04023C of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0AA8C8 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0AF9CD of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0B4AD4 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0D81E4 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0DD2F1 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0E23F6 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0E74FB of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|0EC600 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|100A14 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|17557D of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|23FE2E of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|272860 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|33D124 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form RFM.esm|3AC778 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form DestructibleDisplayCases.esp|01100F of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Helgen Reborn.esp|10A18A of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Helgen Reborn.esp|10D7B6 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+	Form Helgen Reborn.esp|111E89 of class RE::TESObjectWEAP does not exist in Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml, skipping entry
+Parsing 1 configs for plugin Regional Sounds Expansion.esp
+Parsing Regional Sounds Expansion.esp_SRD.yaml
+Converting Regional Sounds Expansion.esp_SRD.yaml to JSON object
+Parsing 4 configs for plugin Reverb Interior Sounds Expansion.esp
+Parsing Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+Converting Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml to JSON object
+Parsing Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+Converting Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml to JSON object
+Parsing Reverb Interior Sounds Expansion.esp_SRD.yaml
+Converting Reverb Interior Sounds Expansion.esp_SRD.yaml to JSON object
+Parsing Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+Converting Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml to JSON object
+Parsing 1 general configs
+Parsing TrisHeels_SRD.yaml
+Converting TrisHeels_SRD.yaml to JSON object
+Parsed configs in 95 ms
+
+Conflict summary:
+
+
+AudioExtReachCity
+    83A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    822|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    836|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntDungeonCave01
+    3C8A2|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3C89F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3D0CC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherWindhelm
+    834|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3E602|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    816|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    CF2C7|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    CF2CA|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    824|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    838|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    823|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    837|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtSolitudeCity
+    822|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntDungeonCaveIce01
+    3DDBC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3DDC0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    841|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherVolcanicTundraNoPrecip
+    509E9|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D2066|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EA|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D2067|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EB|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509ED|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EF|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC17|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC18|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    AA809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    AA80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4044|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4045|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4046|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    817|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherRiften
+    834|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8D5E1|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    816|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    824|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    838|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    823|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    837|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherTundraMarshNoPrecip
+    509CC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    50013|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D2|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D0|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D8|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    800|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D6|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509DC|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509DA|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509DE|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4044|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509F2|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D206D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherSolitude
+    834|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4044|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4046|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4045|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    817|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    816|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    824|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    838|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    823|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    837|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    836|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherTundraNoPrecip
+    3F405|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F3FD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    817|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    865|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    866|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    808|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    828|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    829|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherWhiterun
+    80E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F3FC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F405|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F3FD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    839|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    816|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    824|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    838|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    823|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    834|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    837|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherSnowNoPrecip
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherSnow
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherMarkarth
+    834|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4044|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4046|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4045|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    816|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    824|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    838|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    823|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    837|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntDungeonCatacombsSemiExterior01
+    83E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3D0CC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3DDC5|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    846|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    840|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    841|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    843|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherLabyrinthian
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntDungeonFort01
+    843|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F36F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    849|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    F9929|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherMountains
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtTundraVolcanic
+    AA809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    AA80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtForestPineTownRegion
+    832|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8D5E0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8D5DF|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3C709|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    860|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD41|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    7EDC8|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81186|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    864|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    818|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    830|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    831|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    863|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtGlacier
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherFalkreath
+    832|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD46|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD44|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81187|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    860|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3E1|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD43|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3E0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD42|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD45|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    864|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    818|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    830|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    831|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    863|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherReach
+    817|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    822|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    836|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtDungeonSnow
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherVolcanicTundra
+    509E9|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D2066|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EA|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D2067|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EB|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509ED|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509EF|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC17|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    AA809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    AA80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4044|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4045|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D4046|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    817|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherMountainsNoPrecip
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherDA02
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtForestPineFrostmereCrypt
+    8D5E0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8D5DF|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3C709|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    818|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml -> Regional Sounds Expansion.esp_SRD.yaml
+    403FA|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD42|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    7EDC8|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81186|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    830|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    831|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    832|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntDungeonDwemer01
+    848|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    847|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    E9DDE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    E934A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntDungeonMine01
+    840|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    FD92E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    FD930|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    FD932|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    FD931|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    841|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    84F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherDeepwoodRedoubt
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    835|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherKarthspireRedoubt
+    821|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    83A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    822|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    836|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtTundraCity
+    3F405|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F3FD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F3FC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioExtForestFallCity
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    819|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    810|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    813|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    815|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    826|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    827|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherFallForest
+    8F3DD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD48|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD47|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC16|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC17|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC19|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC18|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    826|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD49|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    827|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    819|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    862|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    85F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    861|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    810|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    813|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    814|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    815|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherTundraMarsh
+    509CC|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    50013|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D2|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D0|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D8|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    800|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509D6|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509DC|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509DA|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509DE|Immersive Sounds - Compendium.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    509F2|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    D206D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherFallForestNoPrecip
+    8F3DD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD48|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD47|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC16|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC17|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC19|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC18|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    826|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD49|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    827|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    819|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    862|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    85F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    861|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    810|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    813|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    814|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    815|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntTelMithrynWet
+    46E20|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+
+WeatherFFRiften
+    8F3DD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD48|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD47|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC16|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC17|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC19|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC18|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    826|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD49|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    827|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    819|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    862|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    85F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    861|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    810|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    813|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    814|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    815|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherDarklightTower
+    8F3DD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3DE|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD48|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD47|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC16|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC17|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC19|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8FC18|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    826|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD49|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    827|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD4C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    819|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    862|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    85F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    861|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    809|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    810|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    80A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    813|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    814|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    815|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherPineForest
+    832|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD46|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD44|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81187|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    860|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3E1|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD43|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3E0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD42|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD45|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    864|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    818|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    830|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    831|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    863|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntMarshInteriorShack
+    5F721|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+    803|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    804|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    D78C1|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    805|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    46E20|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+
+AudioExtForestPineBlindMansGrotto
+    832|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    1646D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81187|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81186|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8D5E0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8D5DF|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82A|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    10FD41|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3E1|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    8F3E0|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    818|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81C|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81F|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    820|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    830|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    831|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    82B|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+WeatherTundra
+    3F405|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F3FD|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F40D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F410|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F414|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F412|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81D|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    3F416|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    81E|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    865|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    866|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    808|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    817|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    833|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    828|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+    829|Regional Sounds Expansion.esp
+        Flags  -> Regional Sounds Expansion.esp_SRD.yaml
+        Chance  -> Regional Sounds Expansion.esp_SRD.yaml
+
+AudioIntTempleOfKynarethChimes
+    5F721|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+    46E20|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+
+DYLN_REGN_Custom
+    5F721|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Rain_SRD.yaml
+    803|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    804|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    805|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_SRD.yaml
+    46E20|Reverb Interior Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml -> Reverb Interior Sounds Expansion.esp_Thunder_SRD.yaml
+
+DYLN_REGN_Dungeon_Sewer
+    84A|Regional Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+    83E|Regional Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+    843|Regional Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+    849|Regional Sounds Expansion.esp
+        Flags  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+        Chance  -> Reverb Interior Sounds Expansion.esp_RegionalSoundsExpansion_SRD.yaml
+
+TrisHeelsFlowersAA
+    Footstep  -> TrisHeels_SRD.yaml
+
+IronDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_ExplosionRuneShock03DualCast
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+FT_VoiceUnrelentingForceEffect03
+    Release  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    On Hit  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_FireDamageConcAimed00
+    Release  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_POIMageRundisDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+FT_VoiceUnrelentingForceEffect02
+    Release  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    On Hit  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_Bloodthorn
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+ExplosionStormAtronachPowerAttack
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_FrostDamageConcAimed00
+    Release  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_ExplosionRuneFrost03
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ShockDamageConcAimed00
+    Release  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+FireballStormImpactExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_FrostDamageConcAimed50
+    Release  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_PerkFirebrandConcAimed
+    On Hit  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+SteelDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DLC1DragonboneDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DBBladeOfWoeAstrid
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+wispDeathExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+DBM_NecromancerDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DragonFireballAreaExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+DaedricDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+TrapExplosionRuneFrost01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_ExplosionRuneFlame02Dualcast
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+DBM_MAASE_Dagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DA02DaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneFlame03Dualcast
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+TrapOilExplosion01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+TrapExplosionRuneLightning01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+crGiantSlamExplosionBIG
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_ExplosionRuneFrost01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+ExplosionRuneFlame01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+DragonFireballStormExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+FXAtronachFireDeathExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAGIceSpikeVolleyExplosion
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+ExplosionRuneShock01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+TrapExplosionRuneFire01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+CWCatapultExp
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_ExplosionShockMass01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+FireballStormAlduinDeathExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_ExplosionRuneShock02DualCast
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+ExplosionDwarvenSpider
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+DB10TrapOilExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+TrapOilExplosionInitial
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+ExplosionFireBoltExpert01
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+AlduinFirestormImpactExplosion
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_Base_SRD.yaml
+
+MAG_PerkFirebrandFFContact
+    On Hit  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneShock03
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_MGRitual05Dagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_ExplosionStormblast02
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneShock02
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneFlame02
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneFlame03
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneFrost01DualCast
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+MAG_ExplosionRuneFrost03DualCast
+    Interior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+    Exterior  -> Audio Overhaul Skyrim.esp_Magic_ModSupport_SRD.yaml
+
+OrcishDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DwarvenDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+ElvenDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+GlassDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+POIMageRundisDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+EbonyDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DragonPriestDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DBM_NecromancerDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+MAG_T03Nettlebane
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_MehrunesRazor
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MS02Shiv
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+FFRiften13ArkayDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DBM_DaggerofSymmachus
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+CrGiantClub
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DA06GiantClub
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+C00GiantClub
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_Keening
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_BladeofSacrifice
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+SkyforgeSteelDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_BoundWeaponDaggerMystic40
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_TheLonghammer
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Attack Fail  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+FFRiften13ArkayDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+MAG_ValdrsLuckyDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_POIMageBorvirsDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MGRKeeningNonPlayable
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DBM_IcesStalhrimSpoonREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DLC2StalhrimDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+MAG_BoundWeaponDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+WTBloodletterDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_Base_SRD.yaml
+
+DBM_KrianasQuill
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_KrianasQuillREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_AncientTonguesDaggerDUMMY
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_FangofHaynekhtnamet
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+TrisHeelsBlackPatternedAA
+    Footstep  -> TrisHeels_SRD.yaml
+
+DBM_IcesStalhrimSpoon
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBMTWR_RiftenDagger01
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+POIMageBorvirsDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_MAASE_DaggerWraithsBite
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_AncientTonguesDagger
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_AncientTonguesDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+MGRitual05DaggerDUMMY
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_DaggerofSymmachusREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBBladeOfWoeRewardREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+T03NettlebaneREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+dunMossMotherValdrDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+dunHagsEndDaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DBM_FangofHaynekhtnametREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+MGRitual05DaggerREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+MGRKeeningREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+DA07MehrunesRazorREPLICA
+    Impact Data Set  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Equip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+    Unequip  -> Audio Overhaul Skyrim.esp_Weapons_ModSupport_SRD.yaml
+
+TrisHeelsBlackAA
+    Footstep  -> TrisHeels_SRD.yaml
+
+TrisHeelsWhiteAA
+    Footstep  -> TrisHeels_SRD.yaml
+
+TrisHeelsRedAA
+    Footstep  -> TrisHeels_SRD.yaml
+
+TrisHeelsBrownAA
+    Footstep  -> TrisHeels_SRD.yaml
+
+TrisHeelsBlueAA
+    Footstep  -> TrisHeels_SRD.yaml
+Printed conflicts in 7 ms

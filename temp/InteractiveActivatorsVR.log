@@ -1,0 +1,149 @@
+[C] InteractiveActivatorsVR v1-1-8-0 is loading...
+[C] Build 1.1.8
+[14:42:37.254] [26420] [I] InteractiveActivatorsVR v1-1-8-0
+[14:42:37.254] [26420] [C] InteractiveActivatorsVR loaded.
+[14:42:41.488] [26420] [C] Got HIGGS interface. Build: 1101000
+[14:42:41.488] [26420] [C] Got VRIK interface
+[14:44:31.284] [5200 ] [I] Got SkyrimVRESL interface buildnumber 2
+[14:44:31.284] [5200 ] [C] Setting chain sound: FE50F802
+[14:44:31.284] [5200 ] [C] Setting lever rotation sound: FE50FA06
+[14:44:31.284] [5200 ] [C] Setting lever full sound : FE50FA08
+[14:44:31.284] [5200 ] [C] Setting lever full sound : FE50FA09
+[14:44:31.284] [5200 ] [C] Setting pullbar pull sound : FE50FA14
+[14:44:31.284] [5200 ] [C] Setting pullbar push sound : FE50FA15
+[14:44:31.284] [5200 ] [C] Setting pullbar rotate sound : FE50FA16
+[14:44:31.284] [5200 ] [C] Setting deadbolt reach down sound : FE50FA1F
+[14:44:31.284] [5200 ] [C] Setting deadbolt reach up sound : FE50FA20
+[14:44:31.284] [5200 ] [C] Setting deadbolt rotate sound : FE50FA1E
+[14:44:31.284] [5200 ] [C] Setting dwemer valve rotate sound : FE50FA24
+[14:44:31.284] [5200 ] [C] Setting dwemer valve rotate sound : FE50FA25
+[14:44:31.284] [5200 ] [C] Setting puzzle door wheel rotate sound: FE50FA2C
+[14:44:31.284] [5200 ] [C] Setting puzzle door keyhole push sound: FE50FA2D
+[14:44:31.284] [5200 ] [C] Setting puzzle door keyhole grab sound: FE50FA2E
+[14:44:31.284] [5200 ] [C] Setting puzzle door keyhole pull sound: FE50FA2F
+[14:44:31.284] [5200 ] [C] Setting puzzle door keyhole rotate sound: FE50FA30
+[14:44:31.284] [5200 ] [C] Setting pillar rotate sound: FE50FA31
+[14:44:31.284] [5200 ] [C] Setting pillar snap sound: FE50F964
+[14:44:31.285] [5200 ] [C] Loaded InteractiveActivatorsVR.ini file.
+[14:44:31.313] [5200 ] [C] File found: InteractiveActivatorsVR_GDOS.ini
+[14:44:31.314] [5200 ] [C] Loaded InteractiveActivatorsVR_GDOS.ini file.
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\dwemer\door\dwemerlargedoorload01.nif - 10DE04 added to list with mesh type:5
+[14:44:31.314] [5200 ] [C] Door Dead Bolt mesh traps\doordeadboltdbl\doordeadboltdbl01.nif - 10C1C0 added to list
+[14:44:31.314] [5200 ] [C] Pillar mesh clutter\ruins\pillar\ruinspuzzlepillar01.nif - F13B5 added to list
+[14:44:31.314] [5200 ] [C] Pullchain mesh activator dungeons\nordic\levers\pullchain\norpullchain01.nif - F13B4 added to list with don't play sound:false
+[14:44:31.314] [5200 ] [C] Pillar mesh clutter\ruins\pillar\ruinspuzzlepillar01.nif - F13AE added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - F13AC added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Pullchain mesh activator dungeons\nordic\levers\pullchain\genpullchain01.nif - EA53C added to list with don't play sound:false
+[14:44:31.314] [5200 ] [C] Permanently sealed door bar 9401F is excluded
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 93958 added to list
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 93957 added to list
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 93936 added to list
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 93930 added to list
+[14:44:31.314] [5200 ] [C] Pullchain mesh activator dungeons\nordic\levers\pullchain\genpullchain01.nif - C6386 added to list with don't play sound:false
+[14:44:31.314] [5200 ] [C] Pullchain mesh activator dungeons\nordic\levers\pullchain\genpullchain01.nif - 26858 added to list with don't play sound:false
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\genpullbar01.nif - 26826 added to list
+[14:44:31.314] [5200 ] [C] Button mesh dungeons\dwemer\animated\dwebutton\dwebutton01.nif - 1BA5A added to list
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 98668 added to list
+[14:44:31.314] [5200 ] [C] Pullchain mesh activator dungeons\nordic\levers\pullchain\norpullchain01.nif - 98665 added to list with don't play sound:false
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorsmallwheel06.nif - 977E6 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoormediumwheel06.nif - 977E5 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorlargewheel06.nif - 977E4 added to list
+[14:44:31.314] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - 9405D added to list
+[14:44:31.314] [5200 ] [C] Pillar mesh clutter\ruins\pillar\ruinspuzzlepillar01.nif - AB23E added to list
+[14:44:31.314] [5200 ] [C] Pillar mesh clutter\ruins\pillar\ruinspuzzlepillar01.nif - AB239 added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - AB238 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Pillar mesh clutter\ruins\pillar\ruinspuzzlepillar01.nif - AA8CE added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\dwemer\levers\ruinslever02\dwelever02.nif - 8F3FA added to list with mesh type:2
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\dwemer\levers\ruinslever01\dwelever01.nif - 8F3F9 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Black Reach Lock mesh dungeons\dwemer\animated\blackreachlock\blackreachlock01.nif - 7DD67 added to list
+[14:44:31.314] [5200 ] [C] Door Dead Bolt mesh traps\doordeadbolt\doordeadbolt01.nif - 77281 added to list
+[14:44:31.314] [5200 ] [C] Pillar mesh architecture\skyhaventemple\pillar\skyhavenpuzzlepillar01.nif - 6D38A added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 71269 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorsmallwheel05.nif - 71233 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoormediumwheel05.nif - 71231 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorlargewheel05.nif - 7122F added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 6C9F1 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorsmallwheel04.nif - 66B23 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoormediumwheel04.nif - 66B22 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorlargewheel04.nif - 66B21 added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 5EBE8 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 53525 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Button mesh dungeons\imperial\door\impbutton01.nif - 52E9B added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorlargewheel03.nif - 5B35D added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoormediumwheel03.nif - 5B35C added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorsmallwheel03.nif - 5B35B added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorsmallwheel02.nif - 50555 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoormediumwheel02.nif - 50554 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorlargewheel02.nif - 50553 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorlargewheel01.nif - 4E2B1 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoormediumwheel01.nif - 4E2B0 added to list
+[14:44:31.314] [5200 ] [C] Puzzle Door Wheel mesh dungeons\nordic\doors\animated\puzzledoor\puzzledoorsmallwheel01.nif - 4E2AE added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 4D77E added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 40579 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Pillar mesh clutter\ruins\pillar\ruinspuzzlepillar01.nif - 1717B added to list
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 23A65 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 22696 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 21513 added to list with mesh type:1
+[14:44:31.314] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 20173A1 added to list
+[14:44:31.315] [5200 ] [C] Pullbar mesh dlc02\clutter\levers\expspidercraftinglever\expspidercraftinglever.nif - 201705F added to list
+[14:44:31.315] [5200 ] [C] Pullchain mesh activator dlc01\clutter\falmerpullchain.nif - 4007F4D added to list with don't play sound:true
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - 4015FBC added to list
+[14:44:31.315] [5200 ] [C] Lever mesh activator dlc01\dungeons\castle\animated\candlestick\cascandlesticklever01.nif - 401A3BF added to list with mesh type:6
+[14:44:31.315] [5200 ] [C] Button mesh dungeons\dwemer\animated\dwebutton\dwebutton01.nif - 81484BF added to list
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\dwemer\levers\ruinslever01\dwelever01.nif - 81660D6 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 81660D7 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Pullchain mesh activator dungeons\nordic\levers\pullchain\norpullchain01.nif - 81661DB added to list with don't play sound:false
+[14:44:31.315] [5200 ] [C] Pullbar mesh dlc02\clutter\levers\expspidercraftinglever\expspidercraftinglever.nif - 816CE11 added to list
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 81DB817 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Pullchain mesh activator dlc01\clutter\falmerpullchain.nif - 86C6BB3 added to list with don't play sound:true
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 86C6BB5 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 86C6BB7 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Pullchain mesh activator dlc01\clutter\falmerpullchain.nif - 86C6BB9 added to list with don't play sound:true
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 91CDF9B added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 9060D23 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\norpullbar01.nif - 90C7C30 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - 90DA64C added to list
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\norlever01.nif - 13288E1C added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\dwemer\levers\ruinslever02\dwelever02.nif - 141D40F5 added to list with mesh type:2
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\dwemer\levers\ruinslever02\dwelever02.nif - 141D40F6 added to list with mesh type:2
+[14:44:31.315] [5200 ] [C] Lever mesh activator dungeons\nordic\levers\ruinslever01\metallever01.nif - 14500FE5 added to list with mesh type:1
+[14:44:31.315] [5200 ] [C] Pullbar mesh dungeons\nordic\levers\pullbar\genpullbar01.nif - 14500FE7 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - FE0D6D40 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - FE0D6D88 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - FE0D6D89 added to list
+[14:44:31.315] [5200 ] [C] Pullbar mesh dlc02\clutter\levers\expspidercraftinglever\expspidercraftinglever.nif - FE107AEE added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - CB202784 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - CB23F977 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - CB202783 added to list
+[14:44:31.315] [5200 ] [C] Dwemer Valve mesh dungeons\dwemer\pipes\valves\dwepipevalve01.nif - CB202793 added to list
+[14:44:31.315] [5200 ] [C] Button mesh dungeons\dwemer\animated\dwebutton\dwebutton01.nif - CB1EE24F added to list
+[14:44:31.315] [5200 ] [C] Button mesh dungeons\dwemer\animated\dwebutton\dwebutton01.nif - CB23F909 added to list
+[14:44:31.315] [5200 ] [C] Pullchain mesh furniture dungeons\nordic\levers\pullchainanim\genpullchainanim01.nif - 109A7D added to list
+[14:44:31.315] [5200 ] [C] Pullchain mesh furniture dungeons\nordic\levers\pullchainanim\norpullchainanim01.nif - 106513 added to list
+[14:44:31.315] [5200 ] [C] Lever mesh furniture furniture\clutter\leveranimatingmetal.nif - 3913A added to list with mesh type:3
+[14:44:31.315] [5200 ] [C] Lever mesh furniture furniture\clutter\leveranimating.nif - B7DB4 added to list with mesh type:3
+[14:44:31.315] [5200 ] [C] Lever mesh furniture furniture\clutter\leveranimating.nif - AA8C9 added to list with mesh type:3
+[14:44:31.315] [5200 ] [C] Lever mesh furniture furniture\clutter\leveranimatingmetal.nif - 74A4E added to list with mesh type:3
+[14:44:31.315] [5200 ] [C] Lever mesh furniture furniture\clutter\leveranimating.nif - 73128 added to list with mesh type:3
+[14:44:31.315] [5200 ] [C] Button mesh dlc01\dungeons\castle\animated\cascoffinpuzzlespike\cascoffinpuzzlespike01.nif - 4003DDB added to list
+[14:44:31.315] [5200 ] [C] Lever mesh furniture dlc01\furniture\leveranimating\dlc01leveranimating.nif - 400F671 added to list with mesh type:3
+[14:44:31.315] [5200 ] [C] Lever mesh furniture dlc01\furniture\leveranimating\dlc01leveranimating.nif - 4011ED4 added to list with mesh type:3
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\door\dwemerlargedoorload01.nif - 10009E added to list with mesh type:5
+[14:44:31.316] [5200 ] [C] Display Case mesh clutter\displaycases\displaycaselgangled01.nif - F84A6 added to list
+[14:44:31.316] [5200 ] [C] Sliding Door mesh architecture\markarth\mrkmarketstalldoor01.nif - 4739D added to list
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\facades\dwefacadeliftleverloadup01.nif - D3972 added to list with mesh type:4
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\facades\dwefacadeliftleverloaddown01.nif - CD6BF added to list with mesh type:4
+[14:44:31.316] [5200 ] [C] Sliding Door mesh architecture\riften\rtmarketstalldoor01.nif - CC526 added to list
+[14:44:31.316] [5200 ] [C] Display Case mesh clutter\displaycases\displaycasesmflat01.nif - C5894 added to list
+[14:44:31.316] [5200 ] [C] Display Case mesh clutter\displaycases\displaycasesmangled01.nif - C5893 added to list
+[14:44:31.316] [5200 ] [C] Display Case mesh clutter\displaycases\displaycaselgflat01.nif - C5892 added to list
+[14:44:31.316] [5200 ] [C] Display Case mesh clutter\displaycases\displaycaselgangled01.nif - C5891 added to list
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\door\dwemerlargedoorload01.nif - 6597B added to list with mesh type:5
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\door\dwemerlargedoor01.nif - 64090 added to list with mesh type:5
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\facades\dwefacadeliftleverloaddown01.nif - 36ADB added to list with mesh type:4
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\facades\dwefacadeliftleverloadup01.nif - 61517 added to list with mesh type:4
+[14:44:31.316] [5200 ] [C] Lever mesh door dlc02\dungeons\dwemer\door\dlc2dwefacadeliftleverloadup01.nif - 2020754 added to list with mesh type:4
+[14:44:31.316] [5200 ] [C] Lever mesh door dlc02\dungeons\dwemer\door\dlc2dwefacadeliftleverloaddown01.nif - 2020753 added to list with mesh type:4
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\door\dwemerlargedoor01.nif - 201C686 added to list with mesh type:5
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\door\dwemerlargedoorload01.nif - C32CBF14 added to list with mesh type:5
+[14:44:31.316] [5200 ] [C] Lever mesh door dungeons\dwemer\door\dwemerlargedoor01.nif - CB1B0A36 added to list with mesh type:5

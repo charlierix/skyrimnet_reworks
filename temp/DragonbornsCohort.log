@@ -1,0 +1,9 @@
+[2026-12-23 20:06:12.706] [log] [info] [log.h:23] cohort log started
+[2026-12-23 20:06:12.706] [log] [info] [cohort.cpp:547] DragonbornsCohort 1.10.0
+[2026-12-23 20:06:12.710] [log] [info] [cohort.cpp:167] [cohort] config: enable=1 compress=0.18 maxStandoff=130
+[2026-12-23 20:06:12.710] [log] [info] [cohort.cpp:457] [cohort] queue-cap hooked: follow-orchestrator
+[2026-12-23 20:06:12.710] [log] [info] [cohort.cpp:457] [cohort] queue-cap hooked: follow-updater
+[2026-12-23 20:06:12.710] [log] [info] [cohort.cpp:460] [cohort] runtime 1.4.15.0 (VR) fully supported: both call sites verified, hooks installed
+[2026-12-23 20:08:50.743] [log] [info] [cohort.cpp:477] [cohort] follow settings: SpaceBetweenFollowers=16 StartSprintDistance=500 ExtraCatchUpSpeedMult=5.00 MatchSpeedZoneWidth=128 SlowdownZoneWidth=150 StopZoneMinMult=0.50 WalkZoneMult=1.00 SpacingAtDoors=200
+[2026-12-23 20:08:50.744] [log] [info] [cohort.cpp:526] [cohort] note: follower framework present (nwsFollowerFramework.esp) - queue-cap is engine-level and stays ON; if its own spacing options fight the cap, disable them there
+[2026-12-23 20:08:50.744] [log] [info] [cohort.cpp:532] [cohort] ENABLED: teammate+commanded follow-queue standoff compressed x0.18 (max 130)

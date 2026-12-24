@@ -1,0 +1,12 @@
+[20:06:12.052] [27864] [I] AccuratePenetration v0-3-6-0
+[20:08:48.257] [19628] [I] Loading config file: C:\Games\Steam\steamapps\common\SkyrimVR\Data\SKSE\Plugins\accurate-penetration.toml
+[20:08:48.295] [19628] [I] [Voice] No voice config directory found
+[20:08:48.304] [19628] [I] Installed frame hook
+[20:08:48.304] [19628] [I] Input Handler Registered
+[20:08:48.315] [19628] [I] OStimFramework: Successfully linked all functions.
+[20:08:48.315] [19628] [I] FrameworkManager: OStim registered
+[20:08:48.315] [19628] [I] FrameworkManager: 1 framework(s) initialized
+[20:08:48.315] [19628] [I] SceneManager: Background thread started.
+[20:08:48.315] [19628] [I] Installed face morphing hook
+[20:08:48.315] [19628] [I] Installed late player tick hook
+[20:08:48.357] [28592] [I] AnimationTagger: Loaded 1041 animations

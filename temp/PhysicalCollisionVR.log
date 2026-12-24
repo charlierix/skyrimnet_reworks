@@ -1,0 +1,33 @@
+[20:06:14.084] [info] =====================================================
+[20:06:14.084] [info] Physical Collision VR v4.1.0
+[20:06:14.084] [info] Skyrim runtime 1.4.15
+[20:06:14.084] [info] =====================================================
+[20:06:14.086] [info] address library: version 0.259.0 (14223 ids)
+[20:06:18.023] [info] HIGGS interface acquired (build 1101000)
+[20:06:18.023] [info] [api] interface broadcast (post-load)
+[20:06:20.498] [info] PLANCK interface acquired (build 80100)
+[20:06:20.498] [info] [api] interface broadcast (post-post-load)
+[20:09:16.965] [info] =============== installation check ===============
+[20:09:16.965] [info]   build            : v4.1.0
+[20:09:16.965] [info]   Skyrim VR        : 1.4.15 (supported)
+[20:09:16.965] [info]   VR address lib   : version 0.259.0 (14223 entries)
+[20:09:16.965] [info]   HIGGS (required) : build 1101000, callbacks registered
+[20:09:16.965] [info]   VRIK (required)  : vrik.dll present
+[20:09:16.965] [info]   PLANCK (optional): build 80100
+[20:09:16.965] [info]   options          : bEnabled=true bHandCollision=true bWeaponCollision=true bOpponentCollision=true bParryGameplay=true
+[20:09:17.002] [info]   other plugins    : 176 SKSE plugins installed; related: BGSWaterCollisionCrashFix.dll, CollisionSentinel.dll, CombatMusicFixNG.dll, HandPositionalSound.dll, higgs_vr.dll, ImmersiveWeaponPenetrationVR.dll, PhysicalCollisionVR.dll, SchlongPhysicsSwapper.dll, VRIK.dll, WeaponThrowVR.dll
+[20:09:17.002] [info]   mcm              : plugin loaded, quest RUNNING (this is the healthy state) -- if the menu still does not appear, MCM Helper is the next place to look (its own log lists every mod config it registered; we should be one of them)
+[20:09:17.002] [info]   mcm settings     : 8 values written by the menu. Anything above ~0 means the pages rendered with controls on them and their values are overriding the ini -- so a setting that will not stick is a value in THAT file, not this one.
+[20:09:17.002] [info]   verdict          : nothing blocking found -- the mod should be running. If hands and weapons still pass through, look for the [status] line below after a save or a load: it says whether we are being called at all.
+[20:09:17.002] [info] ==================================================
+[20:09:17.002] [info] settings: enabled=true handCollision=true weaponCollision=true radius=4.0cm skin=1.0cm slide=true maxSep=35cm sepMode=0 follow=0.40 lost=50cm proxyMass=3.0 proxyMaxV=80.0 proxyMaxW=200.0 debug=false
+[20:09:17.002] [info] layers: static=true animStatic=true terrain=true trees=true props=true transparent=true invisWall=false clutter=false doors=true
+[20:09:17.002] [info] opponents: collision=true blocksHands=true parry=true max=4 range=600cm window=12
+[20:09:17.002] [info] parry damage hook installed
+[20:09:17.003] [info] [hit] hooked where a blow is processed, so a refused one is stopped before anything is played from it
+[20:09:17.003] [info] actor watchers registered
+[20:09:44.727] [info] [status] loading: our per-frame callback has not run yet -- normal at this point, the frame loop starts a moment after the load finishes. If the next [status] line still says 0, then something is wrong.
+[20:09:44.816] [info] [status] in game: our per-frame callback has run 0 times -- THE MOD IS NOT RUNNING. HIGGS is not calling us: it is missing, too old, or another mod has replaced it. Nothing in this mod can work in this state.
+[20:09:46.096] [info] [status] loading: our per-frame callback has not run yet -- normal at this point, the frame loop starts a moment after the load finishes. If the next [status] line still says 0, then something is wrong.
+[20:09:56.082] [info] [status] in game: our per-frame callback has run 0 times -- THE MOD IS NOT RUNNING. HIGGS is not calling us: it is missing, too old, or another mod has replaced it. Nothing in this mod can work in this state.
+[20:09:56.799] [info] [mcm] menu buttons: listening for PCVR_MenuAction; console fallback armed (set PCVR_Action to 1-4)

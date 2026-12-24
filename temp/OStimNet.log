@@ -1,0 +1,75 @@
+[20:06:13] [info] OstimNet plugin loading...
+[20:06:13] [info] Found OStim plugin version 7.5.0
+[20:07:49] [info] PapyrusDecorators: registered ToggleMute, IsMuted, SetMuted, GetSceneDescription, GetActorListString, Log, SetThreadContinuation, OcumApplied, OcumSquirt, GetSpectatorTarget, EvaluatePreStartSexualScene, EvaluateNonSexualScene, JsonGetString, JsonGetInt, JsonGetFloat, JsonGetBool, JsonArrayLength, ShowConfirmationModal, CheckAndSetActionCooldown, GetSexualPositionFromTags, GetThreadIntent, SetThreadIntent, ShowThreadRolesModal, ClaimThread, ConfirmThread on OStimNet.
+[20:09:16] [info] Data loaded successfully.
+[20:09:16] [info] OStim API connected successfully.
+[20:09:16] [warning] OStimNavigator not found — scene descriptions will fall back to node names.
+[20:09:16] [info] SkyrimNet API v19 connected.
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ocum_description' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ovirginity_is_virgin' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ttlb_get_genitals' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ttlb_get_body_parts' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_active_scenes' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_actor_thread_id' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_spectator_thread_id' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_actor_thread_intent' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_actor_is_sexual' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_actor_scene' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'get_nearby_actors_in_ostim' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'get_nearby_actors_not_in_ostim' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_available_positions' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_available_sexual_actions' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_start_care_scene_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_start_new_sex_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_spectate_sex_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_spectate_sex_flee_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_join_ongoing_sex_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_sex_scene_position_change_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_sex_scene_intent_change_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_pullout_decision_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_sex_scene_pace_change_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_sex_pace_direction' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_invite_to_your_sex_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'is_stop_sex_available' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_settings' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_available_furniture_types' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_thread_phase' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: decorator 'ostimnet_transient_cue' registered successfully
+[20:09:16] [info] SkyrimNetIntegration::Register: registered dialogue event callbacks (dialogue=11, dialogue_npc=12) for transient cue auto-clear
+[20:09:16] [info] OStimNet: log level set to 'info'
+[20:09:16] [info] OStimEventListener: registered for OStim mod callback events.
+[20:09:16] [info] LocationScanService: CacheKeywords — PlayerHouse=true Town=true City=true Settlement=true Inn=true Guild=true Dwelling=true House=true Dungeon=true
+[20:09:16] [info] LocationScanService: registered for BGSActorCellEvent
+[20:09:16] [info] PulloutService: resolved OStim.esp global 0xE37 (autoModePulloutChance)
+[20:09:16] [info] OStimNet: hotkey input sink prepended to input dispatcher.
+[20:09:16] [info] [UIManager] Created Magelight view 1 for 'C:\Games\Steam\steamapps\common\SkyrimVR\Data\Magelight\OStimNet\views\OStimNet\index.html' (host=1.12.5)
+[20:09:16] [info] [UIManager] Registered MenuOpenCloseEvent sink
+[20:09:44] [info] PreLoadGame...
+[20:09:44] [info] OStimNet: mute session override cleared (config value takes effect).
+[20:09:44] [info] DebounceQueue: stopped
+[20:09:44] [info] ScheduledEvalService: reset on game load
+[20:09:44] [info] PulloutService: reset on game load
+[20:09:44] [info] OVirginityService: reset on game load.
+[20:09:44] [info] ConfirmationModal: reset on game load
+[20:09:44] [info] OStimEventListener: reset on game load.
+[20:09:44] [info] LocationScanService: reset
+[20:09:44] [info] PostLoadGame...
+[20:09:44] [info] OStimNet: loaded 62 default(s) from manifest.yaml
+[20:09:44] [info] OStimNet: mute initialised from config (muted = false)
+[20:09:44] [info] OStimNet: log level set to 'info'
+[20:09:44] [info] OStimNet: hotkey input sink prepended to input dispatcher.
+[20:09:45] [info] [UIManager] DOM ready on Magelight view 1; listeners registered
+[20:09:46] [info] PreLoadGame...
+[20:09:46] [info] OStimNet: mute session override cleared (config value takes effect).
+[20:09:46] [info] DebounceQueue: stopped
+[20:09:46] [info] ScheduledEvalService: reset on game load
+[20:09:46] [info] PulloutService: reset on game load
+[20:09:46] [info] OVirginityService: reset on game load.
+[20:09:46] [info] ConfirmationModal: reset on game load
+[20:09:46] [info] OStimEventListener: reset on game load.
+[20:09:46] [info] LocationScanService: reset
+[20:09:56] [info] PostLoadGame...
+[20:09:56] [info] OStimNet: loaded 62 default(s) from manifest.yaml
+[20:09:56] [info] OStimNet: mute initialised from config (muted = false)
+[20:09:56] [info] OStimNet: log level set to 'info'
+[20:09:56] [info] OStimNet: hotkey input sink prepended to input dispatcher.

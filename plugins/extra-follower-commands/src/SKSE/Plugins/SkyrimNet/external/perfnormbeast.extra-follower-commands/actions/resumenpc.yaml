@@ -1,0 +1,38 @@
+# Extra Follower Commands - action 7: resume one NPC - their own normal pace
+# back, hostility untouched. Backing function: PartyFavors_Followers on quest
+# PartyFavors_QST (see Scripts/Source + BUILD.md).
+# Pace policy (script side, ApplySpeedToActor, fraction 1.0, no combat call):
+# the target's OWN base SpeedMult is written back (GetBaseActorValue, never a
+# hardcoded 100 - a creature whose base differs resumes at its own pace).
+# NO hostility writes, by user decision: the target's temper is their own -
+# they may stay calm or go hostile again on their own. Resuming one that was
+# never frozen is harmless (it writes their base pace back).
+# Target guard: never the player, never a player teammate, never the caster -
+# no self exception, symmetric with FreezeNPC (the caster was never
+# freezable either).
+customCategory: pf_modify
+name: ResumeNPC
+description: "Use when you decide or agree, in this very line, to let a frozen or slowed person or creature go - undoing your own freeze, releasing a prank once it ran long enough, or giving a paused enemy back their legs because the moment deserves a fair end. Name that one exactly as listed and their body returns to its OWN normal pace; their temper is never touched - the calm may hold or they may choose to fight again, their choice. Never at {{ player.name }}, never at another who shares these powers, never at yourself."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: ResumeNPC_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the empowered NPC doing the resuming
+  - type: dynamic
+    name: targetName
+    description: "exact name of the one being let go, as listed in Nearby Actors; never the player, never yourself"
+enabled: true
+# Primary gate: PartyFavorsEmpowered NPC group - the same whitelist as the others.
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} let {{ targetName }} back to their own pace"
+isShortLived: true
+defaultPriority: 5

@@ -1,0 +1,41 @@
+# Extra Follower Commands - action 9: resume a group nearby in one sweep,
+# optionally only those whose name contains a fragment.
+# Backing function: PartyFavors_Followers on quest PartyFavors_QST (see
+# Scripts/Source + BUILD.md). The sweep sibling of ResumeNPC: the same
+# script-side scan as FreezeNearbyNPCs (SetNearbyNPCScales proven) within
+# SWEEP_RADIUS (3000 units); every living in-range candidate gets their OWN
+# base SpeedMult written back (fraction 1.0, no combat call - hostility is
+# never touched, by the same user decision the single resume carries).
+# Harmless on bodies that were never frozen. Optional nameFilter: literal
+# pass-through text, case-insensitive contains on the base name; empty or
+# omitted = everyone. Skipped per candidate: the caster, the player, player
+# teammates, dead, disabled, out of range, name mismatch - each skip traces;
+# the run ends counted/resumed.
+customCategory: pf_modify
+name: ResumeNearbyNPCs
+description: "Use when you decide or agree, in this very line, to let everyone near go at once - undoing a wide freeze, releasing a tavern back from its frozen tableau, giving a whole battlefield back its pace in the same breath. Every living body around you in range returns to its OWN normal pace; no temper is touched - the calm may hold or they may choose to fight again, each body's own choice. Name one word to release only those whose name contains it, or leave it out to release everyone in range. Careful where you stand - those who share these powers in range are swept too."
+questEditorId: PartyFavors_QST
+scriptName: PartyFavors_Followers
+executionFunctionName: ResumeNearbyNPCs_Execute
+parameterMapping:
+  - type: speaker
+    name: akActor
+    description: the empowered NPC doing the resuming sweep
+  - type: dynamic
+    name: nameFilter
+    description: "one word fragment to release by, case-insensitively - only people whose name contains it resume (e.g. bandit matches 'Bandit Outlaw' and 'Bandit Chief'); leave out or empty to release everyone in range; a singular fragment, not a list or a plural"
+    optional: true
+    default: ""
+enabled: true
+# Primary gate: PartyFavorsEmpowered NPC group - the same whitelist as the others.
+eligibilityRules:
+  - conditions:
+      - decoratorName: "is_in_npc_group"
+        arguments: ["currentActor", "PartyFavorsEmpowered"]
+        comparisonOperator: "=="
+        expectedValue: true
+    logicalOperator: "AND"
+    required: true
+eventString: "{{ actor.name }} let everything near back to their own pace"
+isShortLived: true
+defaultPriority: 5

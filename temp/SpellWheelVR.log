@@ -1,0 +1,70 @@
+Spell Wheel VR: 1.5.11
+SKSE Version: 17039601
+SKSE PostLoad received, registering plugin message handler...
+Registered SpellWheelVR interface handler for OStim
+OstimVR dispatch message returned true...
+Got OstimVR interface. Build 104
+...Provided SpellWheelVR plugin interface to OStim
+SkyrimVRTools Init Message recived with valid data, registering for callback
+Higgs dispatch message returned true...
+Got HIGGS interface: 1101000
+EnableTrigger is 1
+EnableGrip is 1
+restrictPullWithSpell is 1
+allowGrabWithSpell is 1
+VRIK dispatch message returned true...
+Got VRIK interface
+Durability dispatch message returned true...
+Got Durability VR interface
+tactsuit dispatch message returned false...
+Did not get Tactsuit VR interface
+Got SkyrimVRESL interface
+Did not get MergeMapper interface
+RVM dispatch message returned false...
+Did not get RVM interface
+...Provided SpellWheelVR plugin interface to SwapDropAndHoldRedux
+...Provided SpellWheelVR plugin interface to VRIK
+Building Event Sinks...
+File found: SpellWheelVR_MiscItems.ini
+File found: SpellWheelVR_Armors.ini
+File found: SpellWheelVR_Weapons.ini
+File found: SpellWheelVR_Food.ini
+File found: SpellWheelVR_Potion.ini
+File found: SpellWheelVR_Scales.ini
+File found: SpellWheelVR_CustomKeypress.ini
+File found: SpellWheelVR_CustomConsoleCommand.ini
+File found: SpellWheelVR_CustomSpellOrbs.ini
+File found: SpellWheelVR_CustomSpellOrbs_Apocalypse_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_Arcanum_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_ColorfulMagic_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_ElementalDestruction_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_ForgottenMagic_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_ImmersiveCreatures_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_Mysticism_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_NaturaAndOtherDarenii_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_Odin_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_ShadowSpellPackage_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_Tomebound_Conjuration.ini
+File found: SpellWheelVR_CustomSpellOrbs_Triumvirate_Conjuration.ini
+Custom mesh orb configs loaded. Total orbs: 117
+File found: SpellWheelVR_CustomRaceConjureModels.ini
+Custom race mesh orb configs loaded. Total orbs: 157
+File found: SpellWheelVR_ConjureBoundWeapon.ini
+File found: SpellWheelVR_Change.ini
+File found: SpellWheelVR_BeastForm.ini
+File found: SpellWheelVR_BeastFormManbeast.ini
+Populating UV map for file: SpellWheelVR_Alphabet.txt
+Populating UV map for file: SpellWheelVR_Alphabet_Korean.txt
+Populating UV map for file: SpellWheelVR_Alphabet_Japanese.txt
+Populating UV map for file: SpellWheelVR_Alphabet_Chinese.txt
+Primary controller deviceType: 5
+Primary controller mapped Key: ff
+Secondary controller deviceType: 6
+Secondary controller mapped Key: 1
+Wait button set to Secondary controller. Mask: 2
+Durability VR is installed.
+VRIK is installed.
+Campfire esm found. Mod Index: 1a
+immersiveSmithingHammerFormId found. Formid: 2b005901
+Using new SKSEVR trampoline interface memory pool alloc for codegen buffers.
+Hooking function Projectile: 00000003666F1D60
