@@ -1,0 +1,27 @@
+# TC-06 — Wait / stay / hold commands without compliance evidence
+
+Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last Seed to 12th of Sun's Dusk, 4E 201. Party: Sybil (player), Maelia, Astra, Laurel. `#NNNN` = row id in the `events` table. “No evidence” below means no matching event row within the stated window; evidence = event rows only; dialogue/narration text counts as claims, not verified action.
+
+## Description
+
+22 wait/stay/follow-shaped commands to party members were detected. Compliance evidence does not exist: the whole DB contains exactly **1** `follower_stays` row (`#6815`, Arvel recruit-retention — not a party command outcome). Positions and holds are never logged, so nobody and nothing could verify “is the party actually holding?” from the event log.
+
+## Examples
+
+- `#3292` Sybil→Laurel+Maelia: “It's down — it's finally down! Laurel, stay with me, don't you dare bleed out on that floor. Maelia's hurt too. Hold still, both of you.” → no rows; the log continues with dialogue only.
+- `#17870` Sybil→Laurel: “Laurel, stay down — I'm putting Sun Shards into the Wight Lord!” → `#17873` Laurel: “Staying down — but I'm bleeding badly.” Compliance exists only as speech.
+- `#3769` Sybil→Maelia: “…stay behind the husk and don't try s…” → nothing.
+- `#3275` (self-directed): “We're a bit out-leveled here. Okay, I'll try to stay behind cover more.” → unverifiable.
+- `#2366` (hypothetical framing): “Remember that the game is frozen outside this house. We could literally wait here a week and nothing would change outs…” → no rows.
+
+### Contrast — transitions that ARE logged
+
+“Follow me. I need your help.” `#1890` → `follower_recruited` `#1892` (Maelia) two minutes later. Recruit transitions exist for every party member (`#2726` Astra, `#2730` Laurel, `#6541` Arvel, `#8952` Sapphire). Joining is an event; holding/waiting is not.
+
+## Observable notes
+
+- Dumps: `.stage/follower_cmds.txt` (22 commands), `.stage/curated2.txt` (follower_stays/recruited section).
+
+## Analysis
+
+(later)

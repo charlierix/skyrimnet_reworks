@@ -1,0 +1,292 @@
+#628 | dialogue | 9:14 AM, Sundas, 24th of Last Seed, 4E 201 | Michelle -> Sybil
+    s trick for the last time, or we take the letter to Ranmir and this cave to its ghosts.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Michelle"}
+#1032 | dialogue | 2:16 PM, Morndas, 25th of Last Seed, 4E 201 | Birna -> Ranmir
+    ,"depth":2,"source":"conversation"},"dialogue":"Aye — she's here, Ranmir. Not a ghost, not a rumor. Isabelle's stood ten feet behind me this whole time, breathing, because necromancers at Hob's Fall nearly made a liar of her. *sigh* Yo
+#1045 | dialogue | 4:22 PM, Morndas, 25th of Last Seed, 4E 201 | Ranmir -> Isabelle Rolaine
+    :"*A rough, trembling hand closes over her glowing palm.* The light... *hic* ...ghosts don't glow, Izzy, and no revenant ever chased my shivers off the ice roads. That warmth — I'd know it blind and drunk. *His voice cracks* New flesh,
+#1909 | dialogue | 8:43 AM, Sundas, 31st of Last Seed, 4E 201 | Maelia -> Sybil
+    th":0,"source":"conversation"},"dialogue":"A blank page, then — no homeland, no ghosts, no tavern brawls behind me unless they happen now. Which means this morning already counts as founding legend: fourteen hours on the road to Markar
+#2309 | dialogue | 7:27 AM, Tirdas, 2nd of Hearthfire, 4E 201 | Maelia -> Sybil
+    say when his dead bride walked in? Did the grief-drunk believe it, or call it a ghost and pour himself another?","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Maelia"}
+#2417 | dialogue | 5:38 PM, Tirdas, 2nd of Hearthfire, 4E 201 | Kerah -> Sybil
+    alm, then I'll sell the jeweled necklace before sunset. This stall's had enough ghost coin for one day.","isOngoing":true,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Kerah"}
+#2737 | dialogue | 5:54 AM, Turdas, 4th of Hearthfire, 4E 201 | Astra -> Laurel
+    ands* Speaking as someone professionally acquainted with the dead: no bones, no ghosts, nothing left to raise. Whatever took them didn't even leave me material to work with. Now that's plain discourteous.","isOngoing":false,"isPlayerIn
+#2741 | dialogue | 6:15 AM, Turdas, 4th of Hearthfire, 4E 201 | Laurel -> Astra
+    obably singing that our ancestors drove the dwarves underground, so maybe their ghosts exist, just shy.","isOngoing":false,"isPlayerInitiated":false,"listener":"Astra","speaker":"Laurel"}
+#2743 | dialogue | 6:19 AM, Turdas, 4th of Hearthfire, 4E 201 | Astra -> Sybil
+    se in one morning—the pair of us are spoiled. Laurel, if one of those shy dwarf ghosts peeks while I change, I'll raise him purely to scold him for it. *Astra lifts the black fabric skeptically* \"Love Potion\" in the name, is it? Bold
+#3599 | dialogue | 10:25 AM, Sundas, 7th of Hearthfire, 4E 201 | Laurel -> Sybil
+     Then the auto-speech reads right letters for once. And once you've sorted your ghosts — we've still a crypt to finish.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Laurel"}
+#3600 | dialogue_player_stt | 10:45 AM, Sundas, 7th of Hearthfire, 4E 201 | Sybil -> Laurel
+    {"dialogue":"I'll work on that ghost later. But meanwhile, I'll just leave it in place. It just speaks for me sometimes. It says things that I wouldn't say. Kind of annoying.","listener"
+#4506 | dialogue | 9:44 AM, Tirdas, 9th of Hearthfire, 4E 201 | Laurel -> Sybil
+    ion":95,"depth":0,"source":"conversation"},"dialogue":"My sword's still playing ghost, but in its place I've dug up a dead priest's dresser — a wooden mask, a dagger with dragon hieroglyphs, and gauntlets that claim to be crusader reli
+#4511 | dialogue | 10:14 AM, Tirdas, 9th of Hearthfire, 4E 201 | Laurel -> Sybil
+    dles the three pieces together and holds them out.* Just make sure nothing else ghosts between my hands and your pack; this hall's already stolen one sword today.\n","isOngoing":false,"isPlayerInitiated":false,"listener":"Sybil","speak
+#4514 | dialogue | 10:25 AM, Tirdas, 9th of Hearthfire, 4E 201 | Laurel -> Sybil
+    nversation"},"dialogue":"Backup's the right word for this hall — one more blade ghosts off and I'll be down to a pointed stick and strong opinions. Bow suits me fine, though; ancient archers clearly had taste.","isOngoing":false,"isPla
+#4802 | dialogue | 3:57 PM, Middas, 10th of Hearthfire, 4E 201 | Astra -> Sybil
+    depth":0,"source":"conversation"},"dialogue":"Fury's working — he's swinging at ghosts! Hit him now!","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#5348 | dialogue_player_stt | 2:52 PM, Fredas, 12th of Hearthfire, 4E 201 | Sybil -> -
+     I kind of, we went outside and I tried to role play as being with her. She's a ghost that's used to time not on human scales. So we spent a day and I would slowly advance time an hour at a time and we just sat and watched the sun for 
+#5359 | dialogue | 4:31 PM, Fredas, 12th of Hearthfire, 4E 201 | Astra -> Sybil
+    . And you say \"really interesting\" and skip it? What does a thousand-year-old ghost, an hour fresh off her first murder, actually say to a man who works in a tradition older than his city? Give me the conversation, Sybil.","isOngoing
+#5362 | dialogue | 5:02 PM, Fredas, 12th of Hearthfire, 4E 201 | Astra -> Sybil
+    ation"},"dialogue":"So the talk-down was containment, not mercy — an unkillable ghost loose in a city of guards is a massacre with no bottom. You never talked her out of the kill, only out of the collateral, and moved the war somewhere
+#5366 | dialogue | 5:37 PM, Fredas, 12th of Hearthfire, 4E 201 | Astra -> Sybil
+    es over blades. And notice how it left off: not her pyre, not her purge, just a ghost loitering by the market while a family debates her paperwork. Her story ends on \"proof wanted.\" Did you ever circle back and settle it, Sybil, or d
+#5369 | dialogue | 6:13 PM, Fredas, 12th of Hearthfire, 4E 201 | Astra -> Sybil
+    rough. If you ever write Averna's, finish the proof question — give that market ghost the last page she never got.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#5371 | dialogue | 6:38 PM, Fredas, 12th of Hearthfire, 4E 201 | Astra -> Sybil
+     ask if she wants that last page finished. If she refuses twice, let her stay a ghost on her own terms.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#5601 | dialogue | 11:38 PM, Loredas, 13th of Hearthfire, 4E 201 | Astra -> Sybil
+    sation"},"dialogue":"Home. Dwarven stone keeps out the cold, and these days the ghosts too. Midnight already — I'm claiming the big studded chair before my legs file a grievance. If you're staying up, pour something from that cellar yo
+#5756 | gamemaster_dialogue | 5:51 AM, Morndas, 15th of Hearthfire, 4E 201 | Averna -> Astra
+    on":true,"speaker":"Averna","target":"Astra","topic":"comparing mortal lives to ghosts"}
+#6947 | dialogue | 4:39 AM, Turdas, 18th of Hearthfire, 4E 201 | Astra -> -
+    r shelves, Camilla: a charm that shoves the dead back from my side. A keeper of ghosts hedging with a fence, I know the shape of it. And don't call shopkeeping wasted — that itch survives market day, and questions like yours always fin
+#7290 | dialogue | 4:40 PM, Turdas, 18th of Hearthfire, 4E 201 | Astra -> Sybil
+    it, not the letter: the four of us bleed the dragon, she lands the kill-shot. A ghost soloing a dragon isn't vengeance anyway — it's a cremation, and we'd all be invited.","isOngoing":true,"isPlayerInitiated":true,"listener":"Sybil","s
+#7296 | gamemaster_dialogue | 5:25 PM, Turdas, 18th of Hearthfire, 4E 201 | Maelia -> Astra
+    Astra's 'starshine' charm and wants to know if she's actually ready to face the ghost first.","speaker":"Maelia","target":"Astra","topic":"ask Astra if she's actually planning to be the one to open the door for Averna. Maelia is skepti
+#7345 | dialogue | 10:22 PM, Turdas, 18th of Hearthfire, 4E 201 | Maelia -> Sybil
+    itched her: part Battleborn means the list closes in inheritance, not blood — a ghost guarding the family she meant to gut. The dragon was never the goal; it's transportation.\n","isOngoing":false,"isPlayerInitiated":true,"listener":"S
+#7356 | dialogue | 11:25 PM, Turdas, 18th of Hearthfire, 4E 201 | Astra -> Sybil
+    her name: the sunrise after the memories land, then Whiterun gets its wandering ghost and we hunt with quiet company.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#7360 | dialogue_player_stt | 11:44 PM, Turdas, 18th of Hearthfire, 4E 201 | Sybil -> Astra
+    in. It's interesting putting yourself in the perspective of a thousand-year-old ghost, but is also a little child experiencing a sunrise.","listener":"Astra","player_name":"Sybil","speaker":"Sybil"}
+#7941 | dialogue | 8:27 PM, Loredas, 20th of Hearthfire, 4E 201 | Laurel -> Sybil
+    "dialogue":"So you did wear it — all evening I've been interrogating you over a ghost. A shame you changed before town; the feathers might've upstaged Lemkil. And Erik — I told mine the axe was mine to answer for, not hers to forbid. I
+#8790 | dialogue | 7:54 AM, Middas, 24th of Hearthfire, 4E 201 | Laurel -> Sybil
+    scattered, not even a footprint worth reading. The Reach will just think a tidy ghost passed through. Ready when you are: down the valley, Markarth by midmorning, and Pavo still doesn't know his mine's sitting empty for him.","isOngoin
+#9426 | dialogue | 8:52 PM, Loredas, 27th of Hearthfire, 4E 201 | Laurel -> -
+    uch prompt holds, aren't you? It does. And for what it's worth, love: if you're ghostwriting my feelings about those two, keep them small — a shared campfire, a laugh over bad wine.","isOngoing":false,"isPlayerInitiated":true,"speaker"
+#9742 | dialogue_player_stt | 4:18 PM, Morndas, 29th of Hearthfire, 4E 201 | Sybil -> Laurel
+    alogue":"I don't know if you can see past the disguise or not, do I look like a ghost to you?","listener":"Laurel","player_name":"Sybil","speaker":"Sybil"}
+#9743 | dialogue | 4:24 PM, Morndas, 29th of Hearthfire, 4E 201 | Laurel -> Sybil
+    alogue":"Honest answer, love — you look like you to me. Same smirk, same spark; ghosts don't quibble over card decks. Though a soft wash of calm rolled off that cast, so the spell's gripping at my nerves, not my eyes. The real test wai
+#9745 | dialogue | 4:37 PM, Morndas, 29th of Hearthfire, 4E 201 | Laurel -> Sybil
+    ardrobe, then — it reads the room and dresses you for it. Better than the fixed ghost, which mostly proved it calms goats and leaves your best friend seeing you plain. Only wrinkle: if two factions share the radius, the spell picks you
+#11225 | dialogue | 2:14 PM, Tirdas, 21st of Frost Fall, 4E 201 | Laurel -> Sybil
+    net":{"conversation":14,"depth":0,"source":"conversation"},"dialogue":"Glad the ghost tailor's finally done with my bones — I'd rather they not audition for every arriving dress. So the rig's stable, the runaway's fetched, and the cloc
+#12379 | dialogue | 2:08 PM, Loredas, 25th of Frost Fall, 4E 201 | Laurel -> Sybil
+    35,"depth":0,"source":"conversation"},"dialogue":"Aye, grand halls — though the ghost politely asking us to leave puts a slight damper on the scenery. Rule stands: I'm counting every \"turn back,\" and the fourth one we actually obey."
+#12380 | dialogue | 2:11 PM, Loredas, 25th of Frost Fall, 4E 201 | Astra -> Sybil
+    :{"conversation":135,"depth":1,"source":"conversation"},"dialogue":"A courteous ghost, too — \"turn back\" with no ledger talk and no threats. After Two-Tails, that's practically a warm welcome. And courteous warnings usually mark the 
+#12390 | dialogue | 2:52 PM, Loredas, 25th of Frost Fall, 4E 201 | Katria -> Sybil
+    king the chest.\" Fair warning: if you're hunting gold, you've picked the wrong ghost. What I want is worth more than coin. It's a longer story than this ruin. *Katria drifts ahead into the dark*","isOngoing":false,"isPlayerInitiated":
+#12399 | dialogue | 3:43 PM, Loredas, 25th of Frost Fall, 4E 201 | Astra -> Katria
+    nt chewing that tome is worthless down here, and the syllabus is \"hit what the ghost points at, in her order.\" Gladly. You'll find my hands eager and my patience long, Katria; I ration my recklessness strictly for things that deserve
+#12430 | dialogue_player_stt | 6:16 PM, Loredas, 25th of Frost Fall, 4E 201 | Sybil -> Katria
+    e we figure out these tonal locks and all that, there's a good chance that your ghost self will, won't be compelled to stick around, so we'll come back and resurrect your body then, and then I'll transfer your memories from this visit 
+#12431 | dialogue | 6:18 PM, Loredas, 25th of Frost Fall, 4E 201 | Katria -> Sybil
+    mnet":{"conversation":145,"depth":0,"source":"conversation"},"dialogue":"So the ghost departs and the body carries on — my memories carted across like notes from one journal to the next. Assuming a copy counts as *me* and not just some
+#12438 | dialogue | 7:21 PM, Loredas, 25th of Frost Fall, 4E 201 | Katria -> Sybil
+     obsessive. They make me *vindicated in advance*. But by all means, discuss the ghost while she's listening.","isOngoing":false,"isPlayerInitiated":false,"listener":"Sybil","speaker":"Katria"}
+#12459 | gamemaster_dialogue | 8:23 PM, Loredas, 25th of Frost Fall, 4E 201 | Laurel -> Astra
+    t the same stubbornness as Katria. Laurel is reflecting on the intensity of the ghost's drive compared to the ruins they are navigating.","speaker":"Laurel","target":"Astra","topic":"ask Astra if she thinks the Dwemer ever felt the sam
+#12464 | dialogue_player_stt | 8:41 PM, Loredas, 25th of Frost Fall, 4E 201 | Sybil -> Katria
+    {"dialogue":"So has your ghost self come this far?","listener":"Katria","player_name":"Sybil","speaker":"Sybil"}
+#12466 | dialogue | 8:50 PM, Loredas, 25th of Frost Fall, 4E 201 | Astra -> Sybil
+    e":"Then the last stretch is the one part of this ruin nobody's graded yet — no ghost's memories, no dead explorer's notes, just us and whatever the Dwemer left running. Good. A guide who admits where her map ends is worth two who pret
+#12473 | dialogue | 9:26 PM, Loredas, 25th of Frost Fall, 4E 201 | Laurel -> Katria
+    n":154,"depth":1,"source":"conversation"},"dialogue":"Only if you aim me right, ghost. But look here first — these two came hunting the same story, didn't they? I'd like to know whether the ruin killed them before or after you fell, an
+#12490 | dialogue | 10:20 PM, Loredas, 25th of Frost Fall, 4E 201 | Astra -> Sybil
+    bbages and woke up patched — thank you for that, Sybil. But I noticed a certain ghost got floored in that scuffle too, which raises questions. Katria, if you can be knocked flat, does that mean you can finally haul loot? Or have you ju
+#12502 | dialogue | 11:31 PM, Loredas, 25th of Frost Fall, 4E 201 | Katria -> Sybil
+    n raising the dead to distrust the promise, but I'll grant you the benefit of a ghost's doubt. I'm bound by unfinished work, Sybil, not by bones. Set my name right first. If there's a me left worth filling afterward, we'll talk — Zephy
+#12523 | dialogue | 12:23 AM, Sundas, 26th of Frost Fall, 4E 201 | Katria -> Sybil
+    t's due, though: that Skulker was mine. Zephyr hasn't lost her aim, even with a ghost at her string. Laurel, the hardened hide off that corpse is worth hauling. Now, the passage ahead drops deeper — long falls and more Falmer besides. 
+#12554 | dialogue | 1:24 AM, Sundas, 26th of Frost Fall, 4E 201 | Laurel -> Astra
+    "source":"conversation"},"dialogue":"A completion clause — you even haggle with ghosts. And a sweet roll is 'sustenance,' is it? When that runs out at the summit, don't come crying to me; I'm not carrying spares for tactically horizont
+#12567 | dialogue | 1:26 AM, Sundas, 26th of Frost Fall, 4E 201 | Laurel -> Katria
+     path though: we go the way you point, not the way the blood suggests. Lead on, ghost. The Forge is waiting, and so is that completion clause.","isOngoing":true,"isPlayerInitiated":true,"listener":"Katria","speaker":"Laurel"}
+#12577 | dialogue | 2:12 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Katria
+    esson clearly didn't — that's better teaching than most colleges manage. *Astra ghosts along the chest's flank, keeping clear of the plate, and flips the lid from the side.* Let's see what's worth the detour.","isOngoing":true,"isPlaye
+#12608 | dialogue | 3:22 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Katria
+     the rest of them — I watched it drop and it's not twitching. And breathe easy, ghost; your shape knits itself back on its own. Being unkillable's finally earning its keep.","isOngoing":true,"isPlayerInitiated":false,"listener":"Katria
+#12620 | dialogue | 4:08 AM, Sundas, 26th of Frost Fall, 4E 201 | Katria -> Sybil
+    _skyrimnet":{"conversation":180,"depth":0,"source":"conversation"},"dialogue":"*Ghostlight rippling faintly across her hands as she turns them over*\n\nTwenty years among Dwemer brass, and the only knack I ever showed was for tripping 
+#12634 | dialogue | 5:06 AM, Sundas, 26th of Frost Fall, 4E 201 | Katria -> Sybil
+    ill a body, more or less. Keep that grip clear of me unless you fancy hauling a ghost about.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Katria"}
+#12637 | dialogue | 5:36 AM, Sundas, 26th of Frost Fall, 4E 201 | Laurel -> Katria
+    ots off the ground before Grand Telekinesis stopped embarrassing me. Where's my ghost discount? And if her grip's as numb as she claims, pray it only fumbles on pebbles; mine still catches the wrong end of things.","isOngoing":false,"i
+#12639 | dialogue | 5:40 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Laurel
+    "_skyrimnet":{"conversation":188,"depth":0,"source":"conversation"},"dialogue":"Ghost discount's expired, I'm afraid — she's been dead barely a night, not long enough to negotiate seniority. But since we're talking skills: you're the r
+#12642 | dialogue | 5:46 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Laurel
+    low gathering* And fair warning: if I get launched into a wall by your fumbling ghost, I'm haunting both of you.\n","isOngoing":true,"isPlayerInitiated":false,"listener":"Laurel","speaker":"Astra"}
+#12722 | dialogue | 9:52 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Katria
+     — clearly you've never seen my arrow budget. Summit it is, then; lead the way, ghost, and mind the plates you didn't step on the first time. *Astra shifts her pack and starts up the slope* And while we climb — this student who stole y
+#12727 | dialogue | 10:27 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Katria
+    ey walk in the door. And don't worry, he breathes. You get your front-row seat, ghost; I'd rather see his face than his funeral anyway.","isOngoing":true,"isPlayerInitiated":false,"listener":"Katria","speaker":"Astra"}
+#12733 | dialogue | 11:02 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Katria
+    nversation":204,"depth":1,"source":"conversation"},"dialogue":"Still breathing, ghost — no eulogies yet. The floor collected its toll from me in full, and I intend to collect it back with interest at the summit. *Astra grits her teeth,
+#12743 | dialogue | 11:42 AM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Katria
+    tring hums, then relaxes* See? The floor broke nothing worth breaking. Lead on, ghost — the summit's waited four thousand years for you, it can wait ten minutes for my legs to remember how stairs work.","isOngoing":true,"isPlayerInitia
+#12750 | dialogue | 12:11 PM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Sybil
+    t":{"conversation":209,"depth":0,"source":"conversation"},"dialogue":"Between a ghost's journal and a dead man's scrap, the sequence assembles itself — bottom left opens, then two and three, and the fourth sits wherever both of them we
+#12754 | dialogue | 12:34 PM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Sybil
+    y years, one death, and now the mask finally answers her — I've never heard the ghost go quiet before. Savor it, love, she won't thank us for it. That doorway at the column's base must be the way to the Forge; shall we see what's real 
+#12766 | dialogue | 1:14 PM, Sundas, 26th of Frost Fall, 4E 201 | Astra -> Sybil
+    ialogue":"Well, you got there in the end — she thanked you and slipped off like ghosts do, no awkward goodbyes needed. *Astra thumbs toward the bridge* So, love: Raldbthar, Mzulft, or Deep Folk Crossing? I vote for whichever one has th
+#12859 | dialogue | 7:09 AM, Morndas, 27th of Frost Fall, 4E 201 | Laurel -> Maelia
+    he deep halls. And trudge beautifully — Astra's coin and kisses, and my wager's ghost, ride entirely on your word this morning.","isOngoing":true,"isPlayerInitiated":false,"listener":"Maelia","speaker":"Laurel"}
+#12861 | dialogue | 7:19 AM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Laurel
+    {"conversation":2,"depth":0,"source":"conversation"},"dialogue":"Then tell that ghost to keep its breath held — the draw dealt Astra in with me, so she gets front-row seats to the most convincing trudge the Reach has ever staged. Someo
+#12863 | dialogue | 7:22 AM, Morndas, 27th of Frost Fall, 4E 201 | Laurel -> Maelia
+    . The shuffle has it out for me today. Go trudge beautifully, both of you — the ghost and I will mind the fire.","isOngoing":true,"isPlayerInitiated":true,"listener":"Maelia","speaker":"Laurel"}
+#12902 | dialogue_player_stt | 11:38 AM, Morndas, 27th of Frost Fall, 4E 201 | Sybil -> Maelia
+    {"dialogue":"Alright, just to fill you in, Maelia. So, we encountered the ghost of a woman, Catria. She's looking for these shards. So there's like four or five different places we have to go.","listener":"Maelia","player_name":"
+#13065 | dialogue_player_stt | 7:26 PM, Morndas, 27th of Frost Fall, 4E 201 | Sybil -> Maelia
+    {"dialogue":"That was Katria's ghost. So once we finish this little fetch quest, McGuffin, whatever you want to call it, we'll go back to the cave and revive her.","listener":"Maelia","p
+#13066 | dialogue | 7:31 PM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Sybil
+    net":{"conversation":39,"depth":0,"source":"conversation"},"dialogue":"Revive a ghost, huh? You dropped dead in Ragnvald and got up same night, so I won't bet against you. But if that door swings both ways — pulling somebody else back 
+#13068 | dialogue | 7:46 PM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Sybil
+    hinking she took a bad fall in Arkngthamz. If she asks, I'd tell her straight — ghosts remember dying.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Maelia"}
+#13069 | dialogue_player_stt | 8:04 PM, Morndas, 27th of Frost Fall, 4E 201 | Sybil -> Maelia
+    {"dialogue":"Well, we've been building up memories with the ghost version of her, so once I do, I'm going to save, quit the game, and do some database surgery to take the memories from the ghost catria and put them 
+#13070 | dialogue | 8:06 PM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Sybil
+    ion"},"dialogue":"Then she wakes up knowing exactly what she is — the fall, the ghost years, all of it — and decides that's still her anyway. Fair enough; memory's close enough to a soul for me. Just don't get ambitious with that surge
+#13073 | gamemaster_dialogue | 8:18 PM, Morndas, 27th of Frost Fall, 4E 201 | Astra -> Maelia
+    {"dialogue":"ask Maelia if she's ever considered the logistics of a ghost's memory surgery. Astra is intrigued by the 'database surgery' Sybil mentioned and wants to see if the warrior's pragmatic view on souls matches her 
+#13074 | dialogue | 8:21 PM, Morndas, 27th of Frost Fall, 4E 201 | Astra -> Maelia
+    soul\" deserves a poke before we sleep on it. Does Sybil's surgery *move* those ghost memories or copy them? Because a copy leaves two Katrias wondering which one is real, and I've raised enough corpses to know the second one rarely is
+#13075 | dialogue | 8:28 PM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Astra
+    nversation"},"dialogue":"Sybil's plan ends with one Katria — memories leave the ghost when they land in the fresh body, a move, not a copy. But say it were a copy: the one standing here asking which is real is real enough by the only s
+#13076 | dialogue_player_stt | 8:42 PM, Morndas, 27th of Frost Fall, 4E 201 | Sybil -> Maelia
+    {"dialogue":"Once the quest finishes, the ghost will auto-disappear. Whether I move or copy doesn't really matter. It's all based on the UUID. The newly spawned Catria and her copy of the memories 
+#13079 | dialogue | 8:45 PM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Sybil
+    ng at the end, and nobody left behind to wonder which was real. Convenient. The ghost fades either way, so the living Katria carries the whole weight of her, and that's enough.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sy
+#13080 | dialogue_player_stt | 9:02 PM, Morndas, 27th of Frost Fall, 4E 201 | Sybil -> Maelia
+    {"dialogue":"I offered to revive the body then and there but the ghost was hell-bent on the quest and wanted that done first so that's why we're doing it in the order that we're doing it.","listener":"Maelia","player_nam
+#13090 | dialogue | 9:52 PM, Morndas, 27th of Frost Fall, 4E 201 | Maelia -> Sybil
+    eath in every tavern from Riften to Solitude: four shards, a legendary forge, a ghost who won't rest till it's done. Cut companions from the same lore as everyone else and half your surprises come pre-spoiled.","isOngoing":false,"isPla
+#13101 | dialogue | 10:57 PM, Morndas, 27th of Frost Fall, 4E 201 | Astra -> Sybil
+     raised dead are mostly echo, puppeted by whatever I remember of them. Katria's ghost is different — that's memory walking on its own grudge. Which is why your copy answer sits easier with me now. *Astra pulls the bedroll up to her chi
+#13777 | dialogue | 11:27 AM, Turdas, 30th of Frost Fall, 4E 201 | Astra -> Sybil
+    's; her husband's hammer, and she'd have carried it out of this ruin herself if ghosts could lift anything. When we find her again, it goes back to her hands. Armor-cracking appeal aside, I don't plunder a dead woman's memorials — I fi
+#13803 | dialogue | 1:36 PM, Turdas, 30th of Frost Fall, 4E 201 | Maelia -> Astra
+    e tumblers. I'm ruling that a whiff for the ledger, no-show or not, and Alain's ghost heard me say it. Barrel and gate left, and dwarven iron can't sprint off the way your chests do. Spend the aria.","isOngoing":true,"isPlayerInitiated
+#13807 | dialogue | 1:43 PM, Turdas, 30th of Frost Fall, 4E 201 | Astra -> Sybil
+     Maelia owes me a hundred: the spell sang, gate opened, no appeals, and Alain's ghost may witness the ledger. Between your tumblers and my theatre, no lock in Skyrim keeps this party out.\n","isOngoing":false,"isPlayerInitiated":true,"
+#13947 | dialogue | 7:04 PM, Turdas, 30th of Frost Fall, 4E 201 | Astra -> Sybil
+    pth":0,"source":"conversation"},"dialogue":"Hold the fun at arm's length — last ghost practicing telekinesis around me nearly made me airborne, and Katria was being careful. My Revenant's back on its feet anyway, so the next Falmer get
+#14113 | dialogue | 2:58 AM, Fredas, 31st of Frost Fall, 4E 201 | Maelia -> Sybil
+     Crown's yours, though next time announce your plunder before we start accusing ghosts and cracked bronze.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Maelia"}
+#14125 | dialogue | 4:08 AM, Fredas, 31st of Frost Fall, 4E 201 | Maelia -> Astra
+    t":{"conversation":191,"depth":2,"source":"conversation"},"dialogue":"Trust the ghost hand, she says — fine, it's done worse than point a light. Hold still, digging goblin. *Maelia casts a soft glow toward the far wall*. Anything good 
+#14167 | dialogue | 7:08 AM, Fredas, 31st of Frost Fall, 4E 201 | Astra -> Maelia
+    :200,"depth":0,"source":"conversation"},"dialogue":"Katria's already vanished — ghosts travel light, apparently. That blood by the threshold looks fresh, so minds on the shaft ahead: bandits hold the crossfire angles in these galleries
+#14521 | dialogue | 3:59 PM, Loredas, 1st of Sun's Dusk, 4E 201 | Maelia -> Astra
+    epth":0,"source":"conversation"},"dialogue":"Katria got me thinking just now. A ghost can't go back home, so she haunts her own work instead.","isOngoing":false,"isPlayerInitiated":false,"listener":"Astra","speaker":"Maelia"}
+#15086 | dialogue | 12:30 PM, Sundas, 2nd of Sun's Dusk, 4E 201 | Maelia -> Astra
+    d feud, and a burial with poison at the end of it. If this place is theirs, the ghosts in there are going to be as tragic as they are hostile.","isOngoing":false,"isPlayerInitiated":false,"listener":"Astra","speaker":"Maelia"}
+#15088 | dialogue | 12:41 PM, Sundas, 2nd of Sun's Dusk, 4E 201 | Astra -> Maelia
+    ll price the scales when we reach a forge, and I'll price them well. As for the ghosts, if they're half as tragic as Fjori was, I'll soothe them before you finish nocking.","isOngoing":true,"isPlayerInitiated":false,"listener":"Maelia"
+#15488 | dialogue | 9:23 AM, Tirdas, 4th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    t":{"conversation":19,"depth":0,"source":"conversation"},"dialogue":"Katria — a ghost who spent her death chasing these shards deserves better than \"what's-her-name.\" And a Dwarven Storeroom on our doorstep means ruin-crawling today;
+#15591 | dialogue | 4:53 PM, Tirdas, 4th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    gate is the road to the Forge itself. Katria's waiting below — let's not keep a ghost lingering. I'll watch the shadows deeper in; Mzulft's halls tend to be staffed.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speak
+#15730 | dialogue | 12:44 AM, Turdas, 6th of Sun's Dusk, 4E 201 | Laurel -> Sybil
+    onversation":32,"depth":0,"source":"conversation"},"dialogue":"Four of us and a ghost sounds about right for the Forge — deep Dwemer ruins like that punish thin parties. Good call keeping everyone together until Katria gets her name ba
+#16407 | dialogue_player_stt | 8:46 PM, Loredas, 8th of Sun's Dusk, 4E 201 | Sybil -> Wilhelm
+    {"dialogue":"Just a heads up, the ghost up, what is that, north of here, south of here, whatever. It's just a guy playing tricks on you.","input":{"raw":"Just a heads up, the ghost up, what
+#16415 | dialogue | 9:45 PM, Loredas, 8th of Sun's Dusk, 4E 201 | Maelia -> Astra
+    ey to our bed tonight. Win the argument and we might sleep in the snow with his ghost. You're likely right about the flask and the grudge, but let's toast his spirit's health 'til morning and go sniffing around the barrow once we're re
+#16416 | dialogue | 9:48 PM, Loredas, 8th of Sun's Dusk, 4E 201 | Astra -> Maelia
+    er's your best, a round for the room — consider it my apology for doubting your ghost.\n","isOngoing":true,"isPlayerInitiated":false,"listener":"Maelia","speaker":"Astra"}
+#16418 | dialogue | 9:56 PM, Loredas, 8th of Sun's Dusk, 4E 201 | Wilhelm -> Astra
+    iling, Imperial — I heard your friend whispering plain as a mead bell. Toast my ghost's health all you like, but don't think I missed the part about sniffing round my barrow come morning. Only got the one bottle of mead left, so make i
+#16420 | dialogue | 10:02 PM, Loredas, 8th of Sun's Dusk, 4E 201 | Astra -> Wilhelm
+    conversation"},"dialogue":"Bought and paid for, see? Twenty-three gold and your ghost has its toast. *Astra pours a measure and slides it across the bar* First cup to your burned-eyed spirit — long may he rattle. Barrows keep well in t
+#16426 | dialogue | 10:34 PM, Loredas, 8th of Sun's Dusk, 4E 201 | Astra -> Hagravi Gray-Wave
+    ead in hand* But you're the storyteller here — amuse the table. Is there a true ghost in Shroud Hearth, or only the one Wilhelm rents beside the beds?","isOngoing":true,"isPlayerInitiated":false,"listener":"Hagravi Gray-Wave","speaker"
+#16467 | dialogue | 7:24 AM, Sundas, 9th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+     our doorstep, breakfast's already in the pot, and the Greybeards beat poking a ghost that pays Wilhelm's rent. Bthalft keeps; it's sat a few thousand years, it'll sit another day. Laurel, have you ever made the pilgrimage yourself? Da
+#16495 | dialogue | 9:30 AM, Sundas, 9th of Sun's Dusk, 4E 201 | Astra -> -
+    kyrimnet":{"conversation":17,"depth":0,"source":"conversation"},"dialogue":"The Ghost of Shroud Hearth Barrow, as set down by Julianne, hired sword of the Vilemyr Inn road. Ivarstead keeps quiet under the Shadow Stone, and quiet suits 
+#16514 | dialogue | 1:37 PM, Sundas, 9th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    e":"Thirty-two trips for stone already stacked in the chest — she wasn't seeing ghosts, she was seeing chores that didn't exist. No sight of shared state, so she invented work. My one mercy: I can count the coin in my own pack, so my d
+#16525 | dialogue | 2:59 PM, Sundas, 9th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    e on every page. Does she know what she's reading, Sybil, or is she meeting her ghost cold?","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#16584 | dialogue | 6:58 PM, Sundas, 9th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+     since you clearly know the thing — worth climbing back for, or write it off as ghost loot?","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Maelia"}
+#16599 | dialogue | 8:25 PM, Sundas, 9th of Sun's Dusk, 4E 201 | Laurel -> Sybil
+     only shows itself to people not hunting it, we've established that. Forget the ghost loot and patch me instead; I've been decorating this ledge in red and Sybil's got Healing Hands sitting idle.\n","isOngoing":false,"isPlayerInitiated
+#17045 | dialogue | 11:55 AM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel
+    ersation"},"dialogue":"Wrong way round, Laurel — my dead are all body, maybe no ghost; your rabbit's all ghost, no body. And mine do yelp when poked: they obey. Sybil robbed it and it coughed up its pockets, so it argues the only way a
+#17596 | dialogue | 1:15 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    :"No rereading needed — I did the honors on the road and it stayed filed. False ghost with a potion, Sapphire Claw in a drum, a wall that shouts. Anna's part I remember best. And he's giving the recital the book already spoiled; I coul
+#17600 | dialogue | 1:39 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    on's word is carved on a wall, guarded by a dead king in the deep. And the only ghost this place ever had — a Breton with a potion bottle and a grudge against silence.","isOngoing":false,"isPlayerInitiated":false,"listener":"Sybil","sp
+#17609 | dialogue | 2:03 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Wyndelius Gatharian
+    yrimnet":{"conversation":26,"depth":1,"source":"conversation"},"dialogue":"Your ghost act's worn thin, elf — hand over the claw or fall.","isOngoing":true,"isPlayerInitiated":false,"listener":"Wyndelius Gatharian","speaker":"Astra"}
+#17628 | dialogue | 2:28 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    e":"conversation"},"dialogue":"Why bother with either? You already pocketed his ghost potion — walk into the inn, drift through like a revenant, and scare Wilhelm out of that claw. The journal's just there for the polite route, and the
+#17630 | dialogue | 2:45 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    rsation":29,"depth":0,"source":"conversation"},"dialogue":"Look at you, already ghosted up — Wilhelm's going to need a fresh pair of smallclothes when we walk in like that. Do we clear this level first, though, or run the haunting now 
+#17631 | dialogue_player_stt | 2:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia
+    row and then tell them about it at the end. But do you guys know this disguised ghost? It could be funny to all walk in as ghosts into the inn.","input":{"raw":"I'm thinking we finish the barrow and then tell them about it at the end. 
+#17632 | dialogue | 2:56 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    k in the party so far. Teach it to me before we leave, though? Picture it: four ghosts drift into the Vilemyr and Wilhelm just sets the claw on the counter without a word. I'd love to out-haunt the man's rent-paying phantom in his own 
+#17633 | dialogue_player_stt | 3:07 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia
+    {"dialogue":"Go for it. It's called Disguise Ghost.","input":{"raw":"Go for it. It's called Disguise Ghost.","source":"speech","transformed":false},"listener":"Maelia","player_name":"Sybil","speaker":
+#17634 | dialogue | 3:08 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    sion and my last three spells came out of Sybil's brain rather than mine, so my ghost may drift crooked. If I come out looking like a confused draugr, you're explaining the claw request in pantomime.\n","isOngoing":false,"isPlayerIniti
+#17640 | dialogue | 3:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> -
+    toring me until Illusion stops being a foreign language. Also, I felt that Calm Ghost you sprayed the whole room with — why am I so cozy right now?","isOngoing":false,"isPlayerInitiated":true,"speaker":"Maelia"}
+#17641 | dialogue_player_stt | 3:29 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel
+    {"dialogue":"Would you like to learn it, Laurel? Disguise ghost?","input":{"raw":"Would you like to learn it, Laurel? Disguise ghost?","source":"speech","transformed":false},"listener":"Laurel","player_name":"Sybi
+#17642 | dialogue | 3:31 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil
+    ":34,"depth":0,"source":"conversation"},"dialogue":"Aye, teach me. I called his ghost a trick to his face, so it's only fitting I become the trick myself. Fair warning — my Illusion's as untrained as Maelia's, so don't be surprised if 
+#17646 | dialogue_player_stt | 3:45 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra
+    {"dialogue":"I show that you learned it. How about you, Astra, Disguised Ghost?","input":{"raw":"I show that you learned it. How about you, Astra, Disguised Ghost?","source":"speech","transformed":false},"listener":"Astra","play
+#17649 | dialogue | 3:50 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    eleton like a draught under a door. Give me a moment; it's either going to be a ghost or a very committed cold.*","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#17654 | dialogue_player_stt | 4:05 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra
+    {"dialogue":"You're a ghost, Astra. You want to try Laurel to cast it?","input":{"raw":"You're a ghost, Astra. You want to try Laurel to cast it?","source":"speech","transformed
+#17655 | dialogue | 4:08 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    pth":0,"source":"conversation"},"dialogue":"Ha — took on the first pull. Actual ghost, right here: wave a hand through me at your own risk. And it snubbed Maelia, so the magic has taste. Your turn now, Laurel — and if you drift crooked
+#17658 | dialogue | 4:21 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel
+    only meat in a party of phantoms now, though; Wilhelm's going to wonder why the ghost story has a live Nord standing in the middle of it.","isOngoing":true,"isPlayerInitiated":false,"listener":"Laurel","speaker":"Astra"}
+#17661 | dialogue | 4:29 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    rce":"conversation"},"dialogue":"One more pull, then — the whole point was four ghosts ordering Wilhelm's ale. If I misfire this time, I'm going in as the haunted tour guide the story never asked for.\n\n*Maelia traces the spell, holdi
+#17664 | dialogue | 4:40 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+     flickers mid-ale-order, that might sell the haunt better than perfectly steady ghosts.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Maelia"}
+#17691 | dialogue | 5:37 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia
+    t that corpse back on its feet on *our* side and let its old kin work out whose ghost is whose.\n","isOngoing":false,"isPlayerInitiated":false,"listener":"Maelia","speaker":"Astra"}
+#17707 | dialogue | 6:14 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    , no less. I'd barely finished surrendering when your telekinesis scooped up my ghost and sent it sailing. So tonight I've been terrified, calmed, healed, and hurled across a barrow. Wilhelms's patrons are getting their money's worth."
+#17709 | dialogue | 6:24 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    er is a very Sybil way to say sorry. Next time I yield, just aim for the floor; ghosts splat like anyone else, apparently.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#17848 | dialogue | 10:06 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+     Voice, and the rest of us break the line on his inhale. I'll keep the count on Ghost recasts, and I'm summoning us a fire friend before the skeletons show — if my Firebolt stutters again, the pike speaks for me.\n","isOngoing":false,"
+#17918 | dialogue | 2:02 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    rsation"},"dialogue":"A dice roll, then — I outed myself as a possibly-conjured ghost not because anyone wondered, but because a little gremlin dealt me a conversation card. Doesn't dim it much; the spark was random, but the answer was
+#17924 | dialogue | 2:49 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    ":"conversation"},"dialogue":"Haunting in it is — and I've been sitting on your ghost lesson all night with nowhere to wear it. Give me a second to go spectral, then the barrow gets a haunting of its own.\n","isOngoing":false,"isPlayer
+#17926 | dialogue | 3:03 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    phantom stories at that barrow's gate for years; the least I can do is make his ghost real once before the spell wears off.","isOngoing":false,"isPlayerInitiated":true,"listener":"Sybil","speaker":"Astra"}
+#17932 | dialogue_player_stt | 3:25 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra
+    {"dialogue":"Alright, Ghost Up!","input":{"raw":"Alright, Ghost Up!","source":"speech","transformed":false},"listener":"Astra","player_name":"Sybil","speaker":"Sybil"}
+#17933 | dialogue | 3:28 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    {"_skyrimnet":{"conversation":81,"depth":0,"source":"conversation"},"dialogue":"Ghost squad, assembled — and apparently the disguise doesn't just make me look dead, it radiates serenity: I drifted through town and pacified three guards
+#17934 | dialogue_player_stt | 3:34 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Laurel
+    {"dialogue":"Laurel, you want to ghost up? Maelia, ghost up?","input":{"raw":"Laurel, you want to ghost up? Maelia, ghost up?","source":"speech","transformed":false},"listener":"Laurel","player_name":"Sybil
+#17937 | dialogue | 3:42 AM, Middas, 12th of Sun's Dusk, 4E 201 | Maelia -> Sybil
+    yrimnet":{"conversation":83,"depth":0,"source":"conversation"},"dialogue":"Aye, ghost me up — fair warning though, I learned this off you barely a day ago, same as Laurel. So if I walk into Wilhelm's looking like the wrong kind of dead
+#17939 | dialogue | 3:48 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil
+    g now — mine took on the first pull last night, and I'd rather not fade to half-ghost mid-menace in front of Wilhelm. Recasting until it sticks, then we drift in like a proper judgment on his hospitality. *Astra steadies herself and we
+#17941 | dialogue_player_stt | 4:00 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Wilhelm
+    {"dialogue":"Well, we solved your ghost problem.","input":{"raw":"Well, we solved your ghost problem.","source":"speech","transformed":false},"listener":"Wilhelm","player_name":"Sybil","spe
+#17958 | dialogue | 4:39 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Astra
+    nd, if the madman wrote my name, I'll say loud whether he lied. He painted that ghost face; men who paint faces paint lies.","isOngoing":true,"isPlayerInitiated":true,"listener":"Astra","speaker":"Wilhelm"}
+#18049 | dialogue | 11:01 AM, Middas, 12th of Sun's Dusk, 4E 201 | Bandit Thug -> Sybil
+    n the dirt and you ask if I'm friendly. Aye — friendly as a plague, woman. Your ghost wants me finished before that door; go on then, if you've got the stomach for one more. Otherwise keep walking and leave me my ruin.","isOngoing":fal
+#18053 | dialogue | 11:10 AM, Middas, 12th of Sun's Dusk, 4E 201 | Bandit Thug -> Katria
+    ,"depth":0,"source":"conversation"},"dialogue":"Your ruin? Your ruin's a grave, ghost — and I aim to dig it deeper!","isOngoing":false,"isPlayerInitiated":false,"listener":"Katria","speaker":"Bandit Thug"}
+#18066 | dialogue | 11:21 AM, Middas, 12th of Sun's Dusk, 4E 201 | Katria -> Sybil
+    ut an odd one — a mage, a sellsword, a bow-arm, a dragon, and one very invested ghost. Taron Dreth had half a college at his back and still never got this far. Come on, the door's standing open up the slope, and I've waited twenty year
+#18071 | dialogue | 11:39 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Katria
+     door, point them out before they find me. Twenty years is your patience limit, ghost, not mine.","isOngoing":true,"isPlayerInitiated":true,"listener":"Katria","speaker":"Astra"}

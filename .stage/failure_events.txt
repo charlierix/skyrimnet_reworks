@@ -1,0 +1,444 @@
+#95 item_not_found | 3:59 PM, Morndas, 18th of Last Seed, … | Aicantar | Aicantar couldn't find any sealed crystallized residue sample nearby
+    Understone Keep, Hold: Markarth
+    
+#714 corpse_unreachable | 1:30 PM, Sundas, 24th of Last Seed,  … | Isabelle Rolaine | Isabelle Rolaine couldn't reach Apprentice Necromancer
+    Hob's Fall Cave, Hold: Winterhold
+    
+#819 container_unreachable | 5:02 PM, Sundas, 24th of Last Seed,  … | Isabelle Rolaine | Isabelle Rolaine couldn't reach Apothecary's Satchel
+    Hob's Fall Cave, Hold: Winterhold
+    
+#820 container_unreachable | 5:07 PM, Sundas, 24th of Last Seed,  … | Michelle | Michelle couldn't reach Apothecary's Satchel
+    Hob's Fall Cave, Hold: Winterhold
+    
+#1025 take_item_failed | 1:48 PM, Morndas, 25th of Last Seed, … | Birna | Birna couldn't find mead bottle in Ranmir's inventory - no 'mead bottle' (nothing called that; it may go by another name in their pack)
+    The Frozen Hearth, Hold: Winterhold
+    
+#1054 item_give_failed | 5:21 PM, Morndas, 25th of Last Seed, … | Haran | Haran couldn't reach Birna to give Ale
+    The Frozen Hearth, Hold: Winterhold
+    
+#1064 take_item_failed | 6:12 PM, Morndas, 25th of Last Seed, … | Nelacar | Nelacar couldn't find Ale in Dagur's inventory - no 'Ale' (nothing called that; it may go by another name in their pack)
+    The Frozen Hearth, Hold: Winterhold
+    
+#1114 take_item_failed | 10:34 PM, Morndas, 25th of Last Seed … | Nelacar | Nelacar couldn't reach Sybil to take Azura's Star
+    The Frozen Hearth, near the Door to The Frozen Hearth Cellar …
+    
+#1232 payment_failed | 2:52 PM, Middas, 27th of Last Seed,  … | Michelle | Sybil has no gold to pay
+    Vlindrel Hall, Hold: Markarth
+    
+#1641 item_purchase_failed | 7:39 PM, Fredas, 29th of Last Seed,  … | Hulda | Hulda cannot sell Sigurd everything asked for: only 3 Mead, not 4. Nothing changed hands.
+    The Bannered Mare, Hold: Whiterun
+    
+#2377 item_purchase_failed | 3:24 PM, Tirdas, 2nd of Hearthfire,  … | Sybil | Sybil could not hand over Silver Emerald Necklace to Maelia - 830 gold refunded
+    Vlindrel Hall, near the Door to Markarth, Hold: Markarth
+    
+#2388 item_purchase_failed | 4:19 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Kerah could not hand over Silver Emerald Necklace to Maelia - 830 gold refunded
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#2390 item_purchase_failed | 4:24 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Kerah could not hand over Silver Emerald Necklace to Maelia - 830 gold refunded
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#2392 item_purchase_failed | 4:29 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Kerah could not hand over Silver Emerald Necklace to Maelia - 830 gold refunded
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#2394 item_purchase_failed | 4:32 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Kerah could not hand over Silver Emerald Necklace to Maelia - 830 gold refunded
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#2401 item_purchase_failed | 4:57 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Kerah could not hand over Silver Emerald Necklace to Sybil - 830 gold refunded
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#2405 item_purchase_failed | 5:09 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Maelia could not complete the purchase of Silver Jeweled Necklace from Kerah - Maelia does not have 1710 gold
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#2411 item_purchase_failed | 5:29 PM, Tirdas, 2nd of Hearthfire,  … | Kerah | Maelia could not complete the purchase of Silver Jeweled Necklace from Kerah - Maelia does not have 1710 gold
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#3042 take_item_failed | 2:27 AM, Loredas, 6th of Hearthfire, … | Laurel | Laurel couldn't find one-hand sword, two-hand sword in Sybil's inventory - no 'one-hand sword' (nothing called that; it may go by another name in their pack); no 'two-hand sword' (nothing called that; …
+    Vlindrel Hall, Hold: Markarth
+    
+#3687 container_not_found | 11:51 AM, Sundas, 7th of Hearthfire, … | Astra | Astra couldn't find a Burial Urn nearby
+    Ragnvald, Hold: The Reach
+    
+#3720 container_not_found | 2:15 PM, Sundas, 7th of Hearthfire,  … | Astra | Astra couldn't find a Coffin nearby
+    Ragnvald, Hold: The Reach
+    
+#4095 container_unreachable | 4:20 AM, Morndas, 8th of Hearthfire, … | Maelia | Maelia couldn't reach Urn
+    Ragnvald, Hold: The Reach
+    
+#4168 container_not_found | 8:33 AM, Morndas, 8th of Hearthfire, … | Maelia | Maelia couldn't find a Urn nearby
+    Ragnvald, Hold: The Reach
+    
+#4181 item_unreachable | 10:02 AM, Morndas, 8th of Hearthfire … | Maelia | Maelia couldn't reach Potion of Healing
+    Ragnvald, Hold: The Reach
+    
+#4188 item_unreachable | 10:28 AM, Morndas, 8th of Hearthfire … | Laurel | Laurel couldn't reach Potion of Minor Stamina
+    Ragnvald, Hold: The Reach
+    
+#4189 item_not_found | 10:29 AM, Morndas, 8th of Hearthfire … | Laurel | Laurel couldn't find any Potion of Healing nearby
+    Ragnvald, Hold: The Reach
+    
+#4263 container_not_found | 1:24 PM, Morndas, 8th of Hearthfire, … | Maelia | Maelia couldn't find a chest nearby
+    Ragnvald, near the Iron Door to Ragnvald Canal, Hold: The Re …
+    
+#4405 target_unreachable | 11:44 PM, Morndas, 8th of Hearthfire … | Astra | Astra picked up White Wine but couldn't reach Sybil
+    Vlindrel Hall, Hold: Markarth
+    
+#4961 take_item_failed | 7:43 AM, Turdas, 11th of Hearthfire, … | Astra | Astra couldn't find Letter from Jarl of Falkreath in Sybil's inventory - no 'Letter from Jarl of Falkreath' (nothing called that; it may go by another name in their pack)
+    Pavo's House, near the Door to Kolskeggr Mine, Hold: Kolskeg …
+    
+#5033 corpse_not_found | 4:20 PM, Turdas, 11th of Hearthfire, … | Astra | Astra won't loot Stormcloak Soldier, who is still alive
+    Near Karthgrav, Skyrim, Outdoors
+    
+#5125 corpse_unreachable | 6:26 PM, Turdas, 11th of Hearthfire, … | Astra | Astra couldn't reach Forsworn Forager
+    Karthgrav, Hold: The Reach
+    
+#5255 item_not_found | 9:29 PM, Turdas, 11th of Hearthfire, … | Astra | Astra couldn't find any Spell Tome: Repel Undead nearby
+    Karthgrav, Hold: The Reach
+    
+#5647 take_item_failed | 7:01 AM, Sundas, 14th of Hearthfire, … | Laurel | Laurel couldn't reach Sybil to take Forsworn Arrow
+    Vlindrel Hall, Hold: Markarth
+    
+#5672 take_item_failed | 9:03 AM, Sundas, 14th of Hearthfire, … | Laurel | Laurel couldn't take Silver Garnet Ring from Sybil
+    Vlindrel Hall, Hold: Markarth
+    
+#5684 item_purchase_failed | 9:48 AM, Sundas, 14th of Hearthfire, … | Laurel | Kerah could not complete the purchase of 6 Silver Amethyst Ring, 4 Silver Garnet Ring, Silver Ruby Ring, Gold Diamond Ring, Gold Sapphire Ring, Gold Ruby Necklace, Silver Emerald Necklace from Laurel  …
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#5688 item_purchase_failed | 10:00 AM, Sundas, 14th of Hearthfire … | Laurel | Laurel could not hand over 6x Silver Amethyst Ring, 5x Silver Garnet Ring, Silver Ruby Ring, Silver Emerald Necklace to Kerah - 0 gold refunded
+    Arnleif and Sons Trading Company, Markarth, Outdoors, Hold:  …
+    
+#6216 container_unreachable | 4:54 PM, Tirdas, 16th of Hearthfire, … | Astra | Astra couldn't reach Burial Urn
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6349 item_not_found | 7:56 PM, Tirdas, 16th of Hearthfire, … | Astra | Astra couldn't find any Frost Mirriam, Hawk Feathers, Dragon's Tongue nearby
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6420 take_item_failed | 12:05 AM, Middas, 17th of Hearthfire … | Astra | Astra couldn't reach Arvel the Swift to take Arvel's journal, Golden Claw
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6612 container_unreachable | 7:56 AM, Middas, 17th of Hearthfire, … | Arvel the Swift | Arvel the Swift couldn't reach chest
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6668 container_unreachable | 10:41 AM, Middas, 17th of Hearthfire … | Maelia | Maelia couldn't reach chest
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6676 item_not_found | 11:19 AM, Middas, 17th of Hearthfire … | Astra | Astra couldn't find any Potion of Minor Healing, Linen Wrap nearby
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6803 container_not_found | 4:58 PM, Middas, 17th of Hearthfire, … | Laurel | Laurel couldn't find a chest nearby
+    Bleak Falls Barrow, Hold: Whiterun
+    
+#6807 container_unreachable | 5:17 PM, Middas, 17th of Hearthfire, … | Arvel the Swift | Arvel the Swift couldn't reach chest
+    Bleak Falls Sanctum, Bleak Falls Barrow, Outdoors, Hold: Whi …
+    
+#7197 item_unreachable | 11:20 AM, Turdas, 18th of Hearthfire … | Astra | Astra couldn't reach Spell Tome: Guiding Wisp
+    Embershard, Hold: Falkreath
+    
+#7199 item_not_found | 11:22 AM, Turdas, 18th of Hearthfire … | Maelia | Maelia couldn't find any Gold nearby
+    Embershard, Hold: Falkreath
+    
+#7204 item_unreachable | 11:14 AM, Turdas, 18th of Hearthfire … | Astra | Astra couldn't reach Spell Tome: Guiding Wisp
+    Embershard, Hold: Falkreath
+    
+#7368 take_item_failed | 7:47 AM, Fredas, 19th of Hearthfire, … | Astra | Astra couldn't find Salmon Steak in Sybil's inventory - no 'Salmon Steak' (nothing called that; it may go by another name in their pack)
+    Embershard, Hold: Falkreath
+    
+#7527 corpse_unreachable | 8:16 PM, Fredas, 19th of Hearthfire, … | 5927920683 | Traveler couldn't reach Thief
+    Drunken Huntsman, Whiterun, Outdoors
+    
+#7706 spell_transfer_failed | 3:27 AM, Loredas, 20th of Hearthfire … | Sybil | Sybil doesn't know any spell called Spyro Dragon.
+    Skyrim Wilderness, Outdoors
+    
+#7781 corpse_unreachable | 8:48 AM, Loredas, 20th of Hearthfire … | Astra | Astra couldn't reach Forsworn Forager
+    Serpent's Bluff Redoubt, Hold: The Reach
+    
+#7793 container_unreachable | 9:28 AM, Loredas, 20th of Hearthfire … | Astra | Astra couldn't reach chest
+    Serpent's Bluff Redoubt, Hold: The Reach
+    
+#7813 take_item_failed | 10:38 AM, Loredas, 20th of Hearthfir … | Maelia | Maelia couldn't find Forcehorn Axe in Sybil's inventory - no 'Forcehorn Axe' (nothing called that; it may go by another name in their pack)
+    Serpent's Bluff Redoubt, Hold: The Reach
+    
+#7824 item_give_failed | 11:12 AM, Loredas, 20th of Hearthfir … | Astra | Astra doesn't have Dwarven War Axe for Sybil to give - no 'Dwarven War Axe' (nothing called that; it may go by another name in their pack)
+    Serpent's Bluff Redoubt, Hold: The Reach
+    
+#7886 item_purchase_failed | 4:31 PM, Loredas, 20th of Hearthfire … | Mralki | Mralki could not hand over Black-Briar Mead (for Sybil) to Astra - 10 gold refunded
+    Frostfruit Inn, Hold: Rorikstead
+    
+#7890 item_purchase_failed | 5:06 PM, Loredas, 20th of Hearthfire … | Mralki | Mralki could not hand over Ale (for Sybil) to Astra - 5 gold refunded
+    Frostfruit Inn, Hold: Rorikstead
+    
+#7903 item_purchase_failed | 5:38 PM, Loredas, 20th of Hearthfire … | Sybil | Sybil could not hand over Red Eagle's Rye to Astra - 50 gold refunded
+    Frostfruit Inn, Hold: Rorikstead
+    
+#8348 item_not_found | 11:42 PM, Morndas, 22nd of Hearthfir … | Laurel | Laurel couldn't find any Iron Dagger, Chicken's Egg, Cabbage nearby
+    Blind Cliff Cave, Hold: The Reach, Outdoors
+    
+#8400 item_unreachable | 1:22 AM, Tirdas, 23rd of Hearthfire, … | Laurel | Laurel couldn't reach Flawless Amethyst
+    Close to Blind Cliff Bastion, Blind Cliff Cave, Outdoors, Ho …
+    
+#8695 take_item_failed | 9:35 PM, Tirdas, 23rd of Hearthfire, … | Laurel | Laurel couldn't find Feather in Sybil's inventory - no 'Feather' (nothing called that; it may go by another name in their pack)
+    Kolskeggr Mine, Hold: Kolskeggr Mine
+    
+#8915 item_purchase_failed | 7:20 PM, Turdas, 25th of Hearthfire, … | Keerava | Keerava cannot sell Laurel everything asked for: only 1 Mead, not 4. Nothing changed hands.
+    Bee and Barb, Hold: Riften
+    
+#9034 item_purchase_failed | 12:46 PM, Fredas, 26th of Hearthfire … | Keerava | Keerava cannot sell Laurel everything asked for: no 'Ale' (nothing called that; it may go by another name in their pack). Nothing changed hands.
+    Bee and Barb, Hold: Riften
+    
+#9038 item_purchase_failed | 12:55 PM, Fredas, 26th of Hearthfire … | Keerava | Keerava cannot sell Laurel everything asked for: only 2 Honningbrew Mead, not 4. Nothing changed hands.
+    Bee and Barb, Hold: Riften
+    
+#9042 item_purchase_failed | 1:19 PM, Fredas, 26th of Hearthfire, … | Keerava | Keerava could not hand over 2x Honningbrew Mead to Laurel - 64 gold refunded
+    Bee and Barb, Hold: Riften
+    
+#9343 item_not_found | 1:59 PM, Loredas, 27th of Hearthfire … | Laurel | Laurel couldn't find any Salmon Steak nearby
+    Honeyside, near the Door to Riften, Hold: Riften
+    
+#9835 item_not_found | 10:49 PM, Morndas, 29th of Hearthfir … | Laurel | Laurel couldn't find any Imperial Bracers, Hide Shield nearby
+    Tolvald's Cave, Hold: The Rift
+    
+#10088 item_not_found | 2:16 PM, Tirdas, 30th of Hearthfire, … | Laurel | Laurel couldn't find any Slaughterfish Scales, Slaughterfish Egg nearby
+    Tolvald's Cave, Hold: The Rift
+    
+#10091 item_not_found | 2:32 PM, Tirdas, 30th of Hearthfire, … | Laurel | Laurel couldn't find any Chaurus Eggs, Slaughterfish Scales nearby
+    Tolvald's Cave, Hold: The Rift
+    
+#10099 item_not_found | 3:14 PM, Tirdas, 30th of Hearthfire, … | Laurel | Laurel couldn't find any Staff of Firebolts nearby
+    Tolvald's Cave, Hold: The Rift
+    
+#10104 item_unreachable | 3:38 PM, Tirdas, 30th of Hearthfire, … | Laurel | Laurel couldn't reach Falmer Bow
+    Tolvald's Cave, Hold: The Rift
+    
+#10128 item_unreachable | 5:27 PM, Tirdas, 30th of Hearthfire, … | Laurel | Laurel couldn't reach Journal - Faded
+    Tolvald's Cave, Hold: The Rift
+    
+#10303 item_not_found | 2:52 AM, Middas, 1st of Frost Fall,  … | Laurel | Laurel couldn't find any parchment notes and maps nearby
+    Tolvald's Cave, Hold: The Rift
+    
+#10528 take_item_failed | 10:52 AM, Loredas, 18th of Frost Fal … | Maelia | Maelia couldn't find glass of wine in Laurel's inventory - no 'glass of wine' (nothing called that; it may go by another name in their pack)
+    Vlindrel Hall, Hold: Markarth
+    
+#10591 item_give_failed | 5:06 PM, Loredas, 18th of Frost Fall … | Laurel | Laurel couldn't give everything asked for: no 'Viper Chest Belt (Black) [Fine]' (nothing called that; it may go by another name in their pack)
+    Vlindrel Hall, Hold: Markarth
+    
+#10604 item_give_failed | 6:29 PM, Loredas, 18th of Frost Fall … | Maelia | Maelia couldn't give everything asked for: no 'Kestrel Belts [Fine' (nothing called that; it may go by another name in their pack); no 'E] Dark Rebel Boots Brown [Fine' (nothing called that; it may go …
+    Vlindrel Hall, Hold: Markarth
+    
+#10848 item_not_found | 4:48 PM, Sundas, 19th of Frost Fall, … | Astra | Astra couldn't find any Skooma, Moon Sugar nearby
+    Markarth Sewers, Hold: Markarth
+    
+#10922 corpse_unreachable | 8:04 PM, Sundas, 19th of Frost Fall, … | Laurel | Laurel couldn't reach falmer
+    Markarth Sewers, Hold: Markarth
+    
+#11018 take_item_failed | 11:28 AM, Morndas, 20th of Frost Fal … | Astra | Astra couldn't reach Sybil to take lavender, juniper berries
+    Quite a ways away from Left Hand Iron Mine, Skyrim, Outdoors
+    
+#11029 take_item_failed | 11:59 AM, Morndas, 20th of Frost Fal … | Astra | Astra couldn't reach Laurel to take Lavender, Juniper Berries
+    Quite a ways away from Left Hand Iron Mine, Skyrim, Outdoors
+    
+#11191 item_not_found | 12:12 PM, Tirdas, 21st of Frost Fall … | Laurel | Laurel couldn't find any grilled leeks and bread nearby
+    Vlindrel Hall, Hold: Markarth
+    
+#11194 item_not_found | 11:40 AM, Tirdas, 21st of Frost Fall … | Laurel | Laurel couldn't find any Pheasant Roast, Bread Loaf nearby
+    Vlindrel Hall, Hold: Markarth
+    
+#11197 item_not_found | 11:55 AM, Tirdas, 21st of Frost Fall … | Laurel | Laurel couldn't find any Pheasant Roast, Bread Loaf nearby
+    Vlindrel Hall, Hold: Markarth
+    
+#11200 item_not_found | 12:02 PM, Tirdas, 21st of Frost Fall … | Laurel | Laurel couldn't find any Pheasant Roast, Bread Loaf nearby
+    Vlindrel Hall, Hold: Markarth
+    
+#11203 item_not_found | 12:08 PM, Tirdas, 21st of Frost Fall … | Laurel | Laurel couldn't find any Bread Loaf, Apple Pie nearby
+    Vlindrel Hall, Hold: Markarth
+    
+#11311 item_give_failed | 11:58 AM, Middas, 22nd of Frost Fall … | Astra | Astra doesn't have Wrothgarian rum for Laurel to give - no 'Wrothgarian rum' (nothing called that; it may go by another name in their pack)
+    Quite a ways away from Left Hand Iron Mine, Skyrim, Outdoors
+    
+#11550 container_unreachable | 9:05 PM, Middas, 22nd of Frost Fall, … | Astra | Astra couldn't reach chest
+    Dead Crone Rock, Hold: The Reach, Outdoors
+    
+#11702 container_unreachable | 1:31 AM, Turdas, 23rd of Frost Fall, … | Laurel | Laurel couldn't reach chest
+    Dead Crone Rock, near the Wooden Door to Dead Crone Rock, Ho …
+    
+#11828 take_item_failed | 1:47 PM, Turdas, 23rd of Frost Fall, … | Laurel | Laurel couldn't find BriarHeart in Sybil's inventory - no 'BriarHeart' (nothing called that; it may go by another name in their pack)
+    Hag Rock Redoubt, Hold: The Reach
+    
+#11856 container_not_found | 6:40 PM, Turdas, 23rd of Frost Fall, … | Laurel | Laurel couldn't find a prison cell door nearby
+    Hag Rock Redoubt, Hold: The Reach
+    
+#11913 lockpick_failed | 11:27 PM, Turdas, 23rd of Frost Fall … | Laurel | Laurel tried to pick the lock on chest and couldn't turn it.
+    Hag Rock Redoubt, Hold: The Reach
+    
+#11922 lockpick_failed | 11:54 PM, Turdas, 23rd of Frost Fall … | Laurel | Laurel tried to pick the lock on chest and couldn't turn it.
+    Hag Rock Redoubt, Hold: The Reach
+    
+#12127 container_unreachable | 6:13 PM, Fredas, 24th of Frost Fall, … | Astra | Astra couldn't reach chest
+    Reachcliff Cave Secret Entrance, Outdoors, Hold: The Reach
+    
+#12179 item_unreachable | 10:54 PM, Fredas, 24th of Frost Fall … | Laurel | Laurel couldn't reach Rusty Key
+    Reachcliff Cave, Hold: The Reach
+    
+#12227 item_unreachable | 1:02 AM, Loredas, 25th of Frost Fall … | Laurel | Laurel couldn't reach Honed Ancient Nord War Axe
+    Reachcliff Cave, Hold: The Reach
+    
+#12231 item_unreachable | 1:11 AM, Loredas, 25th of Frost Fall … | Astra | Astra couldn't reach Honed Ancient Nord War Axe
+    Reachcliff Cave, Hold: The Reach
+    
+#12245 item_unreachable | 2:34 AM, Loredas, 25th of Frost Fall … | Laurel | Laurel couldn't reach Honed Ancient Nord War Axe
+    Reachcliff Cave, Hold: The Reach
+    
+#12462 corpse_unreachable | 8:32 PM, Loredas, 25th of Frost Fall … | Laurel | Laurel couldn't reach Dwarven Spider Worker
+    Arkngthamz, Hold: Falkreath
+    
+#12474 corpse_not_found | 9:26 PM, Loredas, 25th of Frost Fall … | Laurel | Laurel couldn't find Explorer
+    Arkngthamz, Hold: Falkreath
+    
+#12500 item_not_found | 11:12 PM, Loredas, 25th of Frost Fal … | Astra | Astra couldn't find any Zephyr nearby
+    Arkngthamz, Hold: Falkreath
+    
+#12506 corpse_unreachable | 11:45 PM, Loredas, 25th of Frost Fal … | Astra | Astra couldn't reach Katria
+    Arkngthamz, Hold: Falkreath
+    
+#12578 container_unreachable | 2:13 AM, Sundas, 26th of Frost Fall, … | Astra | Astra couldn't reach chest
+    Arkngthamz, Hold: Falkreath
+    
+#12579 container_unreachable | 2:15 AM, Sundas, 26th of Frost Fall, … | Astra | Astra couldn't reach chest
+    Arkngthamz, Hold: Falkreath
+    
+#12782 take_item_failed | 3:05 PM, Sundas, 26th of Frost Fall, … | Astra | Astra couldn't find Zephyr bow in Sybil's inventory - no 'Zephyr bow' (nothing called that; it may go by another name in their pack)
+    Arkngthamz, Hold: Falkreath
+    
+#13181 item_purchase_failed | 9:01 AM, Middas, 29th of Frost Fall, … | Farengar Secret-Fire | Farengar Secret-Fire could not hand over Spell Tome: Lightning Bolt to Maelia - 450 gold refunded
+    Dragonsreach, Hold: Whiterun
+    
+#13361 take_item_failed | 9:22 PM, Middas, 29th of Frost Fall, … | Astra | Astra couldn't find Scorched Journal in Sybil's inventory - no 'Scorched Journal' (nothing called that; it may go by another name in their pack)
+    Near Shearpoint Sanctuary, Outdoors, Hold: The Pale
+    
+#13569 corpse_unreachable | 3:08 AM, Turdas, 30th of Frost Fall, … | Maelia | Maelia couldn't reach Dragon
+    Shearpoint Sanctuary, Outdoors, Hold: The Pale
+    
+#13601 item_unreachable | 5:30 AM, Turdas, 30th of Frost Fall, … | Maelia | Maelia couldn't reach Imperial Bow
+    Raldbthar, near the Door to Raldbthar, Hold: The Pale
+    
+#13759 item_not_found | 9:45 AM, Turdas, 30th of Frost Fall, … | Astra | Astra couldn't find any Banded Iron Shield, Orcish Dagger, Iron Dagger nearby
+    Raldbthar, Hold: The Pale
+    
+#13780 container_not_found | 11:40 AM, Turdas, 30th of Frost Fall … | Astra | Astra couldn't find a Chest (2.0m) nearby
+    Raldbthar, Hold: The Pale
+    
+#13789 container_not_found | 12:20 PM, Turdas, 30th of Frost Fall … | Astra | Astra couldn't find a Chest (2.0m) nearby
+    Raldbthar, Hold: The Pale
+    
+#13802 container_not_found | 1:33 PM, Turdas, 30th of Frost Fall, … | Astra | Astra couldn't find a chest nearby
+    Raldbthar, Hold: The Pale
+    
+#13810 item_not_found | 1:51 PM, Turdas, 30th of Frost Fall, … | Maelia | Maelia couldn't find any iron dagger, orcish dagger nearby
+    Raldbthar, Hold: The Pale
+    
+#13904 spell_transfer_failed | 5:07 PM, Turdas, 30th of Frost Fall, … | Sybil | Sybil doesn't know any spell called Burning Touch.
+    Raldbthar, Hold: The Pale
+    
+#13912 container_unreachable | 5:43 PM, Turdas, 30th of Frost Fall, … | Astra | Astra couldn't reach chest
+    Raldbthar, Hold: The Pale
+    
+#13920 corpse_not_found | 5:59 PM, Turdas, 30th of Frost Fall, … | Astra | Astra won't loot Dwarven Spider Worker, who is still alive
+    Raldbthar, Hold: The Pale
+    
+#13934 item_not_found | 6:24 PM, Turdas, 30th of Frost Fall, … | Maelia | Maelia couldn't find any Falmer War Axe, Falmer Shield nearby
+    Raldbthar, Hold: The Pale
+    
+#13936 item_unreachable | 6:32 PM, Turdas, 30th of Frost Fall, … | Astra | Astra couldn't reach Falmer War Axe
+    Raldbthar, Hold: The Pale
+    
+#13974 item_not_found | 7:40 PM, Turdas, 30th of Frost Fall, … | Astra | Astra couldn't find any Falmer Bow nearby
+    Raldbthar, Hold: The Pale
+    
+#13981 container_unreachable | 8:33 PM, Turdas, 30th of Frost Fall, … | Astra | Astra couldn't reach chest
+    Raldbthar, Hold: The Pale
+    
+#14539 corpse_unreachable | 4:45 PM, Loredas, 1st of Sun's Dusk, … | Astra | Astra couldn't reach Conjurer
+    Ansilvund, Hold: Eastmarch, Outdoors
+    
+#14598 corpse_unreachable | 6:41 PM, Loredas, 1st of Sun's Dusk, … | Astra | Astra couldn't reach Novice Storm Mage
+    Ansilvund, Hold: Eastmarch
+    
+#15030 item_not_found | 8:52 AM, Sundas, 2nd of Sun's Dusk,  … | Astra | Astra couldn't find any Of Fjori and Holgeir nearby
+    Ansilvund, Hold: Eastmarch
+    
+#15076 corpse_not_found | 11:59 AM, Sundas, 2nd of Sun's Dusk, … | Maelia | Maelia won't loot Astra, who is still alive
+    Ansilvund, Hold: Eastmarch, Outdoors
+    
+#15207 item_give_failed | 3:40 PM, Sundas, 2nd of Sun's Dusk,  … | Maelia | Maelia doesn't have wrapped pouch of fire salts for Astra to give - no 'wrapped pouch of fire salts' (nothing called that; it may go by another name in their pack)
+    Stony Creek Cave, Hold: Eastmarch
+    
+#15209 take_item_failed | 3:43 PM, Sundas, 2nd of Sun's Dusk,  … | Astra | Astra couldn't find Fire Salts in Maelia's inventory - no 'Fire Salts' (nothing called that; it may go by another name in their pack)
+    Stony Creek Cave, Hold: Eastmarch
+    
+#15272 corpse_unreachable | 6:23 PM, Sundas, 2nd of Sun's Dusk,  … | Astra | Astra couldn't reach Falmer Skulker
+    Kagrenzel, Hold: Eastmarch
+    
+#15584 item_unreachable | 4:18 PM, Tirdas, 4th of Sun's Dusk,  … | Maelia | Maelia couldn't reach Dwarven Battleaxe of Ice
+    Mzulft, Hold: Eastmarch
+    
+#15626 item_give_failed | 6:28 PM, Tirdas, 4th of Sun's Dusk,  … | Maelia | Maelia couldn't reach Astra to give Potion of Healing
+    Mzulft, Hold: Eastmarch
+    
+#15686 container_not_found | 8:05 PM, Tirdas, 4th of Sun's Dusk,  … | Astra | Astra couldn't find a large stone coffer on the stepped dais in the spider room nearby
+    Mzulft, Hold: Eastmarch
+    
+#15735 take_item_failed | 1:08 AM, Turdas, 6th of Sun's Dusk,  … | Laurel | Laurel couldn't find Books in Sybil's inventory - no 'Books' (nothing called that; it may go by another name in their pack)
+    Vlindrel Hall, Hold: Markarth
+    
+#15888 item_drop_failed | 12:31 PM, Fredas, 7th of Sun's Dusk, … | Astra | Astra didn't drop game board: no 'game board' (nothing called that; it may go by another name in their pack)
+    Honeyside, near the Door to Riften, Hold: Riften
+    
+#16020 item_give_failed | 8:00 PM, Fredas, 7th of Sun's Dusk,  … | Keerava | Keerava doesn't have Honningbrew Mead, Venison Chop for Laurel to give - no 'Honningbrew Mead' (nothing called that; it may go by another name in their pack); no 'Venison Chop' (nothing called that; i …
+    Bee and Barb, Hold: Riften
+    
+#16132 take_item_failed | 7:05 AM, Loredas, 8th of Sun's Dusk, … | Hunter | hunter couldn't take everything asked for from Sybil: no 'meat' (nothing called that; it may go by another name in their pack)
+    Autumnshade Hills Camp, Skyrim, Outdoors
+    
+#16168 item_give_failed | 7:54 AM, Loredas, 8th of Sun's Dusk, … | Astra | Astra couldn't reach Sybil to give Potion of Poison Resistance
+    Some distance from Autumnshade Clearing, Skyrim, Outdoors
+    
+#16212 item_not_found | 10:03 AM, Loredas, 8th of Sun's Dusk … | Redwater Lookout | Redwater Lookout couldn't find any item Sybil said she left behind nearby
+    Redwater Den Outskirts, near the Door to Redwater Den, Hold: …
+    
+#16417 item_purchase_failed | 9:50 PM, Loredas, 8th of Sun's Dusk, … | Wilhelm | Wilhelm cannot sell Astra everything asked for: more than 16 items in one go (only the first 16 were looked at); only 1 Mead, not 16. Nothing changed hands.
+    Ivarstead Vilemyr Inn, near the Door to Shroud Hearth Barrow …
+    
+#16581 container_not_found | 6:51 PM, Sundas, 9th of Sun's Dusk,  … | Astra | Astra couldn't find a iron-bound chest nearby
+    Near Emblem IX, Skyrim, Outdoors
+    
+#16588 container_not_found | 7:15 PM, Sundas, 9th of Sun's Dusk,  … | Astra | Astra couldn't find a chest nearby
+    Emblem IX, Skyrim, Outdoors
+    
+#16915 take_item_failed | 12:43 AM, Tirdas, 11th of Sun's Dusk … | Maelia | Maelia couldn't find dice cup in Laurel's inventory - no 'dice cup' (nothing called that; it may go by another name in their pack)
+     Outskirts, Outdoors
+    
+#16919 item_not_found | 12:54 AM, Tirdas, 11th of Sun's Dusk … | Maelia | Maelia couldn't find any dice cup nearby
+     Outskirts, Outdoors
+    
+#17250 item_give_failed | 7:31 AM, Middas, 12th of Sun's Dusk, … | Maelia | Maelia couldn't reach Sybil to give Flight Ring
+     Outskirts, Outdoors
+    
+#17406 item_give_failed | 7:02 PM, Middas, 12th of Sun's Dusk, … | Astra | Astra doesn't have stew for Laurel, stew for Sybil, stew for Maelia, stew for Astra to give - no 'stew' (nothing called that; it may go by another name in their pack); no 'stew' (nothing called that;  …
+     Outskirts, Outdoors
+    
+#17713 item_not_found | 6:33 PM, Tirdas, 11th of Sun's Dusk, … | Astra | Astra couldn't find any Spell Tome: Oakflesh nearby
+    Shroud Hearth Barrow, Hold: Ivarstead
+    
+#17835 item_not_found | 9:39 PM, Tirdas, 11th of Sun's Dusk, … | Laurel | Laurel couldn't find any Common Soul Gem, Gold Ingot nearby
+    Shroud Hearth Barrow, Hold: Ivarstead
+    
+#17890 item_give_failed | 11:35 PM, Tirdas, 11th of Sun's Dusk … | Maelia | Maelia couldn't reach Laurel to give Potion of Plentiful Healing
+    Shroud Hearth Barrow, Hold: Ivarstead
+    
+#17897 item_give_failed | 12:04 AM, Middas, 12th of Sun's Dusk … | Maelia | Maelia couldn't reach Laurel to give Potion of Plentiful Healing
+    Shroud Hearth Barrow, Hold: Ivarstead
+    
+#17898 take_item_failed | 12:08 AM, Middas, 12th of Sun's Dusk … | Laurel | Laurel couldn't reach Maelia to take Potion of Plentiful Healing
+    Shroud Hearth Barrow, Hold: Ivarstead
+    
+#18089 item_give_failed | 2:09 PM, Middas, 12th of Sun's Dusk, … | Katria | Katria doesn't have Zephyr for Sybil to give - no 'Zephyr' (nothing called that; it may go by another name in their pack)
+    The Aetherium Forge, Hold: Bthalft
+    

@@ -1,0 +1,18 @@
+fail #3687 container_not_found Astra retry<=2d=0 | Astra couldn't find a Burial Urn nearby
+fail #3720 container_not_found Astra retry<=2d=0 | Astra couldn't find a Coffin nearby
+fail #4168 container_not_found Maelia retry<=2d=0 | Maelia couldn't find a Urn nearby
+fail #4263 container_not_found Maelia retry<=2d=0 | Maelia couldn't find a chest nearby
+fail #4189 item_not_found Laurel retry<=2d=0 | Laurel couldn't find any Potion of Healing nearby
+fail #6676 item_not_found Astra retry<=2d=0 | Astra couldn't find any Potion of Minor Healing, Linen Wrap nearby
+fail #7199 item_not_found Maelia retry<=2d=0 | Maelia couldn't find any Gold nearby
+fail #5255 item_not_found Astra retry<=2d=0 | Astra couldn't find any Spell Tome: Repel Undead nearby
+fail #4961 take_item_failed Astra retry<=2d=0 | Astra couldn't find Letter from Jarl of Falkreath in Sybil's inventory - no 'Letter from Jarl of Falkreath' (n
+fail #3042 take_item_failed Laurel retry<=2d=0 | Laurel couldn't find one-hand sword, two-hand sword in Sybil's inventory - no 'one-hand sword' (nothing called
+fail #5647 take_item_failed Laurel retry<=2d=0 | Laurel couldn't reach Sybil to take Forsworn Arrow
+fail #5672 take_item_failed Laurel retry<=2d=0 | Laurel couldn't take Silver Garnet Ring from Sybil
+fail #6420 take_item_failed Astra retry<=2d=0 | Astra couldn't reach Arvel the Swift to take Arvel's journal, Golden Claw
+fail #7824 item_give_failed Astra retry<=2d=0 | Astra doesn't have Dwarven War Axe for Sybil to give - no 'Dwarven War Axe' (nothing called that; it may go by
+fail #10591 item_give_failed Laurel retry<=2d=0 | Laurel couldn't give everything asked for: no 'Viper Chest Belt (Black) [Fine]' (nothing called that; it may g
+fail #10604 item_give_failed Maelia retry<=2d=0 | Maelia couldn't give everything asked for: no 'Kestrel Belts [Fine' (nothing called that; it may go by another
+fail #11311 item_give_failed Astra retry<=2d=0 | Astra doesn't have Wrothgarian rum for Laurel to give - no 'Wrothgarian rum' (nothing called that; it may go b
+fail #15207 item_give_failed Maelia retry<=2d=0 | Maelia doesn't have wrapped pouch of fire salts for Astra to give - no 'wrapped pouch of fire salts' (nothing 

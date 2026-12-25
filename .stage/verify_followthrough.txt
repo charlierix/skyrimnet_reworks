@@ -1,0 +1,9 @@
+ask #13263 1:51 PM, Middas, 29th of Frost Fall, 4E 201 -> NONE
+ask #13907 5:29 PM, Turdas, 30th of Frost Fall, 4E 201 -> NONE
+ask #4419 1:24 AM, Tirdas, 9th of Hearthfire, 4E 201 -> NONE
+ask #4959 7:40 AM, Turdas, 11th of Hearthfire, 4E 201 -> NONE
+ask #10132 5:37 PM, Tirdas, 30th of Hearthfire, 4E 201 -> NONE
+ask #13362 9:29 PM, Middas, 29th of Frost Fall, 4E 201 -> NONE
+ask #13370 10:08 PM, Middas, 29th of Frost Fall, 4E 201 -> NONE
+ask #16491 9:22 AM, Sundas, 9th of Sun's Dusk, 4E 201 -> NONE
+ask #17627 2:27 PM, Tirdas, 11th of Sun's Dusk, 4E 201 -> NONE

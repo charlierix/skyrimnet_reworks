@@ -1,0 +1,343 @@
+=== tallies by actor ===
+sleep_start -> {"Sybil": 11}
+sleep_stop -> {"Sybil": 11}
+book_read -> {"Sybil": 78}
+spell_learned -> {"Sybil": 44, "Michelle": 2, "Storm Mage Adept": 2, "Astra": 1}
+item_consumed -> {"Cosnach": 1, "Ranmir": 1, "Michelle": 1, "Erich Fine-Hair": 1, "Maelia": 13, "Laurel": 13, "Astra": 11}
+follower_stays -> {"Arvel the Swift": 1}
+npc_thoughts -> {"Maelia": 3, "Laurel": 3, "Astra": 2}
+player_thoughts -> {"Sybil": 7}
+events total 17943; npc_thoughts rows = 8
+
+=== ghost-spell chain window 17625..17960 ===
+#17626 dialogue | 2:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Well, he took the "fall in the dark" deal Astra offered — just didn't do it gracefully. So, sapphire claw, one floor down? I'm ready when you are!
+#17627 dialogue_player_stt | 2:27 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | If we do it the quest way, we need to read his journal, take it back to that innkeeper, then he'll give us the Sapphire Claw. Or we can just bypass the door and finish this and then go all at the end.
+#17628 dialogue | 2:28 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Why bother with either? You already pocketed his ghost potion — walk into the inn, drift through like a revenant, and scare Wilhelm out of that claw. The journal's just there for the polite route, and the polite route is boring.
+#17629 dialogue_player_stt | 2:42 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | {"dialogue":"","input":{"raw":"","source":"generated","transformed":true},"listener":"Maelia","player_name":"Sybil","speaker":"Sybil"}
+#17630 dialogue | 2:45 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Look at you, already ghosted up — Wilhelm's going to need a fresh pair of smallclothes when we walk in like that. Do we clear this level first, though, or run the haunting now and backtrack for the claw? Costuming twice feels inef
+#17631 dialogue_player_stt | 2:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | I'm thinking we finish the barrow and then tell them about it at the end. But do you guys know this disguised ghost? It could be funny to all walk in as ghosts into the inn.
+#17632 dialogue | 2:56 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Not from me — you're the only spook in the party so far. Teach it to me before we leave, though? Picture it: four ghosts drift into the Vilemyr and Wilhelm just sets the claw on the counter without a word. I'd love to out-haunt th
+#17633 dialogue_player_stt | 3:07 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Go for it. It's called Disguise Ghost.
+#17634 dialogue | 3:08 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Ha — fair warning, I'm untrained in Illusion and my last three spells came out of Sybil's brain rather than mine, so my ghost may drift crooked. If I come out looking like a confused draugr, you're explaining the claw request in p
+#17635 direct_narration | 3:09 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | {"listener":"Sybil","narration":"Sybil begins teaching Maelia the Expert-level Illusion spell Disguise - Ghost. It is far beyond Maelia's skill, and they know it; they try anyway."}
+#17637 dialogue | 3:14 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Most of it stuck — it's just sitting crooked in my head, like a shelf loaded wrong. So if I drift sideways or flicker like a dying torch, that's the spell, not my haunting technique. Let me take it for a spin. 
+#17638 direct_narration | 3:14 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> - | {"narration":"Maelia doesn't know the spell 'Disguise - Ghost'."}
+#17639 spell_learned | 3:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> - | Sybil guided Maelia through the intricate Illusion spell, Disguise - Ghost. The knowledge takes root in Maelia's mind.
+#17640 dialogue | 3:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> - | *Maelia sweeps a hand through the casting motion — nothing, not even a flicker.*  Shelf didn't just sit crooked — it collapsed. Still stubbornly made of meat over here. So you haunt Wilhelm solo, or keep tutoring me until Illusion
+#17641 dialogue_player_stt | 3:29 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Would you like to learn it, Laurel? Disguise ghost?
+#17642 dialogue | 3:31 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Aye, teach me. I called his ghost a trick to his face, so it's only fitting I become the trick myself. Fair warning — my Illusion's as untrained as Maelia's, so don't be surprised if I flicker like a bad candle. 
+#17643 direct_narration | 3:31 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | {"listener":"Sybil","narration":"Sybil begins teaching Laurel the Expert-level Illusion spell Disguise - Ghost. It is far beyond Laurel's skill, and they know it; they try anyway."}
+#17644 dialogue | 3:35 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | *Laurel holds her hand out, fingers spread, frowning at it like it belongs to someone else.*  Shor's bones. Firebolt fights back when you grab it — this just slides off, like catching smoke that doesn't care to be caught. Hold on,
+#17645 spell_learned | 3:40 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> - | Sybil guided Laurel through the intricate Illusion spell, Disguise - Ghost. The knowledge takes root in Laurel's mind.
+#17646 dialogue_player_stt | 3:45 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra | I show that you learned it. How about you, Astra, Disguised Ghost?
+#17647 dialogue | 3:46 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | Why not — I've drunk worse from Sybil's spellbooks. Fair warning, my Illusion tops out at Soothe, so if I come out looking like a pale imitation of myself, that's not a spell, that's just Tuesday. Teach it. 
+#17648 direct_narration | 3:47 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | {"listener":"Sybil","narration":"Sybil begins teaching Astra the Expert-level Illusion spell Disguise - Ghost. It is far beyond Astra's skill, and they know it; they try anyway."}
+#17649 dialogue | 3:50 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | *The spell slides into place with an unsettling coldness—there, not quite settled, humming along my skeleton like a draught under a door. Give me a moment; it's either going to be a ghost or a very committed cold.*
+#17650 dialogue | 3:54 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | Mine sat in the back of my skull sulking for a good while too — apparently dead-girl magic doesn't take kindly to the living. If you come out as a "very committed cold," at least nobody in this barrow will notice the difference.
+#17651 spell_learned | 3:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> - | Sybil guided Astra through the intricate Illusion spell, Disguise - Ghost. The knowledge takes root in Astra's mind.
+#17653 dialogue | 3:57 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel | *Dry laugh.* Dead-girl magic sulking in both our skulls — at least we'll sulk in sync. Let's see what it does to me, though. Fair warning to the rest of you: if I flicker, look impressed anyway. 
+#17654 dialogue_player_stt | 4:05 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra | You're a ghost, Astra. You want to try Laurel to cast it?
+#17655 dialogue | 4:08 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | Ha — took on the first pull. Actual ghost, right here: wave a hand through me at your own risk. And it snubbed Maelia, so the magic has taste. Your turn now, Laurel — and if you drift crooked, that was the lesson, not the haunting
+#17656 dialogue | 4:13 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | Impressed is the one thing I won't manage, watching you gloat. Here goes nothing — or everything, if the barrow's dead take me for kin. 
+#17657 dialogue | 4:17 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | *Laurel turns a hand over, watching torchlight pass clean through the fingers.*  Huh — took on the first pull. Guess the barrow's dead decided I'm kin after all. Well, Astra? Convincing haunt, or am I flickering like a bad candle?
+#17658 dialogue | 4:21 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel | Convincing enough — torchlight through the fingers, greatsword floating on nothing at your back. Very elegant corpse. Poor Maelia's the only meat in a party of phantoms now, though; Wilhelm's going to wonder why the ghost story ha
+#17660 dialogue_player_stt | 4:27 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Well, you're the only solid looking one left, Maelia. You want to try it?
+#17661 dialogue | 4:29 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | One more pull, then — the whole point was four ghosts ordering Wilhelm's ale. If I misfire this time, I'm going in as the haunted tour guide the story never asked for.  *Maelia traces the spell, holding her breath as the casting s
+#17662 dialogue | 4:35 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | *Grinning as Maelia's edges turn translucent.* Four for four — the shelf finally held. Whole party of phantoms now, Wilhelm's ale order incoming, and you're not even the crooked one anymore.
+#17663 dialogue_player_stt | 4:38 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Okay, mine reverted, but the three of you were, so what is that, a few minutes?
+#17664 dialogue | 4:40 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Beats me on the exact number — but it behaves like a fixed timer, and yours started first, so yours expired first. Easy fix: we all recast on a count right before Ivarstead. Honestly, if one of us flickers mid-ale-order, that migh
+#17665 dialogue_player_stt | 4:50 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | We're primed for it, so let's finish this barrow.
+#17666 dialogue | 4:51 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Onward, then — and mind that gap, phantoms or not, I'd rather not test how splintered planks feel about solid boots. One floor down, claw door, then we stroll into the Vilemyr as the most convincing haunting Wilhelm's ever paid re
+#17671 dialogue_player_stt | 5:10 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Can you guys try Freeze Nearby Draugr?
+#17672 dialogue | 5:10 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Don't know that one — my Soothe's already got them drowsy, hit them now!
+#17678 dialogue_player_stt | 5:17 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | It's not a spell, it's the party favors. It's direct suggestion.
+#17691 dialogue | 5:37 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | Maelia — the cowering one you spiked isn't done contributing. Hold the others off a second; I'll put that corpse back on its feet on *our* side and let its old kin work out whose ghost is whose. 
+#17692 dialogue | 5:40 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Astra | Go raise your new bones, I'll make the rest of these dead-bags very interested in me — closest one's getting a Firebolt to the face!
+#17699 dialogue | 6:02 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | Up and lumbering — the one you spiked now takes my orders and has decided its old kin are the enemy. Slow, dim, very much ours. Keep their eyes on you a few heartbeats longer and let it bludgeon their backs!
+#17701 dialogue | 6:05 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Astra | Let it earn its keep — I'll keep this one's eyes on me!
+#17706 dialogue_player_stt | 6:12 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra | Did I accidentally throw one of you?
+#17707 dialogue | 6:14 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | You threw me — mid-yield, no less. I'd barely finished surrendering when your telekinesis scooped up my ghost and sent it sailing. So tonight I've been terrified, calmed, healed, and hurled across a barrow. Wilhelms's patrons are 
+#17708 dialogue_player_stt | 6:22 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra | Sorry about that. It's tough to aim.
+#17709 dialogue | 6:24 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | Apology accepted — though throwing me across the barrow and then patching me up after is a very Sybil way to say sorry. Next time I yield, just aim for the floor; ghosts splat like anyone else, apparently.
+#17710 dialogue_player_stt | 6:31 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Astra | {"dialogue":"","input":{"raw":"","source":"generated","transformed":true},"listener":"Astra","player_name":"Sybil","speaker":"Sybil"}
+#17712 dialogue | 6:33 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | Nine gold and some bone meal — Wilhelm's haunting budget is safely underwater. I'm claiming that tome by the wall, though; Oakflesh is apprentice Alteration, the first thing we've passed all day I don't have to strain to learn. 
+#17725 dialogue | 6:53 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Astra | Astra — I'm nearly done for! Drop this Scourge before it shouts again!
+#17726 dialogue | 6:54 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | On it — axe is in, keep your shield up and breathe!
+#17742 dialogue | 7:14 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | One Scourge down — keep moving, there's still a draugr standing!
+#17744 dialogue | 7:15 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Astra | On it — Firebolt's flying, keep clear of the line!
+#17745 dialogue | 7:17 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | Clear of your line — calling Repel Undead on the draugr now!
+#17748 dialogue | 7:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Astra | Repel's wasted — Laurel already dropped that one! Wight's still swinging at her, though; I'm putting fire on its back. Laurel, mind the arc! 
+#17770 dialogue | 7:39 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Laurel | Those shards of yours sing, Laurel — the dead just fold when you swing them. You took a knee there for a moment; Sybil got you back up quick. Anything still breathing in here, or have we finally run out of corpses to smash?
+#17773 dialogue | 7:42 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Maelia | Nothing but us, and Sybil's already stripping the bones bare. That Wight nearly had me twice — good thing it couldn't decide whose axe to catch. *Laurel rolls her shoulders and lets the shards dim* Give me a breath, then let's fin
+#17781 dialogue_player_stt | 7:53 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Oh, was that your zombie? Sorry about that.
+#17782 dialogue | 7:54 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Not mine — I leave the corpse-puppeting to Astra. Her pet had barely learned to walk before you put it down, though. She'll sulk about that.
+#17783 dialogue_player_stt | 8:02 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Well at least you got a little bit of flight time.
+#17784 dialogue | 8:03 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Flight time, she says — you picked me up mid-swing and set me down like I weighed nothing. Just careful the aim doesn't drift like it did with Astra; I'd rather not do the full tour. *Laurel steps wide around the splintered hole i
+#17789 dialogue_player_stt | 8:12 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | {"dialogue":"","input":{"raw":"","source":"generated","transformed":true},"listener":"Laurel","player_name":"Sybil","speaker":"Sybil"}
+#17792 dialogue | 8:13 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | And that's the trap's second catch of the night. Maelia, it swings on a rhythm — wait for the pause, then step through. Sybil's got better uses for her magicka than scraping us off the walls every time this hallway gets bored. *La
+#17795 dialogue | 8:35 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel | That zombie was doing fine. Now the Scourge — Sun Shards coming, Laurel, left! 
+#17797 dialogue | 8:37 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | Got it — stepping right, loose when I'm clear!
+#17798 dialogue | 8:38 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel | Clear on the right — burning the Scourge, hold your shot a breath!
+#17799 dialogue | 8:39 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | Holding — finish it before the atronach gets ideas!
+#17805 dialogue | 9:02 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | Good — that's one grudge settled. That Scourge's Shout put me flat on my back an hour ago, so watching Laurel take its head instead warms me more than my own shards would have.
+#17806 dialogue_player_stt | 9:03 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Eagle Snake Eagle. Whale, Eagle Snake, Whale.
+#17807 dialogue | 9:05 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Eagle, snake, eagle — and whale to lead the next row. Say it once more on the way across and it's etched. Just point at which pillar takes which, and I'll do the spinning while you keep your rings unburnt.
+#17808 dialogue_player_stt | 9:10 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Wow, I was whispering that it barely audible and you guys and that thing caught it
+#17809 dialogue | 9:11 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Blame the stone — these barrows funnel every word straight down the throat of the place. Even the dead listen in, and they don't gossip half as loud as Astra does. Whisper any secrets worth keeping and we'll take them outside, whe
+#17811 dialogue | 9:13 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | I don't gossip, I provide commentary. Somebody has to keep this crypt entertaining while you two play dragon-pillar sudoku. *Astra flicks a shard of light off her fingers and lets it die*
+#17813 dialogue_player_stt | 9:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | I mean seriously, I was whispering at such a low level, it was... that was impressive.
+#17814 dialogue | 9:21 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Crypts train your ears or they bury you — too many draugr sneaking up behind me over the years to miss a whisper now. Eyes up though: one just woke at your shoulder. Swapping my light for shards — take its head, or I will! 
+#17816 dialogue | 9:24 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Restless Draugr | Oh no, you don't — that shoulder's spoken for! Sybil just patched me up, so it's my turn: catch this, bone-bag! 
+#17817 direct_narration | 9:28 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> - | {"narration":"Maelia tries to cast Firebolt, but the spell will not come: nothing is cast."}
+#17818 dialogue_player_stt | 9:29 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Can you guys please try to freeze him? Like we spent all this time...
+#17819 dialogue_player_stt | 9:31 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Giving you capabilities.
+#17820 dialogue | 9:32 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | No frost in my pocket — it's fire and sun with me! Roasting it where it stands!
+#17829 dialogue | 9:34 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> - | Spell fizzled on me — pike it is, then!
+#17832 dialogue_player_stt | 9:35 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | {"dialogue":"","input":{"raw":"","source":"generated","transformed":true},"listener":"Laurel","player_name":"Sybil","speaker":"Sybil"}
+#17834 dialogue | 9:39 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Crushed by a rockfall before anyone could frost it — the barrow heard your request and took it literally. Astra's already wearing that corpse as her puppet again, so it dies twice and serves twice. There's a soul gem and a gold in
+#17846 dialogue | 10:02 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Laurel | Twice the rocks found me and not once did my Firebolt find the draugr — the barrow's got a sense of humor I don't share.
+#17847 dialogue_player_stt | 10:04 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Alright, the Agility portion, it's gonna be Waves, starts with Skeletons, then Draugr, and then finally, I think it's Draugr Lord or whatever, but Mr. Shout.
+#17848 dialogue | 10:06 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Mr. Shout again — so same plan as Ragnvald, then: Astra's thrall stands center to eat the Voice, and the rest of us break the line on his inhale. I'll keep the count on Ghost recasts, and I'm summoning us a fire friend before the 
+#17849 direct_narration | 10:15 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> - | {"narration":"Maelia gathers Conjure Flame Atronach but cannot loose it, and lets the magic go: nothing is cast."}
+#17850 dialogue | 10:16 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> - | Twice in one barrow — Firebolt, now the atronach. Word to the wise: don't plan around my fire tonight, it's gone sulky. Astra, your thrall eats the shout like always, and I'll spend my faith in steel instead. If the summon ever la
+#17855 dialogue_player_stt | 10:25 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Maelia | I guess it's just skeletons.
+#17864 dialogue | 10:43 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Sybil | Corpse is up and swinging — Wight's coming for my thrall, hit it from behind while it's busy!
+#17870 dialogue | 11:03 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel | Laurel, stay down — I'm putting Sun Shards into the Wight Lord!
+#17873 dialogue | 11:03 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | Staying down — but I'm bleeding badly. Someone get healing on me!
+#17874 dialogue | 11:05 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Laurel | Hold still — I'm out of magicka, so take my hands and a potion instead! 
+#17875 dialogue | 11:07 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Astra | Grip's fine — pour it, I'm nearly out.
+#17885 dialogue | 11:27 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Astra | Wight Lord's in pieces, wave's done — your thrall plan carried us again, Astra, so take the credit. You and Laurel both ate the worst of it while I just got shouted at. I'm carrying plenty of healing; take a sip yourself if you ne
+#17888 dialogue | 11:32 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Astra -> Maelia | Save the sips for Laurel, she's the one leaking — I'm already patched up. And credit's shared: your steel covered the gaps my dead thing couldn't. Besides, you took a shout to the face twice and kept casting; sulky fire or not, th
+#17893 dialogue_player_stt | 11:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Was it a Draugr Lord? I don't see him.
+#17894 dialogue | 11:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Astra's got me patched and... wait — the potions still working! *laughs* Not a scratch on me, honestly.
+#17895 dialogue | 11:56 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Maelia -> Laurel | Patch you up and I stop feeling useless — fine by me. Laurel, take one for the road anyway; my last hand-off missed you mid-battle, and my aim with gifts shouldn't be as bad as my aim with fire. 
+#17896 dialogue | 12:01 AM, Middas, 12th of Sun's Dusk, 4E 201 | Laurel -> Maelia | Fine — I'll take one for the belt, easier than dodging your throws. But keep the fire sulking to a minimum; you burned up half my respect for mages tonight and then saved the wave with steel anyway. 
+#17902 dialogue | 12:23 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Maelia | Maelia — you two keep lobbing potions across half the barrow and connecting with nobody. I'm already mid-sprint tonight, so hand it to me instead; I'll courier it down to Laurel and you can go back to blaming the fire. 
+#17904 dialogue | 12:26 AM, Middas, 12th of Sun's Dusk, 4E 201 | Maelia -> Astra | Fine, courier the thing — you're faster than both of us anyway. Just don't trip on any splintered boards; I've been dropped through enough of this barrow's floors to know they hold grudges.  *She smirks and brushes a strand of hai
+#17906 dialogue_player_stt | 12:42 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Hey, flight does kind of work. I don't know if you notice that you're flying, Astra. It doesn't work great because you slowly fall.
+#17907 dialogue | 12:44 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | That explains why Maelia's floor-grudge warning never landed on me — I've been breezing over the splinters this whole time. Though "flying" is generous for whatever this is; gliding, maybe, or falling with style and a very slow fl
+#17908 dialogue | 12:49 AM, Middas, 12th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Of course the one who never trips is the one gliding over the traps — where was that all night when the floor was eating me? Sybil, if that slow-fall trick of yours ever gets an upgrade, I'm first in line. I've paid half a barrow'
+#17909 dialogue_player_stt | 12:57 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> - | Well, there's a bunch of flight mods, but very few work in VR.
+#17910 dialogue_player_stt | 1:03 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Even fewer for followers. I think there might be one. I'll keep looking.
+#17911 dialogue | 1:06 AM, Middas, 12th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Ha — one's all I need. If it turns out to be a ring, dibs; if it has a price, I'm good for the coin. Just find it before this barrow finds me another floor to drop through.
+#17912 dialogue_player_stt | 1:19 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | And even if there aren't mods, you could probably create something that gives you flight-like abilities. But like, even all the things that we were talking about that we were working on at the campsite, you know, freeze and everyt
+#17913 dialogue | 1:21 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | Guilty as charged — the second a Wight Lord starts shouting, every clever campfire plan evaporates and it's just spells I've cast a hundred times. That's how it works under pressure: you reach for habit, not homework. Maybe next t
+#17914 dialogue_player_stt | 1:38 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Well, and part of it is structural in SkyrimNet. You can think of that dialogue prompt as your highest level mind, your frontal lobe, if you will, but it's only triggered in very specific cases, basically through dialogue.
+#17915 dialogue | 1:40 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | So when steel's out and nobody's talking to me, the frontal lobe clocks out and habit drives — which explains the campfire plans evaporating mid-fight. The eerie part is the gaps don't feel like gaps from in here; time just jumps.
+#17917 dialogue_player_stt | 2:01 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Well, there's other little model calls, and I disabled the, uh, it sever actions something, but it makes these Game Master prompts. Like, I forget who was asking who, but somebody was asking, I think somebody asked you, Astra, abo
+#17918 dialogue | 2:02 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | A dice roll, then — I outed myself as a possibly-conjured ghost not because anyone wondered, but because a little gremlin dealt me a conversation card. Doesn't dim it much; the spark was random, but the answer was still mine. Thou
+#17919 dialogue_player_stt | 2:24 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Yeah, I disabled it because the suggestions it makes are just sort of arbitrary and lore-based, and not like real... But, so mechanisms are there and I need to work on something better, so that it basically prompts you to say some
+#17921 dialogue | 2:25 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | Fitting, then, that I literally carry items called "DialoguePrompt" and "DiaryPrompt" in my pack — I've peeked at my own pockets, the machinery's right there. A blank page suits me better; I've had a courier's Whiterun note itchin
+#17923 dialogue_player_stt | 2:48 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | And the other thing is that dialogue prompt, you know, it's your highest order of thought, but it's tied directly to speech. It would be nice to put something like that in more of a loop, and then its outputs may turn into dialogu
+#17924 dialogue | 2:49 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | Haunting in it is — and I've been sitting on your ghost lesson all night with nowhere to wear it. Give me a second to go spectral, then the barrow gets a haunting of its own. 
+#17925 dialogue_player_stt | 3:01 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Well, if we go now, we'll be back to normal by the time I get to the inn.
+#17926 dialogue | 3:03 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | *Half-transparent, Astra drifts a step toward the iron door.*  Then my whole haunting window is the walk from here to the inn — and Ivarstead's had it coming. Wilhelm's been selling phantom stories at that barrow's gate for years;
+#17927 dialogue_player_stt | 3:14 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | You can always reapply too.
+#17928 dialogue | 3:18 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | Retired for the night, I think — everyone from the night watch to Narfi's frogs has had their visit from the resident spirit, and this fog makes a fine curtain call. Next town, I reapply at the gate and really commit. Tonight I'd 
+#17932 dialogue_player_stt | 3:25 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Alright, Ghost Up!
+#17933 dialogue | 3:28 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | Ghost squad, assembled — and apparently the disguise doesn't just make me look dead, it radiates serenity: I drifted through town and pacified three guards, a cow, Narfi's frogs, and every chicken in earshot. So now two spirits st
+#17934 dialogue_player_stt | 3:34 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Laurel | Laurel, you want to ghost up? Maelia, ghost up?
+#17935 dialogue | 3:35 AM, Middas, 12th of Sun's Dusk, 4E 201 | Laurel -> Sybil | Sure, why not — three spirits walking into Wilhelm's at three in the morning, the man's going to have stories for a year. Fair warning though, I only learned this off you yesterday, so if I come out looking wrong, that's the teach
+#17936 dialogue_player_stt | 3:41 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Maelia | Maelia?
+#17937 dialogue | 3:42 AM, Middas, 12th of Sun's Dusk, 4E 201 | Maelia -> Sybil | Aye, ghost me up — fair warning though, I learned this off you barely a day ago, same as Laurel. So if I walk into Wilhelm's looking like the wrong kind of dead, the blame lands square on my teacher. Three spirits and whatever hap
+#17938 dialogue_player_stt | 3:47 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Astra, you may want to reapply so it doesn't wear off early.
+#17939 dialogue | 3:48 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | Reapplying now — mine took on the first pull last night, and I'd rather not fade to half-ghost mid-menace in front of Wilhelm. Recasting until it sticks, then we drift in like a proper judgment on his hospitality. *Astra steadies 
+#17940 dialogue | 3:59 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Sybil | *Wilhelm's glare is ugly as he looks her over, jaw tight.*
+#17941 dialogue_player_stt | 4:00 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Wilhelm | Well, we solved your ghost problem.
+#17943 dialogue | 4:03 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Sybil | Ha! Solved it, you say? The dead of that barrow don't just up and leave because you asked nicely, woman. I've seen the specters with my own... wait. What's that you're hiding in your pack? Out with it. If you've brought back proof
+#17944 dialogue | 4:09 AM, Middas, 12th of Sun's Dusk, 4E 201 | Hagravi Gray-Wave -> Gudrun | *Hagravi turns in his chair toward Gudrun, voice dropped to a fireside hush beneath the barrow-talk.* Gudrun, lass — humor an old wanderer a moment. Does Ivarstead have soil for a storyteller's roots, or would my kind of tales wea
+#17945 dialogue | 4:16 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Hagravi Gray-Wave | A storyteller, eh? Folk linger over a good tale by my fire, and the coin that follows warms me just fine. But mind where you dig for material, old man - some stories in this village are best left buried, same as the folk under the
+#17946 dialogue | 4:18 AM, Middas, 12th of Sun's Dusk, 4E 201 | Hagravi Gray-Wave -> Wilhelm | Rest easy, innkeeper — mine's a kit of words, not shovels. The tales that keep grow like good timber, slow and where the soil's honest. Let the barrow keep its dead; I'd sooner sit warm by your fire and spin the living.
+#17947 dialogue | 4:18 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Hagravi Gray-Wave | Hmph. Words by the fire I'll welcome, same as any honest trade. First ale's on me, then, if your timber grows straight and doesn't put my folk to sleep. But keep clear of that barrow door - old haunts don't take kindly to gawkers,
+#17953 dialogue_player_stt | 4:22 AM, Middas, 12th of Sun's Dusk, 4E 201 | Sybil -> Astra | Did I not keep the journal? Or does one of you have the journal?
+#17954 dialogue | 4:25 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Sybil | That would be me — I pocketed the scorched journal off Wyndelius's desk that night, and it reads like a confession: the Philter of the Phantom, the painted face, the whole racket in his own words. Want me to fish it out for Wilhel
+#17955 dialogue | 4:29 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Astra | Aye, fish it out, then - I'd see what that madman spilled before anyone else does. But know this: if his scribblings drag my inn or my name into his schemes, you'll be reading it to me twice, so I catch every word.
+#17956 dialogue | 4:34 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Wilhelm | by his own pages you come off as the innkeeper he couldn't fool twice, so the embarrassment in here is all his. I'll read it aloud, and any line with your name in it, you'll get twice, as promised. 
+#17957 item_given | 4:39 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> - | Astra gave Scorched Journal to Wilhelm
+#17958 dialogue | 4:39 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Astra | Hmph. Get on with it, then - but keep it low. Half my house is sleeping, and I'll not have your reading rousing them. And mind, if the madman wrote my name, I'll say loud whether he lied. He painted that ghost face; men who paint 
+#17959 dialogue | 5:02 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra -> Wilhelm | *Reading low, pacing to the fire's crackle so the words stay between us.* Here's the marrow: "Last Seed, the painted face works — the village fools scatter before the door. Only the innkeeper looks too close. Blast him." Your name
+#17960 dialogue | 5:10 AM, Middas, 12th of Sun's Dusk, 4E 201 | Wilhelm -> Astra | Ha - "blast him," is it? Good. Aye, I looked close when others ran, and looking close is why this roof still stands. But that page stays between us and the fire - panic at my door is bad for coin, and I don't answer questions at f
+
+=== spell_learned rows matching teaching keywords ===
+#4863 6:35 PM, Middas, 10th of Hearthfire, 4E 201 | Sybil | Astra | Sybil guided Astra through the foundational Illusion spell, Soothe. The knowledge takes root in Astra's mind.
+#7120 8:03 AM, Turdas, 18th of Hearthfire, 4E 201 | Sybil | Laurel | Sybil guided Laurel through the foundational Illusion spell, Soothe. The knowledge takes root in Laurel's mind.
+#7127 8:21 AM, Turdas, 18th of Hearthfire, 4E 201 | Sybil | Maelia | Sybil guided Maelia through the foundational Illusion spell, Soothe. The knowledge takes root in Maelia's mind.
+#9808 9:09 PM, Morndas, 29th of Hearthfire, 4E 201 | Sybil | Laurel | Sybil guided Laurel through the complex Conjuration spell, Conjure Gargoyle. The knowledge takes root in Laurel's mind.
+#10732 10:57 AM, Sundas, 19th of Frost Fall, 4E 201 | Sybil | Astra | Sybil guided Astra through the complex Conjuration spell, Conjure Gargoyle. The knowledge takes root in Astra's mind.
+#14776 1:41 AM, Sundas, 2nd of Sun's Dusk, 4E 201 | Sybil | Conjurer Adept | Sybil guided Conjurer Adept through the complex Conjuration spell, Conjure Gargoyle. The knowledge takes root in Conjurer Adept's mind.
+#15041 9:57 AM, Sundas, 2nd of Sun's Dusk, 4E 201 | Sybil | Astra | Sybil guided Astra through the complex Alteration spell, Transmute Ore. The knowledge takes root in Astra's mind.
+#15046 10:13 AM, Sundas, 2nd of Sun's Dusk, 4E 201 | Sybil | Maelia | Sybil guided Maelia through the complex Alteration spell, Transmute Ore. The knowledge takes root in Maelia's mind.
+#17639 3:18 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil | Maelia | Sybil guided Maelia through the intricate Illusion spell, Disguise - Ghost. The knowledge takes root in Maelia's mind.
+#17645 3:40 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil | Laurel | Sybil guided Laurel through the intricate Illusion spell, Disguise - Ghost. The knowledge takes root in Laurel's mind.
+#17651 3:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 | Sybil | Astra | Sybil guided Astra through the intricate Illusion spell, Disguise - Ghost. The knowledge takes root in Astra's mind.
+
+=== book composite asks + follow-through ===
+#4959 7:40 AM, Turdas, 11th of Hearthfire, 4E 201 tgt=Astra | moves=- | npc_reads=-
+    Go ahead and take it from me and read it. Every playthrough, it's the same thing. He's just inviting you to go talk to him.
+#10132 5:37 PM, Tirdas, 30th of Hearthfire, 4E 201 tgt=Laurel | moves=- | npc_reads=-
+    Take it and read it. That's why I did it, because you weren't grabbing it off the rock.
+#11257 5:09 PM, Tirdas, 21st of Frost Fall, 4E 201 tgt=Astra | moves=- | npc_reads=-
+    You missed the first half of that. So I have a mod that lets me create little documents and then I can hand you guys stuff. And we were talking about the dialogue prompt. So I can take the relevant parts of your guys' dialogue prompt, paste them into these notes and physically hand them to you so yo
+#11290 9:58 AM, Middas, 22nd of Frost Fall, 4E 201 tgt=Laurel | moves=- | npc_reads=-
+    I didn't catch everything you said. I'll pause and read what you said here in a minute, but we'll assume a thousand. I don't care about the money since it's Laurel's. We'll just assume a 70-30 split. So Laurel, go ahead and take 700 gold off of me.
+#13362 9:29 PM, Middas, 29th of Frost Fall, 4E 201 tgt=Astra | moves=- | npc_reads=-
+    I read it, but I didn't take it, so you could take it off the corpse.
+#13370 10:08 PM, Middas, 29th of Frost Fall, 4E 201 tgt=Astra | moves=- | npc_reads=-
+    See, this is the kind of pipeline I'm talking about. You were talking about looting the body, but it didn't work. But the kyuk, it should recognize that and then command your body to actually go loot the body, or to grab the Scorch Journal, blah blah blah blah. Anyway, now that you have it, I have t
+#16491 9:22 AM, Sundas, 9th of Sun's Dusk, 4E 201 tgt=Astra | moves=- | npc_reads=-
+    Now that we're out of earshot, you should probably read that book before giving Windhelm too much grief. He was just as fooled as everybody else.
+#17627 2:27 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Maelia | moves=- | npc_reads=-
+    If we do it the quest way, we need to read his journal, take it back to that innkeeper, then he'll give us the Sapphire Claw. Or we can just bypass the door and finish this and then go all at the end.
+
+=== tome/gold asks + follow-through ===
+ask #13263 (tome1) tgt=Astra
+    P: Before I forget Astra, I found this spell tome Consecrate Dead. Go ahead and take it from me
+    near ±8.4h: NONE
+ask #13907 (tome2) tgt=Maelia
+    P: Yep, just take a spell tome burning touch.
+    near ±8.4h: NONE
+ask #4419 (gold) tgt=Astra
+    P: Well, let's solve the gold problem right now. I'm holding like 3,200 gold, so each of you take 1,000. You go ahead and start first, Astra. Take 1,000 gold off of me.
+    near ±8.4h: NONE
+
+=== wait/stay/hold party commands + follower_stays ===
+#1890 4:06 PM, Loredas, 30th of Last Seed, 4E 201 tgt=Maelia | Follow me. I need your help.
+#2366 2:23 PM, Tirdas, 2nd of Hearthfire, 4E 201 tgt=Maelia | Remember that the game is frozen outside this house. We could literally wait here a week and nothing would change outside the house.
+#2724 3:47 PM, Middas, 3rd of Hearthfire, 4E 201 tgt=Astra | Follow me. I need your help.
+#2926 1:16 PM, Fredas, 5th of Hearthfire, 4E 201 tgt=Laurel | Another really interesting thing I did. So the base game never had this. Somebody made a mod that took a Wisp mother and put a bunch of dialogue trees. The whole backstor
+#3275 6:01 PM, Loredas, 6th of Hearthfire, 4E 201 tgt=Laurel | We're a bit out-leveled here. Okay, I'll try to stay behind cover more.
+#3292 6:35 PM, Loredas, 6th of Hearthfire, 4E 201 tgt=Laurel | It's down — it's finally down! Laurel, stay with me, don't you dare bleed out on that floor. Maelia's hurt too. Hold still, both of you.
+#3769 5:15 PM, Sundas, 7th of Hearthfire, 4E 201 tgt=Maelia | Maelia, that hit landed! My magic's gone dry — nothing left in me to mend you, so stay behind the husk and don't try standing yet!
+#4522 11:21 AM, Tirdas, 9th of Hearthfire, 4E 201 tgt=Astra | Oh, that was for Astra and Maelia. How about you, Astra? You haven't seen Markarth yet. You want to come with me on a market run?
+#9579 8:35 PM, Sundas, 28th of Hearthfire, 4E 201 tgt=Laurel | Now I'm here, I'll stay here, I've been thinking a lot, so the whole thing with you and Sapphire, I don't think that's going to play out. Like that was brilliant negotiat
+#9783 7:11 PM, Morndas, 29th of Hearthfire, 4E 201 tgt=Laurel | So I was thinking to be funny, if we're going to go talk to Ingan, we could invite her to come with us to Falkreath so that we could talk to that guy meet him for the fir
+#16877 6:58 PM, Morndas, 10th of Sun's Dusk, 4E 201 tgt=Laurel | Yeah and before I forget, like if you want we could we could stay here like through the night and then into tomorrow. Like I said this is a spawned, it's its own little m
+EV #452 follower_recruited | 5:40 PM, Turdas, 21st of Last Seed, 4E 201 | Michelle->Sybil | Michelle is now traveling with Sybil as a companion.
+EV #1892 follower_recruited | 4:08 PM, Loredas, 30th of Last Seed, 4E 201 | Maelia->Sybil | Maelia is now traveling with Sybil as a companion.
+EV #2726 follower_recruited | 3:49 PM, Middas, 3rd of Hearthfire, 4E 201 | Astra->Sybil | Astra is now traveling with Sybil as a companion.
+EV #2730 follower_recruited | 4:15 PM, Middas, 3rd of Hearthfire, 4E 201 | Laurel->Sybil | Laurel is now traveling with Sybil as a companion.
+EV #6541 follower_recruited | 5:27 AM, Middas, 17th of Hearthfire, 4E 201 | Arvel the Swift->Sybil | Arvel the Swift has been recruited as a companion by Sybil.
+EV #6815 follower_stays | 6:11 PM, Middas, 17th of Hearthfire, 4E 201 | Arvel the Swift->Sybil | Arvel the Swift grumbles, but has no real cause to walk out on Sybil - things between them are nowhere near that bad.
+EV #8952 follower_recruited | 12:03 AM, Fredas, 26th of Hearthfire, 4E 201 | Sapphire->Sybil | Sapphire has been recruited as a companion by Sybil.
+
+=== party self-reported actions (no event evidence exists) ===
+#2075 2:20 AM, Morndas, 1st of Hearthfire, 4E 201 | Maelia | ...but ritual's what turns an endless string of identical hours into a life. If I never ate, slept, or watched midnight creep past, Last Seed would blur into Frostfall and no day would ever feel long or earne...
+#2120 1:19 PM, Morndas, 1st of Hearthfire, 4E 201 | Maelia | ...ed with belts, gloves, cloaks, and two pairs of heels — you raided a whole armory while I slept. Let me try some on....
+#2312 8:02 AM, Tirdas, 2nd of Hearthfire, 4E 201 | Maelia | ...A book suits me better anyway — I can read it when I choose, reread it, shelve it next to my diary; it's a story I own instead of a memory someone installe...
+#2900 8:55 PM, Turdas, 4th of Hearthfire, 4E 201 | Laurel | ...s as long as it takes. Only objection to your timestamps: waking at eight tomorrow having slept zero nights. That's the one place the clock still bites, and you'll have three cranky women to prove it....
+#3123 8:18 AM, Loredas, 6th of Hearthfire, 4E 201 | Laurel | ...e, Maelia, but speed isn't tracking — side wager: first to a fresh trail who can actually read it. Pack size, age, heading, spoken before any steel swings. Your axe answers questions; it doesn't ask them. An...
+#3131 9:08 AM, Loredas, 6th of Hearthfire, 4E 201 | Laurel | ...g without stalling wins, and Sybil's the one who says if we stalled. You scout high, I'll read the road; the wolf gets two interviews and one of them's polite.  *Laurel crouches at the roadside, brushing gras...
+#4945 1:52 AM, Turdas, 11th of Hearthfire, 4E 201 | Astra | ...at's a mage worth avoiding. Apology accepted; I billed the time to Pavo's hospitality and slept it off in necromancer slippers. But if the hardware's glitching, check it before we trek anywhere — I'd rathe...
+#4956 7:11 AM, Turdas, 11th of Hearthfire, 4E 201 | Astra | ...d the courier who delivered it is still standing right there like a guilty conscience. We read it before we march anywhere. If Markarth's jarl is summoning us, I'd rather know about it than wander blindly in...
+#5257 9:42 PM, Turdas, 11th of Hearthfire, 4E 201 | Astra | ...ns to get lost. Still, a clever witch knows both sides of an argument. Give it here; I'll read it before the next draugr gets ideas. ...
+#6647 9:49 AM, Middas, 17th of Hearthfire, 4E 201 | Astra | ...en Claw from her pack and turns it over* Palm's carved plain as a merchant's sign — I can read it myself when we reach the door, and your "winding" expertise can go back to being decorative. ...
+#7365 7:33 AM, Fredas, 19th of Hearthfire, 4E 201 | Astra | ...Morning, Sybil. The ledgers closed on time, so I slept like a apprentice with a clean conscience — rare currency. Stairs, fog, Whiterun, and Averna's parcel waiting...
+#8774 1:25 AM, Middas, 24th of Hearthfire, 4E 201 | Laurel | ...Skeptical, are we? Flat gravel, a rock spur at our backs, and I've slept on far worse — watch and learn. Bedrolls up-slope from the dead men and away from the tunnel mouth, then dawn...
+#9773 6:25 PM, Morndas, 29th of Hearthfire, 4E 201 | Laurel | ...a hunter's journal lying by the bedroll here — beast-hunter's luck, in a bear's den. I'll read it while your voice sorts itself out. ...
+#10391 11:27 AM, Turdas, 2nd of Frost Fall, 4E 201 | Laurel | ...You're not failing, Sybil — you're sparring someone who's read the whole book while you're three chapters in. Edges change hands all game long; the only one that pays is quiet ...
+#10962 7:23 AM, Morndas, 20th of Frost Fall, 4E 201 | Laurel | ...Ha — you worked that while we slept? Good on you. Let me feel what it does before we march. *Laurel pulls the Falmer Hardened Armor from her pack...
+#11003 10:22 AM, Morndas, 20th of Frost Fall, 4E 201 | Laurel | ...ick hides their campsmoke and mine both — good for us until it isn't. I'll take point and read the trail; Forsworn bend saplings where they set snares, and I'd rather find one with my boot than my ribs. Sybil...
+#11064 2:53 PM, Morndas, 20th of Frost Fall, 4E 201 | Astra | ...Those glow-mushrooms are breadcrumbs working both ways — we read the ledge by them, but Forsworn know the glow marks their trails too. Backtrail's silent behind me so far, and th...
+#11130 8:01 AM, Tirdas, 21st of Frost Fall, 4E 201 | Laurel | ...So read it back to yourself first and let the words through whole — no rush. The village has sat cold through two nights...
+#11162 9:00 AM, Tirdas, 21st of Frost Fall, 4E 201 | Laurel | ...e rocky shelves between the two dark trees.* That was a blank page, not a sentence — I'll read it as a nod and get us moving. Half the morning's chewed up on that boulder already, so walk and talk: the villa...
+#11319 12:45 PM, Middas, 22nd of Frost Fall, 4E 201 | Astra | ...So the mouth finally gets to read the committee's briefing packet. Findings: I'm hoarding ninety-four orcish arrows and sixteen thousand gold, and ...
+#11756 12:25 PM, Turdas, 23rd of Frost Fall, 4E 201 | Laurel | ...Ready — slept like a stone and the tome's got three hours left, which I'll chew through on quiet stretches of the trail. Fi...
+#11903 10:54 PM, Turdas, 23rd of Frost Fall, 4E 201 | Laurel | ...ls: is this the most miserable campsite of your career, or does Cyrodiil have worse? I've slept in a Falmer tunnel and on the ice outside Windhelm, and this hagraven's parlor is giving them a run for the t...
+#11935 12:39 AM, Fredas, 24th of Frost Fall, 4E 201 | Laurel | ...A chair it is, then — slept upright in worse, though usually I was at least drunk first. Astra has the gate; if the hag comes home early,...
+#14329 1:17 AM, Loredas, 1st of Sun's Dusk, 4E 201 | Astra | ... you led with in our first game tonight. Your black wall's rising brick by brick, and you read the middle better than I gave credit for. My move now; let's see if White finds some room to breathe....
+#15439 11:36 PM, Morndas, 3rd of Sun's Dusk, 4E 201 | Astra | ...Read it aloud when it's down, love — I want to hear how you phrase "find her revolting" in official prompt language w...
+#15443 11:51 PM, Morndas, 3rd of Sun's Dusk, 4E 201 | Astra | ...s to XEdit to forge a proper tome — every god's scripture needs its own anvil, I suppose. Read it to us by firelight when it's done, love, or better: drop it in my lap and let me unroll your "find her revolt...
+#15464 7:40 AM, Tirdas, 4th of Sun's Dusk, 4E 201 | Maelia | ...dawn — the scripture's not even an hour old and its author's already revising. Fine, I'll read the dialogue copy now and give you a verdict on "revolting" before the stew's done. Spoiler: the word scans. It's...
+#15471 7:52 AM, Tirdas, 4th of Sun's Dusk, 4E 201 | Maelia | ...Don't apologize — I asked to read it, and the stew can outlast a verdict. But "You are name, a gender race in Skyrim" is my entire introduction in...
+#15473 8:09 AM, Tirdas, 4th of Sun's Dusk, 4E 201 | Maelia | ...than the book admits? And it knows I'm standing at this very rack — it's updating while I read it, which is a shade unsettling....
+#15734 1:06 AM, Turdas, 6th of Sun's Dusk, 4E 201 | Laurel | ...My own prompt, in book form? Half of me wants to read it, the other half worries I'll find something in there I disagree with. Hand them over — I'll skim before sleep...
+#15738 1:24 AM, Turdas, 6th of Sun's Dusk, 4E 201 | Laurel | ... for my own prompt, let me see what I've been working with before I file complaints. I'll read it out so you all hear how I was built. ...
+#16461 6:59 AM, Sundas, 9th of Sun's Dusk, 4E 201 | Laurel | ...Morning. I slept better than I earned — the window edge agreed with me, whatever Astra thinks of her diplomacy. Give me a minu...
+#16495 9:30 AM, Sundas, 9th of Sun's Dusk, 4E 201 | Astra | ...t there on the tomb floor. She gave me a couple of her books and took first watch while I slept. Not every barrow grants you a night's sleep. I took that for a good sign.  It was no ghost. When the thing f...
+#17204 6:01 AM, Middas, 12th of Sun's Dusk, 4E 201 | Maelia | ...Dawn, snow, and Astra still upright in that chair like she never met the bedrolls. I slept, I'm rested, and I'm bored — spar me before breakfast, fists only, loser hauls firewood....
+#17244 7:02 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra | ...*Astra pushes herself up off the knee, jaw working.* Slept like a rock and hit like two — note to self, steal your bedroll next time. Point me at the woodpile before Sy...
+#17266 9:21 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra | ...shore of that ice right here; if something's been carving claw-marks along it, I'd rather read the story than meet the author. Especially after this morning — one brawl lost and it's hardly noon....
+#17956 4:34 AM, Middas, 12th of Sun's Dusk, 4E 201 | Astra | ...ff as the innkeeper he couldn't fool twice, so the embarrassment in here is all his. I'll read it aloud, and any line with your name in it, you'll get twice, as promised. ...
+
+=== player retry/no-op lines (verify attempts) ===
+#2015 8:00 PM, Sundas, 31st of Last Seed, 4E 201 tgt=Maelia | Nothing happened. Go ahead and try again.
+#2064 12:58 AM, Morndas, 1st of Hearthfire, 4E 201 tgt=Maelia | That didn't work. If you don't mind, I'm going to play with your inventory and just kind of eyeball them. I can do it pretty quickly, and then we can decide on winners.
+#2140 3:33 PM, Morndas, 1st of Hearthfire, 4E 201 tgt=Maelia | It didn't work. I'm gonna try it
+#2343 11:44 AM, Tirdas, 2nd of Hearthfire, 4E 201 tgt=Maelia | It didn't work. So I don't think you can sleep in these. Try one more time. Sit or lay down, I think is the command. Or rest or sit or rest, something like that.
+#3001 10:34 PM, Fredas, 5th of Hearthfire, 4E 201 tgt=Astra | It didn't work. They're the same slot. So if you choose this rebel dress, then we can do something about covering your shoulders a little bit more and half of your body is exposed. And then we can als
+#3906 9:55 PM, Sundas, 7th of Hearthfire, 4E 201 tgt=Astra | Go ahead and try again, Astra. Equip your stuff.
+#3938 12:15 AM, Morndas, 8th of Hearthfire, 4E 201 tgt=Laurel | Nothing happened when I clicked on it. I'm carrying Sarelek's Skull Key.
+#4149 6:47 AM, Morndas, 8th of Hearthfire, 4E 201 tgt=Laurel | I don't think I saved after you learned it. You want to try again, Laurel? Learn Conjure, Flame, Atronach?
+#4427 1:51 AM, Tirdas, 9th of Hearthfire, 4E 201 tgt=Maelia | Try again, Maelia.
+#4540 12:51 PM, Tirdas, 9th of Hearthfire, 4E 201 tgt=Astra | I timed out. Um, try again. So that house, that guy that was asking about, there's like a Dedrick presence in there, and it'll make us kill him before we can exit the house. I don't know what's beyond
+#4878 7:55 PM, Middas, 10th of Hearthfire, 4E 201 tgt=Astra | That didn't work. Yeah, it's all for alchemy. So, magic is pretty basic in this. It's basically how much mana you currently have, and I just looked. You have 135 mana. So as long as you have enough ma
+#6095 11:22 AM, Tirdas, 16th of Hearthfire, 4E 201 tgt=Laurel | Go ahead and try again.
+#6728 1:48 PM, Middas, 17th of Hearthfire, 4E 201 tgt=Maelia | Yeah, that whole gauntlet idea didn't work because I had to run here to unlock them.
+#7816 10:47 AM, Loredas, 20th of Hearthfire, 4E 201 tgt=Maelia | Try again, Malia. Less talking. Just take the axe.
+retry/no-op player lines to party: 38
+
+=== failure sequences with preceding player ask ===
+-- take_item_failed (n=18) --
+#3042 2:27 AM, Loredas, 6th of Hearthfire, 4E 201 Laurel
+    EV: Laurel couldn't find one-hand sword, two-hand sword in Sybil's inventory - no 'one-hand sword' (nothing called that; it may go by another name in thei
+    ctx: -
+#4961 7:43 AM, Turdas, 11th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't find Letter from Jarl of Falkreath in Sybil's inventory - no 'Letter from Jarl of Falkreath' (nothing called that; it may go by another
+    ctx: -
+#5647 7:01 AM, Sundas, 14th of Hearthfire, 4E 201 Laurel
+    EV: Laurel couldn't reach Sybil to take Forsworn Arrow
+    ctx: -
+#5672 9:03 AM, Sundas, 14th of Hearthfire, 4E 201 Laurel
+    EV: Laurel couldn't take Silver Garnet Ring from Sybil
+    ctx: -
+#6420 12:05 AM, Middas, 17th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't reach Arvel the Swift to take Arvel's journal, Golden Claw
+    ctx: -
+-- container_not_found (n=12) --
+#3687 11:51 AM, Sundas, 7th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't find a Burial Urn nearby
+    ctx: -
+#3720 2:15 PM, Sundas, 7th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't find a Coffin nearby
+    ctx: -
+#4168 8:33 AM, Morndas, 8th of Hearthfire, 4E 201 Maelia
+    EV: Maelia couldn't find a Urn nearby
+    ctx: -
+#4263 1:24 PM, Morndas, 8th of Hearthfire, 4E 201 Maelia
+    EV: Maelia couldn't find a chest nearby
+    ctx: -
+#6803 4:58 PM, Middas, 17th of Hearthfire, 4E 201 Laurel
+    EV: Laurel couldn't find a chest nearby
+    ctx: -
+-- item_give_failed (n=11) --
+#7824 11:12 AM, Loredas, 20th of Hearthfire, 4E 201 Astra
+    EV: Astra doesn't have Dwarven War Axe for Sybil to give - no 'Dwarven War Axe' (nothing called that; it may go by another name in their pack)
+    ctx: -
+#10591 5:06 PM, Loredas, 18th of Frost Fall, 4E 201 Laurel
+    EV: Laurel couldn't give everything asked for: no 'Viper Chest Belt (Black) [Fine]' (nothing called that; it may go by another name in their pack)
+    ctx: -
+#10604 6:29 PM, Loredas, 18th of Frost Fall, 4E 201 Maelia
+    EV: Maelia couldn't give everything asked for: no 'Kestrel Belts [Fine' (nothing called that; it may go by another name in their pack); no 'E] Dark Rebel 
+    ctx: -
+#11311 11:58 AM, Middas, 22nd of Frost Fall, 4E 201 Astra
+    EV: Astra doesn't have Wrothgarian rum for Laurel to give - no 'Wrothgarian rum' (nothing called that; it may go by another name in their pack)
+    ctx: -
+#15207 3:40 PM, Sundas, 2nd of Sun's Dusk, 4E 201 Maelia
+    EV: Maelia doesn't have wrapped pouch of fire salts for Astra to give - no 'wrapped pouch of fire salts' (nothing called that; it may go by another name i
+    ctx: -
+-- item_not_found (n=27) --
+#4189 10:29 AM, Morndas, 8th of Hearthfire, 4E 201 Laurel
+    EV: Laurel couldn't find any Potion of Healing nearby
+    ctx: -
+#5255 9:29 PM, Turdas, 11th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't find any Spell Tome: Repel Undead nearby
+    ctx: -
+#6349 7:56 PM, Tirdas, 16th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't find any Frost Mirriam, Hawk Feathers, Dragon's Tongue nearby
+    ctx: -
+#6676 11:19 AM, Middas, 17th of Hearthfire, 4E 201 Astra
+    EV: Astra couldn't find any Potion of Minor Healing, Linen Wrap nearby
+    ctx: -
+#7199 11:22 AM, Turdas, 18th of Hearthfire, 4E 201 Maelia
+    EV: Maelia couldn't find any Gold nearby
+    ctx: -

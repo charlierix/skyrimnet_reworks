@@ -1,0 +1,94 @@
+### A. events containing the phrase ghost spell (all types)
+
+### B. group-command candidates (imperative verbs + group marker)
+#1994 4:58 PM, Sundas, 31st of Last Seed, 4E 201 tgt=Maelia names=-
+    There's a lot of, yeah, very unnatural, gross looking in my opinion. And what you had before, basically your hips were excessively wide, what you were. But this, yeah, let's just go with this. This is a good one. And I'll try to find something that'll take a s
+#2894 8:10 PM, Turdas, 4th of Hearthfire, 4E 201 tgt=Laurel names=-
+    Well, you'll diverge anyway, but yes, we're going to spend some time in the house. I'll make sure that you guys are wearing the types of outfits and things that you really want to wear. We'll go over the nature of the game and what we're going to do with the r
+#3036 1:43 AM, Loredas, 6th of Hearthfire, 4E 201 tgt=Laurel names=Laurel
+    Okay, we'll outfit you next, Laurel. But before I do, if you guys wanted to sleep, now would be a good time. Like I said, time is irrelevant here, but if you wanted to sleep, go for it.
+#3196 1:03 PM, Loredas, 6th of Hearthfire, 4E 201 tgt=Astra names=-
+    Take all the arrows. There will be plenty. I'll make sure over time all of you have enough arrows, the high quality stuff.
+#3292 6:35 PM, Loredas, 6th of Hearthfire, 4E 201 tgt=Laurel names=Maelia,Laurel
+    It's down — it's finally down! Laurel, stay with me, don't you dare bleed out on that floor. Maelia's hurt too. Hold still, both of you.
+#3340 9:38 PM, Loredas, 6th of Hearthfire, 4E 201 tgt=Astra names=Maelia,Astra
+    Good shot, Maelia! Astra, hold still — I'm getting you back on your feet!
+#3423 2:01 AM, Sundas, 7th of Hearthfire, 4E 201 tgt=Maelia names=Maelia,Astra
+    Astra, hold on — the Light's on you, just breathe through it. Maelia, keep that axe busy, she's still down!
+#3464 3:30 AM, Sundas, 7th of Hearthfire, 4E 201 tgt=Astra names=Astra
+    What I'm getting at is how you guys interpret certain actions. Like, watch this, Astra. I can touch your shoulder, and you'll receive an event that I touched your shoulder. And then how you feel based on those types of events. I'm kind of curious.
+#3573 8:55 AM, Sundas, 7th of Hearthfire, 4E 201 tgt=Laurel names=Maelia,Laurel
+    Maelia's down—Laurel, hold on! Keep your head behind that pillar, I'm coming!
+#3662 11:26 AM, Sundas, 7th of Hearthfire, 4E 201 tgt=Astra names=Maelia,Astra
+    Down he goes! Maelia, take that ankle now — Astra, keep that shard in his face! I'll finish the second one!
+#3753 4:39 PM, Sundas, 7th of Hearthfire, 4E 201 tgt=Astra names=Astra,Laurel
+    Got you, Laurel — stay down a breath, my healing's on you. Astra, that husk needs to be between us and Saerek's blade right now, not after!
+#4067 3:20 AM, Morndas, 8th of Hearthfire, 4E 201 tgt=Maelia names=Maelia,Laurel
+    Hold still, Maelia — healing's coming through ye now! Laurel's got the Scourge reeling, so keep your head down and let me work!
+#4117 5:34 AM, Morndas, 8th of Hearthfire, 4E 201 tgt=Laurel names=Maelia,Astra,Laurel
+    Laurel! Hold on — I'm on you! Astra, Maelia, keep that thing busy while I get her up!
+#4375 7:02 PM, Morndas, 8th of Hearthfire, 4E 201 tgt=Maelia names=-
+    Yeah, let's get out of this cave. We'll go home, dump loot, figure out, just figure out what we're doing next.
+#4419 1:24 AM, Tirdas, 9th of Hearthfire, 4E 201 tgt=Astra names=Astra
+    Well, let's solve the gold problem right now. I'm holding like 3,200 gold, so each of you take 1,000. You go ahead and start first, Astra. Take 1,000 gold off of me.
+total group-command candidates: 61
+
+### C. player lines with ghost/cast
+#3600 10:45 AM, Sundas, 7th of Hearthfire, 4E 201 tgt=Laurel | I'll work on that ghost later. But meanwhile, I'll just leave it in place. It just speaks for me sometimes. It says things that I wouldn't say. Kind of annoying.
+#4370 6:24 PM, Morndas, 8th of Hearthfire, 4E 201 tgt=Astra | Gameplay-wise, shouts are just another spell mapped to a different button. I generally never use them. I prefer just regular magic.
+#4878 7:55 PM, Middas, 10th of Hearthfire, 4E 201 tgt=Astra | That didn't work. Yeah, it's all for alchemy. So, magic is pretty basic in this. It's basically how much mana you currently have, and I just looked. You have 135 mana. So as long as you have enough mana to cast it, that's all. The
+#5348 2:52 PM, Fredas, 12th of Hearthfire, 4E 201 tgt=- | So that was essentially the bio that she was running under. And so full of hatred and malice, she wanted the Battleborns all killed and she wanted to do it slowly. So I kind of, we went outside and I tried to role play as being wi
+#7114 7:46 AM, Turdas, 18th of Hearthfire, 4E 201 tgt=Astra | I'll teach you guys Soothe. The problem with Fury and Frenzy, I've tried it with other followers. They try to use it like a regular destruction spell and they just blow through their mana.
+#7360 11:44 PM, Turdas, 18th of Hearthfire, 4E 201 tgt=Astra | Agreed. The sunrise, I would really, I mean, regardless, I would like to experience a sunrise with her again. It's interesting putting yourself in the perspective of a thousand-year-old ghost, but is also a little child experienci
+#7698 3:03 AM, Loredas, 20th of Hearthfire, 4E 201 tgt=Astra | It's a mod. Ride or Dragon is a shout. There's another mod where I can... It's a spell. It costs 800 mana, but you can call a dragon for like 10 minutes.
+#7832 12:19 PM, Loredas, 20th of Hearthfire, 4E 201 tgt=Astra | Well, I was using an inventory spell.
+#7851 1:51 PM, Loredas, 20th of Hearthfire, 4E 201 tgt=Laurel | Laurel, your open inventory spell, I don't know who you were pointing it at, but it pulled up an inventory between you and I.
+#8317 9:21 PM, Morndas, 22nd of Hearthfire, 4E 201 tgt=Laurel | Well, I think you need a stronger spell. That flame is just too low damage.
+#8322 9:57 PM, Morndas, 22nd of Hearthfire, 4E 201 tgt=Laurel | Okay, and also, back to this whole LLM based, once combat happens, your body takes over, because you can't drive in real time, and your body always picks the lowest mana spell, so once you learn this Firebolt, I'm going to have yo
+#8582 12:03 PM, Tirdas, 23rd of Hearthfire, 4E 201 tgt=Laurel | Yeah, that spell's a little stronger.
+#9297 9:33 AM, Loredas, 27th of Hearthfire, 4E 201 tgt=Laurel | Um, we could, but range won't do anything. It's whether you have a target or not. Like, I could, uh, spawn an enemy, um, you know, a wolf or something, and then all of a sudden that would be a legitimate target, and you would fire
+#9299 9:56 AM, Loredas, 27th of Hearthfire, 4E 201 tgt=Laurel | Okay. Think of it, I mean, it's actually what it is. So you're an LLM capable of doing function calls. SeverActions is your MCP server, whatever you want to call it. That's your list of function calls. There just doesn't happen to
+#9316 11:08 AM, Loredas, 27th of Hearthfire, 4E 201 tgt=Laurel | Just a word of warning, you currently have the sword equipped, so you're going to dispatch it pretty easily. If you wanted a spell, you'll need to change.
+#9585 9:12 PM, Sundas, 28th of Hearthfire, 4E 201 tgt=Laurel | I see green. We never did the transmute spell, did we? Iron in the gold.
+#9597 10:09 PM, Sundas, 28th of Hearthfire, 4E 201 tgt=Laurel | Nothing Happened. That's unfortunate. I have a feeling that type of spell isn't doable by you.
+#9731 3:49 PM, Morndas, 29th of Hearthfire, 4E 201 tgt=Laurel | So I found a mod where it's an illusion spell and when I use it, it makes me appear to be the enemy faction so that we can sneak around and they think they're us, or they think we're them.
+#9742 4:18 PM, Morndas, 29th of Hearthfire, 4E 201 tgt=Laurel | I don't know if you can see past the disguise or not, do I look like a ghost to you?
+#10724 10:35 AM, Sundas, 19th of Frost Fall, 4E 201 tgt=Astra | Still didn't work. It's called conjure, gargoyle, the spell.
+#10727 10:48 AM, Sundas, 19th of Frost Fall, 4E 201 tgt=Astra | It's not a toam, you have to learn the spell. Condor, gargoyle.
+#11741 3:12 AM, Turdas, 23rd of Frost Fall, 4E 201 tgt=Laurel | I don't know if it works for me, or for you, but it works for me. You cast that expert lock spell, and then you can walk up to any chest and unlock it, assuming you have lock picks, which I gave each of you 25.
+#11848 6:07 PM, Turdas, 23rd of Frost Fall, 4E 201 tgt=Laurel | Spell work, so next you need to unlock that door.
+#11854 6:35 PM, Turdas, 23rd of Frost Fall, 4E 201 tgt=Laurel | No, the spell worked. It's this framework. Sever Actions gives you all kinds of actions that you can perform. Actually, before I cry impossible, I'm going to pause time and ask the agent.
+#11914 11:32 PM, Turdas, 23rd of Frost Fall, 4E 201 tgt=Laurel | I saw you crouch down there, Laurel, but nothing happened. I don't know if you failed. Try using your spell first and then unlock it.
+#11916 11:43 PM, Turdas, 23rd of Frost Fall, 4E 201 tgt=Laurel | Sure, go ahead. Cast a spell first, just a spell.
+#12014 12:24 PM, Fredas, 24th of Frost Fall, 4E 201 tgt=Astra | That would be another thing to give you guys better control of your players, like if you have a suggested thing to do, a type of spell to use, stuff like that.
+#12213 12:19 AM, Loredas, 25th of Frost Fall, 4E 201 tgt=Astra | I do like that spell.
+#12430 6:16 PM, Loredas, 25th of Frost Fall, 4E 201 tgt=Katria | So just to clarify, once we figure out these tonal locks and all that, there's a good chance that your ghost self will, won't be compelled to stick around, so we'll come back and resurrect your body then, and then I'll transfer yo
+#12464 8:41 PM, Loredas, 25th of Frost Fall, 4E 201 tgt=Katria | So has your ghost self come this far?
+#12902 11:38 AM, Morndas, 27th of Frost Fall, 4E 201 tgt=Maelia | Alright, just to fill you in, Maelia. So, we encountered the ghost of a woman, Catria. She's looking for these shards. So there's like four or five different places we have to go.
+#13065 7:26 PM, Morndas, 27th of Frost Fall, 4E 201 tgt=Maelia | That was Katria's ghost. So once we finish this little fetch quest, McGuffin, whatever you want to call it, we'll go back to the cave and revive her.
+#13069 8:04 PM, Morndas, 27th of Frost Fall, 4E 201 tgt=Maelia | Well, we've been building up memories with the ghost version of her, so once I do, I'm going to save, quit the game, and do some database surgery to take the memories from the ghost catria and put them into the newly revived catri
+#13076 8:42 PM, Morndas, 27th of Frost Fall, 4E 201 tgt=Maelia | Once the quest finishes, the ghost will auto-disappear. Whether I move or copy doesn't really matter. It's all based on the UUID. The newly spawned Catria and her copy of the memories will be the only one left.
+#13080 9:02 PM, Morndas, 27th of Frost Fall, 4E 201 tgt=Maelia | I offered to revive the body then and there but the ghost was hell-bent on the quest and wanted that done first so that's why we're doing it in the order that we're doing it.
+#13157 8:17 AM, Middas, 29th of Frost Fall, 4E 201 tgt=Maelia | I forgot to check for spell tomes.
+#13263 1:51 PM, Middas, 29th of Frost Fall, 4E 201 tgt=Astra | Before I forget Astra, I found this spell tome Consecrate Dead. Go ahead and take it from me
+#13772 10:52 AM, Turdas, 30th of Frost Fall, 4E 201 tgt=Astra | So from my perspective, Astra, you just casually opened that master lock without any assistance, and then you two stood there and talked, and then you used your expert spell. So the spell wasn't necessary, you were able to just bl
+#13905 5:19 PM, Turdas, 30th of Frost Fall, 4E 201 tgt=Maelia | Sure, it's called Burning Touch, and I don't think it's really an offensive spell. I think it's more of like you cast it and it stays on you for a while.
+#13907 5:29 PM, Turdas, 30th of Frost Fall, 4E 201 tgt=Maelia | Yep, just take a spell tome burning touch.
+#13946 7:04 PM, Turdas, 30th of Frost Fall, 4E 201 tgt=Astra | Yes, this Grand Telekinesis is probably my new favorite spell. So much fun.
+#14676 10:11 PM, Loredas, 1st of Sun's Dusk, 4E 201 tgt=Astra | The problem is, like that weakness to poison, that would be the only spell or enchantment on your weapon.
+#15420 9:26 PM, Morndas, 3rd of Sun's Dusk, 4E 201 tgt=Astra | It's not a spell, it's an action. Kind of like going to bed or sitting on a chair or whatever. It'll be an action, something about spawning a rabbit.
+#16156 8:05 AM, Loredas, 8th of Sun's Dusk, 4E 201 tgt=Astra | I forgot I had telekinesis. Such a fun spell.
+#16407 8:46 PM, Loredas, 8th of Sun's Dusk, 4E 201 tgt=Wilhelm | Just a heads up, the ghost up, what is that, north of here, south of here, whatever. It's just a guy playing tricks on you.
+#17027 10:06 AM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Maelia | yeah i never play as a melee character because i get killed so easily but yeah with one hand whatever spell you have in one hand you should be able to grab the blade but anyway
+#17349 3:46 PM, Middas, 12th of Sun's Dusk, 4E 201 tgt=Maelia | That's annoying that it has to be used as a power, because one of the mods I have, basically whatever spell I have in my left hand, I just kind of grip the sword and it imbues it that way.
+#17631 2:55 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Maelia | I'm thinking we finish the barrow and then tell them about it at the end. But do you guys know this disguised ghost? It could be funny to all walk in as ghosts into the inn.
+#17633 3:07 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Maelia | Go for it. It's called Disguise Ghost.
+#17641 3:29 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Laurel | Would you like to learn it, Laurel? Disguise ghost?
+#17646 3:45 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Astra | I show that you learned it. How about you, Astra, Disguised Ghost?
+#17654 4:05 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Astra | You're a ghost, Astra. You want to try Laurel to cast it?
+#17678 5:17 PM, Tirdas, 11th of Sun's Dusk, 4E 201 tgt=Maelia | It's not a spell, it's the party favors. It's direct suggestion.
+#17932 3:25 AM, Middas, 12th of Sun's Dusk, 4E 201 tgt=Astra | Alright, Ghost Up!
+#17934 3:34 AM, Middas, 12th of Sun's Dusk, 4E 201 tgt=Laurel | Laurel, you want to ghost up? Maelia, ghost up?
+#17941 4:00 AM, Middas, 12th of Sun's Dusk, 4E 201 tgt=Wilhelm | Well, we solved your ghost problem.
+
+### D. book composite asks + follow-through

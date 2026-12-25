@@ -1,0 +1,41 @@
+TABLES 20
+== agent_chat_messages rows=77
+   cols: id, agent_name, conversation_id, role, content, metadata, created_at
+== bard_songs rows=0
+   cols: id, save_id, title, lyrics, style_tags, gender, audio_filename, suno_song_id, duration_seconds, game_time_created, play_count, is_cached, created_at, composer_uuid, composer_name, source, record_id, instrumental
+== counters rows=0
+   cols: id, label, value, session_id
+== dialogue rows=0
+   cols: id, speaker, text, timestamp
+== diary_entries rows=809
+   cols: id, actor_uuid, content, entry_date, creation_time, location, emotion, related_event_ids, related_memory_ids, importance_score, tags, updated_at
+== embedding_producer rows=1
+   cols: id, fingerprint, dimension
+== errors rows=0
+   cols: id, label, value, session_id
+== events rows=17943
+   cols: id, event_type, event_data, location, game_time, game_time_str, local_time, actor_UUIDs, originating_actor_UUID, target_actor_UUID, memory_generated_for_actors, playtime
+== identity_aliases rows=17
+   cols: id, old_uuid, new_uuid, mod_file, local_form_id, old_name, new_name, game_time, created_at
+== knowledge_packs rows=0
+   cols: id, name, description, version, is_enabled, created_at, updated_at, source_path, source_file_hash
+== memories rows=2165
+   cols: id, actor_uuid, content, location, game_time, creation_time, related_event_ids, related_actors, emotion, importance_score, tags, memory_type, embedding_checksum, condition_expr, always_inject, is_active, display_name, pack_id, knowledge_key, source_key, source_hash, updated_at
+== memory_embeddings rows=2165
+   cols: memory_id, embedding, dimension
+== npc_group_members rows=9
+   cols: group_id, actor_uuid
+== npc_groups rows=3
+   cols: id, group_name, description
+== omnisight_actor_variants rows=0
+   cols: actor_uuid, variant_id, pieces, is_nude, race, sex, state, attempts, name, first_worn, last_worn, pinned
+== omnisight_screenshots rows=328
+   cols: id, subject_type, subject_identifier, subject_name, location_name, location_cell, position_x, position_y, position_z, capture_time_local, capture_time_game, capture_timestamp_local, capture_timestamp_game, file_path, image_format, image_width, image_height, image_size_bytes, description, description_model, description_prompt, description_timestamp, quality_score, line_of_sight_quality, distance_to_subject, is_indoor, weather_type, time_of_day, is_valid, needs_refresh, generation_error, version, suggested_name, description_locked, manual_capture, rendered
+== schema_migrations rows=36
+   cols: version
+== sqlite_sequence rows=8
+   cols: name, seq
+== traces rows=0
+   cols: id, timestamp, depth, label, duration_us, parent_label, session_id
+== uuid_mappings rows=2359
+   cols: id, uuid, form_id, actor_name, bio_template_name, created_at, updated_at, mod_file, local_form_id

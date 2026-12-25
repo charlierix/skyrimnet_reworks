@@ -27,6 +27,7 @@ Packaged as a separate content plugin in the SeverActions / OStim / AgencyEngine
 | [workflow-overview.md](./workflow-overview.md) | How the whole system behaves: current calls, worker loop, thinker loop, multicast dispatch, worked ghost-spell example, cost model. Mermaid diagrams. |
 | [implementation-options.md](./implementation-options.md) | Verified implementation routes: packaging, the "can plugins add DB tables" answer, loop drivers, thinker routes T1–T3, worker routes W1–W2b, model-variant wiring, build ladder P0–P4. |
 | [open-questions.md](./open-questions.md) | Everything that must be confirmed in-game before relying on it, with how to verify each. Iterate here. |
+| [prompt-comparison.md](./prompt-comparison.md) | The two stock per-NPC prompts — `dialogue_response` vs `npc_thoughts` — exactly what each receives, what each output is for, side-by-side differences, and the verdict that `npc_thoughts` does *not* already do the thinker's job; design guidance for `fw_thinker.prompt` (T2). |
 
 ## Terminology
 
