@@ -6,6 +6,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 22 wait/stay/follow-shaped commands to party members were detected. Compliance evidence does not exist: the whole DB contains exactly **1** `follower_stays` row (`#6815`, Arvel recruit-retention — not a party command outcome). Positions and holds are never logged, so nobody and nothing could verify “is the party actually holding?” from the event log.
 
+> NOTE: I think these are outside the scope of this loop logic.  when in combat, other scripts are controlling them.  `#3275` is me talking, nothing they have control of.  `#2366` is also just talk
+
 ## Examples
 
 - `#3292` Sybil→Laurel+Maelia: “It's down — it's finally down! Laurel, stay with me, don't you dare bleed out on that floor. Maelia's hurt too. Hold still, both of you.” → no rows; the log continues with dialogue only.

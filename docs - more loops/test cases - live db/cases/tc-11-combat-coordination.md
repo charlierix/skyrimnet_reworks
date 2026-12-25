@@ -6,6 +6,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 Combat repeatedly produces imperatives naming two or three followers at once (“Hold still, both of you”, “Astra, Maelia, keep that thing busy”). Compliance is untraceable in the log: there is no position/hold event channel, and the event vocabulary contains no successful-cast row at all — only `spell_learned`, `spell_studied`, `spell_transfer_failed`. NPC-to-NPC combat pinball exists in dialogue, but whether a player multi-order reached every named follower is unknowable from rows; only speech promises and the two logged fizzles stand in for evidence.
 
+> NOTE: combat is mostly out of scope for these loops.  their bodies are controlled by scripts for most of it, so they talk and talk, but the scripts just do what they do.  adding more calls in a loop won't change the scripted behaviors
+
 ## Examples
 
 ### Player multi-target imperatives (party-relevant, from `#3292`–`#4117`)

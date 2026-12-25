@@ -29,6 +29,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 - Dialogue and memory text are claims (memories can hallucinate). Event rows are the closest ground truth here — and the dangling-reference case shows even those get removed underneath surviving memory/diary text.
 - Follow-through windows are generous (up to ~1 game-day, same-location matching); a wider net would only strengthen the “nothing happened” readings.
 
+> NOTE: the dialogue that gets written to the event table no longer has the `ACTION: XXX { "intent": ""}` block at the end, so is difficult to mine for after the fact.  evidence of spells being cast, items transferred may not survive long term in the db.  so this scan tried to find examples based on speech patterns and memories, but don't assume lack of evidence is the same as failure
+
 ## Case map
 
 | Case | Phenomenon |

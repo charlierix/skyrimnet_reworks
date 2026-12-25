@@ -6,6 +6,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 Even single-action, single-follower hand-offs (“take this spell tome from me”) produced no item events within the check window. The channels work elsewhere in the DB (`item_given` 142, `gold_given` 9), so these are not logging gaps — the ask simply never converts into an action row, and nothing re-attempts it.
 
+> NOTE: some of these are false negatives, the action probably did happen, but didn't survive long term storage.  but examples of stt complaining about needing to try again are failures that I'd like to tackle with the worker loop seeing that intent was talked about, but no action fired
+
 ## Examples
 
 All verified NONE within +1 game-day (`.stage/verify_followthrough.txt`):

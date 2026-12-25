@@ -6,6 +6,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 148 failure rows across 14 sub-classes (item_not_found 29, take_item_failed 22, item_purchase_failed 20, container_unreachable 15, item_give_failed 14, item_unreachable 14, container_not_found 12, corpse_unreachable 11, …). 18 rows sampled across all major sub-classes: **zero retries within ≤2 game-days by the same actor** in every case (`.stage/verify_failretry.txt`). Failures get written to the log and then nothing works them: no re-attempt, no re-route, no closure — the player notices by eye or not at all.
 
+> NOTE: some of those failures may be legitimate.  though a loop trying a couple different variations before giving up would be more robust.  failed spells may also be valid - novice casting expert spells have a probability of success
+
 ## Examples
 
 ### Failed searches (retry ≤2d = 0 each)

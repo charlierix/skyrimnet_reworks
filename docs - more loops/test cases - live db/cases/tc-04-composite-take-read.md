@@ -6,6 +6,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 A single player line orders two actions: take a written item from the player (or a corpse), then read it. In every logged instance **neither** the item movement **nor** a follower `book_read` row followed. `book_read` fires only for the player in this build (78 rows across the playthrough; followers 0, ever). The “read” half survives only as NPC narration or nothing at all — one description, two actions, and the second action has no trace.
 
+> NOTE: my biggest issue is the lack of action chaining.  I talk to them, they loot the book.  I then have to talk to them so that they read the book.  this is because dialogue response can only do one action at the end (first time is loot, second time is read).  this is where I want the smaller loop running regularly to see that the loot occurred, but the initial intent of taking AND reading is only half complete.  so the loop can either directly kick off the second action, or call the thinker to figure out the action
+
 ## Examples
 
 All verified: no item move and no follower `book_read` within +1 game-day (`.stage/verify_followthrough.txt`).

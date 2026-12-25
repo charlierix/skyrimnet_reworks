@@ -6,6 +6,8 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 The only working gap-check in this playthrough is the player's own eyes: he notices “nothing happened”, re-issues the request, guesses at command phrasing, or re-routes around a broken action. 38 such no-op/verify lines to party members were logged. Every retry impulse originates with the player — the follower-side retry counts in tc-07 are zero everywhere — and every detection required him to be watching at the right moment.
 
+> NOTE: a lot of these are just issues, wouldn't be solved by a loop
+
 ## Examples
 
 ### Bare no-op detection + retry
