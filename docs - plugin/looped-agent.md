@@ -1,5 +1,7 @@
 # Looped Agent — ticking follower watchdog with bulletin board & action queue
 
+> **Superseded:** this sketch grew into the two-loop design in [`docs - more loops`](<../docs - more loops/README.md>) (worker + thinker). Kept as the ancestor — its bulletin board, tick options and verification checklist carry over there.
+
 Working-name candidates: **FollowerWatch**, **Watchman**, **IntentKeeper**, *TickBoard*. Codename used below: **FW**.
 
 Companion docs: [README.md](./README.md) (shared formats and verification convention) · [extra-follower-commands.md](./extra-follower-commands.md).

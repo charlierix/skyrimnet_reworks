@@ -4,8 +4,9 @@ How to build custom SkyrimNet content plugins and runtime integrations in this p
 
 Idea-specific plans live next to this file:
 
-- [looped-agent.md](./looped-agent.md) — ticking bulletin-board agent with an intent→action queue
+- [looped-agent.md](./looped-agent.md) — ticking bulletin-board agent with an intent→action queue (superseded by the two-loop design below)
 - [extra-follower-commands.md](./extra-follower-commands.md) — exposing more follower actions through the action bridge
+- [`docs - more loops/README.md`](<../docs - more loops/README.md>) — follower-only background loops: cheap worker (action ensurer with its own note ledger) + thinker (dialogue-shaped intent pass for group addresses); current design home
 
 **Verification convention:** ✅ = verified in a listed local source. ⚠️ = must be confirmed in-game via the SkyrimNet MCP (`localhost:8889`) before relying on it.
 
