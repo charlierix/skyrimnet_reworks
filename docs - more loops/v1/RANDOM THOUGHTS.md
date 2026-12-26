@@ -11,3 +11,5 @@ may need a worker off of player that is responsible for party level firings.  ex
 how to handle getting backed up.  don't want to fire a bunch of expensive calls at once, need to stagger a bit.  which means that a couple dialogues could go past before worker/thinker get involved.  need to be able to handle combined final results dumped into the context of the worker/thinker calls
 
 need to nail down call chains / loops.  what each model call is meant to solve, rough idea of prompt text
+
+how should calls betwen model calls be handled?  is it a register for event type of thing?  if so, does that tie up a thread?  or is skyrimnet good about async model calls?  if it would be too much burden, have a loop that kicks off every few seconds checking for dirty state?

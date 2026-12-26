@@ -49,6 +49,8 @@ Teaching one spell to the entire party was only ever achieved through consecutiv
 
 **Detailed flow — proposed design**
 
+> NOTE: getting a parse error in this mermaid diagram
+
 ```mermaid
 sequenceDiagram
     autonumber
