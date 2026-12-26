@@ -47,3 +47,33 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 | [tc-10](tc-10-interiority-gaps.md) | Group lines with zero per-follower interiority |
 | [tc-11](tc-11-combat-coordination.md) | Combat imperatives to two followers, follow-through untraceable |
 | [tc-12](tc-12-state-interrogation.md) | “What actually happened?” stays unknown until the player asks |
+
+## Analysis pass (2026-12-25)
+
+Every case doc now carries a filled Analysis section (independent pass per doc). Verdicts:
+
+| Case | Verdict | One line |
+|---|---|---|
+| [tc-01](tc-01-multicast-single-responder.md) | in scope | canonical case for both loops; event-driven fan-out + evidence map |
+| [tc-02](tc-02-sequential-teaching.md) | partial | loops track/verify the rollout; lessons stay in dialogue (plan-children) |
+| [tc-03](tc-03-sleep-no-evidence-channel.md) | partial | engine-side channel missing; loop stops unverifiable churn, ends loud |
+| [tc-04](tc-04-composite-take-read.md) | in scope | action chaining: `depends_on` linkage + verify-then-dispatch |
+| [tc-05](tc-05-transfer-asks-no-execution.md) | in scope | worker's purest case; state-over-absence, nudge-first requeue |
+| [tc-06](tc-06-wait-stay-hold.md) | out | combat scripts + no evidence channel; thin state-query hook only |
+| [tc-07](tc-07-failures-dead-ends.md) | in scope | variation ladder; structural vs transient intake classification |
+| [tc-08](tc-08-player-as-gap-checker.md) | partial | worker absorbs the no-op/retry half; loud outcomes + player stand-down |
+| [tc-09](tc-09-self-reports-and-wash-away.md) | partial | verification snapshot pattern; engine trimming unfixable, risk contained |
+| [tc-10](tc-10-interiority-gaps.md) | in scope | the thinker's founding case; budget + party-relevant triggers |
+| [tc-11](tc-11-combat-coordination.md) | out | combat scripts; no-cast-success nugget absorbed into evidence classes |
+| [tc-12](tc-12-state-interrogation.md) | partial | loop-verified state becomes queryable via world-knowledge fact writes |
+
+Cross-cutting design proposals recurring across the analyses (candidates for a future revision pass of the design docs; each is detailed and cited inside its originating case):
+
+1. Evidence map keyed by action hint, with classes: `exact` / `claim` / `none` / `state` (tc-01, tc-03, tc-04, tc-05, tc-07, tc-11)
+2. Failure variation ladder + structural-vs-transient intake classification (tc-07, tc-05)
+3. Note linkage: `depends_on` and plan-children for multi-part intents (tc-04, tc-02)
+4. Verify-then-dispatch tick ordering; same-beat fan-out preferred via D2 trigger / P4 callbacks (tc-01, tc-04, tc-10)
+5. World-knowledge fact writes as a byproduct of the verify pass, with provenance wording (tc-12, tc-09)
+6. Interiority budget per tick; thinker triggers extended from address-shaped to party-relevant lines (tc-10)
+7. Loud outcomes (one-liner persistent events) universally; player stand-down instruction class (tc-08, tc-05, tc-07)
+8. Refresh-annotation notes for maintenance-type intents such as buff reapplication (tc-01)

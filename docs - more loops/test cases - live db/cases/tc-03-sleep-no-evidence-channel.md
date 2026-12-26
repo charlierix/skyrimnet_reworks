@@ -31,4 +31,27 @@ The party constantly talks about sleeping, bedrolls, watches, and inns — but t
 
 ## Analysis
 
-(later)
+**Verdict:** Partially in scope. The root defect is a missing evidence/action channel for follower sleep (396 bed/sleep lines; `sleep_start`: Sybil 11, followers 0) — that belongs to the game plugin, not the loops, and no loop can create rows that the engine never emits. What the loops legitimately do: stop the churn around unverifiable promises and make the channel's absence durable knowledge instead of a lesson each player re-learns by trial (`#2343` guessing command phrasing at a bedroll).
+
+**How the loops help (bounded)**
+
+- "Go sleep"-type instructions open notes whose evidence-map entry is class `none`. One dispatch attempt (or nudge: `GenerateNPCThought` "try the bedroll"), then the class-`none` policy: no second blind attempt without a *variation*; expire loudly with a one-line persistent event, and write `AddWorldKnowledge` (✅ Papyrus PSC:998, party-level: "bedrolls don't work for us") so future dialogue stops making the promise.
+- Follower self-narration of resting (`#17204`, `#16461`, …) stays claim-not-evidence — consistent with the README's rule and tc-08's stance.
+
+**Holes & proposed modifications**
+
+1. **Evidence map needs an explicit `none` class with policy** (shared with tc-01/tc-04) so verification never burns retries on actions that cannot produce rows.
+2. **Prefer state queries over absence-of-rows at P4.** `PublicGetRecentEvents` ✅ cannot prove a negative; direct state (rest/attribute) queries from the C++ query headers would turn absence into state — worth adding to the verification queue as a candidate probe.
+3. **Keep the remit:** rested-state flavor ("I slept, I'm rested") belongs to the thinker/narration layer; the worker handles explicit instructions only.
+
+**Compact flow — proposed design**
+
+```mermaid
+flowchart TD
+    A["instruction: go sleep - note open"] --> B["dispatch once (execute or nudge)"]
+    B --> C["tick: evidence map says class none"]
+    C --> D{"variation available?"}
+    D -->|yes| B
+    D -->|no| E["expire loud: one-liner event plus world-knowledge write"]
+    E --> F["cleanup - dialogue stops re-promising sleep"]
+```

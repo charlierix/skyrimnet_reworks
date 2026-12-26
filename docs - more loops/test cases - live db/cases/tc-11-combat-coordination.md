@@ -38,4 +38,9 @@ Combat repeatedly produces imperatives naming two or three followers at once (�
 
 ## Analysis
 
-(later)
+**Verdict:** Out of scope per the user's note — combat bodies are script-driven, and the design already suppresses the loops in combat (workflow §6 knob). Neither extra calls nor a ledger changes what the scripts do; compliance lines (`#17873`, `#17797`) are characters talking, not a channel verification could close. Same reasoning as tc-06's combat cases, applied to every multi-target imperative here.
+
+**Nuggets worth salvaging to the valid analyses** (not worth new open-question entries):
+
+- The event vocabulary has **no cast-success rows at all** (only fizzles plus `spell_learned`/`spell_studied`/`spell_transfer_failed`). Any evidence map must never plan on cast rows — casts verify as class `claim` (absorbed in tc-01) or via P4 state queries (absorbed as tc-07 hole 3).
+- `combat_spoils`/`death` rows are the only machine-readable combat outcomes; a *post-combat* worker digest (after-action notes into world knowledge after the suppression window) is a possible P4 nicety but outside this design's remit — parked unless wanted.

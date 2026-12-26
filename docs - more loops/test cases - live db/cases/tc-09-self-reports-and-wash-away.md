@@ -37,4 +37,26 @@ All verified against the live `events` table (dumps: `.stage/dangling_detail.txt
 
 ## Analysis
 
-(later)
+**Verdict:** Partially in scope. Neither half is a bug the loops can fix: dangling `related_event_ids` (6 memory + 4 diary rows citing deleted events) is engine-side trimming beneath surviving text — unreachable from a plugin; self-reports without rows (`#10962`, `#16495`'s compound give+watch+sleep) are unverifiable claims by nature. But the loops change the risk profile of both: they are a second record for the history they *cause or handle*, and the board is a different store with its own janitor.
+
+**How the loops help**
+
+- Where the loops acted, the record stops being claim-only: verification snapshots plus the ledger (own SQLite at P4 — outside the `.ess` and outside SkyrimNet's DB, implementation-options §1.1) ground loop-handled history in evidence rather than narrator goodwill.
+- `AddWorldKnowledge` (Papyrus ✅ PSC:998) writes for verified party-level facts give future prompts a channel that does not wash away with trimmed event ids.
+
+**Holes & proposed modifications**
+
+1. **`evidence_event_id` would dangle under the same trimming.** → Snapshot at verification: copy the event's type, timestamp, and a one-line payload digest into the note when it verifies; keep the id as an optional pointer only, and never re-read the event row afterward. Prompt cleanup deletion keeps pointer-only lifetimes short. Candidate open-question if the engine's trimming window is ever wanted explicitly (Q-side note, not yet numbered).
+2. **Keep loop writes out of the hallucination-prone text pool.** The README caveat ("memories can hallucinate") applies to dialogue-derived memories; the diary-as-ledger route (W2) must use its own `fw_note` tags and treat only its own writes as verification — never adopt NPC memory text as evidence.
+3. Interiority that is independent of dialogue (versus 2,165 dialogue-derived memory rows here) is tc-10's thinker contribution, not this case's.
+
+**Compact flow — the verification snapshot pattern**
+
+```mermaid
+flowchart TD
+    A["note dispatched"] --> B["tick: candidate evidence found"]
+    B --> C["snapshot: copy type, timestamp, one-line payload into the note"]
+    C --> D["event id stored as optional pointer only"]
+    D --> E["engine later trims the event row"]
+    E --> F["ledger verification still stands; cleanup deletes the resolved row in time"]
+```

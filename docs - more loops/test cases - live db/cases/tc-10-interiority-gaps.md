@@ -27,4 +27,35 @@ Private, unvoiced thought events are nearly absent from the log: 8 `npc_thoughts
 
 ## Analysis
 
-(later)
+**Verdict:** In scope — the thinker's founding case. The stock reflection channel produced **8 `npc_thoughts` rows in 17,943 events**, all touch-reactive from a single evening; across the 247 group-directed no-reply windows (tc-01's detector), no unaddressed follower left any internal position anywhere in the log — "nothing exists that a later recall could surface." That is exactly the thinker's promise (workflow §2): guaranteed interiority as a complement to the speaker selector's opportunistic pinball.
+
+**How the loops help**
+
+- Fan-out on a group address gives every non-addressed follower one call whose output lands somewhere durable: T1 stock thoughts log straight into the actor's memory ✅, and T2 intents are bridged back into memory by the worker's nudge channel — the prompt-comparison §5 fix for "un-nudged thinker intents are invisible to future dialogue."
+- Replay of `#2674` ("we'll be a party of four…" — Laurel and Astra are the subjects, zero footprint): after fan-out, both hold a private take in memory; the recall gate (✅ `memory_recall_gate.prompt`) can surface objection or enthusiasm in later speech.
+
+**Holes & proposed modifications**
+
+1. **Coverage gap: group address ≠ group-relevant.** The design fires thinkers only on address-shaped lines; tc-10's sharpest instances are lines that change followers' situation without addressing anyone (`#2674`). → Adopt workflow §2's own "later" clause now: D1's gap-check may enqueue thinkers for party-concern lines, budget-bounded; the D2 regex stays address-shaped.
+2. **Cost over-correction.** 8 thoughts per playthrough → a fan-out per relevant line is a step-change. → Add an **interiority budget**: N per tick across the roster (default 2–3), priority-ordered (named-in-line > party-plan flag > generic group line), as another workflow §6 knob.
+3. **Same-beat vs. tick** (same as tc-01): interiority a tick late is less wrong than absent, but prefer same-beat routes when available (D2 trigger, P4 dialogue callback).
+4. **Output aim caution:** stock `npc_thoughts` steers feel-not-decide (prompt-comparison §5.1) — exactly right for interiority, wrong for intents. T2 must not inherit the reflection contract; T1 thoughts should keep it (they are interiority, never dispatches).
+
+**Detailed flow — proposed design (budgeted interiority fan-out)**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant Pl as Player
+    participant W as Worker tick (gap check)
+    participant Tk as Thinker (Laurel, Astra)
+    participant M as Their memories
+    participant L as Ledger (bridge)
+    Pl->>W: dialogue event: party-relevant line, no follower addressed
+    W->>W: interiority budget check - 2 slots free this tick
+    W->>Tk: thinker call (or T1 GenerateNPCThought with topic)
+    Tk->>M: private take persisted via the stock thought path
+    Tk->>L: optional intent JSON when decision-shaped (speechworthy false)
+    Note over L,M: later recall surfaces the take inside future dialogue
+    W->>L: bridge memory-worthy intents as nudges - they are invisible to dialogue otherwise
+```

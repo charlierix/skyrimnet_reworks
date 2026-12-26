@@ -35,4 +35,33 @@ Top (type, actor) pairs: item_not_found Laurel 14 and Astra 9; container_not_fou
 
 ## Analysis
 
-(later)
+**Verdict:** In scope — the failure-handling half the design promises (`failed → open` requeue with bounded retries, workflow §5) and this DB is what its absence looks like: 148 failure rows, 18 sampled across sub-classes, **0 retries in ≤2 game-days** — failures get written, then worked by no one. The user's note is the policy in one line: a loop trying a couple different variations before giving up, while legitimate failures stay legitimate.
+
+**How the loops help**
+
+- The next-tick evidence pass converts both symptom classes into notes with a disposition: engine failure rows (`#7824`, container_unreachable, …) land as `failed`-with-reason, and the silent no-evidence family (tc-05) surfaces without waiting for the player's eyes (tc-08).
+- Cast fizzles (`#17638`/`#17640`, `#17817`, `#17849`) gain closure: dispatch attempts are cooldown-aware and Q3-checkable, and the give-up outcome writes the knowledge the party currently only gets as throwaway small-talk (`#17829`/`#17850`) — future dialogue stops planning around a spell that failed twice tonight.
+
+**Holes & proposed modifications**
+
+1. **`failed → open` as drawn retries the identical action** — it re-hits the same wall and burns cooldowns. → Replace with a **variation ladder**: every requeue must change something (different action, different args, execute→nudge downgrade, eligibility re-check); N variations (default 2) then expire loud. Exactly the note's "try a couple different variations before giving up."
+2. **No retryable-vs-legitimate distinction.** Much of the 148 is *structural*: `item_not_found`/`container_unreachable` (the object isn't there) and probability fizzles (novice casting expert spells). Retrying those is worse than nothing. → Classify on intake: **structural** skips the ladder and fails loud immediately (+ world-knowledge write when party-relevant: "Maelia lacks Firebolt"); **transient** (reachability that changes, contested target) walks the ladder. The Q3 eligibility pre-check (tc-05) catches most of the structural class *before* dispatch.
+3. **Successful casts never produce rows** — only fizzles plus `spell_learned`/`spell_studied`/`spell_transfer_failed` exist in this vocabulary. A verify pass requiring cast rows would re-dispatch casts that worked. → Casts verify as evidence-class `claim` (contemporaneous narration/speech, tc-01 policy), or via P4 state queries; the probability case stays bounded by one attempt per variation.
+4. Out of remit: `item_purchase_failed` vendor runs (Kerah 7, Keerava 4) — not roster followers; the roster gate rightly excludes them.
+
+**Detailed flow — proposed design (the failure-working ladder)**
+
+```mermaid
+flowchart TD
+    A["tick evidence pass"] --> B{"failure found?"}
+    B -->|"engine failure row"| C["classify: structural or transient"]
+    B -->|"intent with no evidence"| C
+    C -->|"structural"| D["fail loud: one-liner event plus world knowledge when party-relevant"]
+    C -->|"transient"| E{"variations left, default 2?"}
+    E -->|"yes"| F["requeue changed: other action or args, execute-to-nudge downgrade, or eligibility re-check"]
+    F --> G["dispatch, cooldown-aware"]
+    G --> H["next tick: verify"]
+    H --> B
+    E -->|"no"| D
+    D --> I["resolved; cleanup pass deletes"]
+```

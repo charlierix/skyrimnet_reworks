@@ -26,4 +26,44 @@ Dumps: `.stage/verify_followthrough.txt`, `.stage/failure_events.txt`.
 
 ## Analysis
 
-(later)
+**Verdict:** In scope — the worker's purest case: single follower, single action, stated intent, no evidence, no retry. No thinker needed. The design's mismatch rule (implementation-options §5) exists for exactly this shape, and the DB confirms the gap while proving the channels work elsewhere (`item_given` 142, `gold_given` 9).
+
+**How the loops help**
+
+- The ask (`#13263`, `#13907`, `#4419`) opens a note; disposition = execute; `ExecuteAction` + cooldown (⚠️ Q3 eligibility semantics) attempts the transfer; the next tick verifies from item-move rows at P2, or from actor *inventory state* at P4 — which turns "absence of a row" into an actual answer.
+- Ask→failure pairs (`#7816`→`#7824` Dwarven War Axe, `#11311` rum relay, `#15207` fire salts relay) become `failed` notes *with the engine's reason* instead of silent dead ends: the one-line persistent event keeps future dialogue honest ("I don't have it to give") instead of letting NPCs re-promise.
+
+**Holes & proposed modifications**
+
+1. **False negatives (user note + README caveat):** the action may have happened without a surviving row, so blind re-execution risks double-takes and bogus failure records. → Prefer state over absence wherever possible (P4 inventory query via the C++ query headers); at P2/P3 cap this class at one re-attempt and require a **variation** for any re-dispatch (different action, or the nudge-through-head path) — consistent with tc-01/tc-03's claim-class policy.
+2. **The `failed → open` requeue as designed retries the identical action.** → Add a variation-or-nudge requirement on requeue, nudge-first for the transfer class (a "did the tome make it to you?" `GenerateNPCThought` resolves ambiguity in-character and cheaply): success and failure both resolve through dialogue instead of blind executor loops.
+3. **Eligibility pre-check before spending a dispatch.** the same "doesn't have X to give" rules that produced the failure rows will bounce the executor too (⚠️ Q3). → Check eligibility (eligible-actions view / Q3 probe outcome) before dispatch; ineligible → `failed` with reason immediately, no retry burn on a structurally impossible transfer.
+
+**Detailed flow — proposed design**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant Pl as Player
+    participant W as Worker tick
+    participant L as Ledger
+    participant Ex as Executor
+    participant N as Nudge channel
+    Pl->>W: (dialogue event) "Take the spell tome from me."
+    Note over W: tick 1
+    W->>L: note open (transfer tome, class item-move)
+    W->>Ex: eligibility pre-check (Q3) then ExecuteAction
+    Note over W: tick 2 - verify pass
+    alt item-move evidence row
+        L->>L: verified - cleanup
+    else no row - P4 inventory state query
+        alt actor holds the tome
+            L->>L: verified-weak (state, not event) - cleanup
+        else not held
+            L->>L: failed with engine reason
+            W->>N: variation requeue: nudge first (think about completing the hand-off)
+            Note over N: dialogue resolves success or failure in character
+            W->>L: still nothing by TTL - expire loud: one-liner event + world-knowledge write
+        end
+    end
+```

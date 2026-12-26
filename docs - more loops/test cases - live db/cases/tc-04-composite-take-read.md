@@ -33,4 +33,44 @@ The journal interrogation (tc-12, `#17953`–`#17959`) did complete: single acti
 
 ## Analysis
 
-(later)
+**Verdict:** In scope — arguably the strongest single argument for the worker loop. `dialogue_response` permits one `ACTION:` per reply, so a two-verb line ("take it and read it") structurally cannot complete in one call; the second half needs an owner between beats. This is exactly the user's note: the loop regularly sees the loot occur, notices the original intent (take AND read) is only half complete, then either directly kicks off the second action or calls the thinker to figure it out.
+
+**How the loops help**
+
+- Gap-check (D1, ⚠️ Q1/Q6) splits the composite ask at intake into two linked notes. When evidence for the take half appears (item-move rows — the channels do fire, tc-05's proven-channels contrast), part 1 verifies and the read half becomes dispatchable: direct `ExecuteAction` when the vocabulary has it, or a thinker/nudge route when it doesn't.
+- This is what would have made the one *completed* chain in this family (the `#17953`–`#17959` journal interrogation: hand-off row then read-aloud) happen without the player driving every beat — and it would have completed the other 8 asks that died after the take, or with nothing at all.
+
+**Holes & proposed modifications**
+
+1. **The ledger cannot express sequencing.** Notes are flat single intents; "read" and "take" would sit as unrelated rows. → Add dependency linkage: notes get `depends_on`; dependents hold in `blocked` until the parent verifies. (Same mechanism as tc-02's plan-children — one schema change, two use cases.)
+2. **Tick phasing delays chains unnecessarily.** As drawn, a tick is one dispatch pass; a take verified this tick would wait a full in-game hour for its read. → Reorder tick phases to **verify-then-dispatch**: run the evidence pass first, then dispatch newly unblocked dependents in the *same* tick. At P4, W2 event callbacks can fire the dependent same-beat instead of waiting for the tick at all.
+3. **The read half has no evidence channel** (follower `book_read` never fires in this build; 78 player rows vs 0 follower). → Evidence-map entry class `claim` (shared policy with tc-01/tc-03): verify-weak on contemporaneous read-aloud narration, TTL-exit otherwise — and never blindly re-dispatch a read, because re-firing a *take* on a false negative risks duplicate item movement, the worse failure mode.
+4. **Decomposition quality at the cheap tier.** Variants like "take it off the corpse" (`#13362`) vs "read that book before giving Windhelm…" (`#16491`) need the gap-check to emit structured sub-intents; a bad split creates orphan notes. → Extend the gap-check JSON contract with an optional `sequence: [...]` of sub-intents, and a fallback: emit the single confident part + let the thinker enrich the remainder.
+
+**Detailed flow — proposed design**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant Pl as Player
+    participant Dr as dialogue_response (Astra)
+    participant W as Worker tick
+    participant L as Ledger (linked notes)
+    participant Tk as Thinker (fallback route)
+    participant Ex as Executor
+    Pl->>Dr: "Take it from me and read it."
+    Dr-->>Pl: speech plus the one embedded ACTION (the take)
+    Note over W: next tick - verify pass first
+    W->>L: composite ask open as two linked notes (read depends_on take)
+    W->>L: evidence pass - item-move row lands -> take verified
+    W->>Ex: same-tick dispatch: read unblocked
+    alt action vocabulary has the read
+        Ex->>Ex: ExecuteAction (read / book interaction)
+    else vocabulary lacks it
+        Ex->>Tk: thinker intent: how would Astra read it
+        Tk-->>L: intent JSON -> nudge through her head
+    end
+    Note over W: following tick
+    W->>L: read evidence class claim - verified-weak on narration, TTL-exit otherwise
+    W->>L: cleanup both notes
+```

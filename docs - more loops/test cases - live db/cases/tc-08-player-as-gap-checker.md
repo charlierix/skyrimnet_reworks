@@ -40,4 +40,37 @@ The only working gap-check in this playthrough is the player's own eyes: he noti
 
 ## Analysis
 
-(later)
+**Verdict:** Partially in scope — the user's note correctly splits it. Not loop-solvable: STT name/prompt misunderstandings (`#10724`/`#10727`), the save/load gap (`#4149`), and runtime state the player reads himself (`#4878` mana check). In scope: the *pattern* of the whole case — the player is the only gap-checker, and 38 lines are him performing the worker's job by hand. Bare no-op detection plus retry (`#2015` "Nothing happened. Go ahead and try again.", `#4427` "Try again, Maelia.") is precisely the worker's verify-at-next-tick plus bounded-variation-retry policy (tc-07's ladder).
+
+**How the loops help**
+
+- Late audits are the shape that benefits most: `#9585` ("We never did the transmute spell, did we?") happens days late because nothing tracked the ask. With the ledger, the open note is checked at the next ticks — detected at tick N+1, not when the skin turns green.
+- Retry pressure moves off the player: tc-07's sample showed actors never retry their own failures (0/18); the loop supplies that pressure without anyone watching.
+- The other half stays his: teach-loop mishaps, save states, mana arithmetic are dialogue-side or engine-side. The loop's only correct behavior there is to not claim credit for what it cannot verify (evidence classes; tc-01/tc-05).
+
+**Holes & proposed modifications**
+
+1. **Silent handling can look like success.** If the worker absorbs retries quietly, the player cannot distinguish "handled" from "happened." → Adopt the loud-outcome rule (tc-05/tc-07) universally: every give-up, structural failure, or partial completion writes its one-liner so `#2015`-type lines become unnecessary — and when one still occurs, it is a signal the loop missed a class (feed it back into future case-mining passes).
+2. **No player override channel.** When he wants his own eyes to decide (`#2343`, phrasing guesses at bedrolls), a background loop retrying underneath could double-fire. → Add a **stand-down instruction class**: "I'll handle it" / "stop trying X" marks related notes suppressed (resolved with reason `player-takeover`), honored until TTL.
+3. Out of remit, named: name correction (STT layer — see `docs - misc/stt-name-correction.md`), save/load awareness, direct runtime-state reads (P4 state queries would give the *loops* mana/rest/inventory reads; the player-facing display stays the game's problem).
+
+**Compact flow — proposed design (a try-again line, then vs. with the loop)**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant Pl as Player
+    participant Dr as dialogue_response (Maelia)
+    participant W as Worker tick
+    participant L as Ledger
+    Pl->>Dr: "Go ahead and try again." (today: the only retry mechanism)
+    Note over L: yesterday's ask: open note with recorded attempts
+    W->>L: evidence pass - still no verification
+    W->>L: variation 2 dispatched, changed args or nudge, cooldown-aware
+    Note over W: the try-again line never needs to happen for this class
+    alt loop exhausts variations
+        W->>L: fail loud - one-liner event (player informed by the world, not by asking)
+    else player says "I'll handle it"
+        Pl->>W: stand-down - note suppressed with reason player-takeover
+    end
+```

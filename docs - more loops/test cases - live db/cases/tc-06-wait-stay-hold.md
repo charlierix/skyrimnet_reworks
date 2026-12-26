@@ -26,4 +26,6 @@ Source DB: `SkyrimNet-1795565318742-693744.db` — 17,943 events, 18th of Last S
 
 ## Analysis
 
-(later)
+**Verdict:** Out of scope for these loops, per the user's note — and the design agrees. During combat the followers' bodies are script-driven; the loops explicitly suppress in combat (workflow §6 knob) and no execute/verify the loops could perform would change scripted hold behavior. The residual non-combat "wait here" family has no evidence channel at all (exactly 1 `follower_stays` row in the whole DB, and that one is a recruit-retention artifact, not a command outcome), so a compliance-tracking loop would have nothing to verify and would only add noise. `#3275` (self-directed musing) and `#2366` (hypothetical framing) are not commands in any enforceable sense; `#17870`-type combat holds are the scripts' domain even though the compliance line (`#17873`) is in-character.
+
+**Thin future hook only:** if a P4 state channel ever exists (actor position/stance query from the C++ query headers), "is the party actually holding?" becomes a state *question* the ledger could answer — not an action it enforces. Not worth an open-question entry until such a channel is confirmed.

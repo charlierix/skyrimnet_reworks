@@ -33,4 +33,38 @@ Teaching one spell to the entire party was only ever achieved through consecutiv
 
 ## Analysis
 
-(later)
+**Verdict:** Partially in scope. The loops can *track* and *verify* a party-wide teaching rollout — that part is loop-friendly — but cannot *conduct* a lesson, by design: the worker never speaks, the thinker doesn't speak either. Each lesson must stay in the normal dialogue flow with the player (and the group wording never producing a group session was partly the engine's single-address limitation that tc-01's fan-out now relieves).
+
+**How the loops help**
+
+- A group opener ("I'll teach you guys Soothe", `#7114`) is a group address: fan-out gives non-addressed followers T2 intents ("learn Soothe"), which become **children of a plan note** — not immediate executions, since teaching waits on the player's sessions.
+- `spell_learned` is the cleanest evidence channel in this DB (44 rows, tagged to the student): a plan tracker turns day-spanning rollouts (Conjure Gargoyle: ~20 game-days between Laurel `#9808` and Astra `#10732`, reached only after tc-08's manual retries) into verified progress instead of memory-only claims.
+- Stragglers get one legitimate lever: past TTL, a **nudge** ("ask Sybil to finish teaching you Soothe") lands in the follower's memory so the ask resurfaces in later idle dialogue — the NPC requesting, never the loop speaking for the player.
+
+**Holes & proposed modifications**
+
+1. **No ledger structure for multi-part plans.** Notes are flat single intents. → Add a `plan` kind with per-actor children (each a standard-lifecycle note); a child resolves on `spell_learned(actor, spell)` evidence; the parent resolves when all children are terminal.
+2. **No "requires the player" disposition.** Dispatch is execute or nudge only. → Add `assistant-needed`: the child stays open across ticks without auto-dispatch; nudge-to-request allowed on a cooldown; expiry produces the loud outcome (one-line persistent event) so an abandoned lesson can't silently wash away (tc-09 shape).
+3. Out of the loops' depth by construction: in-lesson mechanics — practice narration, mishandled spell names (`#10724`), the player's save/load gap (`#4149`). Tracker only.
+
+**Detailed flow — proposed design**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant Pl as Player
+    participant Dr as dialogue_response (Astra)
+    participant Fx as Fan-out layer (same beat)
+    participant Tk as Thinker (Maelia, Laurel)
+    participant Ld as Ledger (plan note)
+    participant Ws as Worker tick (hourly)
+    Pl->>Dr: "I'll teach you guys Soothe." (group wording)
+    Dr-->>Pl: Astra gets the lesson (teach narration, practice, spell_learned)
+    Fx->>Tk: fan-out to Maelia and Laurel (cap 3)
+    Tk-->>Ld: intent "learn Soothe" per follower (actor echoed)
+    Ld->>Ld: plan note opens, one child per follower (assistant-needed)
+    Note over Ws: following ticks, over days
+    Ws->>Ld: check spell_learned evidence per child
+    Ws->>Ld: child verified on row; TTL stragglers nudged (ask to be taught)
+    Ws->>Ld: all children terminal - parent resolved with journal line
+```

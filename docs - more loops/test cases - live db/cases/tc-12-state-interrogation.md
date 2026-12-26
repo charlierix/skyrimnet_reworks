@@ -34,4 +34,35 @@ The player functions as the query engine for party/world state: who holds which 
 
 ## Analysis
 
-(later)
+**Verdict:** Partially in scope. The case is a *state* problem and the loops are an *intent* system — but verified loop dispatches are precisely where reliable state comes from, and today the only query engine is dialogue with the player. The journal interrogation (`#17953`–`#17959`) needed him to interrogate Astra, and the answer she volunteered had no backing row (the pocketing was never recorded; only the hand-off `#17957` is ground truth). The loops can make loop-produced state queryable without anyone asking.
+
+**How the loops help**
+
+- Every verified dispatch is a fact: the tome moved, the spell was learned, the party is ghosted. → Emit these as **world-knowledge writes** (`AddWorldKnowledge` ✅ PSC:998 — party-level, condition-injected into future prompts) as a byproduct of the verify pass; the recall gate (✅ `memory_recall_gate.prompt`) then carries state answers *before* the question.
+- At P4 the board's own SQLite (implementation-options §1.1) is externally readable — "who holds what, what happened to my asks" becomes a dashboard question instead of an in-game interrogation.
+- Replay of `#17953`: the pocketing predates the loops and stays dark; but the hand-off and read-aloud from here would leave loop-verified state, so Astra's answer could be grounded instead of self-reported.
+
+**Holes & proposed modifications**
+
+1. **Facts must not expire like intents.** The cleanup pass deletes resolved rows; state living only in the ledger would be deleted by the janitor exactly when the player asks about it next week. → Facts belong in world knowledge (durable, engine-read) while the ledger keeps its own lifecycle rows; at P4 a `fact` kind with age-based (not resolution-based) expiry may join the DB schema if wanted.
+2. **Pre-loop state stays dark** (the pocketed journal, the telekinesis throw `#17706`, unattributed inventory spells `#7851`). Out of remit; P4 state queries (tc-03 hole 2) narrow the darkness without closing it. Do not promise "the loop knows everything that happened."
+3. **Answer discipline:** NPC answers grounded in loop-written world knowledge are claims *the loop verified* — phrase the writes with provenance ("the ledger observed…") so recall distinguishes verified fact from NPC memory text (tc-09's pool).
+
+**Detailed flow — proposed design (state question answered from grounded loop state)**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant W as Worker tick
+    participant L as Ledger
+    participant G as World knowledge store
+    participant P as Player
+    participant D as dialogue_response (Astra)
+    Note over W,L: earlier - hand-off verify pass
+    W->>L: note verified: Scorched Journal handed to Wilhelm
+    W->>G: fact write via AddWorldKnowledge, with provenance (ledger observed)
+    Note over P,D: later - the question
+    P->>D: "Does one of you have the journal?"
+    D->>G: recall gate renders the durable fact into the prompt
+    D-->>P: grounded answer from loop-verified state - no improvised pocketing claim
+```
